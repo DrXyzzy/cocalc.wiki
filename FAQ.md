@@ -1,3 +1,30 @@
+### Question: I would like that all of my worksheets know where to find a given module that I write or install.
+
+Put an executable file with this content in $HOME/bin/sage:
+
+    #!/usr/bin/env bash
+    SAGE_PATH=$HOME/NEW_MODULE /usr/local/bin/sage "$@"
+
+You could do this by making a new directory called bin, then a new
+file in there called "sage".  Then in the terminal type the following
+to make "sage" executable.
+
+      cd; cd bin; chmod +x sage
+
+This is also the file "sage" attached to this message.
+
+Then restart the worksheet server by going project settings and
+clicking "Restart --> Worksheet server".
+
+Now any newly (re-)started worksheet will run with the above modified
+SAGE_PATH.  Since SAGE_PATH is added to PYTHONPATH when Sage starts,
+this does what you want.
+
+Obviously, I plan to add a simple way to do something equivalent to the above, by filling in some settings box in the UI.  I'll update this FAQ entry once I do that.
+
+
+
+
 ### Question: In the standard sage notebook there is a checkbox to switch on the typesetting of maths.  How do I turn on typesetting of math output in the Sagemath cloud?
 
 Turn it on with
