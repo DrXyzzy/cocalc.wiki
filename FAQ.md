@@ -74,3 +74,5 @@ The workaround I currently use is to put this in my .emacs file, and instead
 type "alt-u" for undo:
 
     (define-key esc-map "u" 'undo)
+
+Note that undo is also available by default through other key bindings, like C-x u and C-/. (Execute "M-x where-is undo".) So there are other options available.
