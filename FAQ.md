@@ -22,6 +22,13 @@ this does what you want.
 
 Obviously, I plan to add a simple way to do something equivalent to the above, by filling in some settings box in the UI.  I'll update this FAQ entry once I do that.
 
+(From Nathan Dunfield) Another approach, which also works now and doesn't require the custom "$HOME/bin/sage", is to use <http://docs.python.org/2/install/#alternate-installation-the-user-scheme>
+
+That is, one installs a module with "sage -python setup.py install --user" and it's dumped into 
+
+       $HOME/.local/lib/python2.7/site-packages
+
+This is location is searched automatically by Sage's Python without any intervention on the part of the user.  (However, I did have to restart the worksheet server to access newly installed modules from a worksheet.)  One can also put modules into the user's site-packages by hand and Sage will find them.  
 
 
 
