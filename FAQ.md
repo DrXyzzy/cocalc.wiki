@@ -121,7 +121,7 @@ Then restart your worksheet server (in project settings).  Then for that project
 
 **Important:** Whenever you change Python code installed in that copy of Sage, you may have to restart the worksheet server and any running worksheets.  This is inconvenient, but is necessary because the worksheet server starts one copy of Sage, then *forks* off additional copies each time you open a new worksheet, which greatly reduces the time from when you open a worksheet until it actually starts computing things.
 
-### Question: I want to use IPython notebook
+### Question: I want to use the IPython notebook
 
 I have not yet made it so you can trivially use IPython with projects *yet*.  However, it is still possible to securely use the IPython notebook from the Sagemath cloud via reverse port forwarding, as follows.  First, install IPython + prerequisites. Start the notebook:
 
