@@ -83,3 +83,44 @@ type "alt-u" for undo:
     (define-key esc-map "u" 'undo)
 
 Note that undo is also available by default through other key bindings, like C-x u and C-/. (Execute "M-x where-is undo".) So there are other options available.
+
+
+### Question: I want to use my own Sage binary
+
+Get the link address for the latest Ubuntu 12.04 64-bit binary from <http://boxen.math.washington.edu/home/sagemath/sage-mirror/linux/64bit/> and do this in a Terminal (for Sage-5.11 right now), which should take less than 10 seconds:
+    
+    wget http://boxen.math.washington.edu/home/sagemath/sage-mirror/linux/64bit/sage-5.11-linux-64bit-ubuntu_12.04.2_lts-x86_64-Linux.tar.lzma
+    
+Then do this, which should take about 2 minutes (since it extracts over 70,000 files!):
+
+    time tar xf sage-5.11-linux-64bit-ubuntu_12.04.2_lts-x86_64-Linux.tar.lzma
+    mv sage-5.11-linux-64bit-ubuntu_12.04.2_lts-x86_64-Linux sage-5.11
+
+Finally, type
+
+    cd; mkdir -p bin; cd bin; ln -sf ~/sage-5.11/sage .
+
+See the discussion about worksheet servers in the next FAQ question below.  Also, now that you have your own copy of Sage, you can change anything in Sage!  Do so, send us patches, etc.  See  <http://www.sagemath.org/doc/developer/> for step-by-step instructions.
+
+### Question: I want to use my own custom built-from-source copy of Sage (takes an hour)
+
+Open a Terminal.  Grab the source tarball (which takes maybe 5 seconds to download).  For example, to get a recent beta
+
+    wget http://sage.math.washington.edu/home/release/sage-5.12.beta3/sage-5.12.beta3.tar
+
+You can browse http://sage.math.washington.edu/home/release/ to find recent releases and testing versions.
+To build, do the following in your terminal (no need to worry about screen or tmux, of course, since sessions are persistent even if your browser leaves), and check back in about 50 minutes:
+
+    tar xvf sage-5.12.beta3.tar; cd sage-5.12.beta3; export MAKE="make -j8"; make
+
+After doing that, do this in the terminal:
+
+    cd; mkdir -p bin; cd bin; ln -s ~/sage-5.12.beta3/sage .
+
+Then restart your worksheet server (in project settings).  Then for that project, you'll have your own 100% customizable copy of Sage; and moreover, when I upgrade the system-wide Sage, your project isn't impacted at all -- that sort of stability is a major win for some people.   This also uses little extra disk space in my backups/snapshots, because of de-duplication.   You can of course also install any custom packages you want into this copy of Sage.   You can also help improve Sage: <http://www.sagemath.org/doc/developer/>
+
+**Important:** Whenever you change Python code installed in that copy of Sage, you may have to restart the worksheet server and any running worksheets.  This is inconvenient, but is necessary because the worksheet server starts one copy of Sage, then *forks* off additional copies each time you open a new worksheet, which greatly reduces the time from when you open a worksheet until it actually starts computing things.
+
+### Question: I want to XXX, but I don't see XXX above.
+
+Do not hesitate to email wstein@gmail.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud>
