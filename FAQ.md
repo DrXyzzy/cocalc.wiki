@@ -121,6 +121,22 @@ Then restart your worksheet server (in project settings).  Then for that project
 
 **Important:** Whenever you change Python code installed in that copy of Sage, you may have to restart the worksheet server and any running worksheets.  This is inconvenient, but is necessary because the worksheet server starts one copy of Sage, then *forks* off additional copies each time you open a new worksheet, which greatly reduces the time from when you open a worksheet until it actually starts computing things.
 
+### Question: I want to use IPython notebook
+
+Install IPython + prerequisites. Start the notebook:
+
+    ipython notebook
+
+Read off the address at which it is served, e.g. `http://127.0.0.1:8888/`. Reverse forward this port to your server (from another terminal):
+
+    ssh -R 8888:localhost:8888 my_server.com
+
+Then from your *local* computer, forward your local port to `myserver.com`:
+
+    ssh -L 8888:localhost:8888 my_server.com
+
+Point your browser to `http://127.0.0.1:8888/` and you can use the IPython notebook.
+
 ### Question: I want to XXX, but I don't see XXX above.
 
 Do not hesitate to email wstein@gmail.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud>
