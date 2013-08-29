@@ -123,19 +123,21 @@ Then restart your worksheet server (in project settings).  Then for that project
 
 ### Question: I want to use IPython notebook
 
-Install IPython + prerequisites. Start the notebook:
+I have not yet made it so you can trivially use IPython with projects *yet*.  However, it is still possible to securely use the IPython notebook from the Sagemath cloud via reverse port forwarding, as follows.  First, install IPython + prerequisites. Start the notebook:
 
-    ipython notebook
+    ipython notebook --no-browser
 
-Read off the address at which it is served, e.g. `http://127.0.0.1:8888/`. Reverse forward this port to your server (from another terminal):
+Read off the address at which it is served, e.g. `http://127.0.0.1:8888/`. Reverse forward this port to your server (from another terminal on cloud.sagemath):
 
     ssh -R 8888:localhost:8888 my_server.com
+
+The above step will only work if reverse port forwarding is allowed on my_server.com, which is likely not the default; if you see the error `Warning: remote port forwarding failed for listen port 8888`, then you'll have to change your server configuration. 
 
 Then from your *local* computer, forward your local port to `myserver.com`:
 
     ssh -L 8888:localhost:8888 my_server.com
 
-Point your browser to `http://127.0.0.1:8888/` and you can use the IPython notebook.
+Point your browser to `http://127.0.0.1:8888/` and you can use the IPython notebook, but with full access to your cloud project.  You can edit files in the cloud and run them from the IPython notebook, etc. 
 
 ### Question: I want to XXX, but I don't see XXX above.
 
