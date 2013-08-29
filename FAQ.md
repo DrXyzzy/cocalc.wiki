@@ -85,7 +85,7 @@ type "alt-u" for undo:
 Note that undo is also available by default through other key bindings, like C-x u and C-/. (Execute "M-x where-is undo".) So there are other options available.
 
 
-### Question: I want to use my own Sage binary
+### Question: I want to use my own Sage binary (takes 2 minutes)
 
 Get the link address for the latest Ubuntu 12.04 64-bit binary from <http://boxen.math.washington.edu/home/sagemath/sage-mirror/linux/64bit/> and do this in a Terminal (for Sage-5.11 right now), which should take less than 10 seconds:
     
