@@ -123,7 +123,7 @@ Then restart your worksheet server (in project settings).  Then for that project
 
 ### Question: I want to use the IPython notebook
 
-Click "+New", then enter a filename and click "IPython".   This is IPython, but enhanced with realtime synchronization.  You can also just run a standard IPython notebook server by typing {{{ipython-notebook start}}} in the Terminal and pointing your browser at the link that is displayed. 
+Click "+New", then enter a filename and click "IPython".   This is IPython, but enhanced with realtime synchronization.  You can also just run a standard IPython notebook server by typing `ipython-notebook start` in the Terminal and pointing your browser at the link that is displayed. 
 
 ### Question: I want to XXX, but I don't see XXX above.
 
