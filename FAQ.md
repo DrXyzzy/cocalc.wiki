@@ -125,6 +125,14 @@ Then restart your worksheet server (in project settings).  Then for that project
 
 Click "+New", then enter a filename and click "IPython".   This is IPython, but enhanced with realtime synchronization.  You can also just run a standard IPython notebook server by typing `ipython-notebook start` in the Terminal and pointing your browser at the link that is displayed. 
 
+### Question: How can I tell if my code is running in a Sagemath Cloud Worksheet (a sagews file)?
+
+The global variable `__SAGEWS__` will be defined. 
+
+### Question: How do I access functionality specific to Sagemath Cloud worksheets (sagews files)?
+
+Type `salvus.[tab key]`.
+
 ### Question: I want to XXX, but I don't see XXX above.
 
 Do not hesitate to email wstein@gmail.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud>
