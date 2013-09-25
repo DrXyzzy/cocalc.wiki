@@ -136,3 +136,13 @@ Type `salvus.[tab key]`.
 ### Question: I want to XXX, but I don't see XXX above.
 
 Do not hesitate to email wstein@gmail.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud>
+
+### Question: I created an ssh key in my project; how do I easily copy it?
+
+If you type `ssh-keygen -b 4096` in a terminal, then you'll generate an ssh key, which you might use with github (say) or sage's trac to easily push and pull to repositories.  To copy this ssh key, you could type `cat .ssh/id_rsa.pub` and copy in the terminal, but you'll have to manually delete a bunch of newlines.  Alternatively, do the following:
+
+  1. In the project file list, click on the icon that looks like an eye in the middle on the right side of the screen to reveal hidden files (those that start with a dot).
+
+  2. Click on the `.ssh` directory -- you can easily find it by typing "ssh" in the search box labeled "choose files..." on the left.
+
+  3. Click on `id_rsa.pub`, then highlight everything and copy as usual.
