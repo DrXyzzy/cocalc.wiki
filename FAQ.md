@@ -148,3 +148,5 @@ If you type `ssh-keygen -b 4096` in a terminal, then you'll generate an ssh key,
   3. Click on `id_rsa.pub`, then highlight everything and copy as usual.
 
   4. Click the eye again to turn off viewing hidden files.
+
+Alternatively, type this into the small "terminal command" box in "files": `cat ~/.ssh/*.pub`. Below the box, you can conveniently copy/paste it!
