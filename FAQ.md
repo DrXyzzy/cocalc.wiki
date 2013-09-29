@@ -133,10 +133,6 @@ The global variable `__SAGEWS__` will be defined.
 
 Type `salvus.[tab key]`.
 
-### Question: I want to XXX, but I don't see XXX above.
-
-Do not hesitate to email wstein@gmail.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud>
-
 ### Question: I created an ssh key in my project; how do I easily copy it?
 
 If you type `ssh-keygen -b 4096` in a terminal, then you'll generate an ssh key, which you might use with github (say) or sage's trac to easily push and pull to repositories.  To copy this ssh key, you could type `cat .ssh/id_rsa.pub` and copy in the terminal, but you'll have to manually delete a bunch of newlines.  Alternatively, do the following:
@@ -150,3 +146,7 @@ If you type `ssh-keygen -b 4096` in a terminal, then you'll generate an ssh key,
   4. Click the eye again to turn off viewing hidden files.
 
 Alternatively, type this into the small "terminal command" box in "files": `cat ~/.ssh/*.pub`. Below the box, you can conveniently copy/paste it!
+
+### Question: I want to XXX, but I don't see XXX above.
+
+Do not hesitate to email wstein@gmail.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud>
