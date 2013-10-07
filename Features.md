@@ -1,7 +1,7 @@
 * Worksheets: Sage, Python, R, GAP, Pari, etc.
   (use the default_mode command to set a worksheet mode)
 
-  * Realtime synchronization of allV document types
+  * Realtime synchronization of all document types
 
 * IPython notebooks
 
@@ -21,6 +21,11 @@
   * copy/paste support
   * persistent sessions across log-ins
   * synchronization between collaborators
+
+* Linux/UNIX environment
+
+  * Feel at home with all the GNU utilities
+  * Compile C/C++ programs
 
 * Document viewer
 
