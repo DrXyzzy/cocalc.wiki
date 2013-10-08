@@ -3,13 +3,14 @@ SMC Used for Teaching
 
 Date approx. when the link has been found by us, Link should point to the (public) course page and indicate, *who*, *where* and *what* is tought.
 
-SMC in Classroom Usage
+SMC used in Classrooms
 ----------------------
 
 1. 2013-09-01 [Craig Larson, Math 255 + 501, Virginia Commonwealth University](http://www.people.vcu.edu/~clarson/)
 1. 2013-09-03 [John Ringland (?), Math 122, Buffalo, NY](http://copper.math.buffalo.edu/122/)
 1. 2013-09-12 [Bob Beezer, Linear Algebra Math 290A&B, Fall 2013, U of Puget Sound, Tacoma, WA, USA](http://buzzard.pugetsound.edu/courses/2013fall/290f2013.html)
 1. 2013-09-27 [Andrew Sutherland, Mathematics 18.782 - Arithmetic Geomety, MIT, USA](http://math.mit.edu/classes/18.782/links.html)
+1. 2013-10-08 [Killian O'Brien - Mathematical Methods](http://killianobrien.github.io/analytical-methods/multi-var-calculus-01.html)
 
 SMC Mentioned for Classroom Usage
 ---------------------------------
