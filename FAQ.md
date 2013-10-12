@@ -1,3 +1,12 @@
+### Question: I want to use my own copy of IPython, which is part of my own Python stack
+
+You can install *any* version of Python you want into your own project -- just download and build it locally, and install IPython (and whatever you want) into it. Then, make a directory "bin" in the home directory of your project and put a symlink to your ipython there, e.g.,
+
+    cd ~/bin/
+    ln -s /path/to/your/ipython .
+
+In project settings, restart your project server (just to be sure), then make sure that when you type "ipython" on the command line, you get *your* ipython.   Then clicking on existing IPython notebooks or creating new ones (through the gui) should use *your* copy of ipython.  It just uses the "IPython" that is in the path, since ipython-notebook just sets up some options and runs "ipython notebook" (look at ~/.sagemathcloud/ipython-notebook).
+
 ### Question: I need to spell check my LaTeX documents
 
 This isn't supported directly in the editor yet <https://github.com/sagemath/cloud/issues/50>.  For now, the only workaround I know is to run aspell, e.g.
