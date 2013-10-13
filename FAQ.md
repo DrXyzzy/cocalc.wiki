@@ -1,4 +1,18 @@
-### Question: I want to use my own copy of IPython, which is part of my own Python stack
+* [I want to use my own copy of IPython, which is part of my own Python stack](#own-ipython)
+* [I need to spell check my LaTeX documents](#latex-spelling)
+* [I would like that all of my worksheets know where to find a given module that I write or install](#own-module)
+* [How do I turn on typesetting of math output in the Sagemath cloud?](#typsetting-output)
+* [I'm using the vim pentadactyl plugin, and the editor isn't working.](#pentadactyl)
+* [Browse, view or edit files outside of my project's home directory](#browse-all-files)
+* [I would like to use Emacs in a Terminal on Chrome](#emacs-on-chrome)
+* [I want to use my own Sage binary](#own-sage-bin)
+* [I want to use my own custom built-from-source copy of Sage](#own-sage)
+* [I want to use the IPython notebook](#ipython-nb)
+* [How can I tell if my code is running in a Sagemath Cloud Worksheet (a sagews file)?](#sagews-var)
+* [How do I access functionality specific to Sagemath Cloud worksheets (sagews files)?](#sagews-functions)
+* [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
+
+### <a name="own-ipython"/> Question: I want to use my own copy of IPython, which is part of my own Python stack
 
 You can install *any* version of Python you want into your own project -- just download and build it locally, and install IPython (and whatever you want) into it. Then, make a directory "bin" in the home directory of your project and put a symlink to your ipython there, e.g.,
 
@@ -7,7 +21,7 @@ You can install *any* version of Python you want into your own project -- just d
 
 In project settings, restart your project server (just to be sure), then make sure that when you type "ipython" on the command line, you get *your* ipython.   Then clicking on existing IPython notebooks or creating new ones (through the gui) should use *your* copy of ipython.  It just uses the "IPython" that is in the path, since ipython-notebook just sets up some options and runs "ipython notebook" (look at ~/.sagemathcloud/ipython-notebook).
 
-### Question: I need to spell check my LaTeX documents
+### <a name="latex-spelling" /> Question: I need to spell check my LaTeX documents
 
 This isn't supported directly in the editor yet <https://github.com/sagemath/cloud/issues/50>.  For now, the only workaround I know is to run aspell, e.g.
 
@@ -15,7 +29,7 @@ This isn't supported directly in the editor yet <https://github.com/sagemath/clo
     2. aspell -c <filename.tex>
 
 
-### Question: I would like that all of my worksheets know where to find a given module that I write or install.
+### <a name="own-module"/> Question: I would like that all of my worksheets know where to find a given module that I write or install.
 
 Put an executable file with this content in $HOME/bin/sage:
 
@@ -41,15 +55,15 @@ Obviously, I plan to add a simple way to do something equivalent to the above, b
 
 (From Nathan Dunfield) Another approach, which also works now and doesn't require the custom "$HOME/bin/sage", is to use <http://docs.python.org/2/install/#alternate-installation-the-user-scheme>
 
-That is, one installs a module with "sage -python setup.py install --user" and it's dumped into 
+That is, one installs a module with "sage -python setup.py install --user" and it's dumped into
 
        $HOME/.local/lib/python2.7/site-packages
 
-This is location is searched automatically by Sage's Python without any intervention on the part of the user.  (However, I did have to restart the worksheet server to access newly installed modules from a worksheet.)  One can also put modules into the user's site-packages by hand and Sage will find them.  
+This is location is searched automatically by Sage's Python without any intervention on the part of the user.  (However, I did have to restart the worksheet server to access newly installed modules from a worksheet.)  One can also put modules into the user's site-packages by hand and Sage will find them.
 
 
 
-### Question: In the standard sage notebook there is a checkbox to switch on the typesetting of maths.  How do I turn on typesetting of math output in the Sagemath cloud?
+### <a name="typsetting-output"/> Question: In the standard sage notebook there is a checkbox to switch on the typesetting of maths.  How do I turn on typesetting of math output in the Sagemath cloud?
 
 Turn it on with
 
@@ -66,11 +80,11 @@ Putting
 
 at the top of a worksheet will make this automatic.
 
-### Question: I'm using the vim pentadactyl plugin, and the editor isn't working.
+### <a name="pentadactyl"/> Question: I'm using the vim pentadactyl plugin, and the editor isn't working.
 
-The [Pentadactyl plugin](https://addons.mozilla.org/en-us/firefox/addon/pentadactyl/) is not compatible with the [Codemirror](http://codemirror.net/) editor in the Sagemath Cloud.  You can disable Pentadactyl for a particular page, perhaps by pressing Control+Z.   The Sagemath Cloud has it's own Vim bindings for worksheets and editing files; to enable it, go to setting (click the gear by your name in the upper right), then select Vim next to Editor --> Bindings. 
+The [Pentadactyl plugin](https://addons.mozilla.org/en-us/firefox/addon/pentadactyl/) is not compatible with the [Codemirror](http://codemirror.net/) editor in the Sagemath Cloud.  You can disable Pentadactyl for a particular page, perhaps by pressing Control+Z.   The Sagemath Cloud has it's own Vim bindings for worksheets and editing files; to enable it, go to setting (click the gear by your name in the upper right), then select Vim next to Editor --> Bindings.
 
-### Question: I want to browse and view (or edit) files outside of my project's home directory.
+### <a name="#browse-all-files"/> Question: I want to browse and view (or edit) files outside of my project's home directory.
 
 You can make a symbolic link to the root of the filesystem by typing
 
@@ -79,7 +93,7 @@ You can make a symbolic link to the root of the filesystem by typing
 Now you can explore the complete filesystem.  Note that there many files that you can only read and not write.
 
 
-### Question: I would like to use Emacs in a Terminal on Chrome.  Help!
+### <a name="emacs-on-chrome"/> Question: I would like to use Emacs in a Terminal on Chrome.  Help!
 
 Chrome absolutely doesn't allow normal web applications to intercept certain keystrokes, which
 makes Emacs-in-a-terminal horrible.   E.g., Ctrl-N brings up a new window, instead of going
@@ -102,12 +116,12 @@ type "alt-u" for undo:
 Note that undo is also available by default through other key bindings, like C-x u and C-/. (Execute "M-x where-is undo".) So there are other options available.
 
 
-### Question: I want to use my own Sage binary (takes 2 minutes)
+### <a name="own-sage-bin" /> Question: I want to use my own Sage binary (takes 2 minutes)
 
 Get the link address for the latest Ubuntu 12.04 64-bit binary from <http://boxen.math.washington.edu/home/sagemath/sage-mirror/linux/64bit/> and do this in a Terminal (for Sage-5.11 right now), which should take less than 10 seconds:
-    
+
     wget http://boxen.math.washington.edu/home/sagemath/sage-mirror/linux/64bit/sage-5.11-linux-64bit-ubuntu_12.04.2_lts-x86_64-Linux.tar.lzma
-    
+
 Then do this, which should take about 2 minutes (since it extracts over 70,000 files!):
 
     time tar xf sage-5.11-linux-64bit-ubuntu_12.04.2_lts-x86_64-Linux.tar.lzma
@@ -119,7 +133,7 @@ Finally, type
 
 See the discussion about worksheet servers in the next FAQ question below.  Also, now that you have your own copy of Sage, you can change anything in Sage!  Do so, send us patches, etc.  See  <http://www.sagemath.org/doc/developer/> for step-by-step instructions.
 
-### Question: I want to use my own custom built-from-source copy of Sage (takes an hour)
+### <a name="own-sage"/> Question: I want to use my own custom built-from-source copy of Sage (takes an hour)
 
 Open a Terminal.  Grab the source tarball (which takes maybe 5 seconds to download).  For example, to get a recent beta
 
@@ -138,19 +152,19 @@ Then restart your worksheet server (in project settings).  Then for that project
 
 **Important:** Whenever you change Python code installed in that copy of Sage, you may have to restart the worksheet server and any running worksheets.  This is inconvenient, but is necessary because the worksheet server starts one copy of Sage, then *forks* off additional copies each time you open a new worksheet, which greatly reduces the time from when you open a worksheet until it actually starts computing things.
 
-### Question: I want to use the IPython notebook
+### <a name="ipython-nb" /> Question: I want to use the IPython notebook
 
-Click "+New", then enter a filename and click "IPython".   This is IPython, but enhanced with realtime synchronization.  You can also just run a standard IPython notebook server by typing `ipython-notebook start` in the Terminal and pointing your browser at the link that is displayed. 
+Click "+New", then enter a filename and click "IPython".   This is IPython, but enhanced with realtime synchronization.  You can also just run a standard IPython notebook server by typing `ipython-notebook start` in the Terminal and pointing your browser at the link that is displayed.
 
-### Question: How can I tell if my code is running in a Sagemath Cloud Worksheet (a sagews file)?
+### <a name="sagews-var"/> Question: How can I tell if my code is running in a Sagemath Cloud Worksheet (a sagews file)?
 
-The global variable `__SAGEWS__` will be defined. 
+The global variable `__SAGEWS__` will be defined.
 
-### Question: How do I access functionality specific to Sagemath Cloud worksheets (sagews files)?
+### <a name="salvus-functions"/> Question: How do I access functionality specific to Sagemath Cloud worksheets (sagews files)?]
 
 Type `salvus.[tab key]`.
 
-### Question: I created an ssh key in my project; how do I easily copy it?
+### <a name="ssh-key-copy"/> Question: I created an ssh key in my project; how do I easily copy it?
 
 If you type `ssh-keygen -b 4096` in a terminal, then you'll generate an ssh key, which you might use with github (say) or sage's trac to easily push and pull to repositories.  To copy this ssh key, you could type `cat .ssh/id_rsa.pub` and copy in the terminal, but you'll have to manually delete a bunch of newlines.  Alternatively, do the following:
 
