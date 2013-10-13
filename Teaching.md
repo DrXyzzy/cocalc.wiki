@@ -18,4 +18,4 @@ SMC Mentioned for Classroom Usage
 1. 2013-09-06 [Uwe Nagel, MA 213 001-004 - Calculus III, Kentucky University](http://www.ms.uky.edu/~uwenagel/CALC-III-f13/calc-III-f13.html)
 1. 2013-09-19 [Eunseo Choi, ESCI 7403 Advanced Topics: Computatinal Methods for Geodynamics, U. of Memphis, TN](http://www.ceri.memphis.edu/people/echoi2/esci7403/)
 1. 2013-09-27 [Greg Warrington, Math 124 - Fall 2013, CEMS, University of Vermont](http://www.cems.uvm.edu/~gswarrin/math124/)
-
+1. 2013-10-13 [Jeremy Martin, Math 724 (Enumerative Combinatorics)](http://math.ku.edu/~jmartin/math724/)
