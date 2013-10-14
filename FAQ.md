@@ -1,3 +1,4 @@
+* [Can you tell me how to insert HTML, LaTeX or simple text between two cells in a Sage worksheet?](#typeset-between-cells)
 * [I want to use my own copy of IPython, which is part of my own Python stack](#own-ipython)
 * [I need to spell check my LaTeX documents](#latex-spelling)
 * [I would like that all of my worksheets know where to find a given module that I write or install](#own-module)
@@ -11,6 +12,22 @@
 * [How can I tell if my code is running in a Sagemath Cloud Worksheet (a sagews file)?](#sagews-var)
 * [How do I access functionality specific to Sagemath Cloud worksheets (sagews files)?](#sagews-functions)
 * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
+
+### <a name="typeset-between-cells"/> Question: Can you tell me how to insert HTML, LaTeX or simple text between two cells in a Sage worksheet?
+
+Put
+
+    %md
+
+at the top of a cell to use markdown formatting (which fully supports
+LaTeX formulas).   See <http://daringfireball.net/projects/markdown/>
+about markdown.  When you press shift-enter, the output is displayed.  Double click to edit.
+
+You can also use %html in a similar way to the above, which also supports LaTeX.
+
+The TinyMCE editor is not available *yet* to edit %html cells, but I
+hope to change that soon -- when done %html cells will be editable
+using TinyMCE.
 
 ### <a name="own-ipython"/> Question: I want to use my own copy of IPython, which is part of my own Python stack
 
