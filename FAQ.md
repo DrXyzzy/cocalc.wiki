@@ -1,3 +1,4 @@
+* [I found an awesome Python package at PyPi and I want to use it!](#pip)
 * [Can you tell me how to insert HTML, LaTeX or simple text between two cells in a Sage worksheet?](#typeset-between-cells)
 * [I want to use my own copy of IPython, which is part of my own Python stack](#own-ipython)
 * [I need to spell check my LaTeX documents](#latex-spelling)
@@ -12,6 +13,14 @@
 * [How can I tell if my code is running in a Sagemath Cloud Worksheet (a sagews file)?](#sagews-var)
 * [How do I access functionality specific to Sagemath Cloud worksheets (sagews files)?](#sagews-functions)
 * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
+
+### <a name="pip"/> Question: I found an awesome Python package at <https://pypi.python.org/pypi> and I want to use it!
+
+Let's suppose the package is called `ggplot`.  Create a new Terminal in a project (+New-->Terminal) and type
+
+    pip install --user ggplot
+
+Open the project's settings (the gear icon) and click "Worksheet Server" in the Restart section.  Now ggplot should be available in any (restarted) worksheet (click the red restart icon in a worksheet to restart it).  The restart is necessary, since the worksheet server uses forking to reduce startup time of worksheets from 5 seconds to 0.1 seconds.
 
 ### <a name="typeset-between-cells"/> Question: Can you tell me how to insert HTML, LaTeX or simple text between two cells in a Sage worksheet?
 
