@@ -1,3 +1,4 @@
+* [I would like to develop a webserver in Python](#webserver)
 * [I found an awesome Python package at PyPi and I want to use it!](#pip)
 * [Can you tell me how to insert HTML, LaTeX or simple text between two cells in a Sage worksheet?](#typeset-between-cells)
 * [I want to use my own copy of IPython, which is part of my own Python stack](#own-ipython)
@@ -14,6 +15,28 @@
 * [How do I access functionality specific to Sagemath Cloud worksheets (sagews files)?](#sagews-functions)
 * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
 
+
+### <a href="webserver"/>Question: I would like to develop a webserver in Python
+
+Here's a simple example of an HTTP server written using the Python SimpleHTTPServer class.  Open a project and click "+New" then paste in this link, then click the "From Web" button:
+
+    https://gist.github.com/certik/7031075/raw/fe9eb600946e8b3a94b752a50f0ace9d5641354f/browser
+
+Then in a terminal type
+
+    chmod +x browser
+    ./browser
+
+You'll see a URL in a box that looks something like this
+
+     https://cloud.sagemath.com/4a5f0542-5873-4eed-a85c-a18c706e8bcd/port/22273/
+
+Just paste it into your browser.    
+
+**IMPORTANT:** This web server is visible exactly to collaborators on your project and nobody else, and all communication is SSL encrypted.   Thus you can't use this method to create a general purpose webserver available to the world.  On the other hand, this is a good way to collaborate with a controlled group of people on development, without having to worry about security. 
+
+If you just want an http view of your files, use the raw servers, which is already available by default at `https://cloud.sagemath.com/project_id/raw/`.  The point of the above script is that you could modify it to provide all sorts of interesting functionality. 
+  
 ### <a name="pip"/> Question: I found an awesome Python package at <https://pypi.python.org/pypi> and I want to use it!
 
 Let's suppose the package is called `ggplot`.  Create a new Terminal in a project (+New-->Terminal) and type
