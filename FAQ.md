@@ -1,3 +1,4 @@
+* [I would like to use Octave](#octave)
 * [I would like to develop a webserver in Python](#webserver)
 * [I found an awesome Python package at PyPi and I want to use it!](#pip)
 * [Can you tell me how to insert HTML, LaTeX or simple text between two cells in a Sage worksheet?](#typeset-between-cells)
@@ -15,6 +16,14 @@
 * [How do I access functionality specific to Sagemath Cloud worksheets (sagews files)?](#sagews-functions)
 * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
 
+### <a href="octave"/>Question: I would like to use Octave
+
+I've put an example IPython octave notebook and a Sage octave worksheet here: <https://github.com/sagemath/cloud-examples/tree/master/octave>.
+To use these, create a project at <https://cloud.sagemath.com>, open it, then click the +New button, paste in the link 
+
+    https://github.com/sagemath/cloud-examples.git
+
+and click "From web", then look in the `sage-cloud-templates/octave` directory.    Both IPython and Sage worksheets in Octave mode are still not rock solid.  You can of course also just type "+New", click terminal, and type "Octave" on the command line, and this should work well.  You can type "+New", enter a filename that ends with .m, and edit it, then load it into the command line (by typing the filename without the extension). 
 
 ### <a href="webserver"/>Question: I would like to develop a webserver in Python
 
