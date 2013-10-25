@@ -212,7 +212,14 @@ Then restart your worksheet server (in project settings).  Then for that project
 
 ### <a name="ipython-nb" /> Question: I want to use the IPython notebook
 
-Click "+New", then enter a filename and click "IPython".   This is IPython, but enhanced with realtime synchronization.  You can also just run a standard IPython notebook server by typing `ipython-notebook start` in the Terminal and pointing your browser at the link that is displayed.
+Click "+New", then enter a filename and click "IPython".   This is IPython, but enhanced with realtime synchronization.  You can also just run a standard IPython notebook server by typing `ipython-notebook start` in the Terminal and pointing your browser at the link that is displayed.  More precisely, the above command will output something like this
+
+    ~/tmp$ ipython-notebook start
+     {"base": "/3702651d-9fbc-4e4e-b7ab-c10a79e34d3b/port/26686/", "pid": 6707, "port": 26686}
+
+This would mean that you should visit the url 
+
+     https://cloud.sagemath.com/3702651d-9fbc-4e4e-b7ab-c10a79e34d3b/port/26686/
 
 ### <a name="sagews-var"/> Question: How can I tell if my code is running in a Sagemath Cloud Worksheet (a sagews file)?
 
