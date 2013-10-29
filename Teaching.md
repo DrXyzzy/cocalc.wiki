@@ -12,7 +12,7 @@ SMC used in Classrooms
 * 2013-09-27 [Andrew Sutherland, Mathematics 18.782 - Arithmetic Geomety, MIT, USA](http://math.mit.edu/classes/18.782/links.html)
 * 2013-10-08 [Killian O'Brien - Mathematical Methods](http://killianobrien.github.io/analytical-methods/multi-var-calculus-01.html)
 * 2013-10-22 [Andre Chatzistamatiou - Kryptographie, Universität Duisburg-Essen, DE](http://www.uni-due.de/~bm0065/teaching/ws1314/)
-
+* 2013-10-29 [Tristan McLoughlin - Mathematics for Scientists/MA1S11, Trinity College Dublin, UK](http://www.maths.tcd.ie/~tristan/MA1S1/index.html)
 
 SMC Mentioned for Classroom Usage
 ---------------------------------

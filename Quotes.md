@@ -5,6 +5,6 @@ Quotes
 
 -- Jeff Denny, private e-mail, 2013-09-25
 
-*I have definitely noticed it. I am using cloud.sagemath in a classroom of 36 students (undergraduate physics), and cloud.sagemath has been nice and fast...very zippy. Results are coming right back at us.  It's great!*
+*I have definitely noticed the recent hardware upgrades. I am using cloud.sagemath in a classroom of 36 students (undergraduate physics), and cloud.sagemath has been nice and fast...very zippy. Results are coming right back at us.  It's great!*
 
 -- T. Bensky, [sage-cloud](https://groups.google.com/d/msg/sage-cloud/qtlBbO10pTI/aBN6XOwyJcUJ), 2013-09-12
