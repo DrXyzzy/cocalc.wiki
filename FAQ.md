@@ -1,4 +1,3 @@
-
 * [I would like to graphically edit files (with sync) that are on some remote server that I have ssh access to](#sshfs)
 * [I would like to use Octave](#octave)
 * [I would like to develop a webserver in Python](#webserver)
@@ -33,9 +32,9 @@ and type your password to login to user@my.uni.edu.   You'll find that you can n
 
     fusermount -u foo
 
-to unmount foo.   Whenever the project server is restarted, foo/ will also be unmounted.  So you'll have to type `sshfs user@my.uni.edu: foo/` to mount foo every once in a while.  Alternatively, you can type `crontab -e` in a terminal, and add a line like this
+to unmount foo.   Whenever the project server is restarted, foo/ will also be unmounted.  So you'll have to type `sshfs user@my.uni.edu: foo/` to mount foo every once in a while.  
 
-    */2 * * * * sshfs user@my.uni.edu: foo/
+(Alternatively, you can type `crontab -e` in a terminal, and add a line like this `*/2 * * * * sshfs user@my.uni.edu: foo/`, but that would require setting up ssh keys for passwordless connections to `user@my.uni.edu`, which you may or may not want to do.)
 
 ### <a name="octave"/>Question: I would like to use Octave
 
