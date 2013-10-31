@@ -1,3 +1,5 @@
+
+* [I would like to graphically edit files (with sync) that are on some remote server that I have ssh access to](#sshfs)
 * [I would like to use Octave](#octave)
 * [I would like to develop a webserver in Python](#webserver)
 * [I found an awesome Python package at PyPi and I want to use it!](#pip)
@@ -15,6 +17,25 @@
 * [How can I tell if my code is running in a Sagemath Cloud Worksheet (a sagews file)?](#sagews-var)
 * [How do I access functionality specific to Sagemath Cloud worksheets (sagews files)?](#sagews-functions)
 * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
+
+### <a name="sshfs"/>Question: I would like to graphically edit files (with sync) or manipulate data files that are on some remote server that I have ssh access to
+
+Suppose you have an account on some computer that you can ssh to, e.g, so this works for you:
+
+    ssh user@my.uni.edu
+
+To temporarily make the files at user@my.uni.edu available in a cloud project, open a Terminal and type
+
+    mkdir foo   # make any directory you want
+    sshfs user@my.uni.edu: foo/
+
+and type your password to login to user@my.uni.edu.   You'll find that you can now use the files from user@my.uni.edu as if they were in the directory foo in your project.  You can edit files (with sync), open and output data files, etc.   When you're done, type
+
+    fusermount -u foo
+
+to unmount foo.   Whenever the project server is restarted, foo/ will also be unmounted.  So you'll have to type `sshfs user@my.uni.edu: foo/` to mount foo every once in a while.  Alternatively, you can type `crontab -e` in a terminal, and add a line like this
+
+    */2 * * * * sshfs user@my.uni.edu: foo/
 
 ### <a name="octave"/>Question: I would like to use Octave
 
