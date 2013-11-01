@@ -26,9 +26,9 @@ Suppose you have an account on some computer that you can ssh to, e.g, so this w
 To temporarily make the files at user@my.uni.edu available in a cloud project, open a Terminal and type
 
     mkdir foo   # make any directory you want
-    sshfs user@my.uni.edu: foo/
+    sshfs user@my.uni.edu:path/to/files/ foo/
 
-and type your password to login to user@my.uni.edu.   You'll find that you can now use the files from user@my.uni.edu as if they were in the directory foo in your project.  You can edit files (with sync), open and output data files, etc.   When you're done, type
+and type your password to login to user@my.uni.edu.   You'll find that you can now use the files at path/to/files in user@my.uni.edu as if they were in the directory foo in your project.  You can edit files (with sync), open and output data files, etc.   When you're done, type
 
     fusermount -u foo
 
