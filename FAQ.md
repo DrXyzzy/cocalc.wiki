@@ -36,6 +36,8 @@ to unmount foo.   Whenever the project server is restarted, foo/ will also be un
 
 (Alternatively, you can type `crontab -e` in a terminal, and add a line like this `*/2 * * * * sshfs user@my.uni.edu: foo/`, but that would require setting up ssh keys for passwordless connections to `user@my.uni.edu`, which you may or may not want to do.)
 
+**NOTE:** The files in foo/ will *not* be included in snapshots, because they are part of another filesystem, and the snapshot system is configured to not cross filesystem boundaries. 
+
 ### <a name="octave"/>Question: I would like to use Octave
 
 I've put an example IPython octave notebook and a Sage octave worksheet here: <https://github.com/sagemath/cloud-examples/tree/master/octave>.
