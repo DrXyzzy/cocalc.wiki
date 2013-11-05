@@ -1,3 +1,4 @@
+* [I would like to how view public projects on the Sagemath Cloud](#public)
 * [I would like to graphically edit files (with sync) that are on some remote server that I have ssh access to](#sshfs)
 * [I would like to use Octave](#octave)
 * [I would like to develop a webserver in Python](#webserver)
@@ -16,6 +17,10 @@
 * [How can I tell if my code is running in a Sagemath Cloud Worksheet (a sagews file)?](#sagews-var)
 * [How do I access functionality specific to Sagemath Cloud worksheets (sagews files)?](#sagews-functions)
 * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
+
+### <a name="public"/>Question: How can I view public projects on the Sagemath Cloud?
+
+Unfortunately, this feature is not implemented yet.   It is just around the corner. 
 
 ### <a name="sshfs"/>Question: I would like to graphically edit files (with sync) or manipulate data files that are on some remote server that I have ssh access to
 
