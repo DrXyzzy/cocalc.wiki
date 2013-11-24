@@ -10,7 +10,7 @@ The following software is used by SMC under the hood. It's either installed dire
 
 * [Python](http://www.python.org) - Python is a general purpose programming language.
 The following notable Python packages are installed:
-** [matplotlib](http://matplotlib.org/) - a plotting library for producing high-quality graphics for screens and publications.
-** [pandas](http://pandas.pydata.org/) - a multi-purpose data-structure for holding all kinds of data.
-** [statsmodels](http://statsmodels.sourceforge.net/) - statistics in Python
-** ...
+ * [matplotlib](http://matplotlib.org/) - a plotting library for producing high-quality graphics for screens and publications.
+ * [pandas](http://pandas.pydata.org/) - a multi-purpose data-structure for holding all kinds of data.
+ * [statsmodels](http://statsmodels.sourceforge.net/) - statistics in Python
+ * ... 
