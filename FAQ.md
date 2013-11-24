@@ -17,6 +17,7 @@
 * [How can I tell if my code is running in a Sagemath Cloud Worksheet (a sagews file)?](#sagews-var)
 * [How do I access functionality specific to Sagemath Cloud worksheets (sagews files)?](#sagews-functions)
 * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
+* [How to fix an exception related to Sage's Integer(...) vs. Python ints?](#integer)
 
 ### <a name="public"/>Question: How can I view public projects on the Sagemath Cloud?
 
@@ -269,6 +270,10 @@ If you type `ssh-keygen -b 4096` in a terminal, then you'll generate an ssh key,
   4. Click the eye again to turn off viewing hidden files.
 
 Alternatively, type this into the small "terminal command" box in "files": `cat ~/.ssh/*.pub`. Below the box, you can conveniently copy/paste it!
+
+### <a name="integer" /> Q: How to fix an exception related to Sage's Integer(...) vs. Python ints?
+
+By default, Sage parses the input commands and replaces some elements with its own parts and also adds some syntactic sugar. For example, an integer like `234` is translated to `Integer(234)` in order to be more powerful and live as a part of Sage. To avoid this behaviour, either append an `r` to the number, like `234r` or change the mode of the cell to Python by adding `%python` at the top. You can also switch to pure Python mode by default via `%default_mode python`.
 
 ### Question: I want to XXX, but I don't see XXX above.
 
