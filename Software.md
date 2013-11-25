@@ -1,6 +1,7 @@
 The following software is used by SMC under the hood. It's either installed directly or slightly modified to fit into the infrastructure.
 
 * [Sage](http://www.sagemath.org) - Sage is an open-source mathematics software system. It is the patron for SMC's name.
+  * Inside Sage, there are [a lot of components](http://sagemath.org/links-components.html) bundled. Note, they maybe replace existing system-wide software like Python libraries and R. (i.e. there is a difference between `sage -R` vs. `R`, `sage -ipython` vs. `ipython` and of course, `sage -python` vs. `python`.)
 
 * [IPython](http://www.ipython.org) - This is a shell, a notebook and a distributed computing environment built on top of Python.
 
