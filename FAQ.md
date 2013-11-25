@@ -1,4 +1,5 @@
 * [I would like to how view public projects on the Sagemath Cloud](#public)
+* [I would like to use the Sagemath Cloud with my 300+ Calculus Students](#massive)
 * [I would like to graphically edit files (with sync) that are on some remote server that I have ssh access to](#sshfs)
 * [I would like to use Octave](#octave)
 * [I would like to develop a webserver in Python](#webserver)
@@ -18,10 +19,15 @@
 * [How do I access functionality specific to Sagemath Cloud worksheets (sagews files)?](#sagews-functions)
 * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
 * [How to fix an exception related to Sage's Integer(...) vs. Python ints?](#integer)
+* [I would like to ssh into my project.](#ssh)
 
 ### <a name="public"/>Question: How can I view public projects on the Sagemath Cloud?
 
 Unfortunately, this feature is not implemented yet.   It is just around the corner. 
+
+### <a name="massive"/>Question: I would like to use the Sagemath Cloud with my 300+ Calculus Students
+
+Go for it!  We have substantial excess capacity.   For example, [UCLA is using SMC in their huge Calculus class right now](http://www.math.ucla.edu/~dupuy/calc2fall2013/calc2.html), and many Coursera students also use SMC.
 
 ### <a name="sshfs"/>Question: I would like to graphically edit files (with sync) or manipulate data files that are on some remote server that I have ssh access to
 
@@ -271,10 +277,27 @@ If you type `ssh-keygen -b 4096` in a terminal, then you'll generate an ssh key,
 
 Alternatively, type this into the small "terminal command" box in "files": `cat ~/.ssh/*.pub`. Below the box, you can conveniently copy/paste it!
 
-### <a name="integer" /> Q: How to fix an exception related to Sage's Integer(...) vs. Python ints?
+### <a name="integer" /> Question: How to fix an exception related to Sage's Integer(...) vs. Python ints?
 
 By default, Sage parses the input commands and replaces some elements with its own parts and also adds some syntactic sugar. For example, an integer like `234` is translated to `Integer(234)` in order to be more powerful and live as a part of Sage. To avoid this behaviour, either append an `r` to the number, like `234r` or change the mode of the cell to Python by adding `%python` at the top. You can also switch to pure Python mode by default via `%default_mode python`.
+
+### <a name="ssh" /> Question: I would like to ssh into my project.
+
+The virtual machines do not have external addresses on the internet, so there is no easy way to directly ssh into them yet.  I plan to setup a machine specifically devoted to port forwarding for them, but I just haven't got to it yet.  In the meantime,  if you have an account on any Linux (or OS X?) machine foo.edu (say) anywhere, you should be able to do the following:
+
+1. In your cloud.sagemath terminal, type
+
+        ssh -R 8022:localhost:22 yourname@foo.edu
+
+2. Now login to yourname@foo.edu and type
+
+        ssh localhost -p 8022
+
+You can change 8022 to any free port. 
+
+
 
 ### Question: I want to XXX, but I don't see XXX above.
 
 Do not hesitate to email wstein@gmail.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud>
+
