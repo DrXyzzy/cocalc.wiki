@@ -14,6 +14,7 @@ SMC used in Classrooms
 * 2013-10-22 [Andre Chatzistamatiou - Kryptographie, Universität Duisburg-Essen, DE](http://www.uni-due.de/~bm0065/teaching/ws1314/)
 * 2013-10-29 [Tristan McLoughlin - Mathematics for Scientists/MA1S11, Trinity College Dublin, UK](http://www.maths.tcd.ie/~tristan/MA1S1/index.html)
 * 2013-11-07 [Math 242: Calculus II - University of Hawaii at Manoa, USA](http://math.hawaii.edu/~marriott/teaching/fall2013/math242/sage.html)
+* 2013-12-12 [Robert Talbert - MTH 325: Discrete Structures for Computer Science 2](http://teaching.proftalbert.com/mth325w14/)
 
 SMC Mentioned for Classroom Usage
 ---------------------------------
