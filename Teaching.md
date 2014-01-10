@@ -6,6 +6,7 @@ Date approx. when the link has been found by us, Link should point to the (publi
 SMC used in Classrooms
 ----------------------
 
+* 2014-01-10 [Charles C. Johnson, Math 2060 — Calculus of Several Variables, Clemson](http://people.clemson.edu/~cj/math2060/sage.html)
 * 2013-09-01 [Craig Larson, Math 255 + 501, Virginia Commonwealth University](http://www.people.vcu.edu/~clarson/)
 * 2013-09-03 [John Ringland (?), Math 122, Buffalo, NY](http://copper.math.buffalo.edu/122/)
 * 2013-09-12 [Bob Beezer, Linear Algebra Math 290A&B, Fall 2013, U of Puget Sound, Tacoma, WA, USA](http://buzzard.pugetsound.edu/courses/2013fall/290f2013.html)
