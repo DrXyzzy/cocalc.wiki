@@ -23,6 +23,7 @@ SMC Mentioned for Classroom Usage
 ---------------------------------
 
 * 2014-01-17 [Dr. Bryan Clair, Math 320 Numerical Analysis, SLU](http://math.slu.edu/~clair/numeric/)
+* 2014-01-16 [Bharathwaj Palvannan, MATH 308 L: Matrix Algebra With Applications, UW](https://canvas.uw.edu/courses/883256/wiki/front-page)
 * 2014-01-10 [CSE 891: Computational Techniques for Large-Scale Data Analysis for MSBA](http://alproductions.us/cse891/?p=16)
 * 2014-01-09 [Tom Edgar, M107: Math Explorations, PLU](http://community.plu.edu/~edgartj/jterm/m107.html)
 * 2013-09-06 [Uwe Nagel, MA 213 001-004 - Calculus III, Kentucky University](http://www.ms.uky.edu/~uwenagel/CALC-III-f13/calc-III-f13.html)
