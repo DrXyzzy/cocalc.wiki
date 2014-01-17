@@ -20,6 +20,7 @@ SMC used in Classrooms
 SMC Mentioned for Classroom Usage
 ---------------------------------
 
+* 2014-01-17 [Dr. Bryan Clair, Math 320 Numerical Analysis, SLU](http://math.slu.edu/~clair/numeric/)
 * 2014-01-09 [Tom Edgar, M107: Math Explorations, PLU](http://community.plu.edu/~edgartj/jterm/m107.html)
 * 2013-09-06 [Uwe Nagel, MA 213 001-004 - Calculus III, Kentucky University](http://www.ms.uky.edu/~uwenagel/CALC-III-f13/calc-III-f13.html)
 * 2013-09-19 [Eunseo Choi, ESCI 7403 Advanced Topics: Computatinal Methods for Geodynamics, U. of Memphis, TN](http://www.ceri.memphis.edu/people/echoi2/esci7403/)
