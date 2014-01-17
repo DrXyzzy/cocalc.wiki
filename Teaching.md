@@ -6,6 +6,8 @@ Date approx. when the link has been found by us, Link should point to the (publi
 SMC used in Classrooms
 ----------------------
 
+* 2014-01-16 [J. Maurice Rojas, Math 470: Communications and Cryptography](http://www.math.tamu.edu/~rojas/hqf470.html)
+* 2014-01-13 [Martin J. Mohlenkamp, MATH 4530, Statistical Computing, OHIO University](http://www.ohio.edu/people/mohlenka/20142/4530-5530/)
 * 2014-01-10 [Charles C. Johnson, Math 2060 — Calculus of Several Variables, Clemson](http://people.clemson.edu/~cj/math2060/sage.html)
 * 2013-09-01 [Craig Larson, Math 255 + 501, Virginia Commonwealth University](http://www.people.vcu.edu/~clarson/)
 * 2013-09-03 [John Ringland (?), Math 122, Buffalo, NY](http://copper.math.buffalo.edu/122/)
@@ -21,6 +23,7 @@ SMC Mentioned for Classroom Usage
 ---------------------------------
 
 * 2014-01-17 [Dr. Bryan Clair, Math 320 Numerical Analysis, SLU](http://math.slu.edu/~clair/numeric/)
+* 2014-01-10 [CSE 891: Computational Techniques for Large-Scale Data Analysis for MSBA](http://alproductions.us/cse891/?p=16)
 * 2014-01-09 [Tom Edgar, M107: Math Explorations, PLU](http://community.plu.edu/~edgartj/jterm/m107.html)
 * 2013-09-06 [Uwe Nagel, MA 213 001-004 - Calculus III, Kentucky University](http://www.ms.uky.edu/~uwenagel/CALC-III-f13/calc-III-f13.html)
 * 2013-09-19 [Eunseo Choi, ESCI 7403 Advanced Topics: Computatinal Methods for Geodynamics, U. of Memphis, TN](http://www.ceri.memphis.edu/people/echoi2/esci7403/)
