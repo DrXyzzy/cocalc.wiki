@@ -20,6 +20,7 @@ SMC used in Classrooms
 SMC Mentioned for Classroom Usage
 ---------------------------------
 
+* 2014-01-23 [Dr. Vincent Knight, MA1003, Computing for Mathematics](http://drvinceknight.github.io/Computing_for_mathematics/Handouts/handout10.html)
 * 2014-01-17 [Dr. Bryan Clair, Math 320 Numerical Analysis, SLU](http://math.slu.edu/~clair/numeric/)
 * 2014-01-16 [Bharathwaj Palvannan, MATH 308 L: Matrix Algebra With Applications, UW](https://canvas.uw.edu/courses/883256/wiki/front-page)
 * 2014-01-10 [CSE 891: Computational Techniques for Large-Scale Data Analysis for MSBA](http://alproductions.us/cse891/?p=16)
@@ -29,3 +30,4 @@ SMC Mentioned for Classroom Usage
 * 2013-09-27 [Greg Warrington, Math 124 - Fall 2013, CEMS, University of Vermont](http://www.cems.uvm.edu/~gswarrin/math124/)
 * 2013-10-13 [Jeremy Martin, Math 724 (Enumerative Combinatorics)](http://math.ku.edu/~jmartin/math724/)
 * 2013-10-30 [Calculus, Univ. of Pittsburgh, USA](http://calculus.math.pitt.edu/)
+
