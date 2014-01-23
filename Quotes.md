@@ -1,6 +1,3 @@
-Quotes
-------
-
 *A kind and peaceful service which gives opportunities to learn and enjoy math for everyone.*
 
 -- [join request sage-cloud@googlegroups](https://plus.google.com/u/0/115360165819500279592/posts/GdzHVm7UTzR)
