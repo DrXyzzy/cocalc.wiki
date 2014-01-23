@@ -3,6 +3,7 @@ Date approx. when the link has been found by us, Link should point to the (publi
 SMC used in Classrooms
 ----------------------
 
+* 2014-01-23 [Rob Harron, MATH 847: Topics in Algebra: Modular forms and their arithmetic, U. Wisconsin](http://www.math.wisc.edu/~rharron/teaching/math847/)
 * 2014-01-16 [J. Maurice Rojas, Math 470: Communications and Cryptography, Texas A&M](http://www.math.tamu.edu/~rojas/hqf470.html)
 * 2014-01-13 [Martin J. Mohlenkamp, MATH 4530, Statistical Computing, OHIO University](http://www.ohio.edu/people/mohlenka/20142/4530-5530/)
 * 2014-01-10 [Charles C. Johnson, Math 2060 — Calculus of Several Variables, Clemson](http://people.clemson.edu/~cj/math2060/sage.html)
