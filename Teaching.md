@@ -1,6 +1,3 @@
-SMC Used for Teaching
-=====================
-
 Date approx. when the link has been found by us, Link should point to the (public) course page and indicate, *who*, *where* and *what* is taught.
 
 SMC used in Classrooms
