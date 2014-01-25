@@ -30,11 +30,7 @@ As of Nov 26, 2013, the limitations are
 
 2. The Virtual Machines get rebooted regularly -- about once per week.  You can check if a VM rebooted by typing "uptime".   crontab files are persistent. 
 
-3. If a project isn't used (via the web-based UI) for 12 hours, then currently all processes in that project are terminated.    If you type the following in a terminal then you can see the status of the "kill if inactive" timer (currently if that exceeds 60*60*12 seconds (12 hours), then the project kills all processes):
-
-        grep kill_if_inactive $HOME/.sagemathcloud/data/local_hub.log|tail
-
-Raising some of the above restrictions will be a premium feature.  Without some sort of limits, the system just runs out of memory after a couple of days. 
+3. If a project isn't used (via the web-based UI) for 6 hours, then currently all processes in that project are terminated.   Without some sort of limits, the system just runs out of memory after a couple of days.  Raising some of the above restrictions will be a premium feature (if you need this now, email me: wstein@gmail.com). 
 
 ### <a name="public"/>Question: How can I view public projects on the Sagemath Cloud?
 
