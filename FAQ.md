@@ -1,6 +1,7 @@
 * [I want to start long-running numerically intensive computations on the Sagemath Cloud.  What are the current limitations?](#limits)
 * [I would like to how view public projects on the Sagemath Cloud](#public)
 * [I would like to use the Sagemath Cloud with my 300+ Calculus Students](#massive)
+* [I want to use hashtags](#hashtags)
 * [I would like to graphically edit files (with sync) that are on some remote server that I have ssh access to](#sshfs)
 * [I would like to use Octave](#octave)
 * [I would like to develop a webserver in Python](#webserver)
@@ -39,6 +40,11 @@ Unfortunately, this feature is not implemented yet.   It is just around the corn
 ### <a name="massive"/>Question: I would like to use the Sagemath Cloud with my 300+ Calculus Students
 
 Go for it!  We have substantial excess capacity.   For example, [UCLA is using SMC in their huge Calculus class right now](http://www.math.ucla.edu/~dupuy/calc2fall2013/calc2.html), and many Coursera students also use SMC.
+
+### <a name="hashtags"/>Question: I would like to use hashtags
+
+You can put `#foo` in the title or description of any project.  When you view your list of projects a button will appear for each hashtag, which you can click to show only projects with that tag. 
+
 
 ### <a name="sshfs"/>Question: I would like to graphically edit files (with sync) or manipulate data files that are on some remote server that I have ssh access to
 
