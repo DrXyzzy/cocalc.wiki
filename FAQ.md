@@ -270,7 +270,7 @@ This would mean that you should visit the url
 
 The global variable `__SAGEWS__` will be defined.
 
-### <a name="salvus-functions"/> Question: How do I access functionality specific to Sagemath Cloud worksheets (sagews files)?
+### <a name="sagews-functions"/> Question: How do I access functionality specific to Sagemath Cloud worksheets (sagews files)?
 
 Type `salvus.[tab key]`.
 
