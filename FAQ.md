@@ -1,4 +1,5 @@
 * [I want to start long-running numerically intensive computations on the Sagemath Cloud.  What are the current limitations?](#limits)
+* [I want to see all processes running in my project](#top)
 * [I would like to how view public projects on the Sagemath Cloud](#public)
 * [I would like to use the Sagemath Cloud with my 300+ Calculus Students](#massive)
 * [I want to use hashtags](#hashtags)
@@ -29,9 +30,17 @@ As of Nov 26, 2013, the limitations are
 
 1. Each process can use at most 12GB of RAM (and there is a limit of 6GB on one machine, maybe).
 
-2. The Virtual Machines get rebooted regularly -- about once per week.  You can check if a VM rebooted by typing "uptime".   crontab files are persistent. 
+2. The Virtual Machines get rebooted regularly -- probably about once per week.  You can check if a VM rebooted by typing "uptime".   crontab files are persistent. 
 
 3. If a project isn't used (via the web-based UI) for 6 hours, then currently all processes in that project are terminated.   Without some sort of limits, the system just runs out of memory after a couple of days.  Raising some of the above restrictions will be a premium feature (if you need this now, email me: wstein@gmail.com). 
+
+### <a name="public"/>Question: I want to see all processes running in my project
+
+Type exactly the following in a full terminal (+New--> Terminal) to see all processing running in a project (note the back ticks!):
+
+    top -u `whoami`
+
+You can kill things, etc.  See <http://linux.die.net/man/1/top>
 
 ### <a name="public"/>Question: How can I view public projects on the Sagemath Cloud?
 
