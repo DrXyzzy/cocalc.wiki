@@ -34,7 +34,7 @@ As of Nov 26, 2013, the limitations are
 
 3. If a project isn't used (via the web-based UI) for 6 hours, then currently all processes in that project are terminated.   Without some sort of limits, the system just runs out of memory after a couple of days.  Raising some of the above restrictions will be a premium feature (if you need this now, email me: wstein@gmail.com). 
 
-### <a name="public"/>Question: I want to see all processes running in my project
+### <a name="top"/>Question: I want to see all processes running in my project
 
 Type exactly the following in a full terminal (+New--> Terminal) to see all processing running in a project (note the back ticks!):
 
