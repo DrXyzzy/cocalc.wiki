@@ -1,11 +1,16 @@
-*A kind and peaceful service which gives opportunities to learn and enjoy math for everyone.*
+> I wanted to say thanks for installing those compilers I asked about a few weeks ago. I'm using Sage Cloud in my Programming Languages course, and I have one big project with all 34 students on it. I tested out a teaching idea this week where the entire class collectively writes some code to solve an exercise problem (after first working it out in small groups), and it worked really well. I could say things like "OK, what do we do next" and then I could have a student type something in while the whole class watches, and then another student could fix something from the first student's code, etc. The students thought it was pretty cool, and I did too. I'm really looking forward to using this the rest of the semester.
+> Thanks for making this system available!
+
+-- [Eric Manley, Ass. Prof. of CS, Drake University](https://groups.google.com/d/msg/sage-cloud/BtGdLiTB3N8/QBb-1OHpjMgJ)
+
+> *A kind and peaceful service which gives opportunities to learn and enjoy math for everyone.*
 
 -- [join request sage-cloud@googlegroups](https://plus.google.com/u/0/115360165819500279592/posts/GdzHVm7UTzR)
 
-*The LaTeX in SMC is phenomenal and I really love the ability to store all of my files together in a project.  **It's hard to say how awesome these features are!**  This is handy for any kind of work; from a teaching perspective, I think this will be particularly useful in sharing information and providing an unified workspace.*
+> *The LaTeX in SMC is phenomenal and I really love the ability to store all of my files together in a project.  **It's hard to say how awesome these features are!**  This is handy for any kind of work; from a teaching perspective, I think this will be particularly useful in sharing information and providing an unified workspace.*
 
 -- Jeff Denny, private e-mail, 2013-09-25
 
-*I have definitely noticed the recent hardware upgrades. I am using cloud.sagemath in a classroom of 36 students (undergraduate physics), and cloud.sagemath has been nice and fast...very zippy. Results are coming right back at us.  It's great!*
+> *I have definitely noticed the recent hardware upgrades. I am using cloud.sagemath in a classroom of 36 students (undergraduate physics), and cloud.sagemath has been nice and fast...very zippy. Results are coming right back at us.  It's great!*
 
 -- T. Bensky, [sage-cloud](https://groups.google.com/d/msg/sage-cloud/qtlBbO10pTI/aBN6XOwyJcUJ), 2013-09-12
