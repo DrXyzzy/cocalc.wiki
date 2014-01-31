@@ -1,4 +1,5 @@
 > I wanted to say thanks for installing those compilers I asked about a few weeks ago. I'm using Sage Cloud in my Programming Languages course, and I have one big project with all 34 students on it. I tested out a teaching idea this week where the entire class collectively writes some code to solve an exercise problem (after first working it out in small groups), and it worked really well. I could say things like "OK, what do we do next" and then I could have a student type something in while the whole class watches, and then another student could fix something from the first student's code, etc. The students thought it was pretty cool, and I did too. I'm really looking forward to using this the rest of the semester.
+
 > Thanks for making this system available!
 
 -- [Eric Manley, Ass. Prof. of CS, Drake University](https://groups.google.com/d/msg/sage-cloud/BtGdLiTB3N8/QBb-1OHpjMgJ)
