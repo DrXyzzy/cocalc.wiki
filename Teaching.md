@@ -20,6 +20,7 @@ SMC used in Classrooms
 SMC Mentioned for Classroom Usage
 ---------------------------------
 
+* 2014-01-31 [Andrei Jorza: Math 80220 Topics in Algebra 2 (Spring 2014) Introduction to Algebraic Number Theory, Univ. of Notre Dame](http://www3.nd.edu/~ajorza/courses/2014s-m80220/index.html)
 * 2014-01-23 [Dr. Vincent Knight, MA1003, Computing for Mathematics](http://drvinceknight.github.io/Computing_for_mathematics/Handouts/handout10.html)
 * 2014-01-17 [Dr. Bryan Clair, Math 320 Numerical Analysis, SLU](http://math.slu.edu/~clair/numeric/)
 * 2014-01-16 [Bharathwaj Palvannan, MATH 308 L: Matrix Algebra With Applications, UW](https://canvas.uw.edu/courses/883256/wiki/front-page)
