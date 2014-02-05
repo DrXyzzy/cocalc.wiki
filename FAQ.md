@@ -45,7 +45,9 @@ You can kill things, etc.  See <http://linux.die.net/man/1/top>
 
 ### <a name="scratch"/>Question: I want some scratch space
 
-The directory `/scratch` is a ZFS filesystem (at least 64GB) that is never snapshotted.  You can write files there if you need some extra space, and there is insufficient quota in your project.  However, if your project moves to another host (e.g., if this host goes down) then the scratch that you were using is no longer accessible.  So use scratch as a temporary scratch space!
+The directory `/scratch` is a ZFS filesystem (at least 64GB) that is never snapshotted.  You can write files there if you need some extra space, and there is insufficient quota in your project.  However, if your project moves to another host (e.g., if this host goes down) then the scratch that you were using is no longer accessible.   If you type this in a terminal, you will get a clickable link in the file browser that lets you navigate to /scratch:
+
+    ln -s /scratch .
 
 ### <a name="public"/>Question: How can I view public projects on the Sagemath Cloud?
 
