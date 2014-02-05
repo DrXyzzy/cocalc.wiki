@@ -1,5 +1,6 @@
 * [I want to start long-running numerically intensive computations on the Sagemath Cloud.  What are the current limitations?](#limits)
 * [I want to see all processes running in my project](#top)
+* [I need some scratch space](#scratch)
 * [I would like to how view public projects on the Sagemath Cloud](#public)
 * [I would like to use the Sagemath Cloud with my 300+ Calculus Students](#massive)
 * [I want to use hashtags](#hashtags)
@@ -41,6 +42,10 @@ Type exactly the following in a full terminal (+New--> Terminal) to see all proc
     top -u `whoami`
 
 You can kill things, etc.  See <http://linux.die.net/man/1/top>
+
+### <a name="scratch"/>Question: I want some scratch space
+
+The directory `/scratch` is a ZFS filesystem (at least 64GB) that is never snapshotted.  You can write files there if you need some extra space, and there is insufficient quota in your project.  However, if your project moves to another host (e.g., if this host goes down) then the scratch that you were using is no longer accessible.  So use scratch as a temporary scratch space!
 
 ### <a name="public"/>Question: How can I view public projects on the Sagemath Cloud?
 
