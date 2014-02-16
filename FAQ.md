@@ -331,7 +331,7 @@ You can change 8022 to any free port.
 
 ### <a name="Rpack" /> Question: I would like to install new R packages.
 Open a terminal windows and type
-        sage -R
+        `sage -R`
 
 Then you can install packages as usual
         install.packages('packagename')
