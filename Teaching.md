@@ -3,6 +3,7 @@ Date approx. when the link has been found by us, Link should point to the (publi
 SMC used in Classrooms
 ----------------------
 
+* 2014-02-16 [Rob Beezer, Advanced Linear Algebra (Math 420, Spring 2014), UPS](http://buzzard.ups.edu/courses/2014spring/420s2014.html)
 * 2014-02-05 [David Ketcheson, AMCS 252: Numerical Analysis of Differential Equations, KAUST](https://piazza.com/kaust.edu.sa/spring2014/amcs252/home)
 * 2014-01-23 [Rob Harron, MATH 847: Topics in Algebra: Modular forms and their arithmetic, U. Wisconsin](http://www.math.wisc.edu/~rharron/teaching/math847/)
 * 2014-01-16 [J. Maurice Rojas, Math 470: Communications and Cryptography, Texas A&M](http://www.math.tamu.edu/~rojas/hqf470.html)
