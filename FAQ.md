@@ -24,7 +24,7 @@
 * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
 * [How to fix an exception related to Sage's Integer(...) vs. Python ints?](#integer)
 * [I would like to ssh into my project.](#ssh)
-
+* [I would like to install new R packages.](#Rpack)
 ### <a name="limits"/>Question: I want to start long-running numerically intensive computations on the Sagemath Cloud.  What are the current limitations?
 
 As of Nov 26, 2013, the limitations are
@@ -328,9 +328,12 @@ The virtual machines do not have external addresses on the internet, so there is
 
 You can change 8022 to any free port. 
 
+### <a name="Rpack" /> Question: I would like to install new R packages.
+Open a terminal windows and type
+        sage -R
 
-
+Then you can install packages as usual
+        install.packages('packagename')
 ### Question: I want to XXX, but I don't see XXX above.
 
 Do not hesitate to email wstein@gmail.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud>
-
