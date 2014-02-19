@@ -93,6 +93,8 @@ To use these, create a project at <https://cloud.sagemath.com>, open it, then cl
 
 and click "From web", then look in the `sage-cloud-templates/octave` directory.    Both IPython and Sage worksheets in Octave mode are still not rock solid.  You can of course also just type "+New", click terminal, and type "Octave" on the command line, and this should work well.  You can type "+New", enter a filename that ends with .m, and edit it, then load it into the command line (by typing the filename without the extension). 
 
+You might also find this useful: https://github.com/sagemath/cloud/issues/97
+
 ### <a name="webserver"/>Question: I would like to develop a webserver in Python
 
 Here's a simple example of an HTTP server written using the Python SimpleHTTPServer class.  Open a project and click "+New" then paste in this link, then click the "From Web" button:
