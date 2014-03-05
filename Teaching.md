@@ -3,6 +3,7 @@ Date approx. when the link has been found by us, Link should point to the (publi
 SMC used in Classrooms
 ----------------------
 
+* 2014-03-05 [LJ Awuah, Computer Systems Security @ University of Ghana](https://sites.google.com/a/staff.ug.edu.gh/cscd418-courseroom/coursecontents/lab-files/lab-exercises)
 * 2014-03-01 [Kimball Martin, MATH 4673/5673, Graph Theory and Social Networks, University of Oklahoma](http://www2.math.ou.edu/~kmartin/graphs/)
 * 2014-03-01 [David Joyner, SM473, Projects in Cryptography, Codes, and Information Security, US Naval Academy](http://usna.edu/Users/math/wdj/teaching/sm473-capstone.php)
 * 2014-02-16 [Rob Beezer, Advanced Linear Algebra (Math 420, Spring 2014), UPS](http://buzzard.ups.edu/courses/2014spring/420s2014.html)
