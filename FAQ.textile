@@ -120,6 +120,7 @@ If you just want an http view of your files, use the raw servers, which is alrea
 
 Let's suppose the package is called `ggplot`.  Create a new Terminal in a project (+New-->Terminal) and type
 
+    sage -sh
     pip install --user ggplot
 
 Open the project's settings (the gear icon) and click "Worksheet Server" in the Restart section.  Now ggplot should be available in any (restarted) worksheet (click the red restart icon in a worksheet to restart it).  The restart is necessary, since the worksheet server uses forking to reduce startup time of worksheets from 5 seconds to 0.1 seconds.
