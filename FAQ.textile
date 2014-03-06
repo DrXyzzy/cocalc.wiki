@@ -123,7 +123,7 @@ Let's suppose the package is called `ggplot`.  Create a new Terminal in a projec
     sage -sh
     pip install --user ggplot
 
-Open the project's settings (the gear icon) and click "Worksheet Server" in the Restart section.  Now ggplot should be available in any (restarted) worksheet (click the red restart icon in a worksheet to restart it).  The restart is necessary, since the worksheet server uses forking to reduce startup time of worksheets from 5 seconds to 0.1 seconds.
+Open the project's settings (the gear icon) and click "Restart Sage Worksheet Server" in the Restart section.  If you're using IPython Notebook you may also have to click "Restart Project Server".   Now ggplot should be available in any (restarted) worksheet (click the red restart icon in a worksheet to restart it).  The restart is necessary, since the worksheet server uses forking to reduce startup time of worksheets from 5 seconds to 0.1 seconds. 
 
 ### <a name="typeset-between-cells"/> Question: Can you tell me how to insert HTML, LaTeX or simple text between two cells in a Sage worksheet?
 
