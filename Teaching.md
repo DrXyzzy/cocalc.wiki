@@ -3,6 +3,7 @@ Date approx. when the link has been found by us, Link should point to the (publi
 SMC used in Classrooms
 ----------------------
 
+* 2014-04-30 [Nathan Reff, Math 271 - Differential Equations @ Alfred Univ, NY](http://people.alfred.edu/~reff/MATH271/hw/)
 * 2014-04-28 [Bernd Sing, MATH3120: Numerical Analysis @ University of the West Indies, Cave Hill, Barbados](http://www.bb-math.com/bernd/sage/sage.html)
 * 2014-03-05 [LJ Awuah, Computer Systems Security @ University of Ghana](https://sites.google.com/a/staff.ug.edu.gh/cscd418-courseroom/coursecontents/lab-files/lab-exercises)
 * 2014-03-01 [Kimball Martin, MATH 4673/5673, Graph Theory and Social Networks, University of Oklahoma](http://www2.math.ou.edu/~kmartin/graphs/)
