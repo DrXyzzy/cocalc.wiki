@@ -152,10 +152,10 @@ In project settings, restart your project server (just to be sure), then make su
 
 ### <a name="latex-spelling" /> Question: I need to spell check my LaTeX documents
 
-This isn't supported directly in the editor yet <https://github.com/sagemath/cloud/issues/50>.  For now, the only workaround I know is to run aspell, e.g.
+This isn't supported directly in the editor yet <https://github.com/sagemath/cloud/issues/50>.  For now, the only workaround I know is to run LaTeX-aware `aspell`, e.g.
 
     1. open a terminal
-    2. aspell -c <filename.tex>
+    2. aspell -t -c <filename.tex>
 
 
 ### <a name="own-module"/> Question: I would like that all of my worksheets know where to find a given module that I write or install.
