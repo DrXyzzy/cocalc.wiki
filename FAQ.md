@@ -18,7 +18,7 @@
 * [I would like to use Emacs in a Terminal on Chrome](#emacs-on-chrome)
 * [I want to use my own Sage binary](#own-sage-bin)
 * [I want to use my own custom built-from-source copy of Sage](#own-sage)
-* [I want to use the IPython notebook](#ipython-nb)
+* [I want to use an IPython Notebook (with Sage support)](#ipython-nb)
 * [How can I tell if my code is running in a Sagemath Cloud Worksheet (a sagews file)?](#sagews-var)
 * [How do I access functionality specific to Sagemath Cloud worksheets (sagews files)?](#sagews-functions)
 * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
@@ -285,9 +285,9 @@ Then restart your worksheet server (in project settings).  Then for that project
 
 **Important:** Whenever you change Python code installed in that copy of Sage, you may have to restart the worksheet server and any running worksheets.  This is inconvenient, but is necessary because the worksheet server starts one copy of Sage, then *forks* off additional copies each time you open a new worksheet, which greatly reduces the time from when you open a worksheet until it actually starts computing things.
 
-### <a name="ipython-nb" /> Question: I want to use the IPython notebook
+### <a name="ipython-nb" /> Question: I want to use an IPython Notebook (with Sage support)
 
-Click "+New", then enter a filename and click "IPython".   This is IPython, but enhanced with realtime synchronization.  You can also just run a standard IPython notebook server by typing `ipython-notebook start` in the Terminal and pointing your browser at the link that is displayed.  More precisely, the above command will output something like this
+Click "+New", then enter a filename and click `IPython Notebook`.   This is IPython, but enhanced with realtime synchronization.  You can also just run a standard IPython notebook server by typing `ipython-notebook start` in the Terminal and pointing your browser at the link that is displayed.  More precisely, the above command will output something like this
 
     ~/tmp$ ipython-notebook start
      {"base": "/3702651d-9fbc-4e4e-b7ab-c10a79e34d3b/port/26686/", "pid": 6707, "port": 26686}
@@ -295,6 +295,26 @@ Click "+New", then enter a filename and click "IPython".   This is IPython, but 
 This would mean that you should visit the url 
 
      https://cloud.sagemath.com/3702651d-9fbc-4e4e-b7ab-c10a79e34d3b/port/26686/
+
+If you want to make IPython Sage-friendly, so the Sage preparser and library are available, type 
+
+     %load_ext sage
+
+Note: nobody has added support for displaying plots yet to this mode.  As a temporary workaround, this function will display a Sage plot:
+
+```
+def showplot(g):
+    import IPython.display
+    save(g, 'a.png')
+    display(IPython.display.Image('a.png'))
+```
+
+For example, this will now work:
+
+```
+g = plot(sin,(0,5)) + plot(cos, (0,5), color='red')
+showplot(g)
+```
 
 ### <a name="sagews-var"/> Question: How can I tell if my code is running in a Sagemath Cloud Worksheet (a sagews file)?
 
