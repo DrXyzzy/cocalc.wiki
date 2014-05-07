@@ -374,7 +374,7 @@ int main(void) {
 
 3. Open a terminal by clicking +New, clicking "Command Line Terminal" (or typing a filename ending in .term), and type `gcc foo.c`.   Finally, run the program by typing `./a.out`. 
 
-* <a name="fortran-prog" /> Question: I would like to create, compile and run a Fortran F90 program.
+### <a name="fortran-prog" /> Question: I would like to create, compile and run a Fortran F90 program.
 
 [Video](http://youtu.be/RyFe7XT8JCs)
 
