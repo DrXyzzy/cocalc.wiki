@@ -25,6 +25,7 @@
 * [How to fix an exception related to Sage's Integer(...) vs. Python ints?](#integer)
 * [I would like to ssh into my project.](#ssh)
 * [I would like to install new R packages.](#Rpack)
+* [I would like to use R in a Sage Worksheet](#useR)
 * [I would like to create, compile and run a C program.](#cprog)
 
 ### <a name="limits"/>Question: I want to start long-running numerically intensive computations on the Sagemath Cloud.  What are the current limitations?
@@ -341,6 +342,18 @@ Open a terminal windows and type
 Then you can install packages as usual
 
         `install.packages('packagename')`
+
+### <a name="useR" /> Question: I would like to use R in a Sage Worksheet.
+
+[Video](http://youtu.be/2LaCUrXkb-0)
+
+1. Click +New, type a filename, then click the "Sage Worksheet" button.
+
+2. To evaluate code using R, begin the cell with `%r`, type the code, then press shift+enter.
+
+3. Type `%default_mode r` in a cell and press shift+enter; now all cells will be evaluated using R by default.  If you need to switch back, use `%default_mode sage`. 
+
+
 
 ### <a name="cprog" /> Question: I would like to create, compile and run a C program.
 
