@@ -27,6 +27,7 @@
 * [I would like to install new R packages.](#Rpack)
 * [I would like to use R in a Sage Worksheet](#useR)
 * [I would like to create, compile and run a C program.](#cprog)
+* [I would like to create, compile and run a Fortran F90 program.](#fortran-prog)
 
 ### <a name="limits"/>Question: I want to start long-running numerically intensive computations on the Sagemath Cloud.  What are the current limitations?
 
@@ -373,7 +374,16 @@ int main(void) {
 
 3. Open a terminal by clicking +New, clicking "Command Line Terminal" (or typing a filename ending in .term), and type `gcc foo.c`.   Finally, run the program by typing `./a.out`. 
 
-<iframe width="420" height="315" src="//www.youtube.com/embed/F5S5oUIuhhI" frameborder="0" allowfullscreen></iframe>
+* <a name="fortran-prog" /> Question: I would like to create, compile and run a Fortran F90 program.
+
+[Video](http://youtu.be/RyFe7XT8JCs)
+
+1. Create a file `sum.f90` by clicking +New, which I copy and paste from <http://en.wikibooks.org/wiki/Fortran/Fortran_examples#Area_Of_a_Triangle_program>
+
+2. Create a terminal and type `gfortran sum.f90`
+
+3. Run the program by typing `./a.out`
+
 
 ### Question: I want to XXX, but I don't see XXX above.
 
