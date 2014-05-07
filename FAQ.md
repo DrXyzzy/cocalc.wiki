@@ -25,6 +25,7 @@
 * [How to fix an exception related to Sage's Integer(...) vs. Python ints?](#integer)
 * [I would like to ssh into my project.](#ssh)
 * [I would like to install new R packages.](#Rpack)
+* [I would like to create, compile and run a C program.](#cprog)
 
 ### <a name="limits"/>Question: I want to start long-running numerically intensive computations on the Sagemath Cloud.  What are the current limitations?
 
@@ -340,6 +341,25 @@ Open a terminal windows and type
 Then you can install packages as usual
 
         `install.packages('packagename')`
+
+### <a name="cprog" /> Question: I would like to create, compile and run a C program.
+
+Video: <http://youtu.be/F5S5oUIuhhI>
+
+1. Click +New, type a filename ending in ".c", e.g., `foo.c`, and click "Create File" (or just press return). 
+
+2. Paste this code into the file:
+
+```
+#include<stdio.h>
+int main(void) {
+    printf("Hello World\n");
+    printf("this is SageMathCloud!\n");
+}
+```
+
+3. Open a terminal by clicking +New, clicking "Command Line Terminal" (or typing a filename ending in .term), and type `gcc foo.c`.   Finally, run the program by typing `./a.out`. 
+
 
 ### Question: I want to XXX, but I don't see XXX above.
 
