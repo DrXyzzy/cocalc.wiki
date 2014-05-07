@@ -28,6 +28,7 @@
 * [I would like to use R in a Sage Worksheet](#useR)
 * [I would like to create, compile and run a C program.](#cprog)
 * [I would like to create, compile and run a Fortran F90 program.](#fortran-prog)
+* [I would like to create, compile and run a Java program.](#java-prog)
 
 ### <a name="limits"/>Question: I want to start long-running numerically intensive computations on the Sagemath Cloud.  What are the current limitations?
 
@@ -383,6 +384,25 @@ int main(void) {
 2. Create a terminal and type `gfortran sum.f90`
 
 3. Run the program by typing `./a.out`
+
+
+### <a name="java-prog" /> Question: I would like to create, compile and run a Java program.
+
+[Video](http://youtu.be/3fv0fL7hWME)
+
+1. Create a file `HelloWorld.java` containing
+
+```
+public class HelloWorld {
+    public static void main (String[] args) {
+	System.out.println ("Hello World!");
+    }
+}
+```
+
+2. Create a terminal and run `javac HelloWorld.java` to compile your program. 
+
+3. Run `java HelloWorld` to see the output.
 
 
 ### Question: I want to XXX, but I don't see XXX above.
