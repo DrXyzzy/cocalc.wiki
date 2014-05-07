@@ -344,7 +344,7 @@ Then you can install packages as usual
 
 ### <a name="cprog" /> Question: I would like to create, compile and run a C program.
 
-Video: <http://youtu.be/F5S5oUIuhhI>
+[Video](http://youtu.be/F5S5oUIuhhI)
 
 1. Click +New, type a filename ending in ".c", e.g., `foo.c`, and click "Create File" (or just press return). 
 
@@ -360,6 +360,7 @@ int main(void) {
 
 3. Open a terminal by clicking +New, clicking "Command Line Terminal" (or typing a filename ending in .term), and type `gcc foo.c`.   Finally, run the program by typing `./a.out`. 
 
+<iframe width="420" height="315" src="//www.youtube.com/embed/F5S5oUIuhhI" frameborder="0" allowfullscreen></iframe>
 
 ### Question: I want to XXX, but I don't see XXX above.
 
