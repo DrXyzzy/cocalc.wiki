@@ -286,6 +286,14 @@ Then restart your worksheet server (in project settings).  Then for that project
 
 **Important:** Whenever you change Python code installed in that copy of Sage, you may have to restart the worksheet server and any running worksheets.  This is inconvenient, but is necessary because the worksheet server starts one copy of Sage, then *forks* off additional copies each time you open a new worksheet, which greatly reduces the time from when you open a worksheet until it actually starts computing things.
 
+**Also Important:** If your copy of Sage is messed up in some way, then the worksheet server *can't* start, hence worksheets won't open.  To debug this, open a terminal and do this:
+
+    ~$ cd .sagemathcloud
+    ~/.sagemathcloud$ sage sage_server.py
+    you should see an error here, e.g., 
+
+and fix whatever error you see.     
+
 ### <a name="ipython-nb" /> Question: I want to use an IPython Notebook (with Sage support)
 
 Click "+New", then enter a filename and click `IPython Notebook`.   This is IPython, but enhanced with realtime synchronization.  You can also just run a standard IPython notebook server by typing `ipython-notebook start` in the Terminal and pointing your browser at the link that is displayed.  More precisely, the above command will output something like this
