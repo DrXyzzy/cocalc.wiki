@@ -29,6 +29,7 @@
 * [I would like to create, compile and run a C program.](#cprog)
 * [I would like to create, compile and run a Fortran F90 program.](#fortran-prog)
 * [I would like to create, compile and run a Java program.](#java-prog)
+* [I would like to nicely display a combinatorial object in a worksheet](#tikz)
 
 ### <a name="limits"/>Question: I want to start long-running numerically intensive computations on the Sagemath Cloud.  What are the current limitations?
 
@@ -423,6 +424,16 @@ public class HelloWorld {
 2. Create a terminal and run `javac HelloWorld.java` to compile your program. 
 
 3. Run `java HelloWorld` to see the output.
+
+### <a name="tikz" /> Question: I would like to nicely display a combinatorial object in a worksheet
+
+How to draw nice latex/tikz-based combinatorial objects in a SageMathCloud worksheet:
+
+    bt = BinaryTree([[None, [[],[[], None]]],[[],[]]])
+    _=latex.eval(latex(bt))
+
+Why?  The (awesome) rendering the combinatorics people have implemented for their objects depends on the tikz latex package.  Tikz is not at all supported by Mathjax, which is the web-based latex renderer used by the show command.  Tikz-using rendering will not work with any web based renderer yet, until somebody implements a tikz package for mathjax.  What the above does is instead run latex on the server, convert the result to an image, and display it.  
+
 
 
 ### Question: I want to XXX, but I don't see XXX above.
