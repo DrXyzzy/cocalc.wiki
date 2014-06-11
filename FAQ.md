@@ -267,7 +267,7 @@ Finally, type
 
 See the discussion about worksheet servers in the next FAQ question below.  Also, now that you have your own copy of Sage, you can change anything in Sage!  Do so, send us patches, etc.  See  <http://www.sagemath.org/doc/developer/> for step-by-step instructions.
 
-### <a name="own-sage"/> Question: I want to use my own custom built-from-source copy of Sage (takes an hour)
+### <a name="own-sage"/> Question: I want to use my own custom built-from-source copy of Sage (takes hours)
 
 Open a Terminal.  Grab the source tarball (which takes maybe 5 seconds to download).  For example, to get a recent beta
 
@@ -283,6 +283,8 @@ After doing that, do this in the terminal:
     cd; mkdir -p bin; cd bin; ln -s ~/sage-5.12.beta3/sage .
 
 Then restart your worksheet server (in project settings).  Then for that project, you'll have your own 100% customizable copy of Sage; and moreover, when I upgrade the system-wide Sage, your project isn't impacted at all -- that sort of stability is a major win for some people.   This also uses little extra disk space in my backups/snapshots, because of de-duplication.   You can of course also install any custom packages you want into this copy of Sage.   You can also help improve Sage: <http://www.sagemath.org/doc/developer/>
+
+If you want to do Sage development see <http://mathandhats.blogspot.com/2014/06/how-to-develop-for-sage-using-sage-math.html>.
 
 **Important:** Whenever you change Python code installed in that copy of Sage, you may have to restart the worksheet server and any running worksheets.  This is inconvenient, but is necessary because the worksheet server starts one copy of Sage, then *forks* off additional copies each time you open a new worksheet, which greatly reduces the time from when you open a worksheet until it actually starts computing things.
 
