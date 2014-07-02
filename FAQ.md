@@ -4,7 +4,7 @@
 * [I would like to how view public projects on the Sagemath Cloud](#public)
 * [I would like to use the Sagemath Cloud with my 300+ Calculus Students](#massive)
 * [I want to use hashtags](#hashtags)
-* [I would like to graphically edit files (with sync) that are on some remote server that I have ssh access to](#sshfs)
+* [I would like to edit files (with sync) that are on some remote server that I have ssh access to](#sshfs)
 * [I would like to use Octave](#octave)
 * [I would like to develop a webserver in Python](#webserver)
 * [I found an awesome Python package at PyPi and I want to use it!](#pip)
@@ -68,7 +68,9 @@ Go for it!  We have substantial excess capacity.   For example, [UCLA is using S
 You can put `#foo` in the title or description of any project.  When you view your list of projects a button will appear for each hashtag, which you can click to show only projects with that tag. 
 
 
-### <a name="sshfs"/>Question: I would like to graphically edit files (with sync) or manipulate data files that are on some remote server that I have ssh access to
+### <a name="sshfs"/>Question: I would like to edit files (with sync) or manipulate data files that are on some remote server that I have ssh access to
+
+**WARNING:** The following will only work if your project has outgoing network access, i.e., it says "Network access: true" under project settings.  (Outgoing network access is blocked by default due to people using SageMathCloud as a platform to attack other computers.)
 
 Suppose you have an account on some computer that you can ssh to, e.g, so this works for you:
 
@@ -337,7 +339,7 @@ Type `salvus.[tab key]`.
 
 ### <a name="ssh-key-copy"/> Question: I created an ssh key in my project; how do I easily copy it?
 
-If you type `ssh-keygen -b 4096` in a terminal, then you'll generate an ssh key, which you might use with github (say) or sage's trac to easily push and pull to repositories.  To copy this ssh key, you could type `cat .ssh/id_rsa.pub` and copy in the terminal, but you'll have to manually delete a bunch of newlines.  Alternatively, do the following:
+If you type `ssh-keygen` in a terminal, then you'll generate an ssh key, which you might use with github (say) or sage's trac to easily push and pull to repositories.  To copy this ssh key, you could type `cat .ssh/id_rsa.pub` and copy in the terminal, but you'll have to manually delete a bunch of newlines.  Alternatively, do the following:
 
   1. In the project file list, click on the icon that looks like an eye in the middle on the right side of the screen to reveal hidden files (those that start with a dot).
 
@@ -349,23 +351,17 @@ If you type `ssh-keygen -b 4096` in a terminal, then you'll generate an ssh key,
 
 Alternatively, type this into the small "terminal command" box in "files": `cat ~/.ssh/*.pub`. Below the box, you can conveniently copy/paste it!
 
+You can also type the following into a full terminal: `open ~/.ssh/id_rsa.pub`
+
 ### <a name="integer" /> Question: How to fix an exception related to Sage's Integer(...) vs. Python ints?
 
 By default, Sage parses the input commands and replaces some elements with its own parts and also adds some syntactic sugar. For example, an integer like `234` is translated to `Integer(234)` in order to be more powerful and live as a part of Sage. To avoid this behaviour, either append an `r` to the number, like `234r` or change the mode of the cell to Python by adding `%python` at the top. You can also switch to pure Python mode by default via `%default_mode python`.
 
 ### <a name="ssh" /> Question: I would like to ssh into my project.
 
-The virtual machines do not have external addresses on the internet, so there is no easy way to directly ssh into them yet.  I plan to setup a machine specifically devoted to port forwarding for them, but I just haven't got to it yet.  In the meantime,  if you have an account on any Linux (or OS X?) machine foo.edu (say) anywhere, you should be able to do the following:
+Under "Status" in project settings, you'll find a section labeled "SSH into your project", with the ssh command line that you can type (on any computer anywhere) to ssh to your project.
 
-1. In your cloud.sagemath terminal, type
-
-        ssh -R 8022:localhost:22 yourname@foo.edu
-
-2. Now login to yourname@foo.edu and type
-
-        ssh localhost -p 8022
-
-You can change 8022 to any free port. 
+For this to work, you *MUST* add an ssh public key to your project. There is a link "add a public key to ~/.ssh/authorized_keys" right there, so click on it, and paste an ssh public key into that file, then save it.  Now you can ssh to your project.
 
 ### <a name="Rpack" /> Question: I would like to install new R packages.
 Open a terminal windows and type
@@ -375,6 +371,8 @@ Open a terminal windows and type
 Then you can install packages as usual
 
         `install.packages('packagename')`
+
+
 
 ### <a name="useR" /> Question: I would like to use R in a Sage Worksheet.
 
