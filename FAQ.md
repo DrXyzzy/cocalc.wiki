@@ -57,7 +57,7 @@ Type exactly the following in a full terminal (+New--> Terminal):
     smem -tk
 
 It lists all processes and the bottom line shows the total sum.
-The last `RSS` column is probably the most interesting one, for more consolidate `man smem`.
+The last `RSS` column is probably the most interesting one, for more consult `man smem`.
 
 ### <a name="scratch"/>Question: I want some scratch space
 
