@@ -1,5 +1,6 @@
 * [I want to start long-running numerically intensive computations on the Sagemath Cloud.  What are the current limitations?](#limits)
 * [I want to see all processes running in my project](#top)
+* [I want to know how much memory I am using](#smem)
 * [I need some scratch space](#scratch)
 * [I would like to how view public projects on the Sagemath Cloud](#public)
 * [I would like to use the Sagemath Cloud with my 300+ Calculus Students](#massive)
@@ -48,6 +49,15 @@ Type exactly the following in a full terminal (+New--> Terminal) to see all proc
     top -u `whoami`
 
 You can kill things, etc.  See <http://linux.die.net/man/1/top>
+
+### <a name="smem"/>Question: I want to know how much memory I am using
+
+Type exactly the following in a full terminal (+New--> Terminal):
+
+    smem -tk
+
+It lists all processes and the bottom line shows the total sum.
+The last `RSS` column is probably the most interesting one, for more consolidate `man smem`.
 
 ### <a name="scratch"/>Question: I want some scratch space
 
