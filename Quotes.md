@@ -1,3 +1,7 @@
+> SMC (sage math cloud) is a great way to get going quickly and efficiently...no setup problems. I used it almost exclusively last year, and my students did use it exclusively. SMC is a full-blown unix env. with dozens of tools if you or your students are interested in other areas of technical computing
+
+-- [Singlet on sage-edu](https://groups.google.com/d/msg/sage-edu/kTn6n2I88hw/hPg4SOSj0U4J)
+
 > SMC offers both the numerical capabilities of MatLab and the analytical tools of Mathematica that will meet the students' needs. It also will provide a great introduction to programming via Python that will expose students to this essential skill as the go through their coursework.
 
 -- quote just now from a college teacher evaluating using SageMathCloud, 2014-09-15
