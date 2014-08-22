@@ -3,6 +3,7 @@ Date approx. when the link has been found by us, Link should point to the (publi
 SMC used in Classrooms
 ----------------------
 
+* 2014-08-22 [Aaron Tresham - Calculus Lab, Hawaii.edu](http://www2.hawaii.edu/~tresham/Math205%20Lab/math205lab.html)
 * 2014-05-30 [David Ketcheson - HyperPython](http://www.davidketcheson.info/2014/05/28/hyperpython.html)
 * 2014-05-13 [PH 237: Experimental Gravitational Wave Physics, Caltech](https://piazza.com/caltech/spring2014/ph237/home)
 * 2014-04-30 [Nathan Reff, Math 271 - Differential Equations @ Alfred Univ, NY](http://people.alfred.edu/~reff/MATH271/hw/)
