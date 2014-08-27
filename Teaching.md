@@ -2,7 +2,7 @@ Date approx. when the link has been found by us, Link should point to the (publi
 
 SMC used in Classrooms
 ----------------------
-
+* 2014-08-27 [Eric Errthum - MATH 242, Winona State Univ](http://course1.winona.edu/eerrthum/14Fall/14FallMath242.htm)
 * 2014-08-22 [Aaron Tresham - Calculus Lab, Hawaii.edu](http://www2.hawaii.edu/~tresham/Math205%20Lab/math205lab.html)
 * 2014-05-30 [David Ketcheson - HyperPython](http://www.davidketcheson.info/2014/05/28/hyperpython.html)
 * 2014-05-13 [PH 237: Experimental Gravitational Wave Physics, Caltech](https://piazza.com/caltech/spring2014/ph237/home)
