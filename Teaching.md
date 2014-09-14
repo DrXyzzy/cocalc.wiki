@@ -2,6 +2,7 @@ Date approx. when the link has been found by us, Link should point to the (publi
 
 SMC used in Classrooms
 ----------------------
+* 2014-09-14 [Shahed Sharif - Math 521: Computational and Applied Algebra, California State University](http://webcache.googleusercontent.com/search?q=cache:HT3sGfla-kYJ:public.csusm.edu/ssharif/521/CoursePolicies521.pdf)
 * 2014-08-06 [Nathanial Burch - MATH 321: Statistics for the Experimentalist, Gonzaga Univ, WA](http://web02.gonzaga.edu/faculty/burchn/MATH321_2014Fall/MATH321_2014Fall.html)
 * 2014-08-27 [Eric Errthum - MATH 242, Winona State Univ](http://course1.winona.edu/eerrthum/14Fall/14FallMath242.htm)
 * 2014-08-22 [Aaron Tresham - Calculus Lab, Hawaii.edu](http://www2.hawaii.edu/~tresham/Math205%20Lab/math205lab.html)
