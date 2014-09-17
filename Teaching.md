@@ -5,6 +5,7 @@ Link should point to the (public) course page and indicate, *who*, *where* and *
 (Either used directly for teaching or only mentioned to be helpful)
 
 ### Fall 2014
+* [Vincent Guirardel - Théorie des nombres - Univ Rennes, Fr](http://perso.univ-rennes1.fr/vincent.guirardel/tdn/)
 * [Jeremy Rouse - Math 243 - Codes and Cryptography, Wake Forest University, NC](http://users.wfu.edu/rouseja/F2014/243/index.html)
 * [Tony Shaska - MTH 275: Linear Algebra, Oakland University](https://sites.google.com/a/shaska.org/t-shaska/home/clients/linear-algebra)
 * [Diego Ruano - Computer Algebra (2014), Aalborg University](http://people.math.aau.dk/~diego/CompAlg2014.html)
