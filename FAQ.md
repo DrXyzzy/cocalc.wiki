@@ -135,6 +135,8 @@ If you just want an http view of your files, use the raw servers, which is alrea
   
 ### <a name="pip"/> Question: I found an awesome Python package at <https://pypi.python.org/pypi> and I want to use it!
 
+NOTE: Temporarily, due to people launching attacks from SMC, using `pip install --user` is unlikely to work, unless you get network access turned on for your project.  Email wstein@uw.edu if you need anything installed, or have a good reason to need network access (include project's id). 
+
 Let's suppose the package is called `ggplot`.  Create a new Terminal in a project (+New-->Terminal) and type
 
     sage -sh
