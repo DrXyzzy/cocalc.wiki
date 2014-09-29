@@ -42,6 +42,7 @@ Link should point to the (public) course page and indicate, *who*, *where* and *
 * [Bharathwaj Palvannan, MATH 308 L: Matrix Algebra With Applications, UW](https://canvas.uw.edu/courses/883256/wiki/front-page)
 * [CSE 891: Computational Techniques for Large-Scale Data Analysis for MSBA](http://alproductions.us/cse891/?p=16)
 * [Tom Edgar, M107: Math Explorations, PLU](http://community.plu.edu/~edgartj/jterm/m107.html)
+* [Robert Talbert - MTH 325: Discrete Structures for Computer Science 2, Grand Valley State University](http://teaching.proftalbert.com/mth325w14)
 
 
 ### Fall 2013
