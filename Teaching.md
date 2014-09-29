@@ -16,6 +16,7 @@ Link should point to the (public) course page and indicate, *who*, *where* and *
 * [Nathanial Burch - MATH 321: Statistics for the Experimentalist, Gonzaga Univ, WA](http://web02.gonzaga.edu/faculty/burchn/MATH321_2014Fall/MATH321_2014Fall.html)
 * [Eric Errthum - MATH 242, Winona State Univ](http://course1.winona.edu/eerrthum/14Fall/14FallMath242.htm)
 * [Aaron Tresham - Calculus Lab, Hawaii.edu](http://www2.hawaii.edu/~tresham/Math205%20Lab/math205lab.html)
+* [Robert Talbert - MTH 225: Discrete Structures for Computer Science 1, Grand Valley State University](http://teaching.proftalbert.com/mth225f14)
 
 ### Summer 2014
 
