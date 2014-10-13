@@ -4,7 +4,9 @@ Link should point to the (public) course page and indicate, *who*, *where* and *
 
 (Either used directly for teaching or only mentioned to be helpful)
 
+
 ### Fall 2014
+* Algorithmische Zahlentheorie (Algorithmic Number Theory), at Universität Oldenburg
 * [Gabriel Chênevert - Cryptography, ISEN Lille, FR](https://dev.isen.fr/users/chenevert/crypto/)
 * [George Jennings - MAT 193-01 Calculus II, Calif. State Univ.](http://math.csudh.edu/~gjennings/)
 * [Математик 3](http://math-rchoi.blogspot.co.at/2014/09/smt103.html)
