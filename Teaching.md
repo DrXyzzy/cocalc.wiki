@@ -6,7 +6,10 @@ Link should point to the (public) course page and indicate, *who*, *where* and *
 
 
 ### Fall 2014
-* Algorithmische Zahlentheorie (Algorithmic Number Theory), at Universität Oldenburg
+* [Computational Methods for Evolutionary Biologists - CSE 801](http://alproductions.us/CSE801/)
+* [Jeff Denny - Introduction to Differential Equations - MAT 330 - Mercer](http://mat330denny.pbworks.com/w/page/62430893/FrontPage)
+* [Bernd Kreussler - Cryptographic Mathematics - MA6011, at Mary Immaculate College, Limerick](http://maths.mic.ul.ie/kreussler/MA6011/)
+* Algorithmische Zahlentheorie (Algorithmic Number Theory), at Universität Oldenburg by [Steffen Müller](http://www.uni-oldenburg.de/jan-steffen-mueller/)
 * [Gabriel Chênevert - Cryptography, ISEN Lille, FR](https://dev.isen.fr/users/chenevert/crypto/)
 * [George Jennings - MAT 193-01 Calculus II, Calif. State Univ.](http://math.csudh.edu/~gjennings/)
 * [Математик 3](http://math-rchoi.blogspot.co.at/2014/09/smt103.html)
