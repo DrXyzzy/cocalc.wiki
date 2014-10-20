@@ -7,6 +7,8 @@ Link should point to the (public) course page and indicate, *who*, *where* and *
 
 ### Fall 2014
 
+* [Felipe Voloch - Applied Number Theory & Cryptography - M 343 L - University of Texas](https://www.ma.utexas.edu/users/voloch/343L-14.html)
+* [Theron J Hitchman - Linear Algebra - Math 2500 - University of Northern Iowa](http://theronhitchman.github.io/linear-algebra/syllabus/)
 * [Özer Öztürk - MAT 215, Lineer Cebir - Mimar Sinan Güzel Sanatlar Üniversitesi](http://mat.msgsu.edu.tr/~ozer/215.html)
 * [Andy Novocin - CISC 320 Introduction to Algorithms - University of Delaware](http://cs.prof.ninja/)
 * [Computational Methods for Evolutionary Biologists - CSE 801](http://alproductions.us/CSE801/)
