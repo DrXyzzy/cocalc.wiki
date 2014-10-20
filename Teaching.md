@@ -6,6 +6,9 @@ Link should point to the (public) course page and indicate, *who*, *where* and *
 
 
 ### Fall 2014
+
+* [Özer Öztürk - MAT 215, Lineer Cebir - Mimar Sinan Güzel Sanatlar Üniversitesi](http://mat.msgsu.edu.tr/~ozer/215.html)
+* [Andy Novocin - CISC 320 Introduction to Algorithms - University of Delaware](http://cs.prof.ninja/)
 * [Computational Methods for Evolutionary Biologists - CSE 801](http://alproductions.us/CSE801/)
 * [Jeff Denny - Introduction to Differential Equations - MAT 330 - Mercer](http://mat330denny.pbworks.com/w/page/62430893/FrontPage)
 * [Bernd Kreussler - Cryptographic Mathematics - MA6011, at Mary Immaculate College, Limerick](http://maths.mic.ul.ie/kreussler/MA6011/)
