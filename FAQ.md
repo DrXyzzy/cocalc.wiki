@@ -5,6 +5,7 @@
 * [I would like to how view public projects on the Sagemath Cloud](#public)
 * [I would like to use the Sagemath Cloud with my 300+ Calculus Students](#massive)
 * [I want to use hashtags](#hashtags)
+* [How do I raise the limit on the number of output messages per cell in a Sage worksheet?](#mesglimit)
 * [I would like to edit files (with sync) that are on some remote server that I have ssh access to](#sshfs)
 * [I would like to use Octave](#octave)
 * [I would like to develop a webserver in Python](#webserver)
@@ -77,6 +78,14 @@ Go for it!  We have substantial excess capacity.   For example, [UCLA is using S
 
 You can put `#foo` in the title or description of any project.  When you view your list of projects a button will appear for each hashtag, which you can click to show only projects with that tag. 
 
+### <a name="mesglimit"/>Question: How do I raise the limit on the number of output messages per cell in a Sage worksheet?
+
+    import sage_server
+    sage_server.MAX_OUTPUT_MESSAGES=100000
+
+See [this published worksheet](https://cloud.sagemath.com/projects/4a5f0542-5873-4eed-a85c-a18c706e8bcd/files/support/2014-11-01-155354-too-many-messages.sagews) for more details.
+
+Also, type `sage_server.[tab key]` to see information about other limitations. 
 
 ### <a name="sshfs"/>Question: I would like to edit files (with sync) or manipulate data files that are on some remote server that I have ssh access to
 
@@ -171,7 +180,11 @@ In project settings, restart your project server (just to be sure), then make su
 
 ### <a name="latex-spelling" /> Question: I need to spell check my LaTeX documents
 
-This isn't supported directly in the editor yet <https://github.com/sagemath/cloud/issues/50>.  For now, the only workaround I know is to run LaTeX-aware `aspell`, e.g.
+Whenever you save the latex document, it will run a spell checker and underling the words that are not spelled correctly.  By default, it uses the language you've set in your web browser.
+
+You can change the autosave interval to be very short in account settings (under editor) if you need the spell checking to update frequently.
+
+Seeing a list of alternative words (correct spellings) isn't supported directly in the editor yet <https://github.com/sagemath/cloud/issues/50>.  For now, a workaround is to run LaTeX-aware `aspell`, e.g.
 
     1. open a terminal
     2. aspell -t -c <filename.tex>
