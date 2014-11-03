@@ -40,13 +40,11 @@ Yes, you are allowed to use SMC for commercial purposes for free subject to term
 
 ### <a name="limits"/>Question: I want to start long-running numerically intensive computations on the Sagemath Cloud.  What are the current limitations?
 
-As of Nov 26, 2013, the limitations are
+Open your project and click on Settings.  The default limitations are listed under "Quotas" in the lower left.  These can be raised, as mentioned there.  Notes:
 
-1. Each process can use at most 12GB of RAM (and there is a limit of 6GB on one machine, maybe).
+1. The Virtual Machines get rebooted regularly -- probably about once per week.  You can check if a VM rebooted by typing "uptime".   crontab files are persistent, unless your project moves from one machine to another, which can happen in case of machine failure. 
 
-2. The Virtual Machines get rebooted regularly -- probably about once per week.  You can check if a VM rebooted by typing "uptime".   crontab files are persistent. 
-
-3. If a project isn't used (via the web-based UI) for 6 hours, then currently all processes in that project are terminated.   Without some sort of limits, the system just runs out of memory after a couple of days.  Raising some of the above restrictions will be a premium feature (if you need this now, email me: wstein@gmail.com). 
+3. If a project isn't used (via the web-based UI) for the idle time (by default 3 hours), then all processes in that project are terminated.   It's easy for me to raise this idle timeout if necessary -- email me at wstein@uw.edu. 
 
 ### <a name="top"/>Question: I want to see all processes running in my project
 
@@ -71,17 +69,19 @@ The directory `/scratch` is a ZFS filesystem (at least 64GB) that is never snaps
 
     ln -s /scratch .
 
+The Quota pane in project settings list how much quota space you have in /scratch.
+
 ### <a name="public"/>Question: How can I view public projects on the Sagemath Cloud?
 
-Unfortunately, this feature is not implemented yet.   It is just around the corner. 
+You can make individual files and folders public.  Pull up information for a file (click the info icon), and click on "Share Publicly".  Once you do this, simply share the URL that is displayed in the top of your browser when you look at the file (or directory).  Anybody else who views that link will see the file, and can create an account and copy it to their own project. 
 
 ### <a name="massive"/>Question: I would like to use the Sagemath Cloud with my 300+ Calculus Students
 
-Go for it!  We have substantial excess capacity.   For example, [UCLA is using SMC in their huge Calculus class right now](http://www.math.ucla.edu/~dupuy/calc2fall2013/calc2.html), and many Coursera students also use SMC.
+Go for it!  We have substantial excess capacity.   For example, [UCLA used SMC in their 400+  Calculus class](http://www.math.ucla.edu/~dupuy/calc2fall2013/calc2.html), and dozens of other 100+ courses are using SMC.  See https://github.com/sagemath/cloud/wiki/Teaching
 
 ### <a name="hashtags"/>Question: I would like to use hashtags
 
-You can put `#foo` in the title or description of any project.  When you view your list of projects a button will appear for each hashtag, which you can click to show only projects with that tag. 
+You can put `#foo` in the title or description of any project.  When you view your list of projects a button will appear for each hashtag, which you can click to show only projects with that tag.  There is also excellent support for hashtags in task lists (SageMathCloud's todo list functionality). 
 
 ### <a name="mesglimit"/>Question: How do I raise the limit on the number of output messages per cell in a Sage worksheet?
 
@@ -94,7 +94,7 @@ Also, type `sage_server.[tab key]` to see information about other limitations.
 
 ### <a name="sshfs"/>Question: I would like to edit files (with sync) or manipulate data files that are on some remote server that I have ssh access to
 
-**WARNING:** The following will only work if your project has outgoing network access, i.e., it says "Network access: true" under project settings.  (Outgoing network access is blocked by default due to people using SageMathCloud as a platform to attack other computers.)
+**WARNING:** The following will only work if your project has outgoing network access, i.e., it says "Network access: true" under project settings.  (Outgoing network access is blocked by default due to people using SageMathCloud as a platform to attack other computers.  If you don't have it, email wstein@uw.edu and convince him you should, and he'll enable it.)
 
 Suppose you have an account on some computer that you can ssh to, e.g, so this works for you:
 
@@ -117,12 +117,11 @@ to unmount foo.   Whenever the project server is restarted, foo/ will also be un
 
 ### <a name="octave"/>Question: I would like to use Octave
 
-I've put an example IPython octave notebook and a Sage octave worksheet here: <https://github.com/sagemath/cloud-examples/tree/master/octave>.
-To use these, create a project at <https://cloud.sagemath.com>, open it, then click the +New button, paste in the link 
+I've put an example IPython octave notebook and a Sage octave worksheet here: 
 
-    https://github.com/sagemath/cloud-examples.git
+https://cloud.sagemath.com/projects/4a5f0542-5873-4eed-a85c-a18c706e8bcd/files/cloud-examples/octave/
 
-and click "From web", then look in the `sage-cloud-templates/octave` directory.    Both IPython and Sage worksheets in Octave mode are still not rock solid.  You can of course also just type "+New", click terminal, and type "Octave" on the command line, and this should work well.  You can type "+New", enter a filename that ends with .m, and edit it, then load it into the command line (by typing the filename without the extension). 
+Unfortunately, neither IPython nor Sage worksheets in Octave mode are "rock solid".  For something that is rock solid, type "+New", click terminal, and type "octave" on the command line, and this should work well.  You can type "+New", enter a filename that ends with .m, and edit it, then load it into the command line (by typing the filename without the extension). 
 
 You might also find this useful: https://github.com/sagemath/cloud/issues/97
 
@@ -170,9 +169,7 @@ about markdown.  When you press shift-enter, the output is displayed.  Double cl
 
 You can also use %html in a similar way to the above, which also supports LaTeX.
 
-The TinyMCE editor is not available *yet* to edit %html cells, but I
-hope to change that soon -- when done %html cells will be editable
-using TinyMCE.
+No graphical editor is available *yet* to edit %html cells, but I hope to change that soon.
 
 ### <a name="own-ipython"/> Question: I want to use my own copy of IPython, which is part of my own Python stack
 
@@ -185,7 +182,7 @@ In project settings, restart your project server (just to be sure), then make su
 
 ### <a name="latex-spelling" /> Question: I need to spell check my LaTeX documents
 
-Whenever you save the latex document, it will run a spell checker and underling the words that are not spelled correctly.  By default, it uses the language you've set in your web browser.
+Whenever you save the LaTeX document, it will run a spell checker and underling the words that are not spelled correctly.  By default, it uses the language you've set in your web browser.
 
 You can change the autosave interval to be very short in account settings (under editor) if you need the spell checking to update frequently.
 
@@ -229,7 +226,7 @@ This is location is searched automatically by Sage's Python without any interven
 
 
 
-### <a name="typsetting-output"/> Question: In the standard sage notebook there is a checkbox to switch on the typesetting of maths.  How do I turn on typesetting of math output in the Sagemath cloud?
+### <a name="typsetting-output"/> Question: In the standard Sage notebook there is a checkbox to switch on the typesetting of math.  How do I turn on typesetting of math output in the Sagemath cloud?
 
 Turn it on with
 
@@ -248,7 +245,7 @@ at the top of a worksheet will make this automatic.
 
 ### <a name="pentadactyl"/> Question: I'm using the vim pentadactyl plugin, and the editor isn't working.
 
-The [Pentadactyl plugin](https://addons.mozilla.org/en-us/firefox/addon/pentadactyl/) is not compatible with the [Codemirror](http://codemirror.net/) editor in the Sagemath Cloud.  You can disable Pentadactyl for a particular page, perhaps by pressing Control+Z.   The Sagemath Cloud has it's own Vim bindings for worksheets and editing files; to enable it, go to setting (click the gear by your name in the upper right), then select Vim next to Editor --> Bindings.
+The [Pentadactyl plugin](https://addons.mozilla.org/en-us/firefox/addon/pentadactyl/) is not compatible with the [Codemirror](http://codemirror.net/) editor in SageMathCloud.  You can disable Pentadactyl for a particular page, perhaps by pressing Control+Z.   SagemMathCloud has it's own Vim bindings for worksheets and editing files; to enable it, go to setting (click the gear by your name in the upper right), then select Vim next to Editor --> Bindings.
 
 ### <a name="#browse-all-files"/> Question: I want to browse and view (or edit) files outside of my project's home directory.
 
@@ -262,10 +259,10 @@ Now you can explore the complete filesystem.  Note that there many files that yo
 ### <a name="emacs-on-chrome"/> Question: I would like to use Emacs in a Terminal on Chrome.  Help!
 
 Chrome absolutely doesn't allow normal web applications to intercept certain keystrokes, which
-makes Emacs-in-a-terminal horrible.   E.g., Ctrl-N brings up a new window, instead of going
+makes Emacs-in-a-terminal painful on some operating systems (esp. Linux/Windows).   E.g., Ctrl-N brings up a new window, instead of going
 to the next line!   (It is possible to eventually get around this by creating a Chrome extension,
 but I haven't done this yet.)   In the meantime, you can [install the Sagemath Cloud
-chrome app](https://chrome.google.com/webstore/detail/the-sagemath-cloud/eocdndagganmilahaiclppjigemcinmb) from the app store or on linux, type
+chrome app](https://chrome.google.com/webstore/detail/the-sagemath-cloud/eocdndagganmilahaiclppjigemcinmb) from the app store or on Linux, type
 `google-chrome --app=https://cloud.sagemath.com`
 to local the website as an app (if you use chromium instead, type
 `chromium-browser --app=https://cloud.sagemath.com`).
@@ -284,18 +281,18 @@ Note that undo is also available by default through other key bindings, like C-x
 
 ### <a name="own-sage-bin" /> Question: I want to use my own Sage binary (takes 2 minutes)
 
-Get the link address for the latest Ubuntu 12.04 64-bit binary from <http://boxen.math.washington.edu/home/sagemath/sage-mirror/linux/64bit/> and do this in a Terminal (for Sage-5.11 right now), which should take less than 10 seconds:
+Get the link address for the latest Ubuntu 14.04 64-bit binary from <http://boxen.math.washington.edu/home/sagemath/sage-mirror/linux/64bit/> and do this in a Terminal (for Sage-5.11 right now), which should take less than 10 seconds:
 
-    wget http://boxen.math.washington.edu/home/sagemath/sage-mirror/linux/64bit/sage-5.11-linux-64bit-ubuntu_12.04.2_lts-x86_64-Linux.tar.lzma
+    wget http://boxen.math.washington.edu/home/sagemath/sage-mirror/linux/64bit/sage-6.3-x86_64-Linux-Ubuntu_14.04_x86_64.tar.lzma
 
 Then do this, which should take about 2 minutes (since it extracts over 70,000 files!):
 
-    time tar xf sage-5.11-linux-64bit-ubuntu_12.04.2_lts-x86_64-Linux.tar.lzma
-    mv sage-5.11-linux-64bit-ubuntu_12.04.2_lts-x86_64-Linux sage-5.11
+    time tar xf sage-6.3-x86_64-Linux-Ubuntu_14.04_x86_64.tar.lzma
+    mv sage-6.3-x86_64-Linux-Ubuntu_14.04_x86_64 sage-6.3
 
 Finally, type
 
-    cd; mkdir -p bin; cd bin; ln -sf ~/sage-5.11/sage .
+    cd; mkdir -p bin; cd bin; ln -sf ~/sage-6.3/sage .
 
 See the discussion about worksheet servers in the next FAQ question below.  Also, now that you have your own copy of Sage, you can change anything in Sage!  Do so, send us patches, etc.  See  <http://www.sagemath.org/doc/developer/> for step-by-step instructions.
 
