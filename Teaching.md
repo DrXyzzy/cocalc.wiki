@@ -7,6 +7,7 @@ Link should point to the (public) course page and indicate, *who*, *where* and *
 
 ### Fall 2014
 
+* [Vincent Knight - Computing for Mathematics - Cardiff University](http://drvinceknight.github.io/Computing_for_mathematics/) - *My 150+ students are now actively using SMC.  This time last year I was running around in a panicked state rebooting servers and various other things as our local Sage Mathematical Software System server kept crashing. This year it's been completely painless with all the students using SageMathCloud.  Even had the opportunity to teach some markdown to some students and also heard of a group of 3 who were collaboratively writing revision notes using a shared +IPython notebook. Great tool.*
 * [Felipe Voloch - Applied Number Theory & Cryptography - M 343 L - University of Texas](https://www.ma.utexas.edu/users/voloch/343L-14.html)
 * [Theron J Hitchman - Linear Algebra - Math 2500 - University of Northern Iowa](http://theronhitchman.github.io/linear-algebra/syllabus/)
 * [Özer Öztürk - MAT 215, Lineer Cebir - Mimar Sinan Güzel Sanatlar Üniversitesi](http://mat.msgsu.edu.tr/~ozer/215.html)
