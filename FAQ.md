@@ -1,3 +1,4 @@
+* [May I use SageMathCloud for commercial purposes?](#com)
 * [I want to start long-running numerically intensive computations on the Sagemath Cloud.  What are the current limitations?](#limits)
 * [I want to see all processes running in my project](#top)
 * [I want to know how much memory I am using](#smem)
@@ -32,6 +33,10 @@
 * [I would like to create, compile and run a Fortran F90 program.](#fortran-prog)
 * [I would like to create, compile and run a Java program.](#java-prog)
 * [I would like to nicely display a combinatorial object in a worksheet](#tikz)
+
+### <a name="com"/>Question: May I use SageMathCloud for commercial purposes?
+
+Yes, you are allowed to use SMC for commercial purposes for free subject to terms of usage.  I would very much appreciate it if you report bugs and share ideas for improvements to SMC that you might have, since at present that is the best way for you to contribute back (email: wstein@uw.edu).   Similar commercial use of SMC by a broader community could help in the long run to provide a source of more longterm sustainability for SMC, and I greatly value your feedback.  Please note that this permission could change in the future, since I don't know exactly what will happen longterm regarding the resources I have available.   But for now, definitely go for it!     
 
 ### <a name="limits"/>Question: I want to start long-running numerically intensive computations on the Sagemath Cloud.  What are the current limitations?
 
