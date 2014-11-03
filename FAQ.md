@@ -1,10 +1,10 @@
 * [May I use SageMathCloud for commercial purposes?](#com)
-* [I want to start long-running numerically intensive computations on the Sagemath Cloud.  What are the current limitations?](#limits)
+* [I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?](#limits)
 * [I want to see all processes running in my project](#top)
 * [I want to know how much memory I am using](#smem)
 * [I need some scratch space](#scratch)
-* [I would like to how view public projects on the Sagemath Cloud](#public)
-* [I would like to use the Sagemath Cloud with my 300+ Calculus Students](#massive)
+* [I would like to how view public projects on SageMathCloud](#public)
+* [I would like to use SageMathCloud with my 300+ Calculus Students](#massive)
 * [I want to use hashtags](#hashtags)
 * [How do I raise the limit on the number of output messages per cell in a Sage worksheet?](#mesglimit)
 * [I would like to edit files (with sync) that are on some remote server that I have ssh access to](#sshfs)
@@ -15,20 +15,21 @@
 * [I want to use my own copy of IPython, which is part of my own Python stack](#own-ipython)
 * [I need to spell check my LaTeX documents](#latex-spelling)
 * [I would like that all of my worksheets know where to find a given module that I write or install](#own-module)
-* [How do I turn on typesetting of math output in the Sagemath cloud?](#typsetting-output)
+* [How do I turn on typesetting of math output in SageMathCloud?](#typsetting-output)
 * [I'm using the vim pentadactyl plugin, and the editor isn't working.](#pentadactyl)
 * [Browse, view or edit files outside of my project's home directory](#browse-all-files)
 * [I would like to use Emacs in a Terminal on Chrome](#emacs-on-chrome)
 * [I want to use my own Sage binary](#own-sage-bin)
 * [I want to use my own custom built-from-source copy of Sage](#own-sage)
 * [I want to use an IPython Notebook (with Sage support)](#ipython-nb)
-* [How can I tell if my code is running in a Sagemath Cloud Worksheet (a sagews file)?](#sagews-var)
-* [How do I access functionality specific to Sagemath Cloud worksheets (sagews files)?](#sagews-functions)
+* [How can I tell if my code is running in a SageMathCloud Worksheet (a sagews file)?](#sagews-var)
+* [How do I access functionality specific to SageMathCloud worksheets (sagews files)?](#sagews-functions)
 * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
 * [How to fix an exception related to Sage's Integer(...) vs. Python ints?](#integer)
 * [I would like to ssh into my project.](#ssh)
 * [I would like to install new R packages.](#Rpack)
 * [I would like to use R in a Sage Worksheet](#useR)
+* [I would like to use Julia in a Sage Worksheet](#useJulia)
 * [I would like to create, compile and run a C program.](#cprog)
 * [I would like to create, compile and run a Fortran F90 program.](#fortran-prog)
 * [I would like to create, compile and run a Java program.](#java-prog)
@@ -38,7 +39,7 @@
 
 Yes, you are allowed to use SMC for commercial purposes for free subject to terms of usage.  I would very much appreciate it if you report bugs and share ideas for improvements to SMC that you might have, since at present that is the best way for you to contribute back (email: wstein@uw.edu).   Similar commercial use of SMC by a broader community could help in the long run to provide a source of more longterm sustainability for SMC, and I greatly value your feedback.  Please note that this permission could change in the future, since I don't know exactly what will happen longterm regarding the resources I have available.   But for now, definitely go for it!     
 
-### <a name="limits"/>Question: I want to start long-running numerically intensive computations on the Sagemath Cloud.  What are the current limitations?
+### <a name="limits"/>Question: I want to start long-running numerically intensive computations on the SageMathCloud.  What are the current limitations?
 
 Open your project and click on Settings.  The default limitations are listed under "Quotas" in the lower left.  These can be raised, as mentioned there.  Notes:
 
@@ -71,11 +72,11 @@ The directory `/scratch` is a ZFS filesystem (at least 64GB) that is never snaps
 
 The Quota pane in project settings list how much quota space you have in /scratch.
 
-### <a name="public"/>Question: How can I view public projects on the Sagemath Cloud?
+### <a name="public"/>Question: How can I view public projects on the SageMathCloud?
 
 You can make individual files and folders public.  Pull up information for a file (click the info icon), and click on "Share Publicly".  Once you do this, simply share the URL that is displayed in the top of your browser when you look at the file (or directory).  Anybody else who views that link will see the file, and can create an account and copy it to their own project. 
 
-### <a name="massive"/>Question: I would like to use the Sagemath Cloud with my 300+ Calculus Students
+### <a name="massive"/>Question: I would like to use the SageMathCloud with my 300+ Calculus Students
 
 Go for it!  We have substantial excess capacity.   For example, [UCLA used SMC in their 400+  Calculus class](http://www.math.ucla.edu/~dupuy/calc2fall2013/calc2.html), and dozens of other 100+ courses are using SMC.  See https://github.com/sagemath/cloud/wiki/Teaching
 
@@ -226,7 +227,7 @@ This is location is searched automatically by Sage's Python without any interven
 
 
 
-### <a name="typsetting-output"/> Question: In the standard Sage notebook there is a checkbox to switch on the typesetting of math.  How do I turn on typesetting of math output in the Sagemath cloud?
+### <a name="typsetting-output"/> Question: In the standard Sage notebook there is a checkbox to switch on the typesetting of math.  How do I turn on typesetting of math output in the SageMathCloud?
 
 Turn it on with
 
@@ -261,7 +262,7 @@ Now you can explore the complete filesystem.  Note that there many files that yo
 Chrome absolutely doesn't allow normal web applications to intercept certain keystrokes, which
 makes Emacs-in-a-terminal painful on some operating systems (esp. Linux/Windows).   E.g., Ctrl-N brings up a new window, instead of going
 to the next line!   (It is possible to eventually get around this by creating a Chrome extension,
-but I haven't done this yet.)   In the meantime, you can [install the Sagemath Cloud
+but I haven't done this yet.)   In the meantime, you can [install the SageMathCloud
 chrome app](https://chrome.google.com/webstore/detail/the-sagemath-cloud/eocdndagganmilahaiclppjigemcinmb) from the app store or on Linux, type
 `google-chrome --app=https://cloud.sagemath.com`
 to local the website as an app (if you use chromium instead, type
@@ -300,16 +301,16 @@ See the discussion about worksheet servers in the next FAQ question below.  Also
 
 Open a Terminal.  Grab the source tarball (which takes maybe 5 seconds to download).  For example, to get a recent beta
 
-    wget http://sage.math.washington.edu/home/release/sage-5.12.beta3/sage-5.12.beta3.tar
+    wget http://sage.math.washington.edu/home/release/sage-6.4.rc1.tar.gz
 
 You can browse http://sage.math.washington.edu/home/release/ to find recent releases and testing versions.
-To build, do the following in your terminal (no need to worry about screen or tmux, of course, since sessions are persistent even if your browser leaves), and check back in about 50 minutes:
+To build, do the following in your terminal (no need to worry about screen or tmux, of course, since sessions are persistent even if your browser leaves), and check back in about 2 hours:
 
-    tar xvf sage-5.12.beta3.tar; cd sage-5.12.beta3; export MAKE="make -j8"; make
+    tar xvf sage-6.4.rc1.tar.gz; cd sage-6.4.rc1; export MAKE="make -j8"; make
 
 After doing that, do this in the terminal:
 
-    cd; mkdir -p bin; cd bin; ln -s ~/sage-5.12.beta3/sage .
+    cd; mkdir -p bin; cd bin; ln -s ~/sage-6.4.rc1/sage .
 
 Then restart your worksheet server (in project settings).  Then for that project, you'll have your own 100% customizable copy of Sage; and moreover, when I upgrade the system-wide Sage, your project isn't impacted at all -- that sort of stability is a major win for some people.   This also uses little extra disk space in my backups/snapshots, because of de-duplication.   You can of course also install any custom packages you want into this copy of Sage.   You can also help improve Sage: <http://www.sagemath.org/doc/developer/>
 
@@ -340,7 +341,7 @@ If you want to make IPython Sage-friendly, so the Sage preparser and library are
 
      %load_ext sage
 
-Note: nobody has added support for displaying plots yet to this mode.  As a temporary workaround, this function will display a Sage plot:
+Note: nobody has added support for displaying plots yet to this mode (but Volker Braun just did a lot of work on this and it is coming soon!).  As a temporary workaround, this function will display a Sage plot:
 
 ```
 def showplot(g):
@@ -356,11 +357,11 @@ g = plot(sin,(0,5)) + plot(cos, (0,5), color='red')
 showplot(g)
 ```
 
-### <a name="sagews-var"/> Question: How can I tell if my code is running in a Sagemath Cloud Worksheet (a sagews file)?
+### <a name="sagews-var"/> Question: How can I tell if my code is running in a SageMathCloud Worksheet (a sagews file)?
 
 The global variable `__SAGEWS__` will be defined.
 
-### <a name="sagews-functions"/> Question: How do I access functionality specific to Sagemath Cloud worksheets (sagews files)?
+### <a name="sagews-functions"/> Question: How do I access functionality specific to SageMathCloud worksheets (sagews files)?
 
 Type `salvus.[tab key]`.
 
@@ -382,7 +383,7 @@ You can also type the following into a full terminal: `open ~/.ssh/id_rsa.pub`
 
 ### <a name="integer" /> Question: How to fix an exception related to Sage's Integer(...) vs. Python ints?
 
-By default, Sage parses the input commands and replaces some elements with its own parts and also adds some syntactic sugar. For example, an integer like `234` is translated to `Integer(234)` in order to be more powerful and live as a part of Sage. To avoid this behaviour, either append an `r` to the number, like `234r` or change the mode of the cell to Python by adding `%python` at the top. You can also switch to pure Python mode by default via `%default_mode python`.
+By default, Sage parses the input commands and replaces some elements with its own parts and also adds some syntactic sugar. For example, an integer like `234` is translated to `Integer(234)` in order to be more powerful and live as a part of Sage. To avoid this behaviour, either append an `r` to the number, like `234r` or change the mode of the cell to Python by adding `%python` at the top. You can also switch to pure Python mode by default via `%default_mode python`.   Alternatively, you can type `Integer=int` and possibly also `RealNumber=float`.
 
 ### <a name="ssh" /> Question: I would like to ssh into my project.
 
@@ -399,7 +400,7 @@ Then you can install packages as usual
 
         `install.packages('packagename')`
 
-
+Note that you may need to request that network access be enabled for your project (email: wstein@uw.edu). 
 
 ### <a name="useR" /> Question: I would like to use R in a Sage Worksheet.
 
@@ -410,6 +411,14 @@ Then you can install packages as usual
 2. To evaluate code using R, begin the cell with `%r`, type the code, then press shift+enter.
 
 3. Type `%default_mode r` in a cell and press shift+enter; now all cells will be evaluated using R by default.  If you need to switch back, use `%default_mode sage`. 
+
+### <a name="useJulia" /> Question: I would like to use Julia in a Sage Worksheet.
+
+1. Click +New, type a filename, then click the "Sage Worksheet" button.
+
+2. To evaluate code using Julia, begin the cell with `%julia`, type the code, then press shift+enter.
+
+3. Type `%default_mode julia` in a cell and press shift+enter; now all cells will be evaluated using Julia by default.  If you need to switch back, use `%default_mode sage` (or `%sage` to just switch back for one cell). 
 
 
 
