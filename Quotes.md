@@ -1,3 +1,7 @@
+> My 150+ students are now actively using SMC. This time last year I was running around in a panicked state rebooting servers and various other things as our local Sage Mathematical Software System server kept crashing. This year it's been completely painless with all the students using SageMathCloud. Even had the opportunity to teach some markdown to some students and also heard of a group of 3 who were collaboratively writing revision notes using a shared +IPython notebook. Great tool. 
+
+--  Vincent Knight - Computing for Mathematics - Cardiff University
+
 > SMC (sage math cloud) is a great way to get going quickly and efficiently...no setup problems. I used it almost exclusively last year, and my students did use it exclusively. SMC is a full-blown unix env. with dozens of tools if you or your students are interested in other areas of technical computing
 
 -- [Singlet on sage-edu](https://groups.google.com/d/msg/sage-edu/kTn6n2I88hw/hPg4SOSj0U4J)
