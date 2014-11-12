@@ -2,11 +2,13 @@ Link should point to the (public) course page and indicate, *who*, *where* and *
 
 ## SMC in Teaching
 
-(Either used directly for teaching or only mentioned to be helpful)
+(Either used directly for teaching or mentioned to be helpful/supplemental)
 
 
 ### Fall 2014
 
+* [Volker Braun - Introduction to Quantum Field Theory - University of Oxford, UK](http://vbraun.cc/qft/)
+* [James M. Hammer, III  - Calculus III - Auburn University, AL](http://auburn.edu/~jmh0036/CurrentlyTeaching/F2014CalculusIII/)
 * [MATH 265: Differential Equations & Linear Algebra - California State Univ Monterey Bay](http://math.otterlabs.org/math265/files/math265_sagecloudv01.pdf)
 * [Prof. Dr. Thomas Gerstner - Computerorientierte Mathematik - Göthe Universität, Frankfurt, DE](http://www.uni-frankfurt.de/52690414/ECM_Blatt3.pdf)
 * [Vincent Knight - Computing for Mathematics - Cardiff University](http://drvinceknight.github.io/Computing_for_mathematics/) - *My 150+ students are now actively using SMC.  This time last year I was running around in a panicked state rebooting servers and various other things as our local Sage Mathematical Software System server kept crashing. This year it's been completely painless with all the students using SageMathCloud.  Even had the opportunity to teach some markdown to some students and also heard of a group of 3 who were collaboratively writing revision notes using a shared +IPython notebook. Great tool.*
