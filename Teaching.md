@@ -7,6 +7,7 @@ Link should point to the (public) course page and indicate, *who*, *where* and *
 
 ### Fall 2014
 
+* [Martin Frankland - Calculus 2502A - Advanced Calculus I - University of Western Ontario](http://www.math.uwo.ca/~mfrankla/Calc2502log.html)
 * [Volker Braun - Introduction to Quantum Field Theory - University of Oxford, UK](http://vbraun.cc/qft/)
 * [James M. Hammer, III  - Calculus III - Auburn University, AL](http://auburn.edu/~jmh0036/CurrentlyTeaching/F2014CalculusIII/)
 * [MATH 265: Differential Equations & Linear Algebra - California State Univ Monterey Bay](http://math.otterlabs.org/math265/files/math265_sagecloudv01.pdf)
