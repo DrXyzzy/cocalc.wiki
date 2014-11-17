@@ -1,6 +1,6 @@
 * General
   * [May I use SageMathCloud for commercial purposes?](#com)
-  * [I would like to how view public projects on SageMathCloud](#public)
+  * [How can I view public projects on the SageMathCloud?](#public)
   * [I would like to use SageMathCloud with my 300+ Calculus Students](#massive)
 
 * Computations
