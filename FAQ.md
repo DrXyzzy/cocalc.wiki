@@ -30,6 +30,7 @@
 
 * LaTeX
   * [I need to spell check my LaTeX documents](#latex-spelling)
+  * [How can I properly work with multi-document LaTeX projects?](#latex-multidocument)
 
 * Software
   * [I found an awesome Python package at PyPi and I want to use it!](#pip)
@@ -211,6 +212,24 @@ Seeing a list of alternative words (correct spellings) isn't supported directly 
     1. open a terminal
     2. aspell -t -c <filename.tex>
 
+### <a name="latex-multidocument"/> Question: How can I properly work with multi-document LaTeX projects?
+
+Suppose, your LaTeX project is composed of one `master.tex` file and several `chapter-1.tex`, `chapter-2.tex`, etc. SageMathCloud's LaTeX editor only knows about the currently opened file, and using `\import{}` doesn't work, because the `chapter-*.tex` parts are not proper documents.
+
+To solve this, **use the [subfiles](http://www.ctan.org/tex-archive/macros/latex/contrib/subfiles) package** instead. It does not only collect the partial documents into one, but also extracts the preamble of the `master.tex` file for each `chapter-*.tex` in order to create valid subdocuments.
+
+Following the [documentation](http://tug.ctan.org/macros/latex/contrib/subfiles/subfiles.pdf), do this:
+
+1. `\usepackage{subfiles}` in `master.tex`
+2. `\subfile{⟨subfile name ⟩}` for each subfile in `master.tex`'s `document` environment (i.e. instead of `\include` or `\import`).
+3. For each `chapter-*.tex` subfile:
+
+    \documentclass[⟨master.tex file-name⟩]{subfiles}
+    \begin{document}
+    ⟨text, graphics, etc.⟩
+    \end{document}
+
+After that, all `*.tex` files can be compiled and all other features like forward/inverse search work, too.
 
 ### <a name="own-module"/> Question: I would like that all of my worksheets know where to find a given module that I write or install.
 
