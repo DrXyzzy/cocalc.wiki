@@ -224,10 +224,10 @@ Following the [documentation](http://tug.ctan.org/macros/latex/contrib/subfiles/
 2. `\subfile{⟨subfile name ⟩}` for each subfile in `master.tex`'s `document` environment (i.e. instead of `\include` or `\import`).
 3. For each `chapter-*.tex` subfile:
 
-     \documentclass[⟨master.tex file-name⟩]{subfiles}
-     \begin{document}
-     ⟨text, graphics, etc.⟩
-     \end{document}
+         \documentclass[⟨master.tex file-name⟩]{subfiles}
+         \begin{document}
+         ⟨text, graphics, etc.⟩
+         \end{document}
 
 After that, all `*.tex` files can be compiled and all other features like forward/inverse search work, too.
 
