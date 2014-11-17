@@ -1,39 +1,58 @@
-* [May I use SageMathCloud for commercial purposes?](#com)
-* [I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?](#limits)
-* [I want to see all processes running in my project](#top)
-* [I want to know how much memory I am using](#smem)
-* [I need some scratch space](#scratch)
-* [I would like to how view public projects on SageMathCloud](#public)
-* [I would like to use SageMathCloud with my 300+ Calculus Students](#massive)
-* [I want to use hashtags](#hashtags)
-* [How do I raise the limit on the number of output messages per cell in a Sage worksheet?](#mesglimit)
-* [I would like to edit files (with sync) that are on some remote server that I have ssh access to](#sshfs)
-* [I would like to use Octave](#octave)
-* [I would like to develop a webserver in Python](#webserver)
-* [I found an awesome Python package at PyPi and I want to use it!](#pip)
-* [Can you tell me how to insert HTML, LaTeX or simple text between two cells in a Sage worksheet?](#typeset-between-cells)
-* [I want to use my own copy of IPython, which is part of my own Python stack](#own-ipython)
-* [I need to spell check my LaTeX documents](#latex-spelling)
-* [I would like that all of my worksheets know where to find a given module that I write or install](#own-module)
-* [How do I turn on typesetting of math output in SageMathCloud?](#typsetting-output)
-* [I'm using the vim pentadactyl plugin, and the editor isn't working.](#pentadactyl)
-* [Browse, view or edit files outside of my project's home directory](#browse-all-files)
-* [I would like to use Emacs in a Terminal on Chrome](#emacs-on-chrome)
-* [I want to use my own Sage binary](#own-sage-bin)
-* [I want to use my own custom built-from-source copy of Sage](#own-sage)
-* [I want to use an IPython Notebook (with Sage support)](#ipython-nb)
-* [How can I tell if my code is running in a SageMathCloud Worksheet (a sagews file)?](#sagews-var)
-* [How do I access functionality specific to SageMathCloud worksheets (sagews files)?](#sagews-functions)
-* [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
-* [How to fix an exception related to Sage's Integer(...) vs. Python ints?](#integer)
-* [I would like to ssh into my project.](#ssh)
-* [I would like to install new R packages.](#Rpack)
-* [I would like to use R in a Sage Worksheet](#useR)
-* [I would like to use Julia in a Sage Worksheet](#useJulia)
-* [I would like to create, compile and run a C program.](#cprog)
-* [I would like to create, compile and run a Fortran F90 program.](#fortran-prog)
-* [I would like to create, compile and run a Java program.](#java-prog)
-* [I would like to nicely display a combinatorial object in a worksheet](#tikz)
+* General
+  * [May I use SageMathCloud for commercial purposes?](#com)
+  * [I would like to how view public projects on SageMathCloud](#public)
+  * [I would like to use SageMathCloud with my 300+ Calculus Students](#massive)
+
+* Computations
+  * [I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?](#limits)
+  * [I want to see all processes running in my project](#top)
+  * [I want to know how much memory I am using](#smem)
+  * [How do I raise the limit on the number of output messages per cell in a Sage worksheet?](#mesglimit)
+
+* Storage
+  * [I need some scratch space](#scratch)
+
+* Sage Worksheets
+  * [I want to use hashtags](#hashtags)
+  * [I would like to edit files (with sync) that are on some remote server that I have ssh access to](#sshfs)
+  * [Can you tell me how to insert HTML, LaTeX or simple text between two cells in a Sage worksheet?](#typeset-between-cells)
+  * [How do I turn on typesetting of math output in SageMathCloud?](#typsetting-output)
+  * [How can I tell if my code is running in a SageMathCloud Worksheet (a sagews file)?](#sagews-var)
+  * [How do I access functionality specific to SageMathCloud Worksheets (sagews files)?](#sagews-functions)
+  * [How to fix an exception related to Sage's Integer(...) vs. Python ints?](#integer)
+  * [I would like to use R in a Sage Worksheet](#useR)
+  * [I would like to use Julia in a Sage Worksheet](#useJulia)
+  * [I would like to nicely display a combinatorial object in a worksheet](#tikz)
+
+* IPython Notebook
+  * [I want to use an IPython Notebook (with Sage support)](#ipython-nb)
+  * [I want to use my own copy of IPython, which is part of my own Python stack](#own-ipython)
+
+* LaTeX
+  * [I need to spell check my LaTeX documents](#latex-spelling)
+
+* Software
+  * [I found an awesome Python package at PyPi and I want to use it!](#pip)
+  * [I would like to install new R packages.](#Rpack)
+  * [I would like that all of my worksheets know where to find a given module that I write or install](#own-module)
+  * [I want to use my own Sage binary](#own-sage-bin)
+  * [I want to use my own custom built-from-source copy of Sage](#own-sage)
+  * [I would like to use Octave](#octave)
+  * [I would like to develop a webserver in Python](#webserver)
+  * [I would like to create, compile and run a C program.](#cprog)
+  * [I would like to create, compile and run a Fortran F90 program.](#fortran-prog)
+  * [I would like to create, compile and run a Java program.](#java-prog)
+
+* Terminal
+  * [I would like to use Emacs in a Terminal on Chrome](#emacs-on-chrome)
+
+* Network/SSH
+  * [I would like to ssh into my project.](#ssh)
+  * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
+
+* Misc
+  * [I'm using the vim pentadactyl plugin, and the editor isn't working.](#pentadactyl)
+  * [Browse, view or edit files outside of my project's home directory](#browse-all-files)
 
 ### <a name="com"/>Question: May I use SageMathCloud for commercial purposes?
 
