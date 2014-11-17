@@ -2,6 +2,7 @@
   * [May I use SageMathCloud for commercial purposes?](#com)
   * [How can I view public projects on the SageMathCloud?](#public)
   * [I would like to use SageMathCloud with my 300+ Calculus Students](#massive)
+  * [I want to categorize my projects](#hashtags)
 
 * Computations
   * [I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?](#limits)
@@ -13,7 +14,6 @@
   * [I need some scratch space](#scratch)
 
 * Sage Worksheets
-  * [I want to use hashtags](#hashtags)
   * [I would like to edit files (with sync) that are on some remote server that I have ssh access to](#sshfs)
   * [Can you tell me how to insert HTML, LaTeX or simple text between two cells in a Sage worksheet?](#typeset-between-cells)
   * [How do I turn on typesetting of math output in SageMathCloud?](#typsetting-output)
