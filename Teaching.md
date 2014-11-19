@@ -7,6 +7,8 @@ Link should point to the (public) course page and indicate, *who*, *where* and *
 
 ### Fall 2014
 
+* [Riku Klén - Matemaattiset ohjelmistot opetuksessa, MATE5331 - University of Turku, FI](http://users.utu.fi/ripekl/MATE5331/index.html)
+* [Calcul Formel ISA 1 - Université de Pau et des Pays de l Adour, FR](https://webcampus.univ-pau.fr/courses/CALCULFORMELISA1/document/TP_Sage-Prise_en_Main.pdf)
 * [Martin Frankland - Calculus 2502A - Advanced Calculus I - University of Western Ontario](http://www.math.uwo.ca/~mfrankla/Calc2502log.html)
 * [Volker Braun - Introduction to Quantum Field Theory - University of Oxford, UK](http://vbraun.cc/qft/)
 * [James M. Hammer, III  - Calculus III - Auburn University, AL](http://auburn.edu/~jmh0036/CurrentlyTeaching/F2014CalculusIII/)
