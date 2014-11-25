@@ -3,6 +3,7 @@
   * [How can I view public projects on the SageMathCloud?](#public)
   * [I would like to use SageMathCloud with my 300+ Calculus Students](#massive)
   * [I want to categorize my projects](#hashtags)
+  * [How can I download a whole directory?](#download-directory)
 
 * Computations
   * [I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?](#limits)
@@ -104,6 +105,20 @@ Go for it!  We have substantial excess capacity.   For example, [UCLA used SMC i
 ### <a name="hashtags"/>Question: I would like to use hashtags
 
 You can put `#foo` in the title or description of any project.  When you view your list of projects a button will appear for each hashtag, which you can click to show only projects with that tag.  There is also excellent support for hashtags in task lists (SageMathCloud's todo list functionality). 
+
+### <a name="download-directory" /> Question: How can I download a whole directory?
+
+There is currently no provision to download an entire directory.
+To accomplish this, you can easily create a `.zip`-archive.
+Above the files view, on the right, there is a command-box.
+For a directory called "My Homework", type in:
+
+    zip download-homework.zip "My Homework"
+
+The directory name needs to be exactly the same, including upper and lowercase letters,
+and any space characters need to be protected by quoting the entire name.
+
+If successful, a new file `download-homework.zip` should appear.
 
 ### <a name="mesglimit"/>Question: How do I raise the limit on the number of output messages per cell in a Sage worksheet?
 
