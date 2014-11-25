@@ -46,6 +46,7 @@
 
 * Terminal
   * [I would like to use Emacs in a Terminal on Chrome](#emacs-on-chrome)
+  * [Is `.bashrc` or `.bash_profile` called on startup?](#bashrc)
 
 * Network/SSH
   * [I would like to ssh into my project.](#ssh)
@@ -317,6 +318,11 @@ type "alt-u" for undo:
 
 Note that undo is also available by default through other key bindings, like C-x u and C-/. (Execute "M-x where-is undo".) So there are other options available.
 
+### <a name="bashrc" /> Question: Is `.bashrc` or `.bash_profile` called on startup?
+
+`~/.bashrc` **is** run on startup and `~/.bash_profile` is **not**!
+Hence, use `~/.bashrc` to customize your setup,
+and you can also use `~/.bash_aliases` for your aliases (see `~/.bashrc`).a
 
 ### <a name="own-sage-bin" /> Question: I want to use my own Sage binary (takes 2 minutes)
 
