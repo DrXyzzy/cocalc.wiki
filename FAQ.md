@@ -33,7 +33,7 @@
   * [How can I properly work with multi-document LaTeX projects?](#latex-multidocument)
 
 * Software
-  * [I found an awesome Python package at PyPi and I want to use it!](#pip)
+  * [How can I install Python packages from PyPi using pip?](#pip)
   * [I would like to install new R packages.](#Rpack)
   * [I would like that all of my worksheets know where to find a given module that I write or install](#own-module)
   * [I want to use my own Sage binary](#own-sage-bin)
@@ -168,7 +168,7 @@ Just paste it into your browser.
 
 If you just want an http view of your files, use the raw servers, which is already available by default at `https://cloud.sagemath.com/project_id/raw/`.  The point of the above script is that you could modify it to provide all sorts of interesting functionality. 
   
-### <a name="pip"/> Question: I found an awesome Python package at <https://pypi.python.org/pypi> and I want to use it!
+### <a name="pip"/> Question: How can I install Python packages from <https://pypi.python.org/pypi>  using pip? 
 
 NOTE: Temporarily, due to people launching attacks from SMC, using `pip install --user` is unlikely to work, unless you get network access turned on for your project.  Email wstein@uw.edu if you need anything installed, or have a good reason to need network access (include project's id). 
 
@@ -178,6 +178,11 @@ Let's suppose the package is called `ggplot`.  Create a new Terminal in a projec
     pip install --user ggplot
 
 Open the project's settings (the gear icon) and click "Restart Sage Worksheet Server" in the Restart section.  If you're using IPython Notebook you may also have to click "Restart Project Server".   Now ggplot should be available in any (restarted) worksheet (click the red restart icon in a worksheet to restart it).  The restart is necessary, since the worksheet server uses forking to reduce startup time of worksheets from 5 seconds to 0.1 seconds. 
+
+To directly install your Python dependencies for your local user account,
+you can place your packages here: `$HOME/.local/lib/python2.7/site-packages/`.
+The `$HOME/.local/` path is the "canonical" root for some overlay directories
+of linux's standard directory layout (For more information, type `$ man hier` in a terminal). 
 
 ### <a name="typeset-between-cells"/> Question: Can you tell me how to insert HTML, LaTeX or simple text between two cells in a Sage worksheet?
 
