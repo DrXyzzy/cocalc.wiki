@@ -7,6 +7,7 @@ Link should point to the (public) course page and indicate, *what*, *who* and *w
 
 ### Fall 2014
 
+* [Àlgebra Abstracta II (Abstract Algebra II) - Gabriel Cardona - Universitat de les Illes Balears](http://estudis.uib.cat/grau/matematiques/GMAT-P/20324)
 * [Matemaattiset ohjelmistot opetuksessa, MATE5331 - Riku Klén - University of Turku, FI](http://users.utu.fi/ripekl/MATE5331/index.html)
 * [Calcul Formel ISA 1 - Université de Pau et des Pays de l Adour, FR](https://webcampus.univ-pau.fr/courses/CALCULFORMELISA1/document/TP_Sage-Prise_en_Main.pdf)
 * [Calculus 2502A - Advanced Calculus I - Martin Frankland - University of Western Ontario](http://www.math.uwo.ca/~mfrankla/Calc2502log.html)
