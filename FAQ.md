@@ -348,16 +348,16 @@ and you can also use `~/.bash_aliases` for your aliases (see `~/.bashrc`).a
 
 Get the link address for the latest Ubuntu 14.04 64-bit binary from <http://boxen.math.washington.edu/home/sagemath/sage-mirror/linux/64bit/> and do this in a Terminal (for Sage-5.11 right now), which should take less than 10 seconds:
 
-    wget http://boxen.math.washington.edu/home/sagemath/sage-mirror/linux/64bit/sage-6.3-x86_64-Linux-Ubuntu_14.04_x86_64.tar.lzma
+    wget http://boxen.math.washington.edu/home/sagemath/sage-mirror/linux/64bit/sage-6.4.1-x86_64-Linux-Ubuntu_14.04_x86_64.tar.lzma
 
 Then do this, which should take about 2 minutes (since it extracts over 70,000 files!):
 
-    time tar xf sage-6.3-x86_64-Linux-Ubuntu_14.04_x86_64.tar.lzma
-    mv sage-6.3-x86_64-Linux-Ubuntu_14.04_x86_64 sage-6.3
+    time tar xf sage-6.4.1-x86_64-Linux-Ubuntu_14.04_x86_64.tar.lzma
+    mv sage-6.4.1-x86_64-Linux-Ubuntu_14.04_x86_64 sage-6.4.1
 
 Finally, type
 
-    cd; mkdir -p bin; cd bin; ln -sf ~/sage-6.3/sage .
+    cd; mkdir -p bin; cd bin; ln -sf ~/sage-6.4.1/sage .
 
 See the discussion about worksheet servers in the next FAQ question below.  Also, now that you have your own copy of Sage, you can change anything in Sage!  Do so, send us patches, etc.  See  <http://www.sagemath.org/doc/developer/> for step-by-step instructions.
 
@@ -367,7 +367,7 @@ Open a Terminal.  Grab the source tarball (which takes maybe 5 seconds to downlo
 
     wget http://sage.math.washington.edu/home/release/sage-6.4.rc1.tar.gz
 
-You can browse http://sage.math.washington.edu/home/release/ to find recent releases and testing versions.
+You can browse <http://sage.math.washington.edu/home/release/> to find recent releases and testing versions.
 To build, do the following in your terminal (no need to worry about screen or tmux, of course, since sessions are persistent even if your browser leaves), and check back in about 2 hours:
 
     tar xvf sage-6.4.rc1.tar.gz; cd sage-6.4.rc1; export MAKE="make -j8"; make
