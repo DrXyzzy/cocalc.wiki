@@ -45,6 +45,7 @@
   * [I would like to create, compile and run a Fortran F90 program.](#fortran-prog)
   * [I would like to create, compile and run a Java program.](#java-prog)
   * [I want to install Python3 and use it as my default.](#python3)
+  * [Is Scilab broken?](#scilab)
 
 * Terminal
   * [I would like to use Emacs in a Terminal on Chrome](#emacs-on-chrome)
@@ -555,6 +556,24 @@ pip3 install jinja2
 pip3 install tornado
 ln -s ~/bin/python3 ~/bin/python
 ```
+
+### <a name="scilab" /> Question: Is Scilab broken?
+
+No, the Java stacktrace only happens because there is no graphical interface available due to the fact that there is no graphical interface ;-)
+
+Type
+
+    scilab-adv-cli
+
+or
+
+    scilab-cli
+
+or
+
+    scilab -nw
+
+
 
 ### <a name="tikz" /> Question: I would like to nicely display a combinatorial object in a worksheet
 
