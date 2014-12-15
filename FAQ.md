@@ -44,6 +44,7 @@
   * [I would like to create, compile and run a C program.](#cprog)
   * [I would like to create, compile and run a Fortran F90 program.](#fortran-prog)
   * [I would like to create, compile and run a Java program.](#java-prog)
+  * [I want to install Python3 and use it as my default.](#python3)
 
 * Terminal
   * [I would like to use Emacs in a Terminal on Chrome](#emacs-on-chrome)
@@ -532,6 +533,28 @@ public class HelloWorld {
 2. Create a terminal and run `javac HelloWorld.java` to compile your program. 
 
 3. Run `java HelloWorld` to see the output.
+
+### <a name="python3" /> Question: I want to install Python3 and use it as my default.
+
+With full network access enabled, you can download and compile Python 3 this way.
+Last line sets a symlink to make it your default!
+
+```
+apt-get source python3.4-dev
+cd python3.4-3.4.0/
+./configure --prefix=$HOME
+make
+make install
+cd ..
+pip3 install numpy
+pip3 install scipy
+pip3 install matplotlib
+pip3 install ipython
+pip3 install pyzmq
+pip3 install jinja2
+pip3 install tornado
+ln -s ~/bin/python3 ~/bin/python
+```
 
 ### <a name="tikz" /> Question: I would like to nicely display a combinatorial object in a worksheet
 
