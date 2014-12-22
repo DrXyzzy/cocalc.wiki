@@ -1,6 +1,6 @@
 * General
   * [May I use SageMathCloud for commercial purposes?](#com)
-  * [How can I view public projects on the SageMathCloud?](#public)
+  * [How can I create public projects on SageMathCloud?](#public)
   * [I would like to use SageMathCloud with my 300+ Calculus Students](#massive)
   * [I want to categorize my projects](#hashtags)
   * [How can I download a whole directory?](#download-directory)
@@ -63,7 +63,7 @@
 
 Yes, you are allowed to use SMC for commercial purposes for free subject to terms of usage.  I would very much appreciate it if you report bugs and share ideas for improvements to SMC that you might have, since at present that is the best way for you to contribute back (email: wstein@uw.edu).   Similar commercial use of SMC by a broader community could help in the long run to provide a source of more longterm sustainability for SMC, and I greatly value your feedback.  Please note that this permission could change in the future, since I don't know exactly what will happen longterm regarding the resources I have available.   But for now, definitely go for it!     
 
-### <a name="limits"/>Question: I want to start long-running numerically intensive computations on the SageMathCloud.  What are the current limitations?
+### <a name="limits"/>Question: I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?
 
 Open your project and click on Settings.  The default limitations are listed under "Quotas" in the lower left.  These can be raised, as mentioned there.  Notes:
 
@@ -96,13 +96,13 @@ The directory `/scratch` is a ZFS filesystem (at least 64GB) that is never snaps
 
 The Quota pane in project settings list how much quota space you have in /scratch.
 
-### <a name="public"/>Question: How can I create public projects on the SageMathCloud?
+### <a name="public"/>Question: How can I create public projects on SageMathCloud?
 
 You can make individual files and folders public.  Pull up information for a file (click the info icon), and click on "Share Publicly".  Once you do this, simply share the URL that is displayed in the top of your browser when you look at the file (or directory).  Anybody else who views that link will see the file, and can create an account and copy it to their own project. 
 
 You can also publish IPython notebooks via a Publish button -- see [http://youtu.be/QcOK-LRCW38](this video).
 
-### <a name="massive"/>Question: I would like to use the SageMathCloud with my 300+ Calculus Students
+### <a name="massive"/>Question: I would like to use SageMathCloud with my 300+ Calculus Students
 
 Go for it!  We have substantial excess capacity.   For example, [UCLA used SMC in their 400+  Calculus class](http://www.math.ucla.edu/~dupuy/calc2fall2013/calc2.html), and dozens of other 100+ courses are using SMC.  See https://github.com/sagemath/cloud/wiki/Teaching
 
@@ -290,7 +290,7 @@ This is location is searched automatically by Sage's Python without any interven
 
 
 
-### <a name="typsetting-output"/> Question: In the standard Sage notebook there is a checkbox to switch on the typesetting of math.  How do I turn on typesetting of math output in the SageMathCloud?
+### <a name="typsetting-output"/> Question: In the standard Sage notebook there is a checkbox to switch on the typesetting of math.  How do I turn on typesetting of math output in SageMathCloud?
 
 Turn it on with
 
