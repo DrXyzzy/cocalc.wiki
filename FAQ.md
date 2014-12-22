@@ -100,7 +100,7 @@ The Quota pane in project settings list how much quota space you have in /scratc
 
 You can make individual files and folders public.  Pull up information for a file (click the info icon), and click on "Share Publicly".  Once you do this, simply share the URL that is displayed in the top of your browser when you look at the file (or directory).  Anybody else who views that link will see the file, and can create an account and copy it to their own project. 
 
-You can also publish IPython notebooks via a Publish button -- see [http://youtu.be/QcOK-LRCW38](this video).
+You can also publish IPython notebooks via a Publish button -- see [this video](http://youtu.be/QcOK-LRCW38).
 
 ### <a name="massive"/>Question: I would like to use SageMathCloud with my 300+ Calculus Students
 
