@@ -5,7 +5,10 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 (Either used directly for teaching or mentioned to be helpful/supplemental)
 
 ### Spring 2015
-- [Introduction to Mathematical Reasoning](http://teaching.danaernst.com/mat220s15/), Northern Arizona University, [Dana Ernst](http://danaernst.com)
+* [Introduction to Mathematical Reasoning](http://teaching.danaernst.com/mat220s15/) - [Dana Ernst](http://danaernst.com) - Northern Arizona University
+* [M107: Math Explorations - The Mathematics of Modern Secure Communication](http://community.plu.edu/~edgartj/jterm/m107.html) - [Tom Edgar](http://community.plu.edu/~edgartj/) - PLU
+* [18.783 - Elliptic Curves](http://math.mit.edu/classes/18.783/index.html) - [Andrew Sutherland](http://math.mit.edu/~drew/) - MIT
+
 
 ### Winter 2015
 
@@ -18,6 +21,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Fall 2014
 
+* [Calculus Math 31B - Taylor Dupuy - UCLA](http://www.math.ucla.edu/~dupuy/calc2fall2013/calc2.html)
 * Mathematical Programming - [Henning Ulfarsson](http://staff.ru.is/henningu/) - [Reykjavik University](http://www.ru.is/)
 * [Àlgebra Abstracta II (Abstract Algebra II) - Gabriel Cardona - Universitat de les Illes Balears](http://estudis.uib.cat/grau/matematiques/GMAT-P/20324)
 * [Matemaattiset ohjelmistot opetuksessa, MATE5331 - Riku Klén - University of Turku, FI](http://users.utu.fi/ripekl/MATE5331/index.html)
