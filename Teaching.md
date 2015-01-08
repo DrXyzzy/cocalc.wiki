@@ -1,9 +1,16 @@
-Link should point to the (public) course page and indicate, *what*, *who* and *where* is taught.
+Link should (if possible) point to the (public) course page and indicate, *what*, *who* and *where* is taught.
 
 ## SMC in Teaching
 
 (Either used directly for teaching or mentioned to be helpful/supplemental)
 
+### Winter 2015
+
+* [Elliptic Curves - MIT - Drew Sutherland](http://math.mit.edu/classes/18.783/syllabus.html)
+* Global Health 590: Selected Topics in Global Health - University of Washington - 
+[Abraham D. Flaxman](http://globalhealth.washington.edu/faculty/abraham-flaxman)
+* American Indian Studies 475A: Environmental Issues on Indigenous Homelands - University of Washington - [Clarita Lefthand](http://claritalb.org)
+- [MATH 180: The symmetric group, symmetric functions and computer exploration - UC Davis - Anne Schilling](https://www.math.ucdavis.edu/~anne/WQ2015/180.html)
 
 ### Fall 2014
 
