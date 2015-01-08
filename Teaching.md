@@ -12,7 +12,6 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter 2015
 
-* [Elliptic Curves - MIT - Drew Sutherland](http://math.mit.edu/classes/18.783/syllabus.html)
 * Global Health 590: Selected Topics in Global Health - University of Washington - 
 [Abraham D. Flaxman](http://globalhealth.washington.edu/faculty/abraham-flaxman)
 * American Indian Studies 475A: Environmental Issues on Indigenous Homelands - University of Washington - [Clarita Lefthand](http://claritalb.org)
