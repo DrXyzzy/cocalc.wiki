@@ -9,7 +9,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 * [M107: Math Explorations - The Mathematics of Modern Secure Communication](http://community.plu.edu/~edgartj/jterm/m107.html) - [Tom Edgar](http://community.plu.edu/~edgartj/) - PLU
 * [18.783 - Elliptic Curves](http://math.mit.edu/classes/18.783/index.html) - [Andrew Sutherland](http://math.mit.edu/~drew/) - MIT
 * [Finance 6320 - Computational Methods](http://broughtj.github.io/teaching/FIN6320/syllabus/) - [Tyler J. Brough](http://broughtj.github.io/) - Utah State Univ.
-
+* [MATH 210 - Introduction to Mathematical Computing](https://wiki.math.ubc.ca/mathbook/M210/Main_Page) - Carmen Bruni  - Univ. of British Columbia
 
 ### Winter 2015
 
