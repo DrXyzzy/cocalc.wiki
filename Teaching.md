@@ -8,6 +8,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 * [Introduction to Mathematical Reasoning](http://teaching.danaernst.com/mat220s15/) - [Dana Ernst](http://danaernst.com) - Northern Arizona University
 * [M107: Math Explorations - The Mathematics of Modern Secure Communication](http://community.plu.edu/~edgartj/jterm/m107.html) - [Tom Edgar](http://community.plu.edu/~edgartj/) - PLU
 * [18.783 - Elliptic Curves](http://math.mit.edu/classes/18.783/index.html) - [Andrew Sutherland](http://math.mit.edu/~drew/) - MIT
+* [Finance 6320 - Computational Methods](http://broughtj.github.io/teaching/FIN6320/syllabus/) - [Tyler J. Brough](http://broughtj.github.io/) - Utah State Univ.
 
 
 ### Winter 2015
