@@ -14,7 +14,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 [Abraham D. Flaxman](http://globalhealth.washington.edu/faculty/abraham-flaxman)
 * American Indian Studies 475A: Environmental Issues on Indigenous Homelands - University of Washington - [Clarita Lefthand](http://claritalb.org)
 - [MATH 180: The symmetric group, symmetric functions and computer exploration - UC Davis - Anne Schilling](https://www.math.ucdavis.edu/~anne/WQ2015/180.html)
-- [A small course on Tsunami dynamics and Remote Sensing - University of Washington - Frank I Gonzalez](http://www.ess.washington.edu/dwp/people/profile.php?name=gonzalez--frank)
+- [ESS 544: Applied Tsunami Hazard Science - University of Washington - Frank I Gonzalez](http://www.ess.washington.edu/dwp/people/profile.php?name=gonzalez--frank); *A broad introductory overview of tsunami science and physical, social, and economic impacts of tsunami hazards. Designed for scientific, engineering, earth-science professionals, and graduate students interested in tsunami hazard assessment, mitigation, or warning.*
 
 ### Fall 2014
 
