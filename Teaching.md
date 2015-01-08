@@ -16,8 +16,9 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 * Global Health 590: Selected Topics in Global Health - University of Washington - 
 [Abraham D. Flaxman](http://globalhealth.washington.edu/faculty/abraham-flaxman)
 * American Indian Studies 475A: Environmental Issues on Indigenous Homelands - University of Washington - [Clarita Lefthand](http://claritalb.org)
-- [MATH 180: The symmetric group, symmetric functions and computer exploration - UC Davis - Anne Schilling](https://www.math.ucdavis.edu/~anne/WQ2015/180.html)
-- [ESS 544: Applied Tsunami Hazard Science - University of Washington - Frank I Gonzalez](http://www.ess.washington.edu/dwp/people/profile.php?name=gonzalez--frank); *A broad introductory overview of tsunami science and physical, social, and economic impacts of tsunami hazards. Designed for scientific, engineering, earth-science professionals, and graduate students interested in tsunami hazard assessment, mitigation, or warning.*
+* [MATH 180: The symmetric group, symmetric functions and computer exploration - UC Davis - Anne Schilling](https://www.math.ucdavis.edu/~anne/WQ2015/180.html)
+* [ESS 544: Applied Tsunami Hazard Science - University of Washington - Frank I Gonzalez](http://www.ess.washington.edu/dwp/people/profile.php?name=gonzalez--frank); *A broad introductory overview of tsunami science and physical, social, and economic impacts of tsunami hazards. Designed for scientific, engineering, earth-science professionals, and graduate students interested in tsunami hazard assessment, mitigation, or warning.*
+* [Introduction to Discrete Mathematics](http://math.ucsd.edu/~jaisenbe/Teaching/MATH15A/index.html) - James Aisenberg - UC San Diego
 
 ### Fall 2014
 
