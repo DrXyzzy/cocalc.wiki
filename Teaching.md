@@ -4,6 +4,9 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 (Either used directly for teaching or mentioned to be helpful/supplemental)
 
+### Spring 2015
+- [Introduction to Mathematical Reasoning](http://teaching.danaernst.com/mat220s15/), Northern Arizona University, [Dana Ernst](http://danaernst.com)
+
 ### Winter 2015
 
 * [Elliptic Curves - MIT - Drew Sutherland](http://math.mit.edu/classes/18.783/syllabus.html)
@@ -11,6 +14,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 [Abraham D. Flaxman](http://globalhealth.washington.edu/faculty/abraham-flaxman)
 * American Indian Studies 475A: Environmental Issues on Indigenous Homelands - University of Washington - [Clarita Lefthand](http://claritalb.org)
 - [MATH 180: The symmetric group, symmetric functions and computer exploration - UC Davis - Anne Schilling](https://www.math.ucdavis.edu/~anne/WQ2015/180.html)
+
 
 ### Fall 2014
 
