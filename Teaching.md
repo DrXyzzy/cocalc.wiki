@@ -6,6 +6,9 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Spring 2015
 
+
+* [Mathematical Computing (Math 255)](http://www.people.vcu.edu/~clarson/) -  Craig E Larson - Virginia Commonwealth University
+* [Intro to Algebraic Geometry (Math 591)](http://www.people.vcu.edu/~clarson/) - Craig E Larson - Virginia Commonwealth University
 * [Math 104B: Number Theory II](http://math.ucsd.edu/~alina/104b/) - [Alina Bucur](http://math.ucsd.edu/~alina/) - UC SanDiego
 * [Conservation Laws and Finite Volume Methods, Applied Math 574](http://faculty.washington.edu/rjl/classes/am574w2015/index.html) - [Randall J. LeVeque](http://faculty.washington.edu/rjl/) - UW
 * [Introduction to Mathematical Reasoning](http://teaching.danaernst.com/mat220s15/) - [Dana Ernst](http://danaernst.com) - Northern Arizona University
@@ -27,6 +30,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Fall 2014
 
+* [Fizikte Bilgisayar Uygulamaları (FİZ225)](https://cloud.sagemath.com/projects/64e4d665-3ef2-4240-9945-6337de991099/files/BENIOKU/BENIYAYINLA.sagews) - Mesut Karakoç - Akdeniz Üniversitesi
 * [Calculus Math 31B - Taylor Dupuy - UCLA](http://www.math.ucla.edu/~dupuy/calc2fall2013/calc2.html)
 * Mathematical Programming - [Henning Ulfarsson](http://staff.ru.is/henningu/) - [Reykjavik University](http://www.ru.is/)
 * [Àlgebra Abstracta II (Abstract Algebra II) - Gabriel Cardona - Universitat de les Illes Balears](http://estudis.uib.cat/grau/matematiques/GMAT-P/20324)
