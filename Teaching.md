@@ -6,6 +6,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Spring 2015
 
+* [Conservation Laws and Finite Volume Methods, Applied Math 574](http://faculty.washington.edu/rjl/classes/am574w2015/index.html) - [Randall J. LeVeque](http://faculty.washington.edu/rjl/) - UW
 * [MATH 182: Algorithms](https://ccle.ucla.edu/course/view/15W-MATH182-1) - [Alejandro Morales](https://sites.google.com/a/g.ucla.edu/ahmorales/) - UCLA
 * [MATH 180: The symmetric group, symmetric functions and computer exploration](https://www.math.ucdavis.edu/~anne/WQ2015/180.html) - Anne Schilling - UC Davis
 * [Introduction to Mathematical Reasoning](http://teaching.danaernst.com/mat220s15/) - [Dana Ernst](http://danaernst.com) - Northern Arizona University
