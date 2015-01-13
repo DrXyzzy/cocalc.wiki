@@ -4,7 +4,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 (Either used directly for teaching or mentioned to be helpful/supplemental)
 
-### Spring 2015
+### Winter/Spring 2015
 
 * [Math 4100 — Introduction to Number Theory](http://ccjohnson.org/math4100/) - C C Joohnson - Clemson Univ.
 * [PHYS 250 -  	Craig J Copi](http://www.phys.cwru.edu/courses/p250/) - Case Western Reserver Univ.
@@ -19,9 +19,6 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 * [18.783 - Elliptic Curves](http://math.mit.edu/classes/18.783/index.html) - [Andrew Sutherland](http://math.mit.edu/~drew/) - MIT
 * [Finance 6320 - Computational Methods](http://broughtj.github.io/teaching/FIN6320/syllabus/) - [Tyler J. Brough](http://broughtj.github.io/) - Utah State Univ.
 * [MATH 210 - Introduction to Mathematical Computing](https://wiki.math.ubc.ca/mathbook/M210/Main_Page) - Carmen Bruni  - Univ. of British Columbia
-
-### Winter 2015
-
 * [MATH 182: Algorithms](https://ccle.ucla.edu/course/view/15W-MATH182-1) - [Alejandro Morales](https://sites.google.com/a/g.ucla.edu/ahmorales/) - UCLA
 * [MATH 180: The symmetric group, symmetric functions and computer exploration](https://www.math.ucdavis.edu/~anne/WQ2015/180.html) - Anne Schilling - UC Davis
 * Global Health 590: Selected Topics in Global Health - University of Washington - 
