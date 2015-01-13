@@ -6,7 +6,10 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Spring 2015
 
-
+* [Math 4100 — Introduction to Number Theory](http://ccjohnson.org/math4100/) - C C Joohnson - Clemson Univ.
+* [PHYS 250 -  	Craig J Copi](http://www.phys.cwru.edu/courses/p250/) - Case Western Reserver Univ.
+* [Finance 4480 - Derivatives Markets](http://broughtj.github.io/teaching/FIN4480/syllabus/) - Tyler J. Brough - Utah State Univ.
+* [Math 480: Topics in Modeling](http://www.math.washington.edu/~billey/classes/480/) - [Sara Billey](http://www.math.washington.edu/~billey) - UW
 * [Mathematical Computing (Math 255)](http://www.people.vcu.edu/~clarson/) -  Craig E Larson - Virginia Commonwealth University
 * [Intro to Algebraic Geometry (Math 591)](http://www.people.vcu.edu/~clarson/) - Craig E Larson - Virginia Commonwealth University
 * [Math 104B: Number Theory II](http://math.ucsd.edu/~alina/104b/) - [Alina Bucur](http://math.ucsd.edu/~alina/) - UC SanDiego
