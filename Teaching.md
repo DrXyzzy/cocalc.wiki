@@ -6,6 +6,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
+* [MATE5403 Tieteellinen laskenta I (Scientific Computing I)](http://users.utu.fi/ripekl/MATE5403/index.html) - [Riku Klen](http://users.utu.fi/ripekl/) - Univ. Turku, FI
 * [Math 4100 — Introduction to Number Theory](http://ccjohnson.org/math4100/) - C C Joohnson - Clemson Univ.
 * [PHYS 250 -  	Craig J Copi](http://www.phys.cwru.edu/courses/p250/) - Case Western Reserver Univ.
 * [Finance 4480 - Derivatives Markets](http://broughtj.github.io/teaching/FIN4480/syllabus/) - Tyler J. Brough - Utah State Univ.
