@@ -6,6 +6,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
+* [CIS 194: Introduction to Haskell](http://www.seas.upenn.edu/~cis194/resources.html) - [Noam Zilberstein](http://www.cis.upenn.edu/~noamz/) - UPenn
 * [Differential Equations with Linear Algebra](https://udmmath3720w15.wordpress.com/2015/01/13/homework-for-wednesday-114/) - Ioannis Souldatos - Univ. of Detroit Mercy
 * [Calculus II Lab - Math 206-002](http://www2.hawaii.edu/~wissman/math206.html) - [Brian Wissman](http://www2.hawaii.edu/~wissman/) - Hawaii.edu
 * [Nonlinear Dynamics 1: Geometry of Chaos, experimental MOOC](http://chaosbook.org/course1/index.html) - Predrag Cvitanović - Georgia Inst. of Techn.
