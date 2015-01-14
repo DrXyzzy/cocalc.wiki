@@ -6,6 +6,8 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
+* [Calculus II Lab - Math 206-002](http://www2.hawaii.edu/~wissman/math206.html) - [Brian Wissman](http://www2.hawaii.edu/~wissman/) - Hawaii.edu
+* [Nonlinear Dynamics 1: Geometry of Chaos, experimental MOOC](http://chaosbook.org/course1/index.html) - Predrag Cvitanović - Georgia Inst. of Techn.
 * [MATE5403 Tieteellinen laskenta I (Scientific Computing I)](http://users.utu.fi/ripekl/MATE5403/index.html) - [Riku Klen](http://users.utu.fi/ripekl/) - Univ. Turku, FI
 * [Math 4100 — Introduction to Number Theory](http://ccjohnson.org/math4100/) - C C Joohnson - Clemson Univ.
 * [PHYS 250 -  	Craig J Copi](http://www.phys.cwru.edu/courses/p250/) - Case Western Reserver Univ.
