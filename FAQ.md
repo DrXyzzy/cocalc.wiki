@@ -376,6 +376,8 @@ To build, do the following in your terminal (no need to worry about screen or tm
 
     tar xvf sage-6.4.rc1.tar.gz; cd sage-6.4.rc1; export MAKE="make -j8"; make
 
+**WARNING:** In fact, building can easily take more than 2 hours.  However, by default SageMathCloud projects have an idle timeout that is about 2 hours.  If you aren't editing files in the project, your build will get killed part of the way through.   If you're doing legit Sage development, email wstein@uw.edu and he'll increase the idle timeout so you can easily build Sage.
+
 After doing that, do this in the terminal:
 
     cd; mkdir -p bin; cd bin; ln -s ~/sage-6.4.rc1/sage .
