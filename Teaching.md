@@ -6,6 +6,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
+* [Introduction to Scientific Computing, MTAT.08.025](https://courses.cs.ut.ee/2015/isc/spring) - [Eero Vainikko](http://www.ut.ee/~eero) - University of Tartu, Estonia
 * [Optimización combinatoria, MATE 3716/4716](http://matematicas.uniandes.edu.co/~ef.rincon/optcomb/) - [Felipe Rincón](http://matematicas.uniandes.edu.co/~ef.rincon/index.html) - Universidad de los Andes, CO
 * [CIS 194: Introduction to Haskell](http://www.seas.upenn.edu/~cis194/resources.html) - [Noam Zilberstein](http://www.cis.upenn.edu/~noamz/) - UPenn
 * [Differential Equations with Linear Algebra](https://udmmath3720w15.wordpress.com/2015/01/13/homework-for-wednesday-114/) - Ioannis Souldatos - Univ. of Detroit Mercy
