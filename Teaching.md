@@ -6,6 +6,8 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
+* [MAT 211-01 Multivariable Calculus (Calculus III)](http://math.csudh.edu/~gjennings/) - [George Jennings](http://math.csudh.edu/~gjennings/) - California State Univ
+* [MAT 411-01 Mathematical Modeling](http://math.csudh.edu/~gjennings/) - [George Jennings](http://math.csudh.edu/~gjennings/) - California State Univ
 * [Math 307A: Intro to Differential Equations](http://www.math.washington.edu/~jstarx/classPages/WIN2015/Info.html) - [Jim Stark](http://www.math.washington.edu/~jstarx/Homepage/About_Me.html) - UW, WA
 * [Math 364 - Principles of Optimization](http://math.wsu.edu/faculty/tasaki/Classes/Math364/Math364.html) - [Tom Asaki](http://www.math.wsu.edu/faculty/tasaki/) - Washington State Univ
 * [Calculus 4, MATH 226](http://facstaff.bloomu.edu/sgross/teaching/2015Spring/calc4/calc4.html) - [Samuel S. Gross](http://facstaff.bloomu.edu/sgross/) - Bloomsburg Univ. PA
