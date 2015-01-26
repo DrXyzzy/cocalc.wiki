@@ -6,6 +6,9 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
+* [Math 307A: Intro to Differential Equations](http://www.math.washington.edu/~jstarx/classPages/WIN2015/Info.html) - [Jim Stark](http://www.math.washington.edu/~jstarx/Homepage/About_Me.html) - UW, WA
+* [Math 364 - Principles of Optimization](http://math.wsu.edu/faculty/tasaki/Classes/Math364/Math364.html) - [Tom Asaki](http://www.math.wsu.edu/faculty/tasaki/) - Washington State Univ
+* [Calculus 4, MATH 226](http://facstaff.bloomu.edu/sgross/teaching/2015Spring/calc4/calc4.html) - [Samuel S. Gross](http://facstaff.bloomu.edu/sgross/) - Bloomsburg Univ. PA
 * [Introduction to Scientific Computing, MTAT.08.025](https://courses.cs.ut.ee/user/lang/en?redirect=%2F2015%2Fisc%2Fspring) - [Eero Vainikko](http://www.ut.ee/~eero) - University of Tartu, Estonia
 * [Optimización combinatoria, MATE 3716/4716](http://matematicas.uniandes.edu.co/~ef.rincon/optcomb/) - [Felipe Rincón](http://matematicas.uniandes.edu.co/~ef.rincon/index.html) - Universidad de los Andes, CO
 * [CIS 194: Introduction to Haskell](http://www.seas.upenn.edu/~cis194/resources.html) - [Noam Zilberstein](http://www.cis.upenn.edu/~noamz/) - UPenn
