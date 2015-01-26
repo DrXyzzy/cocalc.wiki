@@ -6,39 +6,38 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
-* [MAT 211-01 Multivariable Calculus (Calculus III)](http://math.csudh.edu/~gjennings/) - [George Jennings](http://math.csudh.edu/~gjennings/) - California State Univ
-* [MAT 411-01 Mathematical Modeling](http://math.csudh.edu/~gjennings/) - [George Jennings](http://math.csudh.edu/~gjennings/) - California State Univ
-* [Math 307A: Intro to Differential Equations](http://www.math.washington.edu/~jstarx/classPages/WIN2015/Info.html) - [Jim Stark](http://www.math.washington.edu/~jstarx/Homepage/About_Me.html) - UW, WA
-* [Math 364 - Principles of Optimization](http://math.wsu.edu/faculty/tasaki/Classes/Math364/Math364.html) - [Tom Asaki](http://www.math.wsu.edu/faculty/tasaki/) - Washington State Univ
-* [Calculus 4, MATH 226](http://facstaff.bloomu.edu/sgross/teaching/2015Spring/calc4/calc4.html) - [Samuel S. Gross](http://facstaff.bloomu.edu/sgross/) - Bloomsburg Univ. PA
-* [Introduction to Scientific Computing, MTAT.08.025](https://courses.cs.ut.ee/user/lang/en?redirect=%2F2015%2Fisc%2Fspring) - [Eero Vainikko](http://www.ut.ee/~eero) - University of Tartu, Estonia
-* [Optimización combinatoria, MATE 3716/4716](http://matematicas.uniandes.edu.co/~ef.rincon/optcomb/) - [Felipe Rincón](http://matematicas.uniandes.edu.co/~ef.rincon/index.html) - Universidad de los Andes, CO
-* [CIS 194: Introduction to Haskell](http://www.seas.upenn.edu/~cis194/resources.html) - [Noam Zilberstein](http://www.cis.upenn.edu/~noamz/) - UPenn
-* [Differential Equations with Linear Algebra](https://udmmath3720w15.wordpress.com/2015/01/13/homework-for-wednesday-114/) - Ioannis Souldatos - Univ. of Detroit Mercy
-* [Calculus II Lab - Math 206-002](http://www2.hawaii.edu/~wissman/math206.html) - [Brian Wissman](http://www2.hawaii.edu/~wissman/) - Hawaii.edu
-* [Nonlinear Dynamics 1: Geometry of Chaos, experimental MOOC](http://chaosbook.org/course1/index.html) - Predrag Cvitanović - Georgia Inst. of Techn.
-* [MATE5403 Tieteellinen laskenta I (Scientific Computing I)](http://users.utu.fi/ripekl/MATE5403/index.html) - [Riku Klen](http://users.utu.fi/ripekl/) - Univ. Turku, FI
-* [Math 4100 — Introduction to Number Theory](http://ccjohnson.org/math4100/) - C C Joohnson - Clemson Univ.
-* [PHYS 250 -  	Craig J Copi](http://www.phys.cwru.edu/courses/p250/) - Case Western Reserver Univ.
-* [Finance 4480 - Derivatives Markets](http://broughtj.github.io/teaching/FIN4480/syllabus/) - Tyler J. Brough - Utah State Univ.
-* [Math 480: Topics in Modeling](http://www.math.washington.edu/~billey/classes/480/) - [Sara Billey](http://www.math.washington.edu/~billey) - UW
-* [Mathematical Computing (Math 255)](http://www.people.vcu.edu/~clarson/) -  Craig E Larson - Virginia Commonwealth University
-* [Intro to Algebraic Geometry (Math 591)](http://www.people.vcu.edu/~clarson/) - Craig E Larson - Virginia Commonwealth University
-* [Math 104B: Number Theory II](http://math.ucsd.edu/~alina/104b/) - [Alina Bucur](http://math.ucsd.edu/~alina/) - UC SanDiego
-* [Conservation Laws and Finite Volume Methods, Applied Math 574](http://faculty.washington.edu/rjl/classes/am574w2015/index.html) - [Randall J. LeVeque](http://faculty.washington.edu/rjl/) - UW
-* [Introduction to Mathematical Reasoning](http://teaching.danaernst.com/mat220s15/) - [Dana Ernst](http://danaernst.com) - Northern Arizona University
-* [M107: Math Explorations - The Mathematics of Modern Secure Communication](http://community.plu.edu/~edgartj/jterm/m107.html) - [Tom Edgar](http://community.plu.edu/~edgartj/) - PLU
-* [18.783 - Elliptic Curves](http://math.mit.edu/classes/18.783/index.html) - [Andrew Sutherland](http://math.mit.edu/~drew/) - MIT
-* [Finance 6320 - Computational Methods](http://broughtj.github.io/teaching/FIN6320/syllabus/) - [Tyler J. Brough](http://broughtj.github.io/) - Utah State Univ.
-* [MATH 210 - Introduction to Mathematical Computing](https://wiki.math.ubc.ca/mathbook/M210/Main_Page) - Carmen Bruni  - Univ. of British Columbia
-* [MATH 182: Algorithms](https://ccle.ucla.edu/course/view/15W-MATH182-1) - [Alejandro Morales](https://sites.google.com/a/g.ucla.edu/ahmorales/) - UCLA
-* [MATH 180: The symmetric group, symmetric functions and computer exploration](https://www.math.ucdavis.edu/~anne/WQ2015/180.html) - Anne Schilling - UC Davis
-* Global Health 590: Selected Topics in Global Health - University of Washington - 
-[Abraham D. Flaxman](http://globalhealth.washington.edu/faculty/abraham-flaxman)
-* [American Indian Studies 475A: Environmental Issues on Indigenous Homelands](http://claritalb.org/edu/2015/winter/ais475a/) - University of Washington - [Clarita Lefthand](http://claritalb.org)
-* [MATH 180: The symmetric group, symmetric functions and computer exploration - UC Davis - Anne Schilling](https://www.math.ucdavis.edu/~anne/WQ2015/180.html)
-* [ESS 544: Applied Tsunami Hazard Science - University of Washington - Frank I Gonzalez](http://www.ess.washington.edu/dwp/people/profile.php?name=gonzalez--frank); *A broad introductory overview of tsunami science and physical, social, and economic impacts of tsunami hazards. Designed for scientific, engineering, earth-science professionals, and graduate students interested in tsunami hazard assessment, mitigation, or warning.*
-* [Introduction to Discrete Mathematics](http://math.ucsd.edu/~jaisenbe/Teaching/MATH15A/index.html) - James Aisenberg - UC San Diego
+1. [MAT 211-01 Multivariable Calculus (Calculus III)](http://math.csudh.edu/~gjennings/) - [George Jennings](http://math.csudh.edu/~gjennings/) - California State Univ
+1. [MAT 411-01 Mathematical Modeling](http://math.csudh.edu/~gjennings/) - [George Jennings](http://math.csudh.edu/~gjennings/) - California State Univ
+1. [Math 307A: Intro to Differential Equations](http://www.math.washington.edu/~jstarx/classPages/WIN2015/Info.html) - [Jim Stark](http://www.math.washington.edu/~jstarx/Homepage/About_Me.html) - UW, WA
+1. [Math 364 - Principles of Optimization](http://math.wsu.edu/faculty/tasaki/Classes/Math364/Math364.html) - [Tom Asaki](http://www.math.wsu.edu/faculty/tasaki/) - Washington State Univ
+1. [Calculus 4, MATH 226](http://facstaff.bloomu.edu/sgross/teaching/2015Spring/calc4/calc4.html) - [Samuel S. Gross](http://facstaff.bloomu.edu/sgross/) - Bloomsburg Univ. PA
+1. [Introduction to Scientific Computing, MTAT.08.025](https://courses.cs.ut.ee/user/lang/en?redirect=%2F2015%2Fisc%2Fspring) - [Eero Vainikko](http://www.ut.ee/~eero) - University of Tartu, Estonia
+1. [Optimización combinatoria, MATE 3716/4716](http://matematicas.uniandes.edu.co/~ef.rincon/optcomb/) - [Felipe Rincón](http://matematicas.uniandes.edu.co/~ef.rincon/index.html) - Universidad de los Andes, CO
+1. [CIS 194: Introduction to Haskell](http://www.seas.upenn.edu/~cis194/resources.html) - [Noam Zilberstein](http://www.cis.upenn.edu/~noamz/) - UPenn
+1. [Differential Equations with Linear Algebra](https://udmmath3720w15.wordpress.com/2015/01/13/homework-for-wednesday-114/) - Ioannis Souldatos - Univ. of Detroit Mercy
+1. [Calculus II Lab - Math 206-002](http://www2.hawaii.edu/~wissman/math206.html) - [Brian Wissman](http://www2.hawaii.edu/~wissman/) - Hawaii.edu
+1. [Nonlinear Dynamics 1: Geometry of Chaos, experimental MOOC](http://chaosbook.org/course1/index.html) - Predrag Cvitanović - Georgia Inst. of Techn.
+1. [MATE5403 Tieteellinen laskenta I (Scientific Computing I)](http://users.utu.fi/ripekl/MATE5403/index.html) - [Riku Klen](http://users.utu.fi/ripekl/) - Univ. Turku, FI
+1. [Math 4100 — Introduction to Number Theory](http://ccjohnson.org/math4100/) - C C Joohnson - Clemson Univ.
+1. [PHYS 250 -  	Craig J Copi](http://www.phys.cwru.edu/courses/p250/) - Case Western Reserver Univ.
+1. [Finance 4480 - Derivatives Markets](http://broughtj.github.io/teaching/FIN4480/syllabus/) - Tyler J. Brough - Utah State Univ.
+1. [Math 480: Topics in Modeling](http://www.math.washington.edu/~billey/classes/480/) - [Sara Billey](http://www.math.washington.edu/~billey) - UW
+1. [Mathematical Computing (Math 255)](http://www.people.vcu.edu/~clarson/) -  Craig E Larson - Virginia Commonwealth University
+1. [Intro to Algebraic Geometry (Math 591)](http://www.people.vcu.edu/~clarson/) - Craig E Larson - Virginia Commonwealth University
+1. [Math 104B: Number Theory II](http://math.ucsd.edu/~alina/104b/) - [Alina Bucur](http://math.ucsd.edu/~alina/) - UC SanDiego
+1. [Conservation Laws and Finite Volume Methods, Applied Math 574](http://faculty.washington.edu/rjl/classes/am574w2015/index.html) - [Randall J. LeVeque](http://faculty.washington.edu/rjl/) - UW
+1. [Introduction to Mathematical Reasoning](http://teaching.danaernst.com/mat220s15/) - [Dana Ernst](http://danaernst.com) - Northern Arizona University
+1. [M107: Math Explorations - The Mathematics of Modern Secure Communication](http://community.plu.edu/~edgartj/jterm/m107.html) - [Tom Edgar](http://community.plu.edu/~edgartj/) - PLU
+1. [18.783 - Elliptic Curves](http://math.mit.edu/classes/18.783/index.html) - [Andrew Sutherland](http://math.mit.edu/~drew/) - MIT
+1. [Finance 6320 - Computational Methods](http://broughtj.github.io/teaching/FIN6320/syllabus/) - [Tyler J. Brough](http://broughtj.github.io/) - Utah State Univ.
+1. [MATH 210 - Introduction to Mathematical Computing](https://wiki.math.ubc.ca/mathbook/M210/Main_Page) - Carmen Bruni  - Univ. of British Columbia
+1. [MATH 182: Algorithms](https://ccle.ucla.edu/course/view/15W-MATH182-1) - [Alejandro Morales](https://sites.google.com/a/g.ucla.edu/ahmorales/) - UCLA
+1. [MATH 180: The symmetric group, symmetric functions and computer exploration](https://www.math.ucdavis.edu/~anne/WQ2015/180.html) - Anne Schilling - UC Davis
+1. Global Health 590: Selected Topics in Global Health - University of Washington - [Abraham D. Flaxman](http://globalhealth.washington.edu/faculty/abraham-flaxman)
+1. [American Indian Studies 475A: Environmental Issues on Indigenous Homelands](http://claritalb.org/edu/2015/winter/ais475a/) - University of Washington - [Clarita Lefthand](http://claritalb.org)
+1. [MATH 180: The symmetric group, symmetric functions and computer exploration - UC Davis - Anne Schilling](https://www.math.ucdavis.edu/~anne/WQ2015/180.html)
+1. [ESS 544: Applied Tsunami Hazard Science - University of Washington - Frank I Gonzalez](http://www.ess.washington.edu/dwp/people/profile.php?name=gonzalez--frank); *A broad introductory overview of tsunami science and physical, social, and economic impacts of tsunami hazards. Designed for scientific, engineering, earth-science professionals, and graduate students interested in tsunami hazard assessment, mitigation, or warning.*
+1. [Introduction to Discrete Mathematics](http://math.ucsd.edu/~jaisenbe/Teaching/MATH15A/index.html) - James Aisenberg - UC San Diego
 
 ### Fall 2014
 
