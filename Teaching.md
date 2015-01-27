@@ -6,6 +6,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
+1. [Math 400 Just Enough Python for Numerical Analysis](http://tetrahedra.net/m400/index.html) - David Sklar and Bruce Cohen - San Francisco State
 1. [MAT 211-01 Multivariable Calculus (Calculus III)](http://math.csudh.edu/~gjennings/) - [George Jennings](http://math.csudh.edu/~gjennings/) - California State Univ
 1. [MAT 411-01 Mathematical Modeling](http://math.csudh.edu/~gjennings/) - [George Jennings](http://math.csudh.edu/~gjennings/) - California State Univ
 1. [Math 307A: Intro to Differential Equations](http://www.math.washington.edu/~jstarx/classPages/WIN2015/Info.html) - [Jim Stark](http://www.math.washington.edu/~jstarx/Homepage/About_Me.html) - UW, WA
