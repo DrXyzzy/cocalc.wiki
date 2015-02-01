@@ -92,7 +92,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 1. [MATH 4673/5673, Graph Theory and Social Networks - Kimball Martin - University of Oklahoma](http://www2.math.ou.edu/~kmartin/graphs/)
 1. [SM473, Projects in Cryptography, Codes, and Information Security - David Joyner - US Naval Academy](http://usna.edu/Users/math/wdj/teaching/sm473-capstone.php)
 1. [Advanced Linear Algebra (Math 420, Spring 2014) - Rob Beezer - UPS](http://buzzard.ups.edu/courses/2014spring/420s2014.html)
-1. [AMCS 252: Numerical Analysis of Differential Equations - David Ketcheson - KAUST](https://piazza.com/kaust.edu.sa/spring2014/amcs252/home)
+1. [AMCS 252: Numerical Analysis of Differential Equations - David Ketcheson - KAUST](https://piazza.com/kaust.edu.sa/spring2014/amcs252/home) (see also [this blog post](http://www.davidketcheson.info/2014/05/31/teaching_with_SMC.html)
 1. [MATH 847: Topics in Algebra: Modular forms and their arithmetic - Rob Harron -  U. Wisconsin](http://www.math.wisc.edu/~rharron/teaching/math847/)
 1. [Math 470: Communications and Cryptography - J. Maurice Rojas - Texas A&M](http://www.math.tamu.edu/~rojas/hqf470.html)
 1. [MATH 4530, Statistical Computing - Martin J. Mohlenkamp - OHIO University](http://www.ohio.edu/people/mohlenka/20142/4530-5530/)
