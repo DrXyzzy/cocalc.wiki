@@ -6,6 +6,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
+1.  Math 260 "Introduction to Abstract Mathematics", Dr. Margaret Symington, Mercer University
 1. [M110: Calculus II](http://vincematsko.com/Spring2015/M110/2015S_CalcII.html) - [Vincent Matsko](http://vincematsko.com/) - Univ San Francisco
 1. [Math4100: Differential Equations](http://math.missouri.edu/~woodad/4100/) - [Aaron Wood](http://www.math.missouri.edu/~woodad/) - Univ Missouri
 1. [PHYS839J: Topology in Condensed Matter Physics - tying quantum knots](https://myelms.umd.edu/courses/1143507/assignments/syllabus) - [Jay Sau](http://www2.physics.umd.edu/~jaydsau/) - Univ Maryland
