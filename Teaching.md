@@ -6,6 +6,8 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
+1. [Įvadas į algebrinę skaičių teorijąDirbsime pagal knygą - Introduction to algebraic number theory](http://uosis.mif.vu.lt/~drungilas/Destymas/Ivadas_i_algebrine_ST/Algebrine_skaiciu_teorija.html) - [Paulius Drungilas](http://uosis.mif.vu.lt/~drungilas/English/index_en.html) - Vilnius University, LTU
+1. [M202: Linear Algebra and Probability](http://vincematsko.com/Spring2015/M202/2015S_LinAlg.html)  - [Vincent Matsko](http://vincematsko.com/) - Univ San Francisco
 1. Computer science and mathematics projects for first year students: https://www.lri.fr/~pons/projet-maths-info.php - Université Paris Sud, France
 1.  Math 260 "Introduction to Abstract Mathematics", Dr. Margaret Symington, Mercer University
 1. [M110: Calculus II](http://vincematsko.com/Spring2015/M110/2015S_CalcII.html) - [Vincent Matsko](http://vincematsko.com/) - Univ San Francisco
