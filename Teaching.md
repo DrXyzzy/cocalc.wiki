@@ -48,6 +48,8 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 1. [MATH 180: The symmetric group, symmetric functions and computer exploration - UC Davis - Anne Schilling](https://www.math.ucdavis.edu/~anne/WQ2015/180.html)
 1. [ESS 544: Applied Tsunami Hazard Science - University of Washington - Frank I Gonzalez](http://www.ess.washington.edu/dwp/people/profile.php?name=gonzalez--frank); *A broad introductory overview of tsunami science and physical, social, and economic impacts of tsunami hazards. Designed for scientific, engineering, earth-science professionals, and graduate students interested in tsunami hazard assessment, mitigation, or warning.*
 1. [Introduction to Discrete Mathematics](http://math.ucsd.edu/~jaisenbe/Teaching/MATH15A/index.html) - James Aisenberg - UC San Diego
+1. [Math 400: Numerical Analysis - San Francisco State University] (http://tetrahedra.net/m400/) David Sklar and [Bruce Cohen](http://tetrahedra.net)
+
 
 ### Fall 2014
 
