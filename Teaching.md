@@ -6,6 +6,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
+1. [MA1S12: Calculus with applications for Scientists](http://www.maths.tcd.ie/~mozgovoy/2015_MA1S12/index.html) - [Sergey Mozgovoy](http://www.maths.tcd.ie/~mozgovoy/index.html) - Trinity College, IE
 1. [MATH 374: Mathematical Modeling](http://math.otterlabs.org/math374/files/math374_read04.pdf) - [Michael B. Scott](http://mathoffline.csumb.edu/mbscott/) - California State Univ.
 1. [MATH 324B: Advanced Multivariable Calculus](http://www.math.washington.edu/~clenagh/324spr14/index.html) - [Graham Clenaghan](http://www.math.washington.edu/~clenagh/) - UW, WA, USA
 1. [Įvadas į algebrinę skaičių teorijąDirbsime pagal knygą - Introduction to algebraic number theory](http://uosis.mif.vu.lt/~drungilas/Destymas/Ivadas_i_algebrine_ST/Algebrine_skaiciu_teorija.html) - [Paulius Drungilas](http://uosis.mif.vu.lt/~drungilas/English/index_en.html) - Vilnius University, LTU
