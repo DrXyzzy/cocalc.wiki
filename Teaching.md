@@ -6,6 +6,8 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
+1. [Mathematical software (in Croatian), University of Zagreb, Croatia](http://web.math.pmf.unizg.hr/nastava/matsoft/) - Ivica Nakić
+
 1. [Math 204B: Algebraic Number theory](http://math.ucsd.edu/~kedlaya/math204b/ps1.pdf) - [Kiran Sridhara Kedlaya](http://www.math.ucsd.edu/~kedlaya/) - UC SanDiego
 1. [MA1S12: Calculus with applications for Scientists](http://www.maths.tcd.ie/~mozgovoy/2015_MA1S12/index.html) - [Sergey Mozgovoy](http://www.maths.tcd.ie/~mozgovoy/index.html) - Trinity College, IE
 1. [MATH 374: Mathematical Modeling](http://math.otterlabs.org/math374/files/math374_read04.pdf) - [Michael B. Scott](http://mathoffline.csumb.edu/mbscott/) - California State Univ.
