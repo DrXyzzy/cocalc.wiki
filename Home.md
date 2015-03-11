@@ -1,7 +1,7 @@
 Welcome to the SageMath Cloud (SMC) wiki!
 
 * [FAQ](https://github.com/sagemath/cloud/wiki/FAQ) - Frequently Asked Questions
-* [Troubleshooting]https://github.com/sagemath/cloud/wiki/Troubleshooting) - Common issues and their solutions
+* [Troubleshooting](https://github.com/sagemath/cloud/wiki/Troubleshooting) - Common issues and their solutions
 * [Marketing](https://github.com/sagemath/cloud/wiki/Marketing) - More about what SMC is
 * [Teaching](https://github.com/sagemath/cloud/wiki/Teaching) - SMC used for teaching in classrooms
 * [Mentions](https://github.com/sagemath/cloud/wiki/Mentions) - blogs, newspapers and magazines mentioning SMC
