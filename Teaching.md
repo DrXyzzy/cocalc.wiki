@@ -6,10 +6,9 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
-1. [Math 301: Fundamentals of Mathematics, Spring 2015](http://web02.gonzaga.edu/faculty/axon/301/) - Gonzaga University
-
+1. [MAT 2680: Differential Equations](https://openlab.citytech.cuny.edu/2015-spring-mat-2680-reitz/) - OpenLab NYCCT
+1. [Math 301: Fundamentals of Mathematics](http://web02.gonzaga.edu/faculty/axon/301/) - Gonzaga University
 1. [Mathematics with Computers (Finnish)](http://hylblog.edu.hel.fi/wpmu/mrahikka/2015/03/03/matematiikkaa-tietokoneella-ja-sagella/) - [Helsingin yhteislyseo (High School course in Finland)](http://hyl.fi)
-
 1. [Math 204B: Algebraic Number theory](http://math.ucsd.edu/~kedlaya/math204b/ps1.pdf) - [Kiran Sridhara Kedlaya](http://www.math.ucsd.edu/~kedlaya/) - UC SanDiego
 1. [MA1S12: Calculus with applications for Scientists](http://www.maths.tcd.ie/~mozgovoy/2015_MA1S12/index.html) - [Sergey Mozgovoy](http://www.maths.tcd.ie/~mozgovoy/index.html) - Trinity College, IE
 1. [MATH 374: Mathematical Modeling](http://math.otterlabs.org/math374/files/math374_read04.pdf) - [Michael B. Scott](http://mathoffline.csumb.edu/mbscott/) - California State Univ.
