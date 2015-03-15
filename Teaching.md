@@ -6,6 +6,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
+1. [Math 0430: Abstract Algebra](http://www.math.pitt.edu/~frank/0430/) - Frank Beatrous - Univ. Pittsburgh
 1. [Wstęp do rachunku prawdopodobieństwa (Introduction to probability)](http://psniady.faculty.wmi.amu.edu.pl/127.0.0.1/index49f4.html) - Peter Swarthy - Univ Adama Mickiewicza, PL
 1. [AMATH (4,5)83 - High-Perfomance Scientific Computing](https://catalyst.uw.edu/workspace/hetmaniu/49104/359915) - Ulrich Hetmaniuk - UW
 1. [MAT 2680: Differential Equations](https://openlab.citytech.cuny.edu/2015-spring-mat-2680-reitz/) - OpenLab NYCCT
