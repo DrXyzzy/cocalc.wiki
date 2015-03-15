@@ -6,6 +6,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
+1. [AMATH (4,5)83 - High-Perfomance Scientific Computing](https://catalyst.uw.edu/workspace/hetmaniu/49104/359915) - Ulrich Hetmaniuk - UW
 1. [MAT 2680: Differential Equations](https://openlab.citytech.cuny.edu/2015-spring-mat-2680-reitz/) - OpenLab NYCCT
 1. [Math 301: Fundamentals of Mathematics](http://web02.gonzaga.edu/faculty/axon/301/) - Gonzaga University
 1. [Mathematics with Computers (Finnish)](http://hylblog.edu.hel.fi/wpmu/mrahikka/2015/03/03/matematiikkaa-tietokoneella-ja-sagella/) - [Helsingin yhteislyseo (High School course in Finland)](http://hyl.fi)
