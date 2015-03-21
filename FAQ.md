@@ -4,6 +4,7 @@
   * [I would like to use SageMathCloud with my 300+ Calculus Students](#massive)
   * [I want to categorize my projects](#hashtags)
   * [How can I download a whole directory?](#download-directory)
+  * [If I "share" a file, does it become public to everyone and/or searchable?  Or is the only way to get to it via a link and a SageMath account?](#share-file)
 
 * Computations
   * [I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?](#limits)
@@ -123,6 +124,11 @@ The directory name needs to be exactly the same, including upper and lowercase l
 and any space characters need to be protected by quoting the entire name.
 
 If successful, a new file `download-homework.zip` should appear.
+
+
+### <a name="share-file" /> Question: If I "share" a file, does it become public to everyone and/or searchable?  Or is the only way to get to it via a link and a SageMath account?
+
+When you click "Share Publicly" in the info dialog for a file or directory, then yes, it does become public to everyone (as the name "publicly" suggests).   It is *NOT* searchable (via Google, say) right now, but may become searchable later, when I implement something to encourage that.  The only way to get it today is via a link, after you share it publicly.  But that is temporary. The person getting the link does *not* need a SageMath account -- try opening the link in private browsing mode to see.
 
 ### <a name="mesglimit"/>Question: How do I raise the limit on the number of output messages per cell in a Sage worksheet?
 
