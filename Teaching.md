@@ -6,10 +6,12 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
+1. [Application of Modular Arithmetic using Sage](http://lor.idiglearning.org/unlicensed/Science/IdahoSpaceScholars/Academy/2012IDLASEMA/Module2/Unit4/Lessons/U4CryptologyModularArithmeticL7/U4CryptologyModularArithmeticL76.html) - Idaho Digital Learning Academy
 1. [Math 0430: Abstract Algebra](http://www.math.pitt.edu/~frank/0430/) - Frank Beatrous - Univ. Pittsburgh
 1. [Wstęp do rachunku prawdopodobieństwa (Introduction to probability)](http://psniady.faculty.wmi.amu.edu.pl/127.0.0.1/index49f4.html) - Peter Swarthy - Univ Adama Mickiewicza, PL
 1. [AMATH (4,5)83 - High-Perfomance Scientific Computing](https://catalyst.uw.edu/workspace/hetmaniu/49104/359915) - Ulrich Hetmaniuk - UW
 1. [MAT 2680: Differential Equations](https://openlab.citytech.cuny.edu/2015-spring-mat-2680-reitz/) - OpenLab NYCCT
+1. [Algebra I](http://uosis.mif.vu.lt/~drungilas/Destymas/AlgebraI/) - Paulius Drungilas - Univ Vilnius, LT
 1. [Math 301: Fundamentals of Mathematics](http://web02.gonzaga.edu/faculty/axon/301/) - Gonzaga University
 1. [Mathematics with Computers (Finnish)](http://hylblog.edu.hel.fi/wpmu/mrahikka/2015/03/03/matematiikkaa-tietokoneella-ja-sagella/) - [Helsingin yhteislyseo (High School course in Finland)](http://hyl.fi)
 1. [Math 204B: Algebraic Number theory](http://math.ucsd.edu/~kedlaya/math204b/ps1.pdf) - [Kiran Sridhara Kedlaya](http://www.math.ucsd.edu/~kedlaya/) - UC SanDiego
