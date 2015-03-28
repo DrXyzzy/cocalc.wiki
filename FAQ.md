@@ -141,7 +141,7 @@ Also, type `sage_server.[tab key]` to see information about other limitations.
 
 ### <a name="sshfs"/>Question: I would like to edit files (with sync) or manipulate data files that are on some remote server that I have ssh access to
 
-**WARNING:** The following will only work if your project has outgoing network access, i.e., it says "Network access: true" under project settings.  (Outgoing network access is blocked by default due to people using SageMathCloud as a platform to attack other computers.  If you don't have it, email wstein@uw.edu and convince him you should, and he'll enable it.)
+**WARNING:** The following will only work if your project has outgoing network access, i.e., it says "Network access: true" under project settings.  (Outgoing network access is blocked by default due to people using SageMathCloud as a platform to attack other computers.  If you don't have it, email help@sagemath.com and convince us you should, and we'll enable it.)
 
 Suppose you have an account on some computer that you can ssh to, e.g, so this works for you:
 
