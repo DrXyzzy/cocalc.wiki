@@ -2,6 +2,7 @@
   * [May I use SageMathCloud for commercial purposes?](#com)
   * [How can I create public projects on SageMathCloud?](#public)
   * [I would like to use SageMathCloud with my 300+ Calculus Students](#massive)
+  * [What tools are available for course management?](#course-manage)
   * [I want to categorize my projects](#hashtags)
   * [How can I download a whole directory?](#download-directory)
   * [If I "share" a file, does it become public to everyone and/or searchable?  Or is the only way to get to it via a link and a SageMath account?](#share-file)
@@ -106,6 +107,10 @@ You can also publish IPython notebooks via a Publish button -- see [this video](
 ### <a name="massive"/>Question: I would like to use SageMathCloud with my 300+ Calculus Students
 
 Go for it!  We have substantial excess capacity.   For example, [UCLA used SMC in their 400+  Calculus class](http://www.math.ucla.edu/~dupuy/calc2fall2013/calc2.html), and dozens of other 100+ courses are using SMC.  See https://github.com/sagemath/cloud/wiki/Teaching
+
+### <a name="course-manage"/>Question: What tools are available for course management?
+
+[This blog post](http://sagemath.blogspot.com/2014/10/sagemathcloud-course-management.html) describes some new SMC features for course management - e.g. setting up student projects, adding assignments, etc. There is also a video tutorial at the end of the post. 
 
 ### <a name="hashtags"/>Question: I would like to use hashtags
 
