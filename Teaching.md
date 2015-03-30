@@ -6,6 +6,8 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
+1. [Научное программирование и Sage (Scientific programming and Sage)](http://uneex.ru/LecturesCMC/PythonDevelopment2015/04_Sage) - George Kuryachii and Paul Sutyrin - Computational Mathematics and Cybernetics, Moscow State Univ
+1. [Math 1700 - Mathematical Modeling](http://www.hanbommoon.net/math-1700/) - Han-Bom Moon - Fordham University, NY
 1. [Matematyka dla Ciekawych Świata (Interesting Mathematics for the World)](http://students.mimuw.edu.pl/~ps347232/mdcs/) - Pawełka Samoraj - Warsaw Centre for Mathematical Sciences, PL
 1. [CS110 -- Combinatorics for Computer Science 1](https://personal.cis.strath.ac.uk/einar.steingrimsson/cs110/3problems.pdf) - Einar Steingrmsson - [University of Strathclyde](http://combinatorics.cis.strath.ac.uk/)
 1. [Application of Modular Arithmetic using Sage](http://lor.idiglearning.org/unlicensed/Science/IdahoSpaceScholars/Academy/2012IDLASEMA/Module2/Unit4/Lessons/U4CryptologyModularArithmeticL7/U4CryptologyModularArithmeticL76.html) - Idaho Digital Learning Academy
