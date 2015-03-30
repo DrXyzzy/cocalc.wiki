@@ -6,6 +6,8 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
+1. [Probability 2015-1](https://sites.google.com/site/juanpablourrea/probabilidad20151/links) - Juan Pablo Urrea Duque - Universidad de Antioquia, Colombia
+1. [Math 307 - Introduction to Proof](http://pages.uoregon.edu/schopier/theinstructions.pdf) - [Andrew Schopieray](http://pages.uoregon.edu/schopier) - Univ Oregon
 1. [Научное программирование и Sage (Scientific programming and Sage)](http://uneex.ru/LecturesCMC/PythonDevelopment2015/04_Sage) - George Kuryachii and Paul Sutyrin - Computational Mathematics and Cybernetics, Moscow State Univ
 1. [Math 1700 - Mathematical Modeling](http://www.hanbommoon.net/math-1700/) - Han-Bom Moon - Fordham University, NY
 1. [Matematyka dla Ciekawych Świata (Interesting Mathematics for the World)](http://students.mimuw.edu.pl/~ps347232/mdcs/) - Pawełka Samoraj - Warsaw Centre for Mathematical Sciences, PL
