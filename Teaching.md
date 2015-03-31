@@ -4,6 +4,10 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 (Either used directly for teaching or mentioned to be helpful/supplemental)
 
+### Summer 2015
+
+1. [Topics in Algebra & Combinatorics](https://faculty.lawrence.edu/corrys/teaching/topics-in-algebra-combinatorics/) - [Scott Corry](https://faculty.lawrence.edu/corrys/) - Lawrence Univ, WI
+
 ### Winter/Spring 2015
 
 1. [Probability 2015-1](https://sites.google.com/site/juanpablourrea/probabilidad20151/links) - Juan Pablo Urrea Duque - Universidad de Antioquia, Colombia
