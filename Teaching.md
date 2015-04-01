@@ -10,6 +10,8 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
+1. [TCSS 321 Discrete Structures 1](http://faculty.washington.edu/rvanderp/Teaching/321Spring_15/Current_Course.html) - [
+Ruth Vanderpool](http://faculty.washington.edu/rvanderp/index.html) - UW Tacoma
 1. [Probability 2015-1](https://sites.google.com/site/juanpablourrea/probabilidad20151/links) - Juan Pablo Urrea Duque - Universidad de Antioquia, Colombia
 1. [Math 307 - Introduction to Proof](http://pages.uoregon.edu/schopier/theinstructions.pdf) - [Andrew Schopieray](http://pages.uoregon.edu/schopier) - Univ Oregon
 1. [Научное программирование и Sage (Scientific programming and Sage)](http://uneex.ru/LecturesCMC/PythonDevelopment2015/04_Sage) - George Kuryachii and Paul Sutyrin - Computational Mathematics and Cybernetics, Moscow State Univ
