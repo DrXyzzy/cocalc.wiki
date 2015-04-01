@@ -5,5 +5,5 @@ Welcome to the SageMath Cloud (SMC) wiki!
 * [Marketing](https://github.com/sagemath/cloud/wiki/Marketing) - More about what SMC is
 * [Teaching](https://github.com/sagemath/cloud/wiki/Teaching) - SMC used for teaching in classrooms
 * [Mentions](https://github.com/sagemath/cloud/wiki/Mentions) - blogs, newspapers and magazines mentioning SMC
-* [Quotes](https://github.com/sagemath/cloud/wiki/Quotes)
+* [Quotes](https://github.com/sagemath/cloud/wiki/Quotes) - what some have to say about SMC
 * [Software](https://github.com/sagemath/cloud/wiki/Software) - what's used under the hood by SMC
