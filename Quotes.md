@@ -1,4 +1,5 @@
 > SageMath/Cloud, in my view, is an absolutely brilliant and entirely wonderful gift to science - in all dimensions: technical, ethical, educational. Thank you Dr. Stein.
+
 -- Elbert Branscomb - Department of Physics, University of Illinois
 
 > My 150+ students are now actively using SMC. This time last year I was running around in a panicked state rebooting servers and various other things as our local Sage Mathematical Software System server kept crashing. This year it's been completely painless with all the students using SageMathCloud. Even had the opportunity to teach some markdown to some students and also heard of a group of 3 who were collaboratively writing revision notes using a shared +IPython notebook. Great tool. 
