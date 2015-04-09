@@ -1,0 +1,3 @@
+This page collects usages of SMC for research projects, authoring publications, or discovering exciting new results.
+
+* ...
