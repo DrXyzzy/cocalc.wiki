@@ -10,6 +10,8 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Winter/Spring 2015
 
+1. [MC140-2 Matematicas I](https://www.u-cursos.cl/ciencias/2015/1/MC140/2/historial/) - Sergio Muñoz V. - Chile
+1. [MasterMath Cryptology Course - Part II Cryptanalysis](http://marc-stevens.nl/research/mastermath/2015/) - [Marc Stevens](http://marc-stevens.nl/) - Centrum Wiskunde & Informatica, NL
 1. [MATH 2500 Linear Algebra](http://math.uni.edu/~leemh/Sage.pdf) - [Min Ho Lee](http://math.uni.edu/~leemh/) - Univ Northern Iowa
 1. [UW Math 309 E Differential Equations](http://www.math.washington.edu/~zsamboki/309e/index.html) - Pál Zsámboki - UW, WA
 1. [TCSS 321 Discrete Structures 1](http://faculty.washington.edu/rvanderp/Teaching/321Spring_15/Current_Course.html) - [
