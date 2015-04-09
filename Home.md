@@ -7,3 +7,4 @@ Welcome to the SageMath Cloud (SMC) wiki!
 * [Mentions](https://github.com/sagemath/cloud/wiki/Mentions) - blogs, newspapers and magazines mentioning SMC
 * [Quotes](https://github.com/sagemath/cloud/wiki/Quotes) - what some have to say about SMC
 * [Software](https://github.com/sagemath/cloud/wiki/Software) - what's used under the hood by SMC
+* [Usage](https://github.com/sagemath/cloud/wiki/Usage) - projects where SMC has been used
