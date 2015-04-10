@@ -27,9 +27,9 @@
   * [I would like to use Julia in a Sage Worksheet](#useJulia)
   * [I would like to nicely display a combinatorial object in a worksheet](#tikz)
 
-* IPython Notebook
-  * [I want to use an IPython Notebook (with Sage support)](#ipython-nb)
-  * [I want to use my own copy of IPython, which is part of my own Python stack](#own-ipython)
+* Jupyter (former IPython) Notebook
+  * [I want to use a Jupyter Notebook (with Sage support)](#ipython-nb)
+  * [I want to use my own copy of Jupyter, which is part of my own Python stack](#own-ipython)
 
 * LaTeX
   * [I need to spell check my LaTeX documents](#latex-spelling)
@@ -102,7 +102,7 @@ The Quota pane in project settings list how much quota space you have in /scratc
 
 You can make individual files and folders public.  Pull up information for a file (click the info icon), and click on "Share Publicly".  Once you do this, simply share the URL that is displayed in the top of your browser when you look at the file (or directory).  Anybody else who views that link will see the file, and can create an account and copy it to their own project. 
 
-You can also publish IPython notebooks via a Publish button -- see [this video](http://youtu.be/QcOK-LRCW38).
+You can also publish Jupyter notebooks via a Publish button -- see [this video](http://youtu.be/QcOK-LRCW38).
 
 ### <a name="massive"/>Question: I would like to use SageMathCloud with my 300+ Calculus Students
 
@@ -207,7 +207,7 @@ Let's suppose the package is called `ggplot`.  Create a new Terminal in a projec
     sage -sh
     pip install --user ggplot
 
-Open the project's settings (the gear icon) and click "Restart Sage Worksheet Server" in the Restart section.  If you're using IPython Notebook you may also have to click "Restart Project Server".   Now ggplot should be available in any (restarted) worksheet (click the red restart icon in a worksheet to restart it).  The restart is necessary, since the worksheet server uses forking to reduce startup time of worksheets from 5 seconds to 0.1 seconds. 
+Open the project's settings (the gear icon) and click "Restart Sage Worksheet Server" in the Restart section.  If you're using Juoyter Notebook you may also have to click "Restart Project Server".   Now ggplot should be available in any (restarted) worksheet (click the red restart icon in a worksheet to restart it).  The restart is necessary, since the worksheet server uses forking to reduce startup time of worksheets from 5 seconds to 0.1 seconds. 
 
 To directly install your Python dependencies for your local user account,
 you can place your packages here: `$HOME/.local/lib/python2.7/site-packages/`.
@@ -228,14 +228,14 @@ You can also use %html in a similar way to the above, which also supports LaTeX.
 
 No graphical editor is available *yet* to edit %html cells, but I hope to change that soon.
 
-### <a name="own-ipython"/> Question: I want to use my own copy of IPython, which is part of my own Python stack
+### <a name="own-ipython"/> Question: I want to use my own copy of Jupyter, which is part of my own Python stack
 
-You can install *any* version of Python you want into your own project -- just download and build it locally, and install IPython (and whatever you want) into it. Then, make a directory "bin" in the home directory of your project and put a symlink to your ipython there, e.g.,
+You can install *any* version of Python you want into your own project -- just download and build it locally, and install Jupyter (and whatever you want) into it. Then, make a directory "bin" in the home directory of your project and put a symlink to your ipython there, e.g.,
 
     cd ~/bin/
     ln -s /path/to/your/ipython .
 
-In project settings, restart your project server (just to be sure), then make sure that when you type "ipython" on the command line, you get *your* ipython.   Then clicking on existing IPython notebooks or creating new ones (through the gui) should use *your* copy of ipython.  It just uses the "IPython" that is in the path, since ipython-notebook just sets up some options and runs "ipython notebook" (look at ~/.sagemathcloud/ipython-notebook).
+In project settings, restart your project server (just to be sure), then make sure that when you type "ipython" on the command line, you get *your* Jupyter. Then clicking on existing Jupyter notebooks or creating new ones (through the gui) should use *your* copy of Jupyter.  It just uses the "Jupyter" that is in the path, since ipython-notebook just sets up some options and runs "ipython notebook" (look at ~/.sagemathcloud/ipython-notebook).
 
 ### <a name="latex-spelling" /> Question: I need to spell check my LaTeX documents
 
@@ -407,18 +407,11 @@ If you want to do Sage development see <http://mathandhats.blogspot.com/2014/06/
 
 and fix whatever error you see.     
 
-### <a name="ipython-nb" /> Question: I want to use an IPython Notebook (with Sage support)
+### <a name="ipython-nb" /> Question: I want to use a Jupyter Notebook (with Sage support)
 
-Click "+New", then enter a filename and click `IPython Notebook`.   This is IPython, but enhanced with realtime synchronization.  You can also just run a standard IPython notebook server by typing `ipython-notebook start` in the Terminal and pointing your browser at the link that is displayed.  More precisely, the above command will output something like this
+Click "+New", then enter a filename and click `Jupyter Notebook`.   This is Jupyter, but enhanced with realtime synchronization.  You can also just run a standard Jupyter notebook server (no sync, not integrated into cloud) by (1) finding your project's id in project settings, then (2) visiting https://cloud.sagemath.com/[project_id]/port/jupyter (you will possibly have to refresh your browser if this takes too long the first time). Any collaborator on your project can securely use the Jupyter notebook server by visiting this link, but nobody else can.
 
-    ~/tmp$ ipython-notebook start
-     {"base": "/3702651d-9fbc-4e4e-b7ab-c10a79e34d3b/port/26686/", "pid": 6707, "port": 26686}
-
-This would mean that you should visit the url 
-
-     https://cloud.sagemath.com/3702651d-9fbc-4e4e-b7ab-c10a79e34d3b/port/26686/
-
-If you want to make IPython Sage-friendly, so the Sage preparser and library are available, type 
+If you want to make Jupyter Sage-friendly, so the Sage preparser and library are available, type 
 
      %load_ext sage
 
