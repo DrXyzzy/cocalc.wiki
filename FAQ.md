@@ -409,7 +409,11 @@ and fix whatever error you see.
 
 ### <a name="ipython-nb" /> Question: I want to use a Jupyter Notebook (with Sage support)
 
-Click "+New", then enter a filename and click `Jupyter Notebook`.   This is Jupyter, but enhanced with realtime synchronization.  You can also just run a standard Jupyter notebook server (no sync, not integrated into cloud) by (1) finding your project's id in project settings, then (2) visiting https://cloud.sagemath.com/[project_id]/port/jupyter (you will possibly have to refresh your browser if this takes too long the first time). Any collaborator on your project can securely use the Jupyter notebook server by visiting this link, but nobody else can.
+Click "+New", then enter a filename and click `Jupyter Notebook`.   This is Jupyter, but enhanced with realtime synchronization.  You can also just run a standard Jupyter notebook server (no sync, not integrated into cloud) by 
+1. finding your project's id in project settings, then
+2. visiting https://cloud.sagemath.com/[project_id]/port/jupyter (you will possibly have to refresh your browser if this takes too long the first time). 
+
+Any collaborator on your project can securely use the Jupyter notebook server by visiting this link, but nobody else can.
 
 If you want to make Jupyter Sage-friendly, so the Sage preparser and library are available, type 
 
