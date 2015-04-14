@@ -63,8 +63,10 @@
 
 ### <a name="com"/>Question: May I use SageMathCloud for commercial purposes?
 
-Yes, you are allowed to use SMC for commercial purposes for free subject to terms of usage.  I would very much appreciate it if you report bugs and share ideas for improvements to SMC that you might have, since at present that is the best way for you to contribute back (email: wstein@uw.edu).   Similar commercial use of SMC by a broader community could help in the long run to provide a source of more longterm sustainability for SMC, and I greatly value your feedback.  Please note that this permission could change in the future, since I don't know exactly what will happen longterm regarding the resources I have available.   But for now, definitely go for it!     
+NO.   You may **not** use free SMC projects for non-academic commercial purposes (for personal or company gain) as explained in the [terms of service](https://cloud.sagemath.com/policies/terms.html).  All free SMC projects run on hardware owned and hosted by University of Washington, and are subject to [UW Administrative Policy Statement47.2](http://www.washington.edu/admin/rules/policies/APS/47.02.html), which includes statements such as "communications resulting from University computers and equipment may be subject to disclosure under the Public Records Act, in litigation involving the University, or for audit purposes."
 
+Sometime in Spring 2015 we anticipate that there will be a for-pay option to create SMC projects that may be used for commercial purposes.
+ 
 ### <a name="limits"/>Question: I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?
 
 Open your project and click on Settings.  The default limitations are listed under "Quotas" in the lower left.  These can be raised, as mentioned there.  Notes:
