@@ -626,7 +626,7 @@ A mode xxx specified by %xxx in the first line of a cell in SageMathCloud is jus
 
 FriCAS can generate output that is (almost) compatible with Markdown format.
 
-For example use this new mode a cell with the following contents:
+For example you can use this new mode in a cell with the following contents:
 
     %fricas_tex
     )set output algebra off
@@ -634,7 +634,7 @@ For example use this new mode a cell with the following contents:
     )set output tex on
     sqrt(2)/2+1
 
-will display will evaluate 'sqrt(2)/2+1' and display the result in both LaTeX format and MathML formats (in a MathML capable browser).
+This will evaluate 'sqrt(2)/2+1' and display the result in both LaTeX format and MathML formats (in a MathML capable browser).
 
 **Note:** The current version of Sage (6.6 and earlier) requires a [patch](https://github.com/billpage/sage/commit/237df92ef4e6b5117654f3a3ff71b4aa10b0aa36#diff-60c84efff9cc620d4d8bbd8110321ffd) to correct a bug in the fricas/axiom interface.
 
