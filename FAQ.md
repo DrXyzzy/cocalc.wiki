@@ -26,6 +26,7 @@
   * [I would like to use R in a Sage Worksheet](#useR)
   * [I would like to use Julia in a Sage Worksheet](#useJulia)
   * [I would like to nicely display a combinatorial object in a worksheet](#tikz)
+  * [I would like to use a customized version of FriCAS in a worksheet](#fricas)
 
 * Jupyter (former IPython) Notebook
   * [I want to use a Jupyter Notebook (with Sage support)](#ipython-nb)
@@ -595,6 +596,14 @@ How to draw nice latex/tikz-based combinatorial objects in a SageMathCloud works
 
 Why?  The (awesome) rendering the combinatorics people have implemented for their objects depends on the tikz latex package.  Tikz is not at all supported by Mathjax, which is the web-based latex renderer used by the show command.  Tikz-using rendering will not work with any web based renderer yet, until somebody implements a tikz package for mathjax.  What the above does is instead run latex on the server, convert the result to an image, and display it.  
 
+
+### <a name="fricas"> Question: I would like to use a customized version of FriCAS in a worksheet
+
+The following Sage/Python command modifies the PATH variable to include $HOME/bin. Sage looks for the fricas executable in this PATH:
+
+    os.environ['PATH'] = '%s/bin:%s'%(os.environ['HOME'],os.environ['PATH'])
+
+Restart the worksheet to make sure the new version of FriCAS is started.
 
 
 ### Question: I want to XXX, but I don't see XXX above.
