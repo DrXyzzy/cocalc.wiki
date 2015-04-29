@@ -27,6 +27,7 @@
   * [I would like to use Julia in a Sage Worksheet](#useJulia)
   * [I would like to nicely display a combinatorial object in a worksheet](#tikz)
   * [I would like to use a customized version of FriCAS in a worksheet](#fricas)
+  * [I would like nice typeset output from non-Sage modes in Sage Worksheet](#modes)
 
 * Jupyter (former IPython) Notebook
   * [I want to use a Jupyter Notebook (with Sage support)](#ipython-nb)
@@ -604,6 +605,36 @@ The following Sage/Python command modifies the PATH variable to include $HOME/bi
     os.environ['PATH'] = '%s/bin:%s'%(os.environ['HOME'],os.environ['PATH'])
 
 Restart the worksheet to make sure the new version of FriCAS is started.
+
+
+### <a name="modes"> Question: I would like nice typeset output from non-Sage modes in Sage Worksheet
+
+A mode xxx specified by %xxx in the first line of a cell in SageMathCloud is just a function xxx that takes the cell input as a string and does something visible with it. For example, the following function takes whatever the cell input is, executes the code in Fricas, performs some simple substitutions on the FriCAS output and then displays it using Markdown:
+
+    %sage
+    def fricas_tex(s):
+        import re
+        t = fricas.eval(s)
+        t=re.compile(r'\r').sub('',t)
+        # mathml overbar
+        t=re.compile(r'&#x000AF;').sub('&#x203E;',t,count=0)
+        # cleanup FriCAS LaTeX
+        t=re.compile(r'\\leqno\(.*\)\n').sub('',t)
+        t=re.compile(r'\\sb ').sub('_',t,count=0)
+        t=re.compile(r'\\sp ').sub('^',t,count=0)
+        md(t, hide=False)
+
+FriCAS can generate output that is (almost) compatible with markdown format. Using this new mode a cell with the following contents:
+
+    %fricas_tex
+    )set output algebra off
+    )set output mathml on
+    )set output tex on
+    sqrt(2)/2+1
+
+will display will evaluate 'sqrt(2)/2+1' and display the result in both LaTeX format and MathML formats (in a MathML capable browser).
+
+**Note: The current version of Sage (6.6 and earlier) require a [patch](https://github.com/billpage/sage/commit/237df92ef4e6b5117654f3a3ff71b4aa10b0aa36#diff-60c84efff9cc620d4d8bbd8110321ffd) to correct a bug in the fricas/axiom interface.**
 
 
 ### Question: I want to XXX, but I don't see XXX above.
