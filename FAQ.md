@@ -75,7 +75,7 @@ Open your project and click on Settings.  The default limitations are listed und
 
 1. The Virtual Machines get rebooted regularly -- probably about once per week.  You can check if a VM rebooted by typing "uptime".   crontab files are persistent, unless your project moves from one machine to another, which can happen in case of machine failure. 
 
-3. If a project isn't used (via the web-based UI) for the idle time (by default 3 hours), then all processes in that project are terminated.   It's easy for me to raise this idle timeout if necessary -- email me at help@sagemath.com. 
+3. If a project isn't used (via the web-based UI) for the idle time (by default 3 hours), then all processes in that project are terminated.   It's easy for me to raise this idle timeout if necessary -- email us WITH THE LINK TO YOUR PROJECT at help@sagemath.com. 
 
 ### <a name="top"/>Question: I want to see all processes running in my project
 
@@ -204,7 +204,7 @@ If you just want an http view of your files, use the raw servers, which is alrea
   
 ### <a name="pip"/> Question: How can I install Python packages from <https://pypi.python.org/pypi>  using pip? 
 
-NOTE: Temporarily, due to people launching attacks from SMC, using `pip install --user` is unlikely to work, unless you get network access turned on for your project.  Email help@sagemath.com if you need anything installed, or have a good reason to need network access (include project's id). 
+NOTE: Temporarily, due to people launching attacks from SMC, using `pip install --user` is unlikely to work, unless you get network access turned on for your project.  Email A LINK TO YOUR PROJECT to help@sagemath.com if you need anything installed, or have a good reason to need network access (include project's id). 
 
 Let's suppose the package is called `ggplot`.  Create a new Terminal in a project (+New-->Terminal) and type
 
@@ -391,7 +391,7 @@ To build, do the following in your terminal (no need to worry about screen or tm
 
     tar xvf sage-6.4.rc1.tar.gz; cd sage-6.4.rc1; export MAKE="make -j8"; make
 
-**WARNING:** In fact, building can easily take more than 2 hours.  However, by default SageMathCloud projects have an idle timeout that is about 2 hours.  If you aren't editing files in the project, your build will get killed part of the way through.   If you're doing legit Sage development, email help@sagemath.com and he'll increase the idle timeout so you can easily build Sage.
+**WARNING:** In fact, building can easily take more than 2 hours.  However, by default SageMathCloud projects have an idle timeout that is about 2 hours.  If you aren't editing files in the project, your build will get killed part of the way through.   If you're doing legit Sage development, email THE LINK TO YOUR PROJECT to help@sagemath.com and he'll increase the idle timeout so you can easily build Sage.
 
 After doing that, do this in the terminal:
 
@@ -479,7 +479,7 @@ Then you can install packages as usual
 
         `install.packages('packagename')`
 
-Note that you may need to request that network access be enabled for your project (email: help@sagemath.com). 
+Note that you may need to request that network access be enabled for your project (email: help@sagemath.com with THE LINK TO YOUR PROJECT ). 
 
 ### <a name="useR" /> Question: I would like to use R in a Sage Worksheet.
 
@@ -641,4 +641,4 @@ This will evaluate 'sqrt(2)/2+1' and display the result in both LaTeX format and
 
 ### Question: I want to XXX, but I don't see XXX above.
 
-Do not hesitate to email help@sagemath.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud>
+Do not hesitate to email THE LINK TO YOUR PROJECT TO help@sagemath.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud>
