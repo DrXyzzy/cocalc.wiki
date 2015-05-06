@@ -73,15 +73,15 @@ Sometime in Spring 2015 we anticipate that there will be a for-pay option to cre
 
 Open your project and click on Settings.  The default limitations are listed under "Quotas" in the lower left.  These can be raised, as mentioned there.  Notes:
 
-1. The Virtual Machines get rebooted regularly -- probably about once per week.  You can check if a VM rebooted by typing "uptime".   crontab files are persistent, unless your project moves from one machine to another, which can happen in case of machine failure. 
+1. The Virtual Machines may get rebooted regularly -- probably about once per week.  You can check if a VM rebooted by typing "uptime".   crontab files are persistent, unless your project moves from one machine to another, which can happen in case of machine failure. 
 
-3. If a project isn't used (via the web-based UI) for the idle time (by default 3 hours), then all processes in that project are terminated.   It's easy for me to raise this idle timeout if necessary -- email us WITH THE LINK TO YOUR PROJECT at help@sagemath.com. 
+3. If a project isn't used (via the web-based UI) for the idle timeout (as listed in quotas), then all processes in that project are terminated and the user is removed (so ssh into the project also is not possible).   It's easy for me to raise this idle timeout if necessary -- email us WITH THE LINK TO YOUR PROJECT at help@sagemath.com. 
 
 ### <a name="top"/>Question: I want to see all processes running in my project
 
 Type exactly the following in a full terminal (+New--> Terminal) to see all processing running in a project (note the back ticks!):
 
-    top -u `whoami`
+    htop -u `whoami`
 
 You can kill things, etc.  See <http://linux.die.net/man/1/top>
 
@@ -92,15 +92,11 @@ Type exactly the following in a full terminal (+New--> Terminal):
     smem -tk
 
 It lists all processes and the bottom line shows the total sum.
-The last `RSS` column is probably the most interesting one, for more consult `man smem`.
+The last `RSS` column is probably the most interesting one, for more consult `man smem`.   The total used memory is also listed under 'Project usage and quotas" in project settings. 
 
 ### <a name="scratch"/>Question: I want some scratch space
 
-The directory `/scratch` is a ZFS filesystem (at least 64GB) that is never snapshotted.  You can write files there if you need some extra space, and there is insufficient quota in your project.  However, if your project moves to another host (e.g., if this host goes down) then the scratch that you were using is no longer accessible.   If you type this in a terminal, you will get a clickable link in the file browser that lets you navigate to /scratch:
-
-    ln -s /scratch .
-
-The Quota pane in project settings list how much quota space you have in /scratch.
+Use /tmp.  Files in /tmp may be deleted at any time, and aren't backed up.
 
 ### <a name="public"/>Question: How can I create public projects on SageMathCloud?
 
