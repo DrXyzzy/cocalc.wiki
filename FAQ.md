@@ -378,20 +378,22 @@ See the discussion about worksheet servers in the next FAQ question below.  Also
 
 ### <a name="own-sage"/> Question: I want to use my own custom built-from-source copy of Sage (takes hours)
 
-Open a Terminal.  Grab the source tarball (which takes maybe 5 seconds to download).  For example, to get a recent beta
+Open a Terminal.  Grab the source tarball (which takes maybe 5 seconds to download).  For example, to get a recent beta (from http://www.sagemath.org/download-latest.html):
 
-    wget http://sage.math.washington.edu/home/release/sage-6.4.rc1.tar.gz
+    wget http://mirror.clibre.uqam.ca/sage/devel/sage-6.7.beta4.tar.gz
+
+**Sage versions up to and including sage-6.6 won't build due to issues with libgd.**
 
 You can browse <http://sage.math.washington.edu/home/release/> to find recent releases and testing versions.
 To build, do the following in your terminal (no need to worry about screen or tmux, of course, since sessions are persistent even if your browser leaves), and check back in about 2 hours:
 
-    tar xvf sage-6.4.rc1.tar.gz; cd sage-6.4.rc1; export MAKE="make -j8"; make
+    tar xvf sage-6.7.beta4.tar.gz && cd sage-6.7.beta4 && export MAKE="make -j4"; make
 
-**WARNING:** In fact, building can easily take more than 2 hours.  However, by default SageMathCloud projects have an idle timeout that is about 2 hours.  If you aren't editing files in the project, your build will get killed part of the way through.   If you're doing legit Sage development, email THE LINK TO YOUR PROJECT to help@sagemath.com and he'll increase the idle timeout so you can easily build Sage.
+**WARNING:** In fact, building can easily take more than 2 hours.  However, by default SageMathCloud projects have an idle timeout that is about 1 hour.  If you aren't editing files in the project, your build will get killed part of the way through.   If you're doing legit Sage development, email THE LINK TO YOUR PROJECT to help@sagemath.com and we will increase the idle timeout so you can easily build Sage.  Also, you can always just restart the sage build process.   There are also potential disk space issues (unless you build in /tmp). 
 
 After doing that, do this in the terminal:
 
-    cd; mkdir -p bin; cd bin; ln -s ~/sage-6.4.rc1/sage .
+    cd; mkdir -p bin; cd bin; ln -s ~/sage-6.7.beta4/sage .
 
 Then restart your worksheet server (in project settings).  Then for that project, you'll have your own 100% customizable copy of Sage; and moreover, when I upgrade the system-wide Sage, your project isn't impacted at all -- that sort of stability is a major win for some people.   This also uses little extra disk space in my backups/snapshots, because of de-duplication.   You can of course also install any custom packages you want into this copy of Sage.   You can also help improve Sage: <http://www.sagemath.org/doc/developer/>
 
