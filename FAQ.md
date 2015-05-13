@@ -65,9 +65,9 @@
 
 ### <a name="com"/>Question: May I use SageMathCloud for commercial purposes?
 
-NO.   You may **not** use free SMC projects for non-academic commercial purposes (for personal or company gain) as explained in the [terms of service](https://cloud.sagemath.com/policies/terms.html).  All free SMC projects run on hardware owned and hosted by University of Washington, and are subject to [UW Administrative Policy Statement47.2](http://www.washington.edu/admin/rules/policies/APS/47.02.html), which includes statements such as "communications resulting from University computers and equipment may be subject to disclosure under the Public Records Act, in litigation involving the University, or for audit purposes."
+(Updated May 13, 2015).
 
-Sometime in Spring 2015 we anticipate that there will be a for-pay option to create SMC projects that may be used for commercial purposes.
+**YES**.   You may use all SMC projects for commercial purposes (e.g., "for personal or company gain").  SMC runs entirely on Google Compute Engine Virtual Machines that are paid for by a private company (SageMath, Inc.).   Also, all data is stored and offsite backups are done on hardware owned by SageMath, Inc.
  
 ### <a name="limits"/>Question: I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?
 
