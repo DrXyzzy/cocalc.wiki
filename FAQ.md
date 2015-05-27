@@ -359,15 +359,15 @@ Note that undo is also available by default through other key bindings, like C-x
 Hence, use `~/.bashrc` to customize your setup,
 and you can also use `~/.bash_aliases` for your aliases (see `~/.bashrc`).a
 
-### <a name="own-sage-bin" /> Question: I want to use my own Sage binary (takes 2 minutes)
+### <a name="own-sage-bin" /> Question: I want to use my own copy of Sage (takes 6 minutes)
 
-Make sure you have at least 6GB disk space (look at quotas in project settings -- if you don't, don't want to upgrade, and are just playing around, cd to `/tmp` instead), then extract the latest binary from `/usr/local/sage/current/binaries`, e.g.,
+Make sure you have at least 6GB disk space (look at quotas in project settings -- if you don't, don't want to upgrade, and are just playing around, cd to `/tmp` instead), then type
 
-     tar xf /usr/local/sage/binaries/sage-6.7-x86_64-Linux.tar.gz
+     install-latest-sage-release   
 
-Finally, type
+Then type this, assuming the name of the install you just got is sage-6.7:
 
-    cd; mkdir -p bin; cd bin; ln -sf ~/sage-6.7-x86_64-Linux/sage .
+    cd; mkdir -p bin; cd bin; ln -sf ~/sage-6.7/sage .
 
 See the discussion about worksheet servers in the next FAQ question below.  Also, now that you have your own copy of Sage, you can change anything in Sage!  Do so, send us patches, etc.  See  <http://www.sagemath.org/doc/developer/> for step-by-step instructions.
 
