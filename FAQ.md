@@ -636,7 +636,7 @@ This will evaluate 'sqrt(2)/2+1' and display the result in both LaTeX format and
 
 **Note:** The current version of Sage (6.6 and earlier) requires a [patch](https://github.com/billpage/sage/commit/237df92ef4e6b5117654f3a3ff71b4aa10b0aa36#diff-60c84efff9cc620d4d8bbd8110321ffd) to correct a bug in the fricas/axiom interface.
 
-### <a name="#backup"/> Question: How is SageMathCloud backed up?
+### <a name="backup"> Question: How is SageMathCloud backed up?
 
 Here's the current (as of May 2015) backup system:
 
@@ -650,12 +650,13 @@ saved (so every 5 minutes when actively used).
 snapshots saved for years (but trimmed over time).
 
 4. Every 8 hours an incremental tarball is made of modified projects
-and saved in a Google cloud storage nearline bucket (which costs only
+and saved in a Google cloud storage nearline bucket (which costs me
 $0.01/GB/month).
 
 5. At least once per week (and usually once per day), I rsync the new
 incremental tarballs to an encrypted USB drive, which is usually not
-connected to the internet (and with my personally in most cases).
+connected to the internet (and with my personally in most cases).  
+This costs me $0.12/GB in bandwidth.
 
 6. Once per week I rsync that usb drive to another encrypted USB
 drive, which sits on a shelf in my house.
