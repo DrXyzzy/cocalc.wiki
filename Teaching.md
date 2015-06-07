@@ -1,0 +1,158 @@
+Link should (if possible) point to the (public) course page and indicate, *what*, *who* and *where* is taught.
+
+## SMC in Teaching
+
+(Either used directly for teaching or mentioned to be helpful/supplemental)
+
+### Summer 2015
+
+1. [Topics in Algebra & Combinatorics](https://faculty.lawrence.edu/corrys/teaching/topics-in-algebra-combinatorics/) - [Scott Corry](https://faculty.lawrence.edu/corrys/) - Lawrence Univ, WI
+
+### Winter/Spring 2015
+
+1. [MC140-2 Matematicas I](https://www.u-cursos.cl/ciencias/2015/1/MC140/2/historial/) - Sergio Muñoz V. - Chile
+1. [MasterMath Cryptology Course - Part II Cryptanalysis](http://marc-stevens.nl/research/mastermath/2015/) - [Marc Stevens](http://marc-stevens.nl/) - Centrum Wiskunde & Informatica, NL
+1. [MATH 2500 Linear Algebra](http://math.uni.edu/~leemh/Sage.pdf) - [Min Ho Lee](http://math.uni.edu/~leemh/) - Univ Northern Iowa
+1. [UW Math 309 E Differential Equations](http://www.math.washington.edu/~zsamboki/309e/index.html) - Pál Zsámboki - UW, WA
+1. [TCSS 321 Discrete Structures 1](http://faculty.washington.edu/rvanderp/Teaching/321Spring_15/Current_Course.html) - [
+Ruth Vanderpool](http://faculty.washington.edu/rvanderp/index.html) - UW Tacoma, WA
+1. [Probability 2015-1](https://sites.google.com/site/juanpablourrea/probabilidad20151/links) - Juan Pablo Urrea Duque - Universidad de Antioquia, Colombia
+1. [Math 307 - Introduction to Proof](http://pages.uoregon.edu/schopier/theinstructions.pdf) - [Andrew Schopieray](http://pages.uoregon.edu/schopier) - Univ Oregon
+1. [Научное программирование и Sage (Scientific programming and Sage)](http://uneex.ru/LecturesCMC/PythonDevelopment2015/04_Sage) - George Kuryachii and Paul Sutyrin - Computational Mathematics and Cybernetics, Moscow State Univ
+1. [Math 1700 - Mathematical Modeling](http://www.hanbommoon.net/math-1700/) - Han-Bom Moon - Fordham University, NY
+1. [Matematyka dla Ciekawych Świata (Interesting Mathematics for the World)](http://students.mimuw.edu.pl/~ps347232/mdcs/) - Pawełka Samoraj - Warsaw Centre for Mathematical Sciences, PL
+1. [CS110 -- Combinatorics for Computer Science 1](https://personal.cis.strath.ac.uk/einar.steingrimsson/cs110/3problems.pdf) - Einar Steingrmsson - [University of Strathclyde](http://combinatorics.cis.strath.ac.uk/)
+1. [Application of Modular Arithmetic using Sage](http://lor.idiglearning.org/unlicensed/Science/IdahoSpaceScholars/Academy/2012IDLASEMA/Module2/Unit4/Lessons/U4CryptologyModularArithmeticL7/U4CryptologyModularArithmeticL76.html) - Idaho Digital Learning Academy
+1. [Math 0430: Abstract Algebra](http://www.math.pitt.edu/~frank/0430/) - Frank Beatrous - Univ. Pittsburgh
+1. [Wstęp do rachunku prawdopodobieństwa (Introduction to probability)](http://psniady.faculty.wmi.amu.edu.pl/127.0.0.1/index49f4.html) - Peter Swarthy - Univ Adama Mickiewicza, PL
+1. [AMATH (4,5)83 - High-Perfomance Scientific Computing](https://catalyst.uw.edu/workspace/hetmaniu/49104/359915) - Ulrich Hetmaniuk - UW
+1. [MAT 2680: Differential Equations](https://openlab.citytech.cuny.edu/2015-spring-mat-2680-reitz/) - OpenLab NYCCT
+1. [Algebra I](http://uosis.mif.vu.lt/~drungilas/Destymas/AlgebraI/) - Paulius Drungilas - Univ Vilnius, LT
+1. [Math 301: Fundamentals of Mathematics](http://web02.gonzaga.edu/faculty/axon/301/) - Gonzaga University
+1. [Mathematics with Computers (Finnish)](http://hylblog.edu.hel.fi/wpmu/mrahikka/2015/03/03/matematiikkaa-tietokoneella-ja-sagella/) - [Helsingin yhteislyseo (High School course in Finland)](http://hyl.fi)
+1. [Math 204B: Algebraic Number theory](http://math.ucsd.edu/~kedlaya/math204b/ps1.pdf) - [Kiran Sridhara Kedlaya](http://www.math.ucsd.edu/~kedlaya/) - UC SanDiego
+1. [MA1S12: Calculus with applications for Scientists](http://www.maths.tcd.ie/~mozgovoy/2015_MA1S12/index.html) - [Sergey Mozgovoy](http://www.maths.tcd.ie/~mozgovoy/index.html) - Trinity College, IE
+1. [MATH 374: Mathematical Modeling](http://math.otterlabs.org/math374/files/math374_read04.pdf) - [Michael B. Scott](http://mathoffline.csumb.edu/mbscott/) - California State Univ.
+1. [MATH 324B: Advanced Multivariable Calculus](http://www.math.washington.edu/~clenagh/324spr14/index.html) - [Graham Clenaghan](http://www.math.washington.edu/~clenagh/) - UW, WA, USA
+1. [Įvadas į algebrinę skaičių teorijąDirbsime pagal knygą - Introduction to algebraic number theory](http://uosis.mif.vu.lt/~drungilas/Destymas/Ivadas_i_algebrine_ST/Algebrine_skaiciu_teorija.html) - [Paulius Drungilas](http://uosis.mif.vu.lt/~drungilas/English/index_en.html) - Vilnius University, LTU
+1. [M202: Linear Algebra and Probability](http://vincematsko.com/Spring2015/M202/2015S_LinAlg.html)  - [Vincent Matsko](http://vincematsko.com/) - Univ San Francisco
+1. Computer science and mathematics projects for first year students: https://www.lri.fr/~pons/projet-maths-info.php - Université Paris Sud, France
+1.  Math 260 "Introduction to Abstract Mathematics", Dr. Margaret Symington, Mercer University
+1. [M110: Calculus II](http://vincematsko.com/Spring2015/M110/2015S_CalcII.html) - [Vincent Matsko](http://vincematsko.com/) - Univ San Francisco
+1. [Math4100: Differential Equations](http://math.missouri.edu/~woodad/4100/) - [Aaron Wood](http://www.math.missouri.edu/~woodad/) - Univ Missouri
+1. [EdX TOPOCMx: Topology in Condensed Matter Physics - tying quantum knots](https://www.edx.org/course/topology-condensed-matter-tying-quantum-delftx-topocmx) run in parallel in [TU Delft](http://casimir.researchschool.nl/topology-in-condensed-matter-2450.html) by [Anton Akhmerov](http://antonakhmerov.org) and [Univ Maryland](https://myelms.umd.edu/courses/1143507/assignments/syllabus) by [Jay Sau](http://www2.physics.umd.edu/~jaydsau/)
+1. [Math 400 Just Enough Python for Numerical Analysis](http://tetrahedra.net/m400/index.html) - David Sklar and Bruce Cohen - San Francisco State
+1. [MAT 211-01 Multivariable Calculus (Calculus III)](http://math.csudh.edu/~gjennings/) - [George Jennings](http://math.csudh.edu/~gjennings/) - California State Univ
+1. [MAT 411-01 Mathematical Modeling](http://math.csudh.edu/~gjennings/) - [George Jennings](http://math.csudh.edu/~gjennings/) - California State Univ
+1. [Math 307A: Intro to Differential Equations](http://www.math.washington.edu/~jstarx/classPages/WIN2015/Info.html) - [Jim Stark](http://www.math.washington.edu/~jstarx/Homepage/About_Me.html) - UW, WA
+1. [Math 364 - Principles of Optimization](http://math.wsu.edu/faculty/tasaki/Classes/Math364/Math364.html) - [Tom Asaki](http://www.math.wsu.edu/faculty/tasaki/) - Washington State Univ
+1. [Calculus 4, MATH 226](http://facstaff.bloomu.edu/sgross/teaching/2015Spring/calc4/calc4.html) - [Samuel S. Gross](http://facstaff.bloomu.edu/sgross/) - Bloomsburg Univ. PA
+1. [Introduction to Scientific Computing, MTAT.08.025](https://courses.cs.ut.ee/user/lang/en?redirect=%2F2015%2Fisc%2Fspring) - [Eero Vainikko](http://www.ut.ee/~eero) - University of Tartu, Estonia
+1. [Optimización combinatoria, MATE 3716/4716](http://matematicas.uniandes.edu.co/~ef.rincon/optcomb/) - [Felipe Rincón](http://matematicas.uniandes.edu.co/~ef.rincon/index.html) - Universidad de los Andes, CO
+1. [CIS 194: Introduction to Haskell](http://www.seas.upenn.edu/~cis194/resources.html) - [Noam Zilberstein](http://www.cis.upenn.edu/~noamz/) - UPenn
+1. [Differential Equations with Linear Algebra](https://udmmath3720w15.wordpress.com/2015/01/13/homework-for-wednesday-114/) - Ioannis Souldatos - Univ. of Detroit Mercy
+1. [Calculus II Lab - Math 206-002](http://www2.hawaii.edu/~wissman/math206.html) - [Brian Wissman](http://www2.hawaii.edu/~wissman/) - Hawaii.edu
+1. [Nonlinear Dynamics 1: Geometry of Chaos, experimental MOOC](http://chaosbook.org/course1/index.html) - Predrag Cvitanović - Georgia Inst. of Techn.
+1. [MATE5403 Tieteellinen laskenta I (Scientific Computing I)](http://users.utu.fi/ripekl/MATE5403/index.html) - [Riku Klen](http://users.utu.fi/ripekl/) - Univ. Turku, FI
+1. [Math 4100 — Introduction to Number Theory](http://ccjohnson.org/math4100/) - C C Joohnson - Clemson Univ.
+1. [PHYS 250 -  	Craig J Copi](http://www.phys.cwru.edu/courses/p250/) - Case Western Reserver Univ.
+1. [Finance 4480 - Derivatives Markets](http://broughtj.github.io/teaching/FIN4480/syllabus/) - Tyler J. Brough - Utah State Univ.
+1. [Math 480: Topics in Modeling](http://www.math.washington.edu/~billey/classes/480/) - [Sara Billey](http://www.math.washington.edu/~billey) - UW
+1. [Mathematical Computing (Math 255)](http://www.people.vcu.edu/~clarson/) -  Craig E Larson - Virginia Commonwealth University
+1. [Intro to Algebraic Geometry (Math 591)](http://www.people.vcu.edu/~clarson/) - Craig E Larson - Virginia Commonwealth University
+1. [Math 104B: Number Theory II](http://math.ucsd.edu/~alina/104b/) - [Alina Bucur](http://math.ucsd.edu/~alina/) - UC SanDiego
+1. [Conservation Laws and Finite Volume Methods, Applied Math 574](http://faculty.washington.edu/rjl/classes/am574w2015/index.html) - [Randall J. LeVeque](http://faculty.washington.edu/rjl/) - UW
+1. [Introduction to Mathematical Reasoning](http://teaching.danaernst.com/mat220s15/) - [Dana Ernst](http://danaernst.com) - Northern Arizona University
+1. [M107: Math Explorations - The Mathematics of Modern Secure Communication](http://community.plu.edu/~edgartj/jterm/m107.html) - [Tom Edgar](http://community.plu.edu/~edgartj/) - PLU
+1. [18.783 - Elliptic Curves](http://math.mit.edu/classes/18.783/index.html) - [Andrew Sutherland](http://math.mit.edu/~drew/) - MIT
+1. [Finance 6320 - Computational Methods](http://broughtj.github.io/teaching/FIN6320/syllabus/) - [Tyler J. Brough](http://broughtj.github.io/) - Utah State Univ.
+1. [MATH 210 - Introduction to Mathematical Computing](https://wiki.math.ubc.ca/mathbook/M210/Main_Page) - Carmen Bruni  - Univ. of British Columbia
+1. [MATH 182: Algorithms](https://ccle.ucla.edu/course/view/15W-MATH182-1) - [Alejandro Morales](https://sites.google.com/a/g.ucla.edu/ahmorales/) - UCLA
+1. [MATH 180: The symmetric group, symmetric functions and computer exploration](https://www.math.ucdavis.edu/~anne/WQ2015/180.html) - Anne Schilling - UC Davis
+1. Global Health 590: Selected Topics in Global Health - University of Washington - [Abraham D. Flaxman](http://globalhealth.washington.edu/faculty/abraham-flaxman)
+1. [American Indian Studies 475A: Environmental Issues on Indigenous Homelands](http://claritalb.org/edu/2015/winter/ais475a/) - University of Washington - [Clarita Lefthand](http://claritalb.org)
+1. [MATH 180: The symmetric group, symmetric functions and computer exploration - UC Davis - Anne Schilling](https://www.math.ucdavis.edu/~anne/WQ2015/180.html)
+1. [ESS 544: Applied Tsunami Hazard Science - University of Washington - Frank I Gonzalez](http://www.ess.washington.edu/dwp/people/profile.php?name=gonzalez--frank); *A broad introductory overview of tsunami science and physical, social, and economic impacts of tsunami hazards. Designed for scientific, engineering, earth-science professionals, and graduate students interested in tsunami hazard assessment, mitigation, or warning.*
+1. [Introduction to Discrete Mathematics](http://math.ucsd.edu/~jaisenbe/Teaching/MATH15A/index.html) - James Aisenberg - UC San Diego
+1. [Math 400: Numerical Analysis - San Francisco State University] (http://tetrahedra.net/m400/) David Sklar and [Bruce Cohen](http://tetrahedra.net)
+1. CSCI 360, Cryptography and Cryptanalysis.  Hunter Johnson - John Jay College, CUNY
+
+### Fall 2014
+
+1. [Fizikte Bilgisayar Uygulamaları (FİZ225)](https://cloud.sagemath.com/projects/64e4d665-3ef2-4240-9945-6337de991099/files/BENIOKU/BENIYAYINLA.sagews) - Mesut Karakoç - Akdeniz Üniversitesi
+1. [Calculus Math 31B - Taylor Dupuy - UCLA](http://www.math.ucla.edu/~dupuy/calc2fall2013/calc2.html)
+1. Mathematical Programming - [Henning Ulfarsson](http://staff.ru.is/henningu/) - [Reykjavik University](http://www.ru.is/)
+1. [Àlgebra Abstracta II (Abstract Algebra II) - Gabriel Cardona - Universitat de les Illes Balears](http://estudis.uib.cat/grau/matematiques/GMAT-P/20324)
+1. [Matemaattiset ohjelmistot opetuksessa, MATE5331 - Riku Klén - University of Turku, FI](http://users.utu.fi/ripekl/MATE5331/index.html)
+1. [Calcul Formel ISA 1 - Université de Pau et des Pays de l Adour, FR](https://webcampus.univ-pau.fr/courses/CALCULFORMELISA1/document/TP_Sage-Prise_en_Main.pdf)
+1. [Calculus 2502A - Advanced Calculus I - Martin Frankland - University of Western Ontario](http://www.math.uwo.ca/~mfrankla/Calc2502log.html)
+1. [Introduction to Quantum Field Theory - Volker Braun - University of Oxford, UK](http://vbraun.cc/qft/)
+1. [Calculus III - James M. Hammer, III  - Auburn University, AL](http://auburn.edu/~jmh0036/CurrentlyTeaching/F2014CalculusIII/)
+1. [MATH 265: Differential Equations & Linear Algebra - California State Univ Monterey Bay](http://math.otterlabs.org/math265/files/math265_sagecloudv01.pdf)
+1. [Computerorientierte Mathematik - Prof. Dr. Thomas Gerstner - Göthe Universität, Frankfurt, DE](http://www.uni-frankfurt.de/52690414/ECM_Blatt3.pdf)
+1. [Computing for Mathematics - Vincent Knight - Cardiff University](http://drvinceknight.github.io/Computing_for_mathematics/) - *My 150+ students are now actively using SMC.  This time last year I was running around in a panicked state rebooting servers and various other things as our local Sage Mathematical Software System server kept crashing. This year it's been completely painless with all the students using SageMathCloud.  Even had the opportunity to teach some markdown to some students and also heard of a group of 3 who were collaboratively writing revision notes using a shared +IPython notebook. Great tool.*
+1. [Applied Number Theory & Cryptography - M 343 L - Felipe Voloch - University of Texas](https://www.ma.utexas.edu/users/voloch/343L-14.html)
+1. [Linear Algebra - Math 2500 - Theron J Hitchman - University of Northern Iowa](http://theronhitchman.github.io/linear-algebra/syllabus/)
+1. [MAT 215, Lineer Cebir - Özer Öztürk - Mimar Sinan Güzel Sanatlar Üniversitesi](http://mat.msgsu.edu.tr/~ozer/215.html)
+1. [CISC 320 Introduction to Algorithms - Andy Novocin - University of Delaware](http://cs.prof.ninja/)
+1. [Computational Methods for Evolutionary Biologists - CSE 801](http://alproductions.us/CSE801/)
+1. [Introduction to Differential Equations - MAT 330 - Jeff Denny - Mercer](http://mat330denny.pbworks.com/w/page/62430893/FrontPage)
+1. [Cryptographic Mathematics - MA6011 - Bernd Kreussler - Mary Immaculate College, Limerick](http://maths.mic.ul.ie/kreussler/MA6011/)
+1. Algorithmische Zahlentheorie (Algorithmic Number Theory), at Universität Oldenburg by [Steffen Müller](http://www.uni-oldenburg.de/jan-steffen-mueller/)
+1. [Cryptography - Gabriel Chênevert - ISEN Lille, FR](https://dev.isen.fr/users/chenevert/crypto/)
+1. [MAT 193-01 Calculus II - George Jennings - Calif. State Univ.](http://math.csudh.edu/~gjennings/)
+1. [Математик 3](http://math-rchoi.blogspot.co.at/2014/09/smt103.html)
+1. [Théorie des nombres - Vincent Guirardel - Univ Rennes, Fr](http://perso.univ-rennes1.fr/vincent.guirardel/tdn/)
+1. [Math 243 - Codes and Cryptography - Jeremy Rouse - Wake Forest University, NC](http://users.wfu.edu/rouseja/F2014/243/index.html)
+1. [MTH 275: Linear Algebra - Tony Shaska - Oakland University](https://sites.google.com/a/shaska.org/t-shaska/home/clients/linear-algebra)
+1. [Computer Algebra (2014) - Diego Ruano -  Aalborg University](http://people.math.aau.dk/~diego/CompAlg2014.html)
+1. [Math 240 - Linear Algebra - Albert Schueller - Whitman College, WA](http://carrot.whitman.edu/240/)
+1. [Math 521: Computational and Applied Algebra - Shahed Sharif - California State University](http://webcache.googleusercontent.com/search?q=cache:HT3sGfla-kYJ:public.csusm.edu/ssharif/521/CoursePolicies521.pdf)
+1. [MATH 321: Statistics for the Experimentalist - Nathanial Burch - Gonzaga Univ, WA](http://web02.gonzaga.edu/faculty/burchn/MATH321_2014Fall/MATH321_2014Fall.html)
+1. [MATH 242 - Eric Errthum - Winona State Univ](http://course1.winona.edu/eerrthum/14Fall/14FallMath242.htm)
+1. [Calculus Lab - Aaron Tresham - Hawaii.edu](http://www2.hawaii.edu/~tresham/Math205%20Lab/math205lab.html)
+1. [MTH 225: Discrete Structures for Computer Science 1 - Robert Talbert - Grand Valley State University](http://teaching.proftalbert.com/mth225f14)
+
+### Summer 2014
+
+1. [David Ketcheson - HyperPython](http://www.davidketcheson.info/2014/05/28/hyperpython.html)
+1. [PH 237: Experimental Gravitational Wave Physics, Caltech](https://piazza.com/caltech/spring2014/ph237/home)
+1. [Math 271 - Differential Equations - Nathan Reff - Alfred Univ, NY](http://people.alfred.edu/~reff/MATH271/hw/)
+1. [MATH3120: Numerical Analysis  - Bernd Sing -  University of the West Indies, Cave Hill, Barbados](http://www.bb-math.com/bernd/sage/sage.html)
+1. [Computer Systems Security  - LJ Awuah -  University of Ghana](https://sites.google.com/a/staff.ug.edu.gh/cscd418-courseroom/coursecontents/lab-files/lab-exercises)
+
+### Spring 2014
+
+1. [MATH 4673/5673, Graph Theory and Social Networks - Kimball Martin - University of Oklahoma](http://www2.math.ou.edu/~kmartin/graphs/)
+1. [SM473, Projects in Cryptography, Codes, and Information Security - David Joyner - US Naval Academy](http://usna.edu/Users/math/wdj/teaching/sm473-capstone.php)
+1. [Advanced Linear Algebra (Math 420, Spring 2014) - Rob Beezer - UPS](http://buzzard.ups.edu/courses/2014spring/420s2014.html)
+1. [AMCS 252: Numerical Analysis of Differential Equations - David Ketcheson - KAUST](https://piazza.com/kaust.edu.sa/spring2014/amcs252/home) (see also [this blog post])(http://www.davidketcheson.info/2014/05/31/teaching_with_SMC.html)
+1. [MATH 847: Topics in Algebra: Modular forms and their arithmetic - Rob Harron -  U. Wisconsin](http://www.math.wisc.edu/~rharron/teaching/math847/)
+1. [Math 470: Communications and Cryptography - J. Maurice Rojas - Texas A&M](http://www.math.tamu.edu/~rojas/hqf470.html)
+1. [MATH 4530, Statistical Computing - Martin J. Mohlenkamp - OHIO University](http://www.ohio.edu/people/mohlenka/20142/4530-5530/)
+1. [Math 2060 — Calculus of Several Variables - Charles C. Johnson - Clemson](http://people.clemson.edu/~cj/math2060/sage.html)
+1. [Math 80220 Topics in Algebra 2 (Spring 2014) Introduction to Algebraic Number Theory - Andrei Jorza - Univ. of Notre Dame](http://www3.nd.edu/~ajorza/courses/2014s-m80220/index.html)
+1. [MA1003: Computing for Mathematics - Dr. Vincent Knight - Cardiff UK](http://drvinceknight.github.io/Computing_for_mathematics/Handouts/handout10.html)
+1. [Math 320 Numerical Analysis - Dr. Bryan Clair - SLU](http://math.slu.edu/~clair/numeric/)
+1. [MATH 308 L: Matrix Algebra With Applications - Bharathwaj Palvannan - UW](https://canvas.uw.edu/courses/883256/wiki/front-page)
+1. [CSE 891: Computational Techniques for Large-Scale Data Analysis for MSBA](http://alproductions.us/cse891/?p=16)
+1. [M107: Math Explorations - Tom Edgar - PLU](http://community.plu.edu/~edgartj/jterm/m107.html)
+1. [MTH 325: Discrete Structures for Computer Science 2 - Robert Talbert - Grand Valley State University](http://teaching.proftalbert.com/mth325w14)
+
+
+### Fall 2013
+
+1. [Math 255 + 501 - Craig Larson - Virginia Commonwealth University](http://www.people.vcu.edu/~clarson/)
+1. [Math 122 - John Ringland (?) - Buffalo, NY](http://copper.math.buffalo.edu/122/)
+1. [Linear Algebra Math 290A&B - Bob Beezer - U of Puget Sound, Tacoma, WA, USA](http://buzzard.pugetsound.edu/courses/2013fall/290f2013.html)
+1. [Mathematics 18.782 - Arithmetic Geomety - Andrew Sutherland - MIT, USA](http://math.mit.edu/classes/18.782/links.html)
+1.  [Mathematical Methods - Killian O'Brien](http://killianobrien.github.io/analytical-methods/multi-var-calculus-01.html)
+1. [Kryptographie - Andre Chatzistamatiou - Universität Duisburg-Essen, DE](http://www.uni-due.de/~bm0065/teaching/ws1314/)
+1. [Mathematics for Scientists/MA1S11 - Tristan McLoughlin - Trinity College Dublin, UK](http://www.maths.tcd.ie/~tristan/MA1S1/index.html)
+1. [Math 242: Calculus II - University of Hawaii at Manoa, USA](http://math.hawaii.edu/~marriott/teaching/fall2013/math242/sage.html)
+1. [MTH 325: Discrete Structures for Computer Science 2 - Robert Talbert](http://teaching.proftalbert.com/mth325w14/)
+1. [MA 213 001-004 - Calculus III - Uwe Nagel - Kentucky University](http://www.ms.uky.edu/~uwenagel/CALC-III-f13/calc-III-f13.html)
+1. [ESCI 7403 Advanced Topics: Computatinal Methods for Geodynamics - Eunseo Choi - U. of Memphis, TN](http://www.ceri.memphis.edu/people/echoi2/esci7403/)
+1. [Math 124 - Greg Warrington - CEMS, University of Vermont](http://www.cems.uvm.edu/~gswarrin/math124/)
+1. [Math 724: Enumerative Combinatorics - Jeremy Martin](http://math.ku.edu/~jmartin/math724/)
+1. [Calculus, Univ. of Pittsburgh, USA](http://calculus.math.pitt.edu/)

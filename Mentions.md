@@ -1,0 +1,18 @@
+## Articles about SMC
+
+Blogs:
+
+* [2014-01-03, I-Programmer: Free SageMath Cloud Python and Symbolic Math](http://i-programmer.info/news/202-number-crunching/6805-free-sage-math-cloud-python-and-symbolic-math-.html)
+* [2013-11-02, Sagemath Cloud makes collaborating with IPython Notebooks easier than ever](http://www.randalolson.com/2013/11/02/sagemath-cloud-makes-collaborating-with-ipython-notebooks-easier-than-ever/)
+* [2013-10-02, Python y LaTeX en línea](http://lab1udec.blogspot.co.at/2013/10/python-y-latex-en-linea.html)
+* [2013-09-28, High School Math and Chess](http://www.highschoolmathandchess.com/2013/09/28/odds-and-ends-september-30-2013/)
+* [2013-09-27, aperiodical.com: Computational mathematics in the cloud with Sagemath](http://aperiodical.com/2013/09/computational-mathematics-in-the-cloud-with-sagemath/)
+* [2013-09-22: SAGE入门：开源数学系统之集大成者](http://my.oschina.net/cvnote/blog/163094)
+
+Magazines:
+
+*
+
+Newspaper:
+
+*
