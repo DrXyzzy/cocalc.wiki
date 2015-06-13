@@ -17,19 +17,27 @@ These are instructions on how to quickly (ie., in a few minutes) get started wit
    - Click on the "i" to the left of the directory `sage-6.8.beta3`, then select "Copy to another project". (For more information and to troubleshoot any problems, read the file called `README.md` in that project.
    - A notification will appear that the copying has started. It *should* take about 3 minutes to complete, but it may take longer. So take a 5 minute break. You deserve it. (*Note: You will not see a notification when the copying is done.*)
 
-4. Switch to newly created Sage development directory: `cd sage-dev-images/sage-6.8.beta3`
+4. Switch to newly created Sage development directory:
+
+        cd sage-dev-images/sage-6.8.beta3
 
    *Note: At this point, running `./sage` will launch the development version.*
 
-5. Add your trac account username and password: `git trac config --user username --pass 'password'`
+5. Add your trac account username and password:
+
+        git trac config --user username --pass 'password'
 
    *Note: You will have to do this once each time you do step 3 above.*
 
-6. Checkout a ticket, that is, switch to a new branch: `git trac checkout 18628`
+6. Checkout a ticket, that is, switch to a new branch:
+
+        git trac checkout 18628
 
    *Note: Make sure to do step 4 first!*
 
-7. Recompile Sage: `make start`
+7. Recompile Sage:
+
+        make start
 
    *Note: this might take some time if it's an old ticket.*
  
@@ -37,14 +45,15 @@ These are instructions on how to quickly (ie., in a few minutes) get started wit
     - edit some files, then 'add' them, e.g., by running `git add .`
     - test changes, e.g., by running `./sage -br` 
     - 'commit' changes, e.g., `git commit -m "added 'super_conjugate' method to partition.py"`
+    - push your changes: `git trac push`
 
-9. Push your changes: `git trac push`
+9. Go home:
 
-10. Go home: `git checkout develop`
+        git checkout develop
 
    *Note: this will bring you back to the development version of Sage without any of your modifications.*
 
-11. Return to step 6 with another ticket!
+10. Return to step 6 with another ticket!
 
 
 Notes:
