@@ -56,7 +56,14 @@ These are instructions on how to quickly (ie., in a few minutes) get started wit
 10. Return to step 6 with another ticket!
 
 
-Notes:
+### Notes:
 
+- If you want to use the development version of Sage in your worksheets, then first run the following commands
+
+        mkdir -p ~/bin
+        cd ~/bin
+        ln -sf ~/sage-dev-images/sage-6.8.beta3/sage .
+
+  and then restart your worksheet server (in project settings). For details, see [[this entry in the FAQ|FAQ#-question-i-want-to-use-my-own-custom-built-from-source-copy-of-sage-takes-hours]].
 - For more information about the general Sage development process, see the [Sage Developer's Guide](http://doc.sagemath.org/html/en/developer/)).
 - For more information about the `git trac` command, see [Collaborative Development with Git-Trac](http://doc.sagemath.org/html/en/developer/git_trac.html)
