@@ -1,7 +1,7 @@
 
 These are instructions on how to quickly (ie., in a few minutes) get started with Sage development on SageMathCloud.
 
-1. Open the SMC project that you intend to use for development, or create a new project.
+1. Open the SMC project that you intend to use for development, or create a new project. Send an email with THE LINK TO YOUR PROJECT (under Settings) to help@sagemath.com and say that you are using this project for legit Sage development. Wait for the reply before continuing.
 
 2. Create an ssh key and upload the ssh key to the Sage trac server:
 
