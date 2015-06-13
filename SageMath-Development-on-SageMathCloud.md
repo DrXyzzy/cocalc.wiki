@@ -1,9 +1,9 @@
 
-These are instructions on how to quickly get started with Sage development on SageMathCloud.
+These are instructions on how to quickly (ie., in a few minutes) get started with Sage development on SageMathCloud.
 
-0. Open the SMC project that you intend to use for development, or create a new project.
+1. Open the SMC project that you intend to use for development, or create a new project.
 
-1. Create an ssh key and upload the ssh key to the Sage trac server:
+2. Create an ssh key and upload the ssh key to the Sage trac server:
 
     - generate an ssh key using the command `ssh-keygen` (for more details, see [Manually generating your ssh keys](http://doc.sagemath.org/html/en/developer/trac.html#manually-generating-your-ssh-keys) in the [Sage Developer's Guide](http://doc.sagemath.org/html/en/developer/))
 
@@ -12,39 +12,39 @@ These are instructions on how to quickly get started with Sage development on Sa
         - [Generating and uploading your ssh keys](http://doc.sagemath.org/html/en/developer/trac.html#generating-and-uploading-your-ssh-keys)
         - [Manually linking your public key to your trac account](http://doc.sagemath.org/html/en/developer/trac.html#manually-linking-your-public-key-to-your-trac-account)
 
-2. Copy the pre-compiled development version from the public project [Sage Development Images](https://cloud.sagemath.com/projects/53b77207-8614-4086-a032-432af4b4cdbd/files/sage-dev-images/).
+3. Copy the pre-compiled development version from the public project [Sage Development Images](https://cloud.sagemath.com/projects/53b77207-8614-4086-a032-432af4b4cdbd/files/sage-dev-images/).
 
    - Click on the "i" to the left of the directory `sage-6.8.beta3`, then select "Copy to another project". (For more information and to troubleshoot any problems, read the file called `README.md` in that project.
    - A notification will appear that the copying has started. It *should* take about 3 minutes to complete, but it may take longer. So take a 5 minute break. You deserve it. (*Note: You will not see a notification when the copying is done.*)
 
-3. Switch to newly created Sage development directory: `cd sage-dev-images/sage-6.8.beta3`
+4. Switch to newly created Sage development directory: `cd sage-dev-images/sage-6.8.beta3`
 
    *Note: At this point, running `./sage` will launch the development version.*
 
-4. Add your trac account username and password: `git trac config --user username --pass 'password'`
+5. Add your trac account username and password: `git trac config --user username --pass 'password'`
 
-   *Note: You will have to do this once each time you do step 2 above.*
+   *Note: You will have to do this once each time you do step 3 above.*
 
-5. Checkout a ticket, that is, switch to a new branch: `git trac checkout 18628`
+6. Checkout a ticket, that is, switch to a new branch: `git trac checkout 18628`
 
-   *Note: Make sure to do step 3 first!*
+   *Note: Make sure to do step 4 first!*
 
-5. Recompile Sage: `make start`
+7. Recompile Sage: `make start`
 
    *Note: this might take some time if it's an old ticket.*
  
-7. Do some development or reviewing....
+8. Do some development or reviewing....
     - edit some files, then 'add' them, e.g., by running `git add .`
     - test changes, e.g., by running `./sage -br` 
     - 'commit' changes, e.g., `git commit -m "added 'super_conjugate' method to partition.py"`
 
-8. Push your changes: `git trac push`
+9. Push your changes: `git trac push`
 
-9. Go home: `git checkout develop`
+10. Go home: `git checkout develop`
 
    *Note: this will bring you back to the development version of Sage without any of your modifications.*
 
-10. Return to step 5 with another ticket!
+11. Return to step 6 with another ticket!
 
 
 Notes:
