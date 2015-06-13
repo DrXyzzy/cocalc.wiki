@@ -1,5 +1,6 @@
 * General
   * [May I use SageMathCloud for commercial purposes?](#com)
+  * [May I use SageMathCloud for Sage development?](#sagedev)
   * [How can I sync my files with Dropbox or Google Drive?](#dropbox)
   * [How can I create public projects on SageMathCloud?](#public)
   * [I would like to use SageMathCloud with my 300+ Calculus Students](#massive)
@@ -70,7 +71,11 @@
 (Updated May 13, 2015).
 
 **YES**.   You may use all SMC projects for commercial purposes (e.g., "for personal or company gain").  SMC runs entirely on Google Compute Engine Virtual Machines that are paid for by a private company (SageMath, Inc.).   Also, all data is stored and offsite backups are done on hardware owned by SageMath, Inc.
- 
+
+### <a name="sagedev"/>Question: May I use SageMathCloud for Sage development?
+
+**YES**. You may use SMC projects for Sage development. Instructions on how to go about doing this can be at the page [[SageMath Development on SageMathCloud|SageMath-Development-on-SageMathCloud]].
+
 ### <a name="dropbox"/>Question: How can I sync my files with Dropbox or Google Drive?
 
 It is currently **not** possible to sync files in a SageMathCloud project with either Dropbox or Google Drive.
