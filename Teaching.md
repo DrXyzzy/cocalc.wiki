@@ -6,6 +6,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Summer 2015
 
+1. [Math 506: Algebra for Teachers](http://www.math.utk.edu/~finotti/sm15/m506/M506.html) - [Luís Renato Abib Finotti](http://www.math.utk.edu/~finotti/) - UTK
 1. [math 799 - scientific computing with python](http://www.math.ksu.edu/~albin/teaching/math799_summer2015.html) - [Nathan Albin](http://www.math.ksu.edu/~albin/) - Kansas State Univ
 1. [Topics in Algebra & Combinatorics](https://faculty.lawrence.edu/corrys/teaching/topics-in-algebra-combinatorics/) - [Scott Corry](https://faculty.lawrence.edu/corrys/) - Lawrence Univ, WI
 
