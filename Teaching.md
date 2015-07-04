@@ -6,6 +6,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Summer 2015
 
+1. [Math 3012: Applied Combinatorics](http://people.math.gatech.edu/~sscott42/math3012.html) - [Shane Scott](http://people.math.gatech.edu/~sscott42/) - Georgia Tech, ATL
 1. [Math V1201: Calculus III](http://math.columbia.edu/~picard/calc3.html) - Sebastien Picard - Columbia U, NY
 1. [Math 506: Algebra for Teachers](http://www.math.utk.edu/~finotti/sm15/m506/M506.html) - [Luís Renato Abib Finotti](http://www.math.utk.edu/~finotti/) - UTK
 1. [math 799 - scientific computing with python](http://www.math.ksu.edu/~albin/teaching/math799_summer2015.html) - [Nathan Albin](http://www.math.ksu.edu/~albin/) - Kansas State Univ
