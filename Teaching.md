@@ -6,7 +6,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Fall 2015
 
-1. [ATMOS 391: Advanced Geophysical Data Analysis](https://github.com/swnesbitt/atms391geodata) - [Steve Nesbitt](https://www.atmos.illinois.edu/people/snesbitt) - [University of Illinois at Urbana-Champaign](http://illinois.edu)
+1. [ATMS 391: Advanced Geophysical Data Analysis](https://github.com/swnesbitt/atms391geodata) - [Steve Nesbitt](https://www.atmos.illinois.edu/people/snesbitt) - [University of Illinois at Urbana-Champaign](http://illinois.edu)
 
 ### Summer 2015
 
