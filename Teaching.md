@@ -4,6 +4,10 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 (Either used directly for teaching or mentioned to be helpful/supplemental)
 
+### Fall 2015
+
+1. [ATMOS 391: Advanced Geophysical Data Analysis](https://github.com/swnesbitt/atms391geodata) - [Steve Nesbitt](https://www.atmos.illinois.edu/people/snesbitt) - [University of Illinois at Urbana-Champaign](http://illinois.edu)
+
 ### Summer 2015
 
 1. [Math 3012: Applied Combinatorics](http://people.math.gatech.edu/~sscott42/math3012.html) - [Shane Scott](http://people.math.gatech.edu/~sscott42/) - Georgia Tech, ATL
