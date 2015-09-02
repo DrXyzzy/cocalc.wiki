@@ -7,6 +7,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 ### Fall 2015
 
 1. [ATMS 391: Advanced Geophysical Data Analysis](https://github.com/swnesbitt/atms391geodata) - [Steve Nesbitt](https://www.atmos.illinois.edu/people/snesbitt) - [University of Illinois at Urbana-Champaign](http://illinois.edu)
+1. [Math 205 - Calculus 1 Lab](http://www2.hawaii.edu/~tresham/Math205%20Lab/math205lab.html) - Aaron Tresham - Univ. Hawaii
 
 ### Summer 2015
 
