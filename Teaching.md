@@ -6,7 +6,8 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Fall 2015
 
-1. [Math 211: Multivariable calculus I, Fall 2015](http://people.reed.edu/~ormsbyk/211/) - Kyle M. Ormsby - Reed College
+1. [CS510 : Scientific Computing](http://slides.com/profdressel/cs-510-lecture-1#/10) - [Dr. Justin Dressel](http://www.justindressel.com/) - Chapman Univ
+1. [Math 211: Multivariable calculus I](http://people.reed.edu/~ormsbyk/211/) - Kyle M. Ormsby - Reed College
 1. [ATMS 391: Advanced Geophysical Data Analysis](https://github.com/swnesbitt/atms391geodata) - [Steve Nesbitt](https://www.atmos.illinois.edu/people/snesbitt) - [University of Illinois at Urbana-Champaign](http://illinois.edu)
 1. [Math 205 - Calculus 1 Lab](http://www2.hawaii.edu/~tresham/Math205%20Lab/math205lab.html) - Aaron Tresham - Univ. Hawaii
 
