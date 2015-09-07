@@ -1,7 +1,8 @@
 Welcome to the SageMathCloud (SMC) Wiki!
 ----------------------------------------
 
-* [FAQ](FAQ) - Frequently Asked Questions* [Troubleshooting](troubleshooting) - Common issues and their solutions
+* [FAQ](FAQ) - Frequently Asked Questions
+* [Troubleshooting](troubleshooting) - Common issues and their solutions
 * [Teaching](Teaching) - SMC used for teaching in classrooms
 * [Customers](Customers) - Institutional customers and universities
 
