@@ -13,6 +13,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 1. [ATMS 391: Advanced Geophysical Data Analysis](https://github.com/swnesbitt/atms391geodata) - [Steve Nesbitt](https://www.atmos.illinois.edu/people/snesbitt) - [University of Illinois at Urbana-Champaign](http://illinois.edu)
 1. [Math 205 - Calculus 1 Lab](http://www2.hawaii.edu/~tresham/Math205%20Lab/math205lab.html) - Aaron Tresham - Univ. Hawaii
 1. [Math 2803: Number Theory and Cryptography](http://www.math2803.gatech.edu/wp-content/uploads/Math2803Syllabus2015.pdf) - Matt Baker - Georgia Tech
+1. [MA1003: Computing for mathematics](http://vknight.org/Computing_for_mathematics/) - Vince Knight - Cardiff Univeristy
 
 ### Summer 2015
 
