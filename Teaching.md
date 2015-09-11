@@ -6,6 +6,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Fall 2015
 
+1. [MAT204 (UG15) A - Calculus I](https://my.usiouxfalls.edu/ICS/Academics/MA/MAT204__UG15/FA_2015_UNDG-MAT204__UG15_-A/) - Shawn Chiappetta - Univ of Sioux Falls
 1. COMP/MATH 331/431 Cryptography - S. R. Doty - [Loyola University Chicago](http://luc.edu)
 1. [txt1x: Text Mining and Analytics](https://www.edx.org/course/text-mining-analytics-delftx-txt1x) - Scott Cunningham - edX TUDelft
 1. [CERI 7315/8315 Computational Methods for Geodynamics](http://www.ceri.memphis.edu/people/echoi2/ceri8315/homework1_2015.pdf) - Eunseo Choi - Univ Memphis
