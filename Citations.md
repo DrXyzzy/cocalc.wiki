@@ -4,4 +4,8 @@ Articles citing SageMathCloud or having used it for creating them
 
 * B. R. Ryan, J. C. Dolence and C. F. Gammie, **bhlight: General Relativistic Radiation Magnetohydrodynamics with Monte Carlo Transport**, The Astrophysical Journal, 807/1, 2015, http://iopscience.iop.org/article/10.1088/0004-637X/807/1/31/pdf
 
+* B. Cattoz, W. M. de Vos, T. Cosgrove, M. Crossman, M.-S. Appavou and S. W. Prescott, **Complexation of polymeric stabilisers in solution and at the silica nanoparticle interface**, Colloids and Surfaces A: Physicochemical and Engineering Aspects, 2014, 449, 57-64, http://dx.doi.org/10.1016/j.colsurfa.2014.02.039
 
+* U. C. Rajesh, J. Wang, J. S. W. Prescott, T. Tsuzuki and D. Rawat, **RGO/ZnO nanocomposite: An efficient sustainable heterogeneous amphiphilic catalyst for the synthesis of 3-substituted indoles in water**, ACS Sustainable Chem. Eng., 2015, 3, 9-18, http://dx.doi.org/10.1021/sc500594w
+
+* B. T. Cheesman, P. J. Gates, T. C. Castle, T. Cosgrove and S. W. Prescott, **Linear and star architecture methacrylate-functionalised PDMS**, Materials Today Communications, 2015, 3, 122-129, http://dx.doi.org/10.1016/j.mtcomm.2015.01.005
