@@ -9,3 +9,7 @@ Articles citing SageMathCloud or having used it for creating them
 * U. C. Rajesh, J. Wang, J. S. W. Prescott, T. Tsuzuki and D. Rawat, **RGO/ZnO nanocomposite: An efficient sustainable heterogeneous amphiphilic catalyst for the synthesis of 3-substituted indoles in water**, ACS Sustainable Chem. Eng., 2015, 3, 9-18, http://dx.doi.org/10.1021/sc500594w
 
 * B. T. Cheesman, P. J. Gates, T. C. Castle, T. Cosgrove and S. W. Prescott, **Linear and star architecture methacrylate-functionalised PDMS**, Materials Today Communications, 2015, 3, 122-129, http://dx.doi.org/10.1016/j.mtcomm.2015.01.005
+
+* N. Diefenderfer, M. Hastings, L.N. Heath, H. Prawzinsky, B. Preston, E. White, A. Whittemore, **Prime Vertex Labelings of Families of Unicycle Graphs**, The Rose-Hulman Undergraduate Math Journal. 16(1), 2015, http://arxiv.org/abs/1506.05826
+
+* N. Diefenderfer, D.C. Ernst, M. Hastings, L.N. Heath, H. Prawzinsky, B. Preston, J. Rushall, E. White, A. Whittemore, **Prime Vertex Labelings of Several Families of Graphs**, Accepted to Involve, 2015, http://arxiv.org/abs/1503.08386
