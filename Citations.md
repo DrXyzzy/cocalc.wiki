@@ -14,4 +14,4 @@ Articles citing SageMathCloud or having used it for creating them
 
 * N. Diefenderfer, D.C. Ernst, M. Hastings, L.N. Heath, H. Prawzinsky, B. Preston, J. Rushall, E. White, A. Whittemore, **Prime Vertex Labelings of Several Families of Graphs**, Accepted to Involve, 2015, http://arxiv.org/abs/1503.08386
 
-* K.-D. Crisman, M. Orrison, **Representation Theory of the Symmetric Group in Voting Theory and Game Theory", preprint 2015, http://arxiv.org/abs/1508.05891
+* K.-D. Crisman, M. Orrison, **Representation Theory of the Symmetric Group in Voting Theory and Game Theory**, preprint 2015, http://arxiv.org/abs/1508.05891
