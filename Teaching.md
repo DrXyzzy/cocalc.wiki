@@ -6,6 +6,8 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Fall 2015
 
+1. [Math 411, Intro to Abstract Algebra I](http://people.math.umass.edu/~esommers/teaching.html) - Eric Sommers - Univ Massachusetts / Amherst
+1. [MA6011 - Cryptographic Mathematics](http://maths.mic.ul.ie/kreussler/MA6011/) - Dr. Bernd Kreussler - Univ of Limerick
 1. [CAS CS 591/791 - Electronic Commerce](http://www.cs.bu.edu/fac/byers/courses/EC/cs591.html) - Prof. John W. Byers  - Boston Univ/CS
 1. [MATH 4600-100 (4132) Introduction to Numerical Analysis](http://www.ohio.edu/people/mohlenka/20161/4600-5600/) - Martin J. Mohlenkamp - Ohio Univ
 1. [MAA4211 Advanced Calculus I](http://people.clas.ufl.edu/sam/15spring/maa4212/sample-homework/) - Scott McCullough - Univ of Florida
