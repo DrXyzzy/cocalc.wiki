@@ -6,6 +6,8 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Fall 2015
 
+1. [CAS CS 591/791 - Electronic Commerce](http://www.cs.bu.edu/fac/byers/courses/EC/cs591.html) - Prof. John W. Byers  - Boston Univ/CS
+1. [MATH 4600-100 (4132) Introduction to Numerical Analysis](http://www.ohio.edu/people/mohlenka/20161/4600-5600/) - Martin J. Mohlenkamp - Ohio Univ
 1. [MAA4211 Advanced Calculus I](http://people.clas.ufl.edu/sam/15spring/maa4212/sample-homework/) - Scott McCullough - Univ of Florida
 1. [MAT204 (UG15) A - Calculus I](https://my.usiouxfalls.edu/ICS/Academics/MA/MAT204__UG15/FA_2015_UNDG-MAT204__UG15_-A/) - Shawn Chiappetta - Univ of Sioux Falls
 1. COMP/MATH 331/431 Cryptography - S. R. Doty - [Loyola University Chicago](http://luc.edu)
