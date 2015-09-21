@@ -6,6 +6,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 ### Fall 2015
 
+1. [Math 185 Calculus I ](http://home.manhattan.edu/~andrew.greene/185/files/) - Andrew Greene - Manhattan College
 1. [Math 411, Intro to Abstract Algebra I](http://people.math.umass.edu/~esommers/teaching.html) - Eric Sommers - Univ Massachusetts / Amherst
 1. [MA6011 - Cryptographic Mathematics](http://maths.mic.ul.ie/kreussler/MA6011/) - Dr. Bernd Kreussler - Univ of Limerick
 1. [CAS CS 591/791 - Electronic Commerce](http://www.cs.bu.edu/fac/byers/courses/EC/cs591.html) - Prof. John W. Byers  - Boston Univ/CS
