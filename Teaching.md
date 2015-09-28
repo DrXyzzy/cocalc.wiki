@@ -24,6 +24,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 1. [Math 2803: Number Theory and Cryptography](http://www.math2803.gatech.edu/wp-content/uploads/Math2803Syllabus2015.pdf) - Matt Baker - Georgia Tech
 1. [MA1003: Computing for mathematics](http://vknight.org/Computing_for_mathematics/) - Vince Knight - Cardiff University
 1. PHYS-335: Applied Optics and Photonics - Todd Zimmerman - University of Wisconsin-Stout
+1. [MATH431: Linear Algebra in SageMathCloud](https://blogs.uoregon.edu/math341fa15lipshitz/) - Robert Lipshitz - Oregon
 
 ### Summer 2015
 
