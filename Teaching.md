@@ -4,6 +4,8 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 (Either used directly for teaching or mentioned to be helpful/supplemental)
 
+Please add your own course if you are using SMC!  If adding it is too much of a pain, just send us an email at help@sagemath.com and we'll do it for you.
+
 ### Fall 2015
 
 1. [MATH 725 - The Mathematics of Data and Networks](https://www.math.ksu.edu/~pietro/M725/resources.html) - Pietro Poggi-Corradini - Kansas State Univ
