@@ -8,6 +8,7 @@ Please add your own course if you are using SMC!  If adding it is too much of a 
 
 ### Fall 2015
 
+1. [UCLA Life Science 30A - Mathematics for Life Scientists](https://www.lscore.ucla.edu/lscourses.php#ls30A) - ? - UCLA
 1. [MATH 725 - The Mathematics of Data and Networks](https://www.math.ksu.edu/~pietro/M725/resources.html) - Pietro Poggi-Corradini - Kansas State Univ
 1. [Math 185 Calculus I ](http://home.manhattan.edu/~andrew.greene/185/files/) - Andrew Greene - Manhattan College
 1. [Math 411, Intro to Abstract Algebra I](http://people.math.umass.edu/~esommers/teaching.html) - Eric Sommers - Univ Massachusetts / Amherst
