@@ -28,6 +28,7 @@ Please add your own course if you are using SMC!  If adding it is too much of a 
 1. [MA1003: Computing for mathematics](http://vknight.org/Computing_for_mathematics/) - Vince Knight - Cardiff University
 1. PHYS-335: Applied Optics and Photonics - Todd Zimmerman - University of Wisconsin-Stout
 1. [MATH431: Linear Algebra in SageMathCloud](https://blogs.uoregon.edu/math341fa15lipshitz/) - Robert Lipshitz - Oregon
+1. [Mathematics Fundamentals](https://plus.google.com/109559065456893224383/posts) - Killian O'Brien - Manchester Metropolitan University, UK
 
 ### Summer 2015
 
