@@ -34,6 +34,7 @@
 * Jupyter (former IPython) Notebook
   * [I want to use a Jupyter Notebook (with Sage support)](#ipython-nb)
   * [I want to use my own copy of Jupyter, which is part of my own Python stack](#own-ipython)
+  * [I want to install the cite2c Jupyter extension, so I can use  Zotero](#cite2c)
 
 * LaTeX
   * [I need to spell check my LaTeX documents](#latex-spelling)
@@ -248,6 +249,14 @@ You can install *any* version of Python you want into your own project -- just d
 
 In project settings, restart your project server (just to be sure), then make sure that when you type "ipython" on the command line, you get *your* Jupyter. Then clicking on existing Jupyter notebooks or creating new ones (through the gui) should use *your* copy of Jupyter.  It just uses the "Jupyter" that is in the path, since ipython-notebook just sets up some options and runs "ipython notebook" (look at ~/.sagemathcloud/ipython-notebook).
 
+### <a name="cite2c" /> Question: I want to install the cite2c Jupyter extension, so I can use  Zotero
+
+Do the following in a terminal:
+
+    git clone https://github.com/takluyver/cite2c.git && cd cite2c && sage install.py
+
+Now when you open a Jupyter notebook, there will be two new buttons at the end of the button bar, which will let you insert citations. 
+  
 ### <a name="latex-spelling" /> Question: I need to spell check my LaTeX documents
 
 Whenever you save the LaTeX document, it will run a spell checker and underling the words that are not spelled correctly.  By default, it uses the language you've set in your web browser.
