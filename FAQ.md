@@ -30,6 +30,7 @@
   * [I would like to nicely display a combinatorial object in a worksheet](#tikz)
   * [I would like to use a customized version of FriCAS in a worksheet](#fricas)
   * [I would like nice typeset output from non-Sage modes in Sage Worksheet](#modes)
+  * [How do I keep code blocks from being hidden?](#prevent-hiding) 
 
 * Jupyter (former IPython) Notebook
   * [I want to use a Jupyter Notebook (with Sage support)](#ipython-nb)
@@ -654,6 +655,11 @@ For example you can use this new mode in a cell with the following contents:
 This will evaluate 'sqrt(2)/2+1' and display the result in both LaTeX format and MathML formats (in a MathML capable browser).
 
 **Note:** The current version of Sage (6.6 and earlier) requires a [patch](https://github.com/billpage/sage/commit/237df92ef4e6b5117654f3a3ff71b4aa10b0aa36#diff-60c84efff9cc620d4d8bbd8110321ffd) to correct a bug in the fricas/axiom interface.
+
+
+### <a name="prevent-hiding" /> Question: How do I keep code blocks from being hidden?
+
+Use `%html(hide=False)` if HTML code block or `%md(hide=False)` if not.
 
 ### <a name="backup"> Question: How is SageMathCloud backed up?
 
