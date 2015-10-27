@@ -45,6 +45,7 @@
   * [How can I install Python packages from PyPi using pip?](#pip)
   * [I would like to install new R packages.](#Rpack)
   * [I would like that all of my worksheets know where to find a given module that I write or install](#own-module)
+  * [I created graphic form in .sagews file using HTML, CSS and JS. How can I connect my form with my Python code?](#worksheet-execute-code)
   * [I want to use my own Sage binary](#own-sage-bin)
   * [I want to use my own custom built-from-source copy of Sage](#own-sage)
   * [I would like to use Octave](#octave)
@@ -320,6 +321,57 @@ That is, one installs a module with "sage -python setup.py install --user" and i
 
 This is location is searched automatically by Sage's Python without any intervention on the part of the user.  (However, I did have to restart the worksheet server to access newly installed modules from a worksheet.)  One can also put modules into the user's site-packages by hand and Sage will find them.
 
+### <a name="worksheet-execute-code"/> I created graphic form in .sagews file using HTML, CSS and JS. How can I connect my form with my Python code?
+
+To create connection between your graphical form in .sagews file created on HTML, CSS and JS, you need to use `worksheet.execute_code()` function in your JS code. 
+
+Because `worksheet.execute_code` isn't clear js function but special one of SMC, you need to load your js code with `worksheet.execute_code()` not as
+
+```
+load('path/to/js/code.js')
+```
+
+but as
+
+```
+salvus.javascript(open('path/to/js/code.js').read())
+```
+
+For example in .sagews file you created div with id='myApp':
+
+```
+%html
+<div id='myApp'>
+....
+    <div id="msgLog"></div>
+    <div id="msgErr"></div>
+</div>
+```
+
+Let's say your Python function will increase `x` twice:
+
+```
+def myfunc(x):
+    print(x*2)
+```
+
+In your js code type:
+
+```
+worksheet.execute_code({
+    code: 'myfunc(n)',
+    data: {n: 2},
+    preparse: true,
+    cb: function(msg){
+            if(msg.stdout){$('#myApp #msgLog').html(msg.stdout);}
+            if(msg.stderr){$('#myApp #msgErr').html(msg.stderr);}
+    }
+});
+```
+
+Please notice that `myfunc()` doesn't has `return()` function. On the contrary it uses `print()` for it. This is because js and python are different languages, and you cann't just use `return()` in your Python function to return some answer. `stdout` in js code means standard output stream. That is `print` function in python code that places the result of `myfunc()` in output stream. That's why you need to use `print()` but not `return()` in your python code.
+
+Also if your python code will raise some exception it will be placed in `stderr` -- standard error stream. If you js code (as in example before) catches stderr you can get any error message from you python code easy.
 
 
 ### <a name="typsetting-output"/> Question: In the standard Sage notebook there is a checkbox to switch on the typesetting of math.  How do I turn on typesetting of math output in SageMathCloud?
