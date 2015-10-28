@@ -202,6 +202,10 @@ Then in a terminal type
     chmod +x browser
     ./browser
 
+Here's a simple example of the above with Flask:
+
+     https://gist.githubusercontent.com/timothyclemansspd/a65b0682cc3b0a3b6da4/raw/fa6fa33821e6e472f7e5051a3fffb9a2ccc44c66/smc_flask_simple_example.py
+
 You'll see a URL in a box that looks something like this
 
      https://cloud.sagemath.com/4a5f0542-5873-4eed-a85c-a18c706e8bcd/port/22273/
