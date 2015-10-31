@@ -26,6 +26,7 @@
   * [How do I access functionality specific to SageMathCloud Worksheets (sagews files)?](#sagews-functions)
   * [How to fix an exception related to Sage's Integer(...) vs. Python ints?](#integer)
   * [I would like to use R in a Sage Worksheet](#useR)
+  * [I would like to override the default width and height for R svg figures in a Sage Worksheet](#setRwh)
   * [I would like to use Julia in a Sage Worksheet](#useJulia)
   * [I would like to nicely display a combinatorial object in a worksheet](#tikz)
   * [I would like to use a customized version of FriCAS in a worksheet](#fricas)
@@ -564,6 +565,18 @@ Note that you may need to request that network access be enabled for your projec
 2. To evaluate code using R, begin the cell with `%r`, type the code, then press shift+enter.
 
 3. Type `%default_mode r` in a cell and press shift+enter; now all cells will be evaluated using R by default.  If you need to switch back, use `%default_mode sage`. 
+
+### <a name="setRwh" /> Question: I would like to override the default width and height for R svg figures in a Sage Worksheet.
+
+To set width to 10 inches and height to 4 inches, use the sage command:
+```
+r.set_plot_options(width=10, height=4)
+```
+If you have set default_mode to r, then enter the command in a sage mode cell:
+```
+%sage r.set_plot_options(width=10, height=4)
+```
+You can change it by typing it again.
 
 ### <a name="useJulia" /> Question: I would like to use Julia in a Sage Worksheet.
 
