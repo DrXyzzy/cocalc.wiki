@@ -254,7 +254,7 @@ You can install *any* version of Python you want into your own project -- just d
     cd ~/bin/
     ln -s /path/to/your/ipython .
 
-In project settings, restart your project server (just to be sure), then make sure that when you type "ipython" on the command line, you get *your* Jupyter. Then clicking on existing Jupyter notebooks or creating new ones (through the gui) should use *your* copy of Jupyter.  It just uses the "Jupyter" that is in the path, since ipython-notebook just sets up some options and runs "ipython notebook" (look at ~/.sagemathcloud/ipython-notebook).
+In project settings, restart your project server (just to be sure), then make sure that when you type "ipython" on the command line, you get *your* Jupyter. Then clicking on existing Jupyter notebooks or creating new ones (through the gui) should use *your* copy of Jupyter.  It just uses the "Jupyter" that is in the path, since ipython-notebook just sets up some options and runs "ipython notebook" (look at ~/.smc/ipython-notebook).
 
 ### <a name="cite2c" /> Question: I want to install the cite2c Jupyter extension, so I can use  Zotero
 
@@ -480,8 +480,8 @@ If you want to do Sage development see <http://mathandhats.blogspot.com/2014/06/
 
 **Also Important:** If your copy of Sage is messed up in some way, then the worksheet server *can't* start, hence worksheets won't open.  To debug this, open a terminal and do this:
 
-    ~$ cd .sagemathcloud
-    ~/.sagemathcloud$ sage sage_server.py
+    ~$ cd .smc
+    ~/.smc$ sage sage_server.py
     you should see an error here, e.g., 
 
 and fix whatever error you see.     
