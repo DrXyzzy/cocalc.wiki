@@ -28,7 +28,6 @@
   * [I would like to use R in a Sage Worksheet](#useR)
   * [I would like to override the default width and height for R svg figures in a Sage Worksheet](#setRwh)
   * [I would like to use Julia in a Sage Worksheet](#useJulia)
-  * [I would like to nicely display a combinatorial object in a worksheet](#tikz)
   * [I would like to use a customized version of FriCAS in a worksheet](#fricas)
   * [I would like nice typeset output from non-Sage modes in Sage Worksheet](#modes)
   * [How do I keep code blocks from being hidden?](#prevent-hiding) 
@@ -672,18 +671,6 @@ or
 or
 
     scilab -nw
-
-
-
-### <a name="tikz" /> Question: I would like to nicely display a combinatorial object in a worksheet
-
-How to draw nice latex/tikz-based combinatorial objects in a SageMathCloud worksheet:
-
-    bt = BinaryTree([[None, [[],[[], None]]],[[],[]]])
-    _=latex.eval(latex(bt))
-
-Why?  The (awesome) rendering the combinatorics people have implemented for their objects depends on the tikz latex package.  Tikz is not at all supported by Mathjax, which is the web-based latex renderer used by the show command.  Tikz-using rendering will not work with any web based renderer yet, until somebody implements a tikz package for mathjax.  What the above does is instead run latex on the server, convert the result to an image, and display it.  
-
 
 ### <a name="fricas"> Question: I would like to use a customized version of FriCAS in a worksheet
 
