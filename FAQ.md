@@ -8,6 +8,7 @@
   * [I want to categorize my projects](#hashtags)
   * [How can I download a whole directory?](#download-directory)
   * [If I "share" a file, does it become public to everyone and/or searchable?  Or is the only way to get to it via a link and a SageMath account?](#share-file)
+  * [What's my sudo/root password?](#root)
 
 * Computations
   * [I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?](#limits)
@@ -17,6 +18,7 @@
 
 * Storage
   * [I need some scratch space](#scratch)
+  * [What can I store in a project?](#storage-space)
 
 * Sage Worksheets
   * [I would like to edit files (with sync) that are on some remote server that I have ssh access to](#sshfs)
@@ -112,6 +114,10 @@ The last `RSS` column is probably the most interesting one, for more consult `ma
 
 Use /tmp.  Files in /tmp may be deleted at any time, and aren't backed up.
 
+### <a name="storage-space"/>Question: What can I store in a project?
+
+The available webspace is a courtesy to be able to run your computational projects online. It's not for downloading arbitrary stuff from the internet. For more details about our policies, please read https://cloud.sagemath.com/policies/terms.html
+
 ### <a name="public"/>Question: How can I create public projects on SageMathCloud?
 
 You can make individual files and folders public.  Pull up information for a file (click the info icon), and click on "Share Publicly".  Once you do this, simply share the URL that is displayed in the top of your browser when you look at the file (or directory).  Anybody else who views that link will see the file, and can create an account and copy it to their own project. 
@@ -148,6 +154,12 @@ If successful, a new file `download-homework.zip` should appear.
 ### <a name="share-file" /> Question: If I "share" a file, does it become public to everyone and/or searchable?  Or is the only way to get to it via a link and a SageMath account?
 
 When you click "Share Publicly" in the info dialog for a file or directory, then yes, it does become public to everyone (as the name "publicly" suggests).   It is *NOT* searchable (via Google, say) right now, but may become searchable later, when I implement something to encourage that.  The only way to get it today is via a link, after you share it publicly.  But that is temporary. The person getting the link does *not* need a SageMath account -- try opening the link in private browsing mode to see.
+
+### <a name="root" /> Question: What's my sudo/root password?
+
+1. You cannot have sudo/root access, because you are on a shared machine and such a global privilege only for administrators. To install a python package locally, do `pip install --user` ...
+1. To get internet access, please subscribe to one of the memberships. This page tells you more about this. https://cloud.sagemath.com/policies/pricing.html
+1. If you tell us which package you need, we might be able to install it system wide for you.
 
 ### <a name="mesglimit"/>Question: How do I raise the limit on the number of output messages per cell in a Sage worksheet?
 
