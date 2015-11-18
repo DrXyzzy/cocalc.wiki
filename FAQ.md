@@ -120,7 +120,7 @@ You can also publish Jupyter notebooks via a Publish button -- see [this video](
 
 ### <a name="massive"/>Question: I would like to use SageMathCloud with my 300+ Calculus Students
 
-Go for it!  We have substantial excess capacity.   For example, [UCLA used SMC in their 400+  Calculus class](http://www.math.ucla.edu/~dupuy/calc2fall2013/calc2.html), and dozens of other 100+ courses are using SMC.  See https://github.com/sagemath/cloud/wiki/Teaching
+Go for it!  We have substantial excess capacity.   For example, [UCLA used SMC in their 400+  Calculus class](http://www.math.ucla.edu/~dupuy/calc2fall2013/calc2.html), and dozens of other 100+ courses are using SMC.  See https://github.com/sagemathinc/smc/wiki/Teaching
 
 ### <a name="course-manage"/>Question: What tools are available for course management?
 
