@@ -8,6 +8,7 @@ Please add your own course if you are using SMC!  If adding it is too much of a 
 
 ### Fall 2015
 
+1. [Math 243 Discrete Foundations](http://home.manhattan.edu/~andrew.greene/243/) - [Andrew Greene](http://home.manhattan.edu/~andrew.greene/) - Manhattan College, NY
 1. [BMS353 Bioinformatics for Biomedical Science](http://opendsi.cc/bioinformatics/) - Marta Milo and Mike Croucher - University of Sheffield
 1. [Computer Algebra (2015)](http://people.math.aau.dk/~stefano/CompAlg2015.html) - Stefano Martin - Aalborg U, DK
 1. [Math 485:  Mathematical Cryptography](https://math.byu.edu/~jenkins/485.15F/) - Paul Jenkins -  Brigham Young U
