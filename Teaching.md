@@ -8,6 +8,7 @@ Please add your own course if you are using SMC!  If adding it is too much of a 
 
 ### Fall 2015
 
+1. Math 120: Calculus II - [Bret Benesh](http://www.users.csbsju.edu/~bbenesh/) - College of Saint Benedict/Saint John's Univ
 1. [Math 243 Discrete Foundations](http://home.manhattan.edu/~andrew.greene/243/) - [Andrew Greene](http://home.manhattan.edu/~andrew.greene/) - Manhattan College, NY
 1. [BMS353 Bioinformatics for Biomedical Science](http://opendsi.cc/bioinformatics/) - Marta Milo and Mike Croucher - University of Sheffield
 1. [Computer Algebra (2015)](http://people.math.aau.dk/~stefano/CompAlg2015.html) - Stefano Martin - Aalborg U, DK
@@ -37,7 +38,6 @@ Please add your own course if you are using SMC!  If adding it is too much of a 
 
 ### Summer 2015
 
-1. Math 120: Calculus II - [Bret Benesh](http://www.users.csbsju.edu/~bbenesh/) - College of Saint Benedict/Saint John's Univ
 1. [Math 3012: Applied Combinatorics](http://people.math.gatech.edu/~sscott42/math3012.html) - [Shane Scott](http://people.math.gatech.edu/~sscott42/) - Georgia Tech, ATL
 1. [Math V1201: Calculus III](http://math.columbia.edu/~picard/calc3.html) - Sebastien Picard - Columbia U, NY
 1. [Math 506: Algebra for Teachers](http://www.math.utk.edu/~finotti/sm15/m506/M506.html) - [Luís Renato Abib Finotti](http://www.math.utk.edu/~finotti/) - UTK
