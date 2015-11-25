@@ -8,6 +8,7 @@ Please add your own course if you are using SMC!  If adding it is too much of a 
 
 ### Fall 2015
 
+1. Mathematical Programming - [Henning Ulfarsson](http://staff.ru.is/henningu/) - [Reykjavik University](http://www.ru.is/)
 1. Math 120: Calculus II - [Bret Benesh](http://www.users.csbsju.edu/~bbenesh/) - College of Saint Benedict/Saint John's Univ
 1. [Math 243 Discrete Foundations](http://home.manhattan.edu/~andrew.greene/243/) - [Andrew Greene](http://home.manhattan.edu/~andrew.greene/) - Manhattan College, NY
 1. [BMS353 Bioinformatics for Biomedical Science](http://opendsi.cc/bioinformatics/) - Marta Milo and Mike Croucher - University of Sheffield
