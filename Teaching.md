@@ -8,6 +8,7 @@ Please add your own course if you are using SMC!  If adding it is too much of a 
 
 ### Fall 2015
 
+1. [IQ-0525 Operaciones de Separación por Métodos Difusionales](http://terraba2.fing.ucr.ac.cr/moodle/course/info.php?id=75) - Esteban Richmond-Salazar - [Universidad de Costa Rica](http://eng.ucr.ac.cr/)
 1. Mathematical Programming - [Henning Ulfarsson](http://staff.ru.is/henningu/) - [Reykjavik University](http://www.ru.is/)
 1. Math 120: Calculus II - [Bret Benesh](http://www.users.csbsju.edu/~bbenesh/) - College of Saint Benedict/Saint John's Univ
 1. [Math 243 Discrete Foundations](http://home.manhattan.edu/~andrew.greene/243/) - [Andrew Greene](http://home.manhattan.edu/~andrew.greene/) - Manhattan College, NY
