@@ -37,6 +37,7 @@ Please add your own course if you are using SMC!  If adding it is too much of a 
 1. PHYS-335: Applied Optics and Photonics - Todd Zimmerman - University of Wisconsin-Stout
 1. [MATH431: Linear Algebra in SageMathCloud](https://blogs.uoregon.edu/math341fa15lipshitz/) - Robert Lipshitz - Oregon
 1. [Mathematics Fundamentals](https://plus.google.com/109559065456893224383/posts) - Killian O'Brien - Manchester Metropolitan University, UK
+1. [Bioinformatics](http://genmic.unipv.eu/site/en/home/teaching/articolo80004907.html#BIOINFORMATICA) - Luca Beltrame and Fiorenzo Peverali, Università degli Studi di Pavia, Italy
 
 ### Summer 2015
 
