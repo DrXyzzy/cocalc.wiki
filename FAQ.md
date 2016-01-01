@@ -244,6 +244,8 @@ you can place your packages here: `$HOME/.local/lib/python2.7/site-packages/`.
 The `$HOME/.local/` path is the "canonical" root for some overlay directories
 of linux's standard directory layout (For more information, type `$ man hier` in a terminal). 
 
+To use binaries installed by pip add `export PATH=~/.local/bin:$PATH` to `~/.bashrc` and run `source ~/.bashrc`
+
 ### <a name="typeset-between-cells"/> Question: Can you tell me how to insert HTML, LaTeX or simple text between two cells in a Sage worksheet?
 
 Put
