@@ -6,6 +6,10 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 Please add your own course if you are using SMC!  If adding it is too much of a pain, just send us an email at help@sagemath.com and we'll do it for you.
 
+### Winter 2016
+
+1. Accelerated Precalculus - Mr. James - [Potomacschool](http://www.potomacschool.org/academics/us/us-curriculum/Math/index.aspx)
+
 ### Fall 2015
 
 1. [MCS 260](http://homepages.math.uic.edu/~lenz/f15.m260/) - John Lenz - Univ Illinois at Chicago
