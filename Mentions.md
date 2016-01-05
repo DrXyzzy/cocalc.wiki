@@ -11,7 +11,7 @@ Blogs:
 
 Magazines:
 
-*
+* [2015-08-08, Matlab – Alternativen: Die 3 besten Programme](http://praxistipps.chip.de/matlab-alternativen-die-3-besten-programme_42655)
 
 Newspaper:
 
