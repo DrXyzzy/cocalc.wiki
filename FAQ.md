@@ -230,7 +230,7 @@ If you just want an http view of your files, use the raw servers, which is alrea
   
 ### <a name="pip"/> Question: How can I install Python packages from <https://pypi.python.org/pypi>  using pip? 
 
-NOTE: Temporarily, due to people launching attacks from SMC, using `pip install --user` is unlikely to work, unless you get network access turned on for your project.  Email A LINK TO YOUR PROJECT to help@sagemath.com if you need anything installed, or have a good reason to need network access (include project's id). 
+WARNING: Due to people launching attacks from SMC, using `pip install --user` will not work unless you [pay to enable](https://cloud.sagemath.com/policies/pricing.html) network access for your project. 
 
 Let's suppose the package is called `ggplot`.  Create a new Terminal in a project (+New-->Terminal) and type
 
