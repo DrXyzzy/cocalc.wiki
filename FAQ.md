@@ -89,9 +89,9 @@ It is currently **not** possible to sync files in a SageMathCloud project with e
 
 Open your project and click on Settings.  The default limitations are listed under "Quotas" in the lower left.  These can be raised, as mentioned there.  Notes:
 
-1. The Virtual Machines may get rebooted regularly -- probably about once per week.  You can check if a VM rebooted by typing "uptime".   crontab files are persistent, unless your project moves from one machine to another, which can happen in case of machine failure. 
+1. Projects on free non-members only Virtual Machines will get restarted regularly (these are hosted on Google preemtible instances).  You can check if a VM rebooted by typing "uptime".   crontab files are persistent.
 
-3. If a project isn't used (via the web-based UI) for the idle timeout (as listed in quotas), then all processes in that project are terminated and the user is removed (so ssh into the project also is not possible).   It's easy for me to raise this idle timeout if necessary -- email us WITH THE LINK TO YOUR PROJECT at help@sagemath.com. 
+3. If a project isn't used (via the web-based UI) for the idle timeout (as listed in quotas), then all processes in that project are terminated and the user is removed (so ssh into the project also is not possible).  You can [pay to raise](https://cloud.sagemath.com/policies/pricing.html) the idle timeout.
 
 ### <a name="top"/>Question: I want to see all processes running in my project
 
@@ -172,7 +172,7 @@ Also, type `sage_server.[tab key]` to see information about other limitations.
 
 ### <a name="sshfs"/>Question: I would like to edit files (with sync) or manipulate data files that are on some remote server that I have ssh access to
 
-**WARNING:** The following will only work if your project has outgoing network access, i.e., it says "Network access: true" under project settings.  (Outgoing network access is blocked by default due to people using SageMathCloud as a platform to attack other computers.  If you don't have it, email help@sagemath.com and convince us you should, and we'll enable it.)
+**WARNING:** The following will only work if your project has outgoing network access, i.e., it says "Network access: true" under project settings.  (Outgoing network access is blocked by default due to people using SageMathCloud as a platform to attack other computers.  Please [sign up for a membership](https://cloud.sagemath.com/policies/pricing.html) in order to get network access.)
 
 Suppose you have an account on some computer that you can ssh to, e.g, so this works for you:
 
@@ -466,26 +466,16 @@ See the discussion about worksheet servers in the next FAQ question below.  Also
 
 ### <a name="own-sage"/> Question: I want to use my own custom built-from-source copy of Sage (takes hours)
 
-Open a Terminal.  Grab the source tarball (which takes maybe 5 seconds to download).  For example, to get a recent beta (from http://www.sagemath.org/download-latest.html):
-
-    wget http://mirror.clibre.uqam.ca/sage/devel/sage-6.7.beta4.tar.gz
-
-or copy the latest version that is on SMC itself, e.g.,
-
-   cp /usr/local/sage/src/sage-6.7.tar.gz .
-
-**Sage versions up to and including sage-6.6 won't build due to issues with libgd.**
-
-You can browse <http://sage.math.washington.edu/home/release/> to find recent releases and testing versions.
+Open a Terminal.  Grab the source tarball (requires network access).  You can browse <http://sage.math.washington.edu/home/release/> to find recent releases and testing versions.
 To build, do the following in your terminal (no need to worry about screen or tmux, of course, since sessions are persistent even if your browser leaves), and check back in a **few hours**:
 
-    tar xvf sage-6.7.tar.gz && cd sage-6.7 && export MAKE="make -j2"; make
+    tar xvf sage-6.10.tar.gz && cd sage-6.10 && make
 
-**WARNING:** In fact, building can easily take more than 2 hours.  However, by default SageMathCloud projects have an idle timeout that is about 1 hour.  If you aren't editing files in the project, your build will get killed part of the way through.   If you're doing legit Sage development, email THE LINK TO YOUR PROJECT to help@sagemath.com and we will increase the idle timeout so you can easily build Sage.  Also, you can always just restart the sage build process.   There are also potential disk space issues (unless you build in /tmp). 
+**WARNING:** In fact, building can easily take more than 2 hours. By default SageMathCloud projects have an idle timeout that is smaller.  If you aren't editing files in the project, your build will get killed part of the way through.   If you're doing legit Sage development, email THE LINK TO YOUR PROJECT to help@sagemath.com and we will increase the idle timeout, disk space, RAM, etc, so you can contribute to Sage.  
 
-After doing that, do this in the terminal:
+After doing that, do something like this in the terminal:
 
-    cd; mkdir -p bin; cd bin; ln -s ~/sage-6.7/sage .
+    cd; mkdir -p bin; cd bin; ln -s ~/sage-6.10/sage .
 
 Then restart your worksheet server (in project settings).  Then for that project, you'll have your own 100% customizable copy of Sage; and moreover, when I upgrade the system-wide Sage, your project isn't impacted at all -- that sort of stability is a major win for some people.   This also uses little extra disk space in my backups/snapshots, because of de-duplication.   You can of course also install any custom packages you want into this copy of Sage.   You can also help improve Sage: <http://www.sagemath.org/doc/developer/>
 
@@ -499,7 +489,7 @@ If you want to do Sage development see <http://mathandhats.blogspot.com/2014/06/
     ~/.smc$ sage sage_server.py
     you should see an error here, e.g., 
 
-and fix whatever error you see.     
+and fix whatever error you see.      Also look at log files in `~/.smc/sage_server/`
 
 ### <a name="ipython-nb" /> Question: I want to use a Jupyter Notebook (with Sage support)
 
@@ -569,7 +559,7 @@ Then you can install packages as usual
 
         `install.packages('packagename')`
 
-Note that you may need to request that network access be enabled for your project (email: help@sagemath.com with THE LINK TO YOUR PROJECT ). 
+Note that you must also upgrade your project to have network access (requires a subscription).
 
 ### <a name="useR" /> Question: I would like to use R in a Sage Worksheet.
 
@@ -737,30 +727,27 @@ Use `%html(hide=False)` if HTML code block or `%md(hide=False)` if not.
 
 Here's the current (as of May 2015) backup system:
 
-1. The files in your project sit on a vm at google, whose filesystem
+1. The files in your project sit on a VM at google, whose filesystem
 is snapshotted twice per day, with snapshots saved for about 10 days.
 
 2. The files are rsync'd to another server whenever your project is
 saved (so every 5 minutes when actively used).
 
-3. The files and the second server are snapshotted using btrfs with
-snapshots saved for years (but trimmed over time).
+3. The files and the second server are snapshotted using ZFS with
+snapshots saved for several months (but trimmed over time).
 
-4. Every 8 hours an incremental tarball is made of modified projects
-and saved in a Google cloud storage nearline bucket (which costs me
-$0.01/GB/month).
+4. Every few hours a bup (=git) archive is made of modified projects
+and saved in a Google cloud storage nearline bucket.
 
 5. At least once per week (and usually once per day), I rsync the new
-incremental tarballs to an encrypted USB drive, which is usually not
+bup archives to an encrypted USB drive, which is usually not
 connected to the internet (and with my personally in most cases).  
-This costs me $0.12/GB in bandwidth.
 
-6. Once per week I rsync that usb drive to another encrypted USB
-drive, which sits on a shelf in my house.
+6. I periodically rsync that usb drive to another encrypted USB
+drive.
 
-7. Once per month I swap that usb drive from 6 out with another
-encrypted USB drive that is kept in a locked office at University of
-Washington.
+7. I periodically swap that usb drive from above out with another
+encrypted USB drive that is kept in a locked office elsewhere.
 
 ### Question: I want to XXX, but I don't see XXX above.
 
