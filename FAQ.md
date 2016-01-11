@@ -271,6 +271,8 @@ In project settings, restart your project server (just to be sure), then make su
 
 ### <a name="cite2c" /> Question: I want to install the cite2c Jupyter extension, so I can use  Zotero
 
+(WARNING: Due to people launching attacks from SMC, you must [pay to enable](https://cloud.sagemath.com/policies/pricing.html) network access for your project in order to use github.)
+
 Do the following in a terminal:
 
     git clone https://github.com/takluyver/cite2c.git && cd cite2c && sage install.py
