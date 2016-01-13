@@ -493,7 +493,7 @@ and fix whatever error you see.      Also look at log files in `~/.smc/sage_serv
 ###<a name="key-repetition"/> Question: How to turn off the character accent selector and re-enable key repetition on Mac OS X ?
 launch a Terminal and run the command 
 
-defaults write -g ApplePressAndHoldEnabled -bool false
+     defaults write -g ApplePressAndHoldEnabled -bool false
 
 ### <a name="ipython-nb" /> Question: I want to use a Jupyter Notebook (with Sage support)
 
