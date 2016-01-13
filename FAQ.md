@@ -61,6 +61,7 @@
 * Terminal
   * [I would like to use Emacs in a Terminal on Chrome](#emacs-on-chrome)
   * [Is `.bashrc` or `.bash_profile` called on startup?](#bashrc)
+  * [re-enable key repetition on Mac OS X](#key-repetition)
 
 * Network/SSH
   * [I would like to ssh into my project.](#ssh)
@@ -452,8 +453,6 @@ Note that undo is also available by default through other key bindings, like C-x
 Hence, use `~/.bashrc` to customize your setup,
 and you can also use `~/.bash_aliases` for your aliases (see `~/.bashrc`).a
 
-### <a name="own-sage-bin" /> Question: I want to use my own copy of Sage (takes 6 minutes)
-
 Make sure you have at least 6GB disk space (look at quotas in project settings -- if you don't, don't want to upgrade, and are just playing around, cd to `/tmp` instead), then type
 
      install-latest-sage-release   
@@ -490,6 +489,11 @@ If you want to do Sage development see <http://mathandhats.blogspot.com/2014/06/
     you should see an error here, e.g., 
 
 and fix whatever error you see.      Also look at log files in `~/.smc/sage_server/`
+
+###<a name="key-repetition"/> Question: How to turn off the character accent selector and re-enable key repetition on Mac OS X ?
+launch a Terminal and run the command 
+
+defaults write -g ApplePressAndHoldEnabled -bool false
 
 ### <a name="ipython-nb" /> Question: I want to use a Jupyter Notebook (with Sage support)
 
