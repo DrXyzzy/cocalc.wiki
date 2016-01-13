@@ -490,7 +490,7 @@ If you want to do Sage development see <http://mathandhats.blogspot.com/2014/06/
 
 and fix whatever error you see.      Also look at log files in `~/.smc/sage_server/`
 
-###<a name="key-repetition"/> Question: How to turn off the character accent selector and re-enable key repetition on Mac OS X ?
+### <a name="key-repetition" /> Question: How to turn off the character accent selector and re-enable key repetition on Mac OS X ?
 launch a Terminal and run the command 
 
      defaults write -g ApplePressAndHoldEnabled -bool false
