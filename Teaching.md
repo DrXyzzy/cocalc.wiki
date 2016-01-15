@@ -8,6 +8,7 @@ Please add your own course if you are using SMC!  If adding it is too much of a 
 
 ### Winter 2016
 
+1. [GCB 535 Intro to Bioinformatics](http://www.med.upenn.edu/bgs/gcb535fall07.shtml) - Hannenhalli/Master - UPenn
 1. Accelerated Precalculus - Mr. James - [Potomacschool](http://www.potomacschool.org/academics/us/us-curriculum/Math/index.aspx)
 
 ### Fall 2015
