@@ -1,3 +1,7 @@
+> And then as you know, I discovered SMC.  To be honest with you, it totally blew my mind.  The GUI is so clean and it already comes with all packages I want so that I dont need to do any terminal installation myself.  I can just start a notebook to script examples in the machine learning book.  **It is a heaven to me.**
+
+-- Chon Hou Wai - private email
+
 > It is astounding to me that you have put online such an amazing resource for all things math and programming related. I am an engineer trying to reinforce my programming and mathematics skills. Your SageMathCloud is a veritable playground. Plus, one does not need to get involved with the intricacies of having the right compilers/interpreters for the various programming languages and get right down to the fun part. Many many thanks!
 
 -- Kyriakos Moditis - private email
