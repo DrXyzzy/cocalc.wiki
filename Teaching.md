@@ -8,6 +8,7 @@ Please add your own course if you are using SMC!  If adding it is too much of a 
 
 ### Spring 2016
 
+1. [Math 422: Introduction to Number Theory](http://public.csusm.edu/ssharif/422/PythonTutorial.pdf) - [Shahed Sharif](http://public.csusm.edu/ssharif/) - Cal State University San Marcos
 1. [G4079: Nonlinear Option Pricing](http://www.columbia.edu/cu/bulletin/uwb/subj/MATH/G4079-20161-001/) - [Sylvain Corlay](http://www.proba.jussieu.fr/pageperso/corlay/) - Columbia Univ
 
 ### Winter 2016
