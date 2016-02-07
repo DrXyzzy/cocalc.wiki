@@ -6,6 +6,10 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 Please add your own course if you are using SMC!  If adding it is too much of a pain, just send us an email at help@sagemath.com and we'll do it for you.
 
+### Spring 2016
+
+1. [G4079: Nonlinear Option Pricing](http://www.columbia.edu/cu/bulletin/uwb/subj/MATH/G4079-20161-001/) - [Sylvain Corlay](http://www.proba.jussieu.fr/pageperso/corlay/) - Columbia Univ
+
 ### Winter 2016
 
 1. [Analyse d’algorithmes et programmation](http://christinaboura.github.io/M1-AlgoProg/) - Boura, De Feo - UVSQ, France
