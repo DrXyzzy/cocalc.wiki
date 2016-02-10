@@ -38,6 +38,7 @@
   * [I want to use a Jupyter Notebook (with Sage support)](#ipython-nb)
   * [I want to use my own copy of Jupyter, which is part of my own Python stack](#own-ipython)
   * [I want to install the cite2c Jupyter extension, so I can use  Zotero](#cite2c)
+  * [How can I add my own Jupyter kernel?](#jupyterownkernel)
 
 * LaTeX
   * [I need to spell check my LaTeX documents](#latex-spelling)
@@ -280,6 +281,37 @@ Do the following in a terminal:
 
 Now when you open a Jupyter notebook, there will be two new buttons at the end of the button bar, which will let you insert citations. 
   
+### <a name="jupyterownkernel" /> Question: How can I add my own Jupyter Kernel?
+
+Jupyter Kernels are small JSON files, telling the Jupyter Notebook what program to start to communicate with the actual kernel that holds your working session and executes your code.
+To install your own, they need to go into the directory:
+
+    $HOME/.local/share/jupyter/kernels/[name_of_your_kernel]/kernel.json
+
+For example, this is the content of `kernel.json` file is running Anaconda Python 3:
+
+```javascript
+{
+ "display_name": "My Anaconda (Python 3)",
+ "argv": [
+  "/projects/anaconda3/bin/python3",
+  "-E",
+  "-m",
+  "ipykernel",
+  "--matplotlib=inline",
+  "-f",
+  "{connection_file}"
+ ],
+ "language": "python",
+ "env":{
+    "LD_LIBRARY_PATH" : "/projects/anaconda3/lib",
+    "PYTHONPATH" : "/projects/anaconda3/lib/python3.5:/projects/anaconda3/lib/python3.5/site-packages",
+    "PYTHONHOME" : "/projects/anaconda3/lib/python3.5"
+ }
+}
+```
+
+
 ### <a name="latex-spelling" /> Question: I need to spell check my LaTeX documents
 
 Whenever you save the LaTeX document, it will run a spell checker and underling the words that are not spelled correctly.  By default, it uses the language you've set in your web browser.
