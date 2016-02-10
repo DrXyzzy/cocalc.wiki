@@ -311,6 +311,7 @@ For example, this is the content of `kernel.json` file is running Anaconda Pytho
 }
 ```
 
+Once that file is there, click the reload button (top right of the jupyter notebook) to let it search for kernels and find your configuration.
 
 ### <a name="latex-spelling" /> Question: I need to spell check my LaTeX documents
 
