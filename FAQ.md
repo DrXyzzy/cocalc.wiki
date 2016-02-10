@@ -9,6 +9,7 @@
   * [How can I download a whole directory?](#download-directory)
   * [If I "share" a file, does it become public to everyone and/or searchable?  Or is the only way to get to it via a link and a SageMath account?](#share-file)
   * [What's my sudo/root password?](#root)
+  * [HELP: The SageMathCloud website doesn't work!!!](#brokenwebsite)
 
 * Computations
   * [I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?](#limits)
@@ -162,6 +163,19 @@ When you click "Share Publicly" in the info dialog for a file or directory, then
 1. You cannot have sudo/root access, because you are on a shared machine and such a global privilege only for administrators. To install a python package locally, do `pip install --user` ...
 1. To get internet access, please subscribe to one of the memberships. This page tells you more about this. https://cloud.sagemath.com/policies/pricing.html
 1. If you tell us which package you need, we might be able to install it system wide for you.
+
+### <a name="brokenwebsite" /> HELP: The SageMathCloud website doesn't work!!!
+
+There are numerous reasons why you could experience a problem with accessing https://cloud.sagemath.com .
+Below are some ideas what you can try to triage the problem or do on your side to fix it:
+
+1. Check if you are online, and the site is up an running. This page should show you a bit of technical information about the running servers: https://cloud.sagemath.com/stats
+If this times out, there is nothing to see, or your browser tells you about any issues, there is either a problem with your internet connection or the SMC website.
+2. If you can load the page but it keeps timing out or doesn't load up properly, you might have received  outdated code, cached in a server between you and the SMC servers, or cached locally. Try to **reload the website with the Shift-key held down** (that tells the browser to ignore your local cache), or clean your browser's cache directly via its interface.
+3. Additionally to the above, you can try to **connect to SMC by opening up a "private browsing" or "incognito mode" window**. That way, you avoid using existing cookies, etc.
+4. Another source of problems are **installed browser extensions**. They might also inject JavaScript code to the website, which does not play along well with the JavaScript code of SMC. With Chrome, you can go to the Settings and disable some ... or run Chrome with the command-line switch `--disable-extensions`. (Usually, extensions are disabled in "incognito mode", so, the point above should have taken care of this). Similarly, you can [disable add-ons](https://support.mozilla.org/en-US/kb/disable-or-remove-add-ons) on Firefox.
+5. If you experience issues like frequent reloads, see strange advertising banners across the page, additional odd banners around the page, you might be a victim of some tool or virus injecting additional html code on your page (for tracking you, showing ads, etc.). For Google Chrome browser, there is the **[Chrome Cleanup Tool](https://www.google.com/chrome/cleanup-tool/)** which might help you to fix this.
+6. Related to the above, you might be a victim of some malicious software changing your DNS server and re-routing you through a bad proxy. Check your DNS settings and try setting [`8.8.8.8`](https://developers.google.com/speed/public-dns/docs/using) as your only DNS server to see if this helps.
 
 ### <a name="mesglimit"/>Question: How do I raise the limit on the number of output messages per cell in a Sage worksheet?
 
