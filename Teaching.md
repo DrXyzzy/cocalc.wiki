@@ -8,6 +8,7 @@ Please add your own course if you are using SMC!  If adding it is too much of a 
 
 ### Spring 2016
 
+1. [MTH 437: Algebra II](http://www.math.rochester.edu/courses/current/437/homework/) - Douglas Haessig - Univ Rochester
 1. [MATH 4530-100 (4216): Statistical Computing](http://www.ohio.edu/people/mohlenka/20162/4530-5530/) - Martin J. Mohlenkamp - Ohio University: "We will do our computations in SageMathCloud using the language R."
 1. [Math 150: Linear Algebra](http://math.mercyhurst.edu/~lwilliams/index.html) - Lauren Kelly Williams - Mercyhurst Univ
 1. [Math 422: Introduction to Number Theory](http://public.csusm.edu/ssharif/422/PythonTutorial.pdf) - [Shahed Sharif](http://public.csusm.edu/ssharif/) - Cal State University San Marcos
