@@ -8,6 +8,7 @@ Please add your own course if you are using SMC!  If adding it is too much of a 
 
 ### Spring 2016
 
+1. [Math 290: Linear Algebra](http://math.pugetsound.edu/~ctoews/teaching/spring16/linalg/) - [Carl Toews](http://math.pugetsound.edu/~ctoews/) - Univ of Puget Sound
 1. [Math 259: Calculus]() - [Jeffrey Wand](https://sites.google.com/a/ucr.edu/jeffrey-wand-home-page/) - Gonzaga Univ
 1. [MTH 270/395: Topics in Data Science](http://www.math.rochester.edu/people/grads/kotok/) - Malcolm Kotok - Univ Rochester
 1. [MTH 437: Algebra II](http://www.math.rochester.edu/courses/current/437/homework/) - Douglas Haessig - Univ Rochester
