@@ -8,6 +8,7 @@ Please add your own course if you are using SMC!  If adding it is too much of a 
 
 ### Spring 2016
 
+1. G405-G279 Algebra y Geometria - University of Cantabria
 1. [Math 333: Calculus III](http://www.faculty.sfasu.edu/longne/index_files/math333.htm) - Nicholas Long - SFA, TX
 1. [Math 290: Linear Algebra](http://math.pugetsound.edu/~ctoews/teaching/spring16/linalg/) - [Carl Toews](http://math.pugetsound.edu/~ctoews/) - Univ of Puget Sound
 1. [Math 259: Calculus]() - [Jeffrey Wand](https://sites.google.com/a/ucr.edu/jeffrey-wand-home-page/) - Gonzaga Univ
