@@ -8,6 +8,7 @@ Please add your own course if you are using SMC!  If adding it is too much of a 
 
 ### Spring 2016
 
+1. [edX MOOC: Topology in Condensed Matter: Tying Quantum Knots](https://courses.edx.org/courses/course-v1:DelftX+TOPOCMx+1T2016/syllabus/) - Anton Akhmerov, Jay Sau, Bernard van Heck, e.a. - Delft Univ,  Univ Maryland, Yale
 1. G405-G279 Algebra y Geometria - University of Cantabria
 1. [Math 333: Calculus III](http://www.faculty.sfasu.edu/longne/index_files/math333.htm) - Nicholas Long - SFA, TX
 1. [Math 290: Linear Algebra](http://math.pugetsound.edu/~ctoews/teaching/spring16/linalg/) - [Carl Toews](http://math.pugetsound.edu/~ctoews/) - Univ of Puget Sound
