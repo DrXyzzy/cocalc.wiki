@@ -61,6 +61,8 @@ Please add your own course if you are using SMC!  If adding it is too much of a 
 1. [Mathematics Fundamentals](https://plus.google.com/109559065456893224383/posts) - Killian O'Brien - Manchester Metropolitan University, UK
 1. [Bioinformatics](http://genmic.unipv.eu/site/en/home/teaching/articolo80004907.html#BIOINFORMATICA) - Luca Beltrame and Fiorenzo Peverali, Università degli Studi di Pavia, Italy
 1. Linear Algebra - MAT 372 - Joe Fields, Southern Connecticut State University
+1. [Informatyczne wspomaganie pracy matematyka](http://rzonsol.pl/zajecia-strony/informatyczne-wspomaganie-pracy-matematyka-2015-zaoczni.html) - Peter Rzonsowski - Adam Mickiewicz Univ, PL
+
 ### Summer 2015
 
 1. [Math 3012: Applied Combinatorics](http://people.math.gatech.edu/~sscott42/math3012.html) - [Shane Scott](http://people.math.gatech.edu/~sscott42/) - Georgia Tech, ATL
