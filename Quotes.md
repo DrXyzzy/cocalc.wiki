@@ -1,3 +1,8 @@
+> I am extremely grateful for the work you and your colleagues have done with SageMathCloud.  It is a vast improvement over using MATLAB or Mathematica because the students can work from wherever, and the expense is greatly reduced for the department.  And I don't have to deal with our !#$&!^ IT department to install anything.  Thank you!  SageMathCloud is a major step forward in teaching computing at any level.
+
+-- A professor who teachers using SageMathCloud.
+
+
 > And then as you know, I discovered SMC.  To be honest with you, it totally blew my mind.  The GUI is so clean and it already comes with all packages I want so that I dont need to do any terminal installation myself.  I can just start a notebook to script examples in the machine learning book.  **It is a heaven to me.**
 
 -- Chon Hou Wai - private email
