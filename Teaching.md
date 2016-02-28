@@ -27,7 +27,8 @@ Please add your own course if you are using SMC!  If adding it is too much of a 
 1. [Analyse d’algorithmes et programmation](http://christinaboura.github.io/M1-AlgoProg/) - Boura, De Feo - UVSQ, France
 1. [GCB 535 Intro to Bioinformatics](http://www.med.upenn.edu/bgs/gcb535fall07.shtml) - Hannenhalli/Master - UPenn
 1. Accelerated Precalculus - Mr. James - [Potomacschool](http://www.potomacschool.org/academics/us/us-curriculum/Math/index.aspx)
-1. [MAT 305 Mathematical Computation](http://www.math.usm.edu/perry/mat305sp16) - Perry - University of Southern Mississippi
+1. [MAT 305 Mathematical Computation](http://www.math.usm.edu/perry/mat305sp16) - John Perry - University of Southern Mississippi
+1. [Math 582: Computational Number Theory](https://cloud.sagemath.com/projects/b85dd1b3-3f5f-4c2d-b503-242612561b9e/files/) - William Stein - University of Washington
 
 ### Fall 2015
 
