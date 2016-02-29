@@ -1,3 +1,7 @@
+> Keep up the great work!  I really like Sage. It’s a great alternative to Maple and Mathematica for my students.
+
+-- a teacher at a small college.
+
 > From doing this lab in SageMathCloud, I learned just a few of the numerous helpful operations that can be performed in Sage. I'm familiar with Python from my classes, and have used it in the past to aid with math. However, from my experience while it was possible it was tedious and always very messy. With sage, solving math problems feels much more smooth and the syntax is much easier to follow.
 
 -- A student whose course uses SageMathCloud.
