@@ -1,6 +1,10 @@
+> From doing this lab in SageMathCloud, I learned just a few of the numerous helpful operations that can be performed in Sage. I'm familiar with Python from my classes, and have used it in the past to aid with math. However, from my experience while it was possible it was tedious and always very messy. With sage, solving math problems feels much more smooth and the syntax is much easier to follow.
+
+-- A student whose course uses SageMathCloud.
+
 > I am extremely grateful for the work you and your colleagues have done with SageMathCloud.  It is a vast improvement over using MATLAB or Mathematica because the students can work from wherever, and the expense is greatly reduced for the department.  And I don't have to deal with our !#$&!^ IT department to install anything.  Thank you!  SageMathCloud is a major step forward in teaching computing at any level.
 
--- A professor who teachers using SageMathCloud.
+-- A professor who teaches using SageMathCloud.
 
 
 > And then as you know, I discovered SMC.  To be honest with you, it totally blew my mind.  The GUI is so clean and it already comes with all packages I want so that I dont need to do any terminal installation myself.  I can just start a notebook to script examples in the machine learning book.  **It is a heaven to me.**
