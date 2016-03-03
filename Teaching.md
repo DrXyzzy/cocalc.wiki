@@ -31,6 +31,8 @@ Please add your own course if you are using SMC, or send us an email at help@sag
 
 ### Fall 2015
 
+1. [Maths CIR2 - Gabriel Chênevert - ISEN Lille, FR](https://dev.isen.fr/users/chenevert/cir2/)
+1. [Cryptography - Gabriel Chênevert - ISEN Lille, FR](https://dev.isen.fr/users/chenevert/crypto/)
 1. [MCS 260](http://homepages.math.uic.edu/~lenz/f15.m260/) - John Lenz - Univ Illinois at Chicago
 1. [IQ-0525 Operaciones de Separación por Métodos Difusionales](http://terraba2.fing.ucr.ac.cr/moodle/course/info.php?id=75) - Esteban Richmond-Salazar - [Universidad de Costa Rica](http://eng.ucr.ac.cr/)
 1. Mathematical Programming - [Henning Ulfarsson](http://staff.ru.is/henningu/) - [Reykjavik University](http://www.ru.is/)
