@@ -6,8 +6,9 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 Please add your own course if you are using SMC!  If adding it is too much of a pain, just send us an email at help@sagemath.com and we'll do it for you.
 
-### Spring 2016
+### Winter/Spring 2016
 
+1. [Cryptography 암호론](http://webbuild.knu.ac.kr/~mhs/classes/2016/spring/crypt/index.html) - Mark Siggers, Kyungpook National University, Korea
 1. [edX MOOC: Topology in Condensed Matter: Tying Quantum Knots](https://courses.edx.org/courses/course-v1:DelftX+TOPOCMx+1T2016/syllabus/) - Anton Akhmerov, Jay Sau, Bernard van Heck, e.a. - Delft Univ,  Univ Maryland, Yale
 1. G405-G279 Algebra y Geometria - University of Cantabria
 1. [Math 333: Calculus III](http://www.faculty.sfasu.edu/longne/index_files/math333.htm) - Nicholas Long - SFA, TX
@@ -20,9 +21,6 @@ Please add your own course if you are using SMC!  If adding it is too much of a 
 1. [Math 422: Introduction to Number Theory](http://public.csusm.edu/ssharif/422/PythonTutorial.pdf) - [Shahed Sharif](http://public.csusm.edu/ssharif/) - Cal State University San Marcos
 1. [G4079: Nonlinear Option Pricing](http://www.columbia.edu/cu/bulletin/uwb/subj/MATH/G4079-20161-001/) - [Sylvain Corlay](http://www.proba.jussieu.fr/pageperso/corlay/) - Columbia Univ
 1. PHYS-383: Quantum Mechanics - Todd Zimmerman - University of Wisconsin - Stout
-
-### Winter 2016
-
 1. [Math 21A: Calculus](https://www.math.ucdavis.edu/~anne/WQ2016/21A.html) - Anne Schilling - UC Davis
 1. [Analyse d’algorithmes et programmation](http://christinaboura.github.io/M1-AlgoProg/) - Boura, De Feo - UVSQ, France
 1. [GCB 535 Intro to Bioinformatics](http://www.med.upenn.edu/bgs/gcb535fall07.shtml) - Hannenhalli/Master - UPenn
