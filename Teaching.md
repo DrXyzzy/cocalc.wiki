@@ -8,6 +8,7 @@ Please add your own course if you are using SMC, or send us an email at help@sag
 
 ### Winter/Spring 2016
 
+1. [Math 308: Introduction to Algebraic Cryptology](http://diamond.boisestate.edu/~liljanab/MATH308/downloads.htm) - Liljana Babinkostova - Boise State Univ
 1. [Math 406: Cryptography 암호론](http://webbuild.knu.ac.kr/~mhs/classes/2016/spring/crypt/index.html) - Mark Siggers, Kyungpook National University, Korea
 1. [edX MOOC: Topology in Condensed Matter: Tying Quantum Knots](https://courses.edx.org/courses/course-v1:DelftX+TOPOCMx+1T2016/syllabus/) - Anton Akhmerov, Jay Sau, Bernard van Heck, e.a. - Delft Univ,  Univ Maryland, Yale
 1. G405-G279 Algebra y Geometria - University of Cantabria
