@@ -28,6 +28,7 @@ Please add your own course if you are using SMC, or send us an email at help@sag
 1. Accelerated Precalculus - Mr. James - [Potomacschool](http://www.potomacschool.org/academics/us/us-curriculum/Math/index.aspx)
 1. [MAT 305 Mathematical Computation](http://www.math.usm.edu/perry/mat305sp16) - John Perry - University of Southern Mississippi
 1. [Math 582: Computational Number Theory](https://cloud.sagemath.com/projects/b85dd1b3-3f5f-4c2d-b503-242612561b9e/files/) - William Stein - University of Washington
+1. ENSP 437 Passive Solar Design - [Daniel Soto](http://danielrsoto.com/teaching.html) - Sonoma State University
 
 ### Fall 2015
 
