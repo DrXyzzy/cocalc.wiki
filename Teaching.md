@@ -8,6 +8,11 @@ Please add your own course if you are using SMC, or send us an email at help@sag
 
 ### Winter/Spring 2016
 
+1. [Óptica Física II (Physical Optics II)](https://optica.ucm.es/data/cont/docs/13-2013-03-14-OPT_%C3%93ptica%20f%C3%ADsica%20II.pdf) - Eduardo Cabrera-Granado - Complutense University of Madrid, ES
+1. [Diseño Óptico y Optométrico (Optical and Optometric Design)](https://optica.ucm.es/data/cont/docs/13-2013-07-26-OP_Dise%C3%B1o%20%C3%B3ptico%20y%20optom%C3%A9trico%202.pdf) - Eduardo Cabrera-Granado - Complutense University of Madrid, ES
+1.  Analysis, Algebra and Graphs - Dominique Soudiere -  Univ Le Havre, FR
+1. [MAT 412,  Introduction to Abstract Algebra II](http://jan.ucc.nau.edu/ns46/412/412.html) - Nandor Sieben - Northern Arizona Univ
+1. CSC 490-820: LaTeX - Elizabeth Wilcox - Oswego State Univ, NY
 1. [Math 308: Introduction to Algebraic Cryptology](http://diamond.boisestate.edu/~liljanab/MATH308/downloads.htm) - Liljana Babinkostova - Boise State Univ
 1. [Math 406: Cryptography 암호론](http://webbuild.knu.ac.kr/~mhs/classes/2016/spring/crypt/index.html) - Mark Siggers, Kyungpook National University, Korea
 1. [edX MOOC: Topology in Condensed Matter: Tying Quantum Knots](https://courses.edx.org/courses/course-v1:DelftX+TOPOCMx+1T2016/syllabus/) - Anton Akhmerov, Jay Sau, Bernard van Heck, e.a. - Delft Univ,  Univ Maryland, Yale
