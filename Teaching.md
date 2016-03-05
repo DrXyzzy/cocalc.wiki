@@ -8,6 +8,8 @@ Please add your own course if you are using SMC, or send us an email at help@sag
 
 ### Winter/Spring 2016
 
+1. [Sujet spécial: Computer algebra](http://www5.unine.ch/descriptifs/plans20152016/plan_362_2015-2016_fr_3MT2067.pdf) - Giulia Bianco - Université de Neuchâtel, Switzerland
+1. [Error-Correcting Codes](http://www.kurser.dtu.dk/01405.aspx) - Johan S. R. Nielsen - [Technical University of Denmark](http://www.compute.dtu.dk/)
 1. [Mathematical Laboratory for Engineers](http://www.geof.unizg.hr/enrol/index.php?id=300) - Zeljka Tutek - Faculty of Geodesy, University of Zagreb, Croatia
 1. [Math 185 Calculus I](http://home.manhattan.edu/~andrew.greene/185/) - Andrew Koichi Greene - Manhattan College
 1. [Math 387 Analysis I](http://home.manhattan.edu/~andrew.greene/387/) - Andrew Koichi Greene - Manhattan College
