@@ -8,6 +8,7 @@ Please add your own course if you are using SMC, or send us an email at help@sag
 
 ### Winter/Spring 2016
 
+1. [Mathematical Laboratory for Engineers](http://www.geof.unizg.hr/enrol/index.php?id=300) - Zeljka Tutek - Faculty of Geodesy, University of Zagreb, Croatia
 1. [Math 185 Calculus I](http://home.manhattan.edu/~andrew.greene/185/) - Andrew Koichi Greene - Manhattan College
 1. [Math 387 Analysis I](http://home.manhattan.edu/~andrew.greene/387/) - Andrew Koichi Greene - Manhattan College
 1. [Óptica Física II (Physical Optics II)](https://optica.ucm.es/data/cont/docs/13-2013-03-14-OPT_%C3%93ptica%20f%C3%ADsica%20II.pdf) - Eduardo Cabrera-Granado - Complutense University of Madrid, ES
@@ -39,6 +40,7 @@ Please add your own course if you are using SMC, or send us an email at help@sag
 
 ### Fall 2015
 
+1. [Mathematics on Computers](http://www.geof.unizg.hr/enrol/index.php?id=299) - Zeljka Tutek - Faculty of Geodesy, University of Zagreb, Croatia
 1. [Maths CIR2 - Gabriel Chênevert - ISEN Lille, FR](https://dev.isen.fr/users/chenevert/cir2/)
 1. [Cryptography - Gabriel Chênevert - ISEN Lille, FR](https://dev.isen.fr/users/chenevert/crypto/)
 1. [MCS 260](http://homepages.math.uic.edu/~lenz/f15.m260/) - John Lenz - Univ Illinois at Chicago
