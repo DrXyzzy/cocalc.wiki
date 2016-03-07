@@ -8,6 +8,7 @@ Please add your own course if you are using SMC, or send us an email at help@sag
 
 ### Winter/Spring 2016
 
+1. [MA 1453: Cryptography 2](http://edu.bth.se/utbildning/utb_kursplan.asp?Kurskod=MA1453&RevisionsNr=5&format=pdf) - Robert Nyqvist - Blekinge Institute of Technology, Sweden
 1. [Matemáticas Discretas y Algoritmos](https://sites.google.com/site/algsem22015/) - Marcos Villagra - Universidad Nacional de Asunción, Paraguay
 1. MTH 121 - Introduction to Linear Algebra - [Charles C. Johnson](http://ccjohnson.org/) - [Wake Forest Univ](http://math.wfu.edu/)
 1. [Sujet spécial: Computer algebra](http://www5.unine.ch/descriptifs/plans20152016/plan_362_2015-2016_fr_3MT2067.pdf) - Giulia Bianco - Université de Neuchâtel, Switzerland
@@ -44,6 +45,7 @@ Please add your own course if you are using SMC, or send us an email at help@sag
 
 ### Fall 2015
 
+1. [MA 2513: Cryptography 3](http://edu.bth.se/utbildning/utb_kursplan.asp?Kurskod=MA2513&RevisionsNr=6&format=pdf) - Robert Nyqvist - Blekinge Institute of Technology, Sweden
 1. [Mathematics on Computers](http://www.geof.unizg.hr/enrol/index.php?id=299) - Zeljka Tutek - Faculty of Geodesy, University of Zagreb, Croatia
 1. [Maths CIR2 - Gabriel Chênevert - ISEN Lille, FR](https://dev.isen.fr/users/chenevert/cir2/)
 1. [Cryptography - Gabriel Chênevert - ISEN Lille, FR](https://dev.isen.fr/users/chenevert/crypto/)
@@ -91,6 +93,7 @@ Please add your own course if you are using SMC, or send us an email at help@sag
 
 ### Winter/Spring 2015
 
+1. [MA 1453: Cryptography 2](http://edu.bth.se/utbildning/utb_kursplan.asp?Kurskod=MA1453&RevisionsNr=5&format=pdf) - Robert Nyqvist - Blekinge Institute of Technology, Sweden
 1. [MC140-2 Matematicas I](https://www.u-cursos.cl/ciencias/2015/1/MC140/2/historial/) - Sergio Muñoz V. - Chile
 1. [MasterMath Cryptology Course - Part II Cryptanalysis](http://marc-stevens.nl/research/mastermath/2015/) - [Marc Stevens](http://marc-stevens.nl/) - Centrum Wiskunde & Informatica, NL
 1. [MATH 2500 Linear Algebra](http://math.uni.edu/~leemh/Sage.pdf) - [Min Ho Lee](http://math.uni.edu/~leemh/) - Univ Northern Iowa
