@@ -1,6 +1,6 @@
 * General
   * [May I use SageMathCloud for commercial purposes?](#com)
-  * [May I use SageMathCloud for Sage development?](#sagedev)
+  * [May I use SageMathCloud for SageMath development?](#sagedev)
   * [How can I sync my files with Dropbox or Google Drive?](#dropbox)
   * [How can I create public projects on SageMathCloud?](#public)
   * [I would like to use SageMathCloud with my 300+ Calculus Students](#massive)
@@ -68,6 +68,7 @@
 * Network/SSH
   * [I would like to ssh into my project.](#ssh)
   * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
+  * [I would like to push and pull from github using ssh.](#ssh-github)
 
 * Misc
   * [I'm using the vim pentadactyl plugin, and the editor isn't working.](#pentadactyl)
@@ -609,6 +610,18 @@ Then you can install packages as usual
         `install.packages('packagename')`
 
 Note that you must also upgrade your project to have network access (requires a subscription).
+
+### <a name="ssh-github" /> Question: I would like to push and pull from github using ssh.
+
+First, despite the fact that you are accessing SageMathCloud through the internet, you are actually working in a highly restricted environment. Processes running inside a free project are not allowed to directly access the internet. (We do not allow such access for free users, since when we did, malicious users launched attacks on other computers from SageMathCloud.) Enable internet access by adding the "internet access" quota.  See  https://cloud.sagemath.com/policies/pricing.html
+
+Once you have enabled network access for your project, to use ssh from SMC to connect to github you need to create an ssh key and explicitly allow that account/key access to github.
+
+1. Make a terminal:  "+New --> Terminal"
+
+2. Create an ssh key public/private key pair by typing the command `ssh-keygen`.
+
+3. Copy `.ssh/id_rsa.pub` to github.
 
 ### <a name="useR" /> Question: I would like to use R in a Sage Worksheet.
 
