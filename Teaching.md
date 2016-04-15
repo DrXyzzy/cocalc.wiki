@@ -12,6 +12,7 @@ Please add your own course if you are using SMC, or send us an email at help@sag
 1. [Analizde Hesaplamalar II (Calculus 2)](https://onayg.wordpress.com/teaching/analizhesap2/) - Gönec Onay - Mimar Sinan Univ, Turkey
 1. [MA 1453: Cryptography 2](http://edu.bth.se/utbildning/utb_kursplan.asp?Kurskod=MA1453&RevisionsNr=5&format=pdf) - Robert Nyqvist - Blekinge Institute of Technology, Sweden
 1. [Matemáticas Discretas y Algoritmos](https://sites.google.com/site/algsem22015/) - Marcos Villagra - Universidad Nacional de Asunción, Paraguay
+1. [Matematički softver (Mathematical software)](https://web.math.pmf.unizg.hr/nastava/matsoft/) - Ivica Nakić - Univrsity of Zagreb, Croatia
 1. MTH 121 - Introduction to Linear Algebra - [Charles C. Johnson](http://ccjohnson.org/) - [Wake Forest Univ](http://math.wfu.edu/)
 1. [Sujet spécial: Computer algebra](http://www5.unine.ch/descriptifs/plans20152016/plan_362_2015-2016_fr_3MT2067.pdf) - Giulia Bianco - Université de Neuchâtel, Switzerland
 1. [Error-Correcting Codes](http://www.kurser.dtu.dk/01405.aspx) - Johan S. R. Nielsen - [Technical University of Denmark](http://www.compute.dtu.dk/)
