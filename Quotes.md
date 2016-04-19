@@ -1,3 +1,8 @@
+> You guys at SMC are incredibly awesome. It’s 6:48am Eastern time and you took the time to actually look in my student’s code and find a LaTeX error. It’s things like this that keep my $7/month flowing in your direction. 
+
+-- Robert Talbert
+
+
 > I am a big fan of SageMathCloud and preach its virtues to everyone I meet, including my professors at Montana State University in the Mechanical Engineering Department. So far there has been a lot of interest when I tell them of all the features, especially the fact that you can use Octave or R or whatever you need/ are used to. I bet they are probably pretty busy and haven't gotten on to really check it out, but are intrigued. *I can't believe this isn't the de facto cloud computing service. It's incredible!* If only it could be advertised or something. I had been specifically looking for something just like this service for a long time and only stumbled upon it by chance, I don't remember what pointed me here. The Latex editor is stunning, especially with the ability to run Sage code right in the document and reference the values. I understand that you are an advanced mathematician and my elementary uses of the service are probably not what you envisioned, but this service is really great just for homework and group collaboration at school.
 
 -- Justin Alexander
