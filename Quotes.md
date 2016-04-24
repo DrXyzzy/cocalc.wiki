@@ -1,6 +1,6 @@
 > SMC Support is f*cking awesome!!! I asked for a package to be installed and minutes later it was installed. 
 
--- Tim Clemans, April 2016
+-- [Tim Clemans, April 2016](https://twitter.com/tandrewclemans/status/724061713662758912)
 
 > You guys at SMC are incredibly awesome. It’s 6:48am Eastern time and you took the time to actually look in my student’s code and find a LaTeX error. It’s things like this that keep my $7/month flowing in your direction. 
 
