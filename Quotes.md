@@ -1,3 +1,8 @@
+> SageMathCloud is a great system; it's so much easier than having to maintain a local python! Keep up the good work!
+
+- Chris Muktar
+
+
 > SageMathCloud is the future preferred math software for physicists everywhere!
 
 - Todd Zimmerman
