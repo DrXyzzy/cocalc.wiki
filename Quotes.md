@@ -1,3 +1,7 @@
+> SageMathCloud is the future preferred math software for physicists everywhere!
+
+- Todd Zimmerman
+
 > SMC Support is f*cking awesome!!! I asked for a package to be installed and minutes later it was installed. 
 
 -- [Tim Clemans, April 2016](https://twitter.com/tandrewclemans/status/724061713662758912)
