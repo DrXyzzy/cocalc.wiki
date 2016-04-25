@@ -1,3 +1,7 @@
+> I just completed the course "Python for Data analysis" and found that SageMathCloud is much more capable as a front-end and back-end tool than Ipython/Jupyter, numpy, scipy, pandas and scikit together. 
+
+- Arshpreet Singh, who runs http://sdpublic.org/ in India.
+
 > SageMathCloud is a great system; it's so much easier than having to maintain a local python! Keep up the good work!
 
 - Chris Muktar
