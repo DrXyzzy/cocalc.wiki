@@ -8,6 +8,7 @@ Please add your own course if you are using SMC, or send us an email at help@sag
 
 ### Winter/Spring 2016
 
+1. DCS S20 - Intro to Computer Programming - [Adriana Salerno](http://abacus.bates.edu/~asalerno/Adriana_Salerno/Welcome.html) - Bates, ME, US
 1. [AMath 483/583 - High Performance Scientific Computing](https://github.com/uwhpsc-2016) - Chris Swierczewski - Univ Washington, WA
 1. [Analizde Hesaplamalar II (Calculus 2)](https://onayg.wordpress.com/teaching/analizhesap2/) - Gönec Onay - Mimar Sinan Univ, Turkey
 1. [MA 1453: Cryptography 2](http://edu.bth.se/utbildning/utb_kursplan.asp?Kurskod=MA1453&RevisionsNr=5&format=pdf) - Robert Nyqvist - Blekinge Institute of Technology, Sweden
