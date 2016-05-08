@@ -12,12 +12,13 @@ These are instructions on how to quickly (ie., in a few minutes) get started wit
         - [Generating and uploading your ssh keys](http://doc.sagemath.org/html/en/developer/trac.html#generating-and-uploading-your-ssh-keys)
         - [Manually linking your public key to your trac account](http://doc.sagemath.org/html/en/developer/trac.html#manually-linking-your-public-key-to-your-trac-account)
 
-3. Obtain the sage source code and build Sage in the standard way from scratch. (DEPRECATED:   Copy the pre-compiled development version from the public project [Sage Development Images](https://cloud.sagemath.com/projects/53b77207-8614-4086-a032-432af4b4cdbd/files/sage-dev-images/).
-   - Click on the "i" to the left of the directory `sage-6.8.beta3`, then select "Copy to another project". (For more information and to troubleshoot any problems, read the file called `README.md` in that project.
-   - A notification will appear that the copying has started. It *should* take about 3 minutes to complete, but it may take longer. So take a 5 minute break. You deserve it. (*Note: You will not see a notification when the copying is done.*)
-   - Switch to newly created Sage development directory:
-        cd sage-dev-images/sage-6.8.beta3
-   *Note: At this point, running `./sage` will launch the development version.*)
+3. Obtain the sage source code and build Sage in the standard way from scratch.   Or, and this may not fully work, do the following:
+
+        rsync -axH /projects/sage/sage-dev/  sage-dev/
+        cd sage-dev
+        echo `pwd` > local/lib/sage-current-location.txt
+        ./sage -br  # starts quickly (but singular warning)
+
 
 4. Add your trac account username and password:
 
