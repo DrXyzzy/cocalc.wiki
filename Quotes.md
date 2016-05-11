@@ -1,3 +1,7 @@
+> To my funded colleagues: if you use Sage as much as (or more than) I do, I propose that you do what I did: get a professional membership to SageMathCloud as a way to promote further Sage development.
+
+- Kiran Kedlaya, UCSD, http://www.kskedlaya.org/
+
 > I just completed the course "Python for Data analysis" and found that SageMathCloud is much more capable as a front-end and back-end tool than Ipython/Jupyter, numpy, scipy, pandas and scikit together. 
 
 - Arshpreet Singh, who runs http://sdpublic.org/ in India.
