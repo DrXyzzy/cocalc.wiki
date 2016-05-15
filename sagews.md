@@ -40,7 +40,7 @@ $e^{i \pi} = -1$
 
 ### How do I make an HTML cell
 
-Add `%html` to the top of your cell. Warning javascript is not supported.
+Add `%html` to the top of your cell. Javascript should work.
 
 ### How do I put the entire worksheet into typeset mode
 
