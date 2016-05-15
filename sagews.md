@@ -38,6 +38,6 @@ Add `%md` to the top of your cell
 
 Add `%html` to the top of your cell
 
-### How do I make a typesetted cell
+### How do I put the entire worksheet into typeset mode
 
 Add `%typeset_mode True` to the top of your cell
