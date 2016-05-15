@@ -1,0 +1,31 @@
+### How do I remove the toolbar?
+
+In account settings, uncheck "Extra button bar"
+
+### How do I remove menu bar?
+
+Click the full-screen toggle arrows in the upper right.
+
+### How do I delete all output?
+
+Control+A (or command+A) on mac, then click the little circular x in the bar at the top. Or click "out" to toggle display of output (or "in" to toggle display). These actions work for any selected range of text, not just all.
+
+### How do I execute all the code cells?
+
+Control+A (or Command+A on Mac), then click run or hit "control+enter". Actions work for any selected range of text, not just "select all".
+
+### How do I split cells?
+
+Control+; (or Command+A on Mac)
+
+### How do I split the editor into two?
+
+Control+I (or Command+I on Mac)
+
+### How do I hide a cell's input?
+
+Control+\ (or Command+\ on Mac)
+
+### How do I go to a line
+
+Control+L (or Command+L on Mac)
