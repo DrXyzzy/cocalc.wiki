@@ -24,8 +24,20 @@ Control+I (or Command+I on Mac)
 
 ### How do I hide a cell's input?
 
-Control+\ (or Command+\ on Mac)
+Double click on text in cell or use that keyboard shortcut or non-Macs Control+\
 
 ### How do I go to a line
 
 Control+L (or Command+L on Mac)
+
+### How do I make a markdown cell
+
+Add `%md` to the top of your cell
+
+### How do I make an HTML cell
+
+Add `%html` to the top of your cell
+
+### How do I make a typesetted cell
+
+Add `%typeset_mode True` to the top of your cell
