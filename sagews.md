@@ -32,7 +32,11 @@ Control+L (or Command+L on Mac)
 
 ### How do I make a markdown cell
 
-Add `%md` to the top of your cell
+Add `%md` to the top of your cell. SMC uses Github flavored Markdown, see https://guides.github.com/features/mastering-markdown/ You can add math expression, for example create a cell with:
+```
+%md
+$e^{i \pi} = -1$
+```
 
 ### How do I make an HTML cell
 
