@@ -53,3 +53,7 @@ Add %auto to the top of the cell
 ### How do I revert changes
 
 Click on Timetravel. Go to the revision you want and click live version to this.
+
+### How do I edit a Sage worksheet in raw mode
+
+Go to a terminal and type `ln -s <name>.sagews <name>.txt; open <name>.txt` It may seriously confuse the sync system – in any case, last save will update the other one.
