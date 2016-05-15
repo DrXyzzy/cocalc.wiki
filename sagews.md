@@ -49,3 +49,7 @@ Add `%typeset_mode True` to the top of your cell
 ### How do I auto run a cell when I open a worksheet
 
 Add %auto to the top of the cell
+
+### How do I revert changes
+
+Click on Timetravel. Go to the revision you want and copy and paste that revision to your current version.
