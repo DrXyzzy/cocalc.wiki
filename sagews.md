@@ -52,4 +52,4 @@ Add %auto to the top of the cell
 
 ### How do I revert changes
 
-Click on Timetravel. Go to the revision you want and copy and paste that revision to your current version.
+Click on Timetravel. Go to the revision you want and click live version to this.
