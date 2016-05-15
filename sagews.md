@@ -16,7 +16,7 @@ Control+A (or Command+A on Mac), then click run or hit "control+enter". Actions 
 
 ### How do I split cells?
 
-Control+; (or Command+A on Mac)
+Control+; (or Command+; on Mac)
 
 ### How do I split the editor into two?
 
