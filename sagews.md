@@ -41,3 +41,7 @@ Add `%html` to the top of your cell
 ### How do I put the entire worksheet into typeset mode
 
 Add `%typeset_mode True` to the top of your cell
+
+### How do I auto run a cell when I open a worksheet
+
+Add %auto to the top of the cell
