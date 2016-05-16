@@ -1,3 +1,7 @@
+# SageMathCloud Sage Worksheet Help
+
+This is help for using [SageMathCloud](https://cloud.sagemath.com) worksheets, which you can create by clicking +New --> Sage worksheet in any project or making a file whose name ends in `.sagews`.
+
 ### How do I remove the toolbar?
 
 In account settings, uncheck "Extra button bar"
