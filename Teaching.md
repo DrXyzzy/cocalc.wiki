@@ -6,12 +6,6 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 Please add your own course if you are using SMC, or send us an email at help@sagemath.com and we'll do it for you.
 
-### Number of courses per quarter
-
-These courses have at least five students.
-
-![Number of courses (> 5 students) per quarter ](http://s32.postimg.org/695d8ekk5/chart_of_courses_per_quarter.png)
-
 ### Winter/Spring 2016
 
 1. DCS S20 - Intro to Computer Programming - [Adriana Salerno](http://abacus.bates.edu/~asalerno/Adriana_Salerno/Welcome.html) - Bates, ME, US
