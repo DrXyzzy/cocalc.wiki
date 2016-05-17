@@ -1,3 +1,7 @@
+> This is a great environment and I really enjoy the setup. Amazing what you and your team have accomplished!
+
+- a student using SageMathCloud in a high performance computing course.
+
 > To my funded colleagues: if you use Sage as much as (or more than) I do, I propose that you do what I did: get a professional membership to SageMathCloud as a way to promote further Sage development.
 
 - Kiran Kedlaya, UCSD, http://www.kskedlaya.org/
