@@ -64,6 +64,7 @@
   * [I would like to use Emacs in a Terminal on Chrome](#emacs-on-chrome)
   * [Is `.bashrc` or `.bash_profile` called on startup?](#bashrc)
   * [re-enable key repetition on Mac OS X](#key-repetition)
+  * [How can I use the fish shell with correctly working Home/End keys?](#fishshell)
 
 * Network/SSH
   * [I would like to ssh into my project.](#ssh)
@@ -540,6 +541,20 @@ and fix whatever error you see.      Also look at log files in `~/.smc/sage_serv
 launch a Terminal and run the command 
 
      defaults write -g ApplePressAndHoldEnabled -bool false
+
+### <a name="fishshell" /> How can I use the fish shell with correctly working Home/End keys?
+
+You can automatically span a new process instead of the default bash
+and you have to set the `TERM` env variable correctly to use xterm! I.e. 
+
+1. Click on the rocket-icon in a terminal
+1. Add this to the setup file:
+
+       source ~/.bashrc
+       export TERM=xterm-256color
+       exec fish
+
+Next time you launch this terminal, or restart it via `exit` and pressing the return-key, this setup file will be evaluated and you'll end up in the fish shell with the correct TERM env variable set.
 
 ### <a name="ipython-nb" /> Question: I want to use a Jupyter Notebook (with Sage support)
 
