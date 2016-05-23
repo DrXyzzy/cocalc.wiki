@@ -3,6 +3,7 @@
 ## General Help
 * [FAQ](FAQ) - Frequently Asked Questions
 * [Troubleshooting](troubleshooting) - Common issues and their solutions
+* [Sage Worksheets](sagews) -- Using Sage Worksheets
 
 ## Who uses SageMathCloud
 * [Teaching](Teaching) - SMC used for teaching in classrooms
