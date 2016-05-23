@@ -33,7 +33,7 @@
   * [I would like to use Julia in a Sage Worksheet](#useJulia)
   * [I would like to use a customized version of FriCAS in a worksheet](#fricas)
   * [I would like nice typeset output from non-Sage modes in Sage Worksheet](#modes)
-  * [How do I keep code blocks from being hidden?](#prevent-hiding) 
+  * [How do I keep code blocks from being hidden?](#prevent-hiding)
 
 * Jupyter (former IPython) Notebook
   * [I want to use a Jupyter Notebook (with Sage support)](#ipython-nb)
@@ -100,11 +100,11 @@ Open your project and click on Settings.  The default limitations are listed und
 
 ### <a name="top"/>Question: I want to see all processes running in my project
 
-Type exactly the following in a full terminal (+New--> Terminal) to see all processing running in a project (note the back ticks!):
+Type exactly the following in a full terminal (+New--> Terminal) to see all processing running in a project:
 
-    htop -u `whoami`
+    htop
 
-You can kill things, etc.  See <http://linux.die.net/man/1/top>
+You can kill things, etc.  See <http://linux.die.net/man/1/htop>.
 
 ### <a name="smem"/>Question: I want to know how much memory I am using
 
@@ -113,7 +113,7 @@ Type exactly the following in a full terminal (+New--> Terminal):
     smem -tk
 
 It lists all processes and the bottom line shows the total sum.
-The last `RSS` column is probably the most interesting one, for more consult `man smem`.   The total used memory is also listed under 'Project usage and quotas" in project settings. 
+The last `RSS` column is probably the most interesting one, for more consult `man smem`.   The total used memory is also listed under 'Project usage and quotas" in project settings.
 
 ### <a name="scratch"/>Question: I want some scratch space
 
@@ -125,7 +125,7 @@ The available webspace is a courtesy to be able to run your computational projec
 
 ### <a name="public"/>Question: How can I create public projects on SageMathCloud?
 
-You can make individual files and folders public.  Pull up information for a file (click the info icon), and click on "Share Publicly".  Once you do this, simply share the URL that is displayed in the top of your browser when you look at the file (or directory).  Anybody else who views that link will see the file, and can create an account and copy it to their own project. 
+You can make individual files and folders public.  Pull up information for a file (click the info icon), and click on "Share Publicly".  Once you do this, simply share the URL that is displayed in the top of your browser when you look at the file (or directory).  Anybody else who views that link will see the file, and can create an account and copy it to their own project.
 
 You can also publish Jupyter notebooks via a Publish button -- see [this video](http://youtu.be/QcOK-LRCW38).
 
@@ -135,11 +135,11 @@ Go for it!  We have substantial excess capacity.   For example, [UCLA used SMC i
 
 ### <a name="course-manage"/>Question: What tools are available for course management?
 
-[This blog post](http://sagemath.blogspot.com/2014/10/sagemathcloud-course-management.html) describes some new SMC features for course management - e.g. setting up student projects, adding assignments, etc. There is also a video tutorial at the end of the post. 
+[This blog post](http://sagemath.blogspot.com/2014/10/sagemathcloud-course-management.html) describes some new SMC features for course management - e.g. setting up student projects, adding assignments, etc. There is also a video tutorial at the end of the post.
 
 ### <a name="hashtags"/>Question: I would like to use hashtags
 
-You can put `#foo` in the title or description of any project.  When you view your list of projects a button will appear for each hashtag, which you can click to show only projects with that tag.  There is also excellent support for hashtags in task lists (SageMathCloud's todo list functionality). 
+You can put `#foo` in the title or description of any project.  When you view your list of projects a button will appear for each hashtag, which you can click to show only projects with that tag.  There is also excellent support for hashtags in task lists (SageMathCloud's todo list functionality).
 
 ### <a name="download-directory" /> Question: How can I download a whole directory?
 
@@ -186,7 +186,7 @@ If this times out, there is nothing to see, or your browser tells you about any 
 
 See [this published worksheet](https://cloud.sagemath.com/projects/4a5f0542-5873-4eed-a85c-a18c706e8bcd/files/support/2014-11-01-155354-too-many-messages.sagews) for more details.
 
-Also, type `sage_server.[tab key]` to see information about other limitations. 
+Also, type `sage_server.[tab key]` to see information about other limitations.
 
 ### <a name="sshfs"/>Question: I would like to edit files (with sync) or manipulate data files that are on some remote server that I have ssh access to
 
@@ -205,19 +205,19 @@ and type your password to login to user@my.uni.edu.   You'll find that you can n
 
     fusermount -u foo
 
-to unmount foo.   Whenever the project server is restarted, foo/ will also be unmounted.  So you'll have to type `sshfs user@my.uni.edu: foo/` to mount foo every once in a while.  
+to unmount foo.   Whenever the project server is restarted, foo/ will also be unmounted.  So you'll have to type `sshfs user@my.uni.edu: foo/` to mount foo every once in a while.
 
 (Alternatively, you can type `crontab -e` in a terminal, and add a line like this `*/2 * * * * sshfs user@my.uni.edu: foo/`, but that would require setting up ssh keys for passwordless connections to `user@my.uni.edu`, which you may or may not want to do.)
 
-**NOTE:** The files in foo/ will *not* be included in snapshots, because they are part of another filesystem, and the snapshot system is configured to not cross filesystem boundaries. 
+**NOTE:** The files in foo/ will *not* be included in snapshots, because they are part of another filesystem, and the snapshot system is configured to not cross filesystem boundaries.
 
 ### <a name="octave"/>Question: I would like to use Octave
 
-I've put an example IPython octave notebook and a Sage octave worksheet here: 
+I've put an example IPython octave notebook and a Sage octave worksheet here:
 
 https://cloud.sagemath.com/projects/4a5f0542-5873-4eed-a85c-a18c706e8bcd/files/cloud-examples/octave/
 
-Unfortunately, neither IPython nor Sage worksheets in Octave mode are "rock solid".  For something that is rock solid, type "+New", click terminal, and type "octave" on the command line, and this should work well.  You can type "+New", enter a filename that ends with .m, and edit it, then load it into the command line (by typing the filename without the extension). 
+Unfortunately, neither IPython nor Sage worksheets in Octave mode are "rock solid".  For something that is rock solid, type "+New", click terminal, and type "octave" on the command line, and this should work well.  You can type "+New", enter a filename that ends with .m, and edit it, then load it into the command line (by typing the filename without the extension).
 
 You might also find this useful: https://github.com/sagemath/cloud/issues/97
 
@@ -238,27 +238,27 @@ You'll see a URL in a box that looks something like this
 
      https://cloud.sagemath.com/4a5f0542-5873-4eed-a85c-a18c706e8bcd/port/22273/
 
-Just paste it into your browser.    
+Just paste it into your browser.
 
-**IMPORTANT:** This web server is visible exactly to collaborators on your project and nobody else, and all communication is SSL encrypted.   Thus you can't use this method to create a general purpose webserver available to the world.  On the other hand, this is a good way to collaborate with a controlled group of people on development, without having to worry about security. 
+**IMPORTANT:** This web server is visible exactly to collaborators on your project and nobody else, and all communication is SSL encrypted.   Thus you can't use this method to create a general purpose webserver available to the world.  On the other hand, this is a good way to collaborate with a controlled group of people on development, without having to worry about security.
 
-If you just want an http view of your files, use the raw servers, which is already available by default at `https://cloud.sagemath.com/project_id/raw/`.  The point of the above script is that you could modify it to provide all sorts of interesting functionality. 
-  
-### <a name="pip"/> Question: How can I install Python packages from <https://pypi.python.org/pypi>  using pip? 
+If you just want an http view of your files, use the raw servers, which is already available by default at `https://cloud.sagemath.com/project_id/raw/`.  The point of the above script is that you could modify it to provide all sorts of interesting functionality.
 
-WARNING: Due to people launching attacks from SMC, using `pip install --user` will not work unless you [pay to enable](https://cloud.sagemath.com/policies/pricing.html) network access for your project. 
+### <a name="pip"/> Question: How can I install Python packages from <https://pypi.python.org/pypi>  using pip?
+
+WARNING: Due to people launching attacks from SMC, using `pip install --user` will not work unless you [pay to enable](https://cloud.sagemath.com/policies/pricing.html) network access for your project.
 
 Let's suppose the package is called `ggplot`.  Create a new Terminal in a project (+New-->Terminal) and type
 
     sage -sh
     pip install --user ggplot
 
-Open the project's settings (the gear icon) and click "Restart Sage Worksheet Server" in the Restart section.  If you're using Juoyter Notebook you may also have to click "Restart Project Server".   Now ggplot should be available in any (restarted) worksheet (click the red restart icon in a worksheet to restart it).  The restart is necessary, since the worksheet server uses forking to reduce startup time of worksheets from 5 seconds to 0.1 seconds. 
+Open the project's settings (the gear icon) and click "Restart Sage Worksheet Server" in the Restart section.  If you're using Juoyter Notebook you may also have to click "Restart Project Server".   Now ggplot should be available in any (restarted) worksheet (click the red restart icon in a worksheet to restart it).  The restart is necessary, since the worksheet server uses forking to reduce startup time of worksheets from 5 seconds to 0.1 seconds.
 
 To directly install your Python dependencies for your local user account,
 you can place your packages here: `$HOME/.local/lib/python2.7/site-packages/`.
 The `$HOME/.local/` path is the "canonical" root for some overlay directories
-of linux's standard directory layout (For more information, type `$ man hier` in a terminal). 
+of linux's standard directory layout (For more information, type `$ man hier` in a terminal).
 
 To use binaries installed by pip add `export PATH=~/.local/bin:$PATH` to `~/.bashrc` and run `source ~/.bashrc`
 
@@ -293,8 +293,8 @@ Do the following in a terminal:
 
     git clone https://github.com/takluyver/cite2c.git && cd cite2c && sage install.py
 
-Now when you open a Jupyter notebook, there will be two new buttons at the end of the button bar, which will let you insert citations. 
-  
+Now when you open a Jupyter notebook, there will be two new buttons at the end of the button bar, which will let you insert citations.
+
 ### <a name="jupyterownkernel" /> Question: How can I add my own Jupyter Kernel?
 
 Jupyter Kernels are small JSON files, telling the Jupyter Notebook what program to start to communicate with the actual kernel that holds your working session and executes your code.
@@ -391,7 +391,7 @@ This is location is searched automatically by Sage's Python without any interven
 
 ### <a name="worksheet-execute-code"/> I created an HTML form in a .sagews file using HTML, CSS and JS. How can I connect my form with my Python code?
 
-To create a connection between your HTML form in a .sagews file created using HTML, CSS and JS, you need to use the `worksheet.execute_code()` function in your JS code. 
+To create a connection between your HTML form in a .sagews file created using HTML, CSS and JS, you need to use the `worksheet.execute_code()` function in your JS code.
 
 Because `worksheet.execute_code` isn't a standard JS function, but special SageMathCloud function, you need to load your JS code with `worksheet.execute_code()`.  In particular do NOT use
 
@@ -502,7 +502,7 @@ and you can also use `~/.bash_aliases` for your aliases (see `~/.bashrc`).a
 
 Make sure you have at least 6GB disk space (look at quotas in project settings -- if you don't, don't want to upgrade, and are just playing around, cd to `/tmp` instead), then type
 
-     install-latest-sage-release   
+     install-latest-sage-release
 
 Then type this, assuming the name of the install you just got is sage-6.7:
 
@@ -517,7 +517,7 @@ To build, do the following in your terminal (no need to worry about screen or tm
 
     tar xvf sage-6.10.tar.gz && cd sage-6.10 && make
 
-**WARNING:** In fact, building can easily take more than 2 hours. By default SageMathCloud projects have an idle timeout that is smaller.  If you aren't editing files in the project, your build will get killed part of the way through.   If you're doing legit Sage development, email THE LINK TO YOUR PROJECT to help@sagemath.com and we will increase the idle timeout, disk space, RAM, etc, so you can contribute to Sage.  
+**WARNING:** In fact, building can easily take more than 2 hours. By default SageMathCloud projects have an idle timeout that is smaller.  If you aren't editing files in the project, your build will get killed part of the way through.   If you're doing legit Sage development, email THE LINK TO YOUR PROJECT to help@sagemath.com and we will increase the idle timeout, disk space, RAM, etc, so you can contribute to Sage.
 
 After doing that, do something like this in the terminal:
 
@@ -533,19 +533,19 @@ If you want to do Sage development see <http://mathandhats.blogspot.com/2014/06/
 
     ~$ cd .smc
     ~/.smc$ sage sage_server.py
-    you should see an error here, e.g., 
+    you should see an error here, e.g.,
 
 and fix whatever error you see.      Also look at log files in `~/.smc/sage_server/`
 
 ### <a name="key-repetition" /> Question: How to turn off the character accent selector and re-enable key repetition on Mac OS X ?
-launch a Terminal and run the command 
+launch a Terminal and run the command
 
      defaults write -g ApplePressAndHoldEnabled -bool false
 
 ### <a name="fishshell" /> How can I use the fish shell with correctly working Home/End keys?
 
 You can automatically span a new process instead of the default bash
-and you have to set the `TERM` env variable correctly to use xterm! I.e. 
+and you have to set the `TERM` env variable correctly to use xterm! I.e.
 
 1. Click on the rocket-icon in a terminal
 1. Add this to the setup file:
@@ -558,10 +558,10 @@ Next time you launch this terminal, or restart it via `exit` and pressing the re
 
 ### <a name="ipython-nb" /> Question: I want to use a Jupyter Notebook (with Sage support)
 
-Click "+New", then enter a filename and click `Jupyter Notebook`.   This is Jupyter, but enhanced with realtime synchronization.  You can also just run a standard Jupyter notebook server (no sync, not integrated into cloud) by 
+Click "+New", then enter a filename and click `Jupyter Notebook`.   This is Jupyter, but enhanced with realtime synchronization.  You can also just run a standard Jupyter notebook server (no sync, not integrated into cloud) by
 (1) finding your project's id in project settings, then (2) visiting https://cloud.sagemath.com/[project_id]/port/jupyter (you will possibly have to refresh your browser if this takes too long the first time). Any collaborator on your project can securely use the Jupyter notebook server by visiting this link, but nobody else can.
 
-If you want to make Jupyter Sage-friendly, so the Sage preparser and library are available, type 
+If you want to make Jupyter Sage-friendly, so the Sage preparser and library are available, type
 
      %load_ext sage
 
@@ -646,7 +646,7 @@ Once you have enabled network access for your project, to use ssh from SMC to co
 
 2. To evaluate code using R, begin the cell with `%r`, type the code, then press shift+enter.
 
-3. Type `%default_mode r` in a cell and press shift+enter; now all cells will be evaluated using R by default.  If you need to switch back, use `%default_mode sage`. 
+3. Type `%default_mode r` in a cell and press shift+enter; now all cells will be evaluated using R by default.  If you need to switch back, use `%default_mode sage`.
 
 ### <a name="setRwh" /> Question: I would like to override the default width and height for R svg figures in a Sage Worksheet.
 
@@ -666,7 +666,7 @@ You can change it by typing it again.
 
 2. To evaluate code using Julia, begin the cell with `%julia`, type the code, then press shift+enter.
 
-3. Type `%default_mode julia` in a cell and press shift+enter; now all cells will be evaluated using Julia by default.  If you need to switch back, use `%default_mode sage` (or `%sage` to just switch back for one cell). 
+3. Type `%default_mode julia` in a cell and press shift+enter; now all cells will be evaluated using Julia by default.  If you need to switch back, use `%default_mode sage` (or `%sage` to just switch back for one cell).
 
 
 
@@ -674,7 +674,7 @@ You can change it by typing it again.
 
 [Video](http://youtu.be/F5S5oUIuhhI)
 
-1. Click +New, type a filename ending in ".c", e.g., `foo.c`, and click "Create File" (or just press return). 
+1. Click +New, type a filename ending in ".c", e.g., `foo.c`, and click "Create File" (or just press return).
 
 2. Paste this code into the file:
 
@@ -686,7 +686,7 @@ int main(void) {
 }
 ```
 
-3. Open a terminal by clicking +New, clicking "Command Line Terminal" (or typing a filename ending in .term), and type `gcc foo.c`.   Finally, run the program by typing `./a.out`. 
+3. Open a terminal by clicking +New, clicking "Command Line Terminal" (or typing a filename ending in .term), and type `gcc foo.c`.   Finally, run the program by typing `./a.out`.
 
 ### <a name="fortran-prog" /> Question: I would like to create, compile and run a Fortran F90 program.
 
@@ -713,7 +713,7 @@ public class HelloWorld {
 }
 ```
 
-2. Create a terminal and run `javac HelloWorld.java` to compile your program. 
+2. Create a terminal and run `javac HelloWorld.java` to compile your program.
 
 3. Run `java HelloWorld` to see the output.
 
@@ -818,7 +818,7 @@ and saved in a Google cloud storage nearline bucket.
 
 5. At least once per week (and usually once per day), I rsync the new
 bup archives to an encrypted USB drive, which is usually not
-connected to the internet (and with my personally in most cases).  
+connected to the internet (and with my personally in most cases).
 
 6. I periodically rsync that usb drive to another encrypted USB
 drive.
