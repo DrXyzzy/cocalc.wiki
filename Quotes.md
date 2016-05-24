@@ -1,3 +1,7 @@
+> "Wow that was fast!  Thanks for installing the package, that'll make several people around here very happy."
+
+- A happy user.
+
 > This is a great environment and I really enjoy the setup. Amazing what you and your team have accomplished!
 
 - a student using SageMathCloud in a high performance computing course.
