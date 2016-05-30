@@ -46,7 +46,7 @@ Please add your own course if you are using SMC, or send us an email at help@sag
 1. [MAT 305 Mathematical Computation](http://www.math.usm.edu/perry/mat305sp16) - John Perry - University of Southern Mississippi
 1. [Math 582: Computational Number Theory](https://cloud.sagemath.com/projects/b85dd1b3-3f5f-4c2d-b503-242612561b9e/files/) - William Stein - University of Washington
 1. ENSP 437 Passive Solar Design - [Daniel Soto](http://danielrsoto.com/teaching.html) - Sonoma State University
-
+1. Laboratório de Matemática II(http://www.dm.ufrpe.br/sites/www.dm.ufrpe.br/files/u15/plano_de_ensino_matematica_lab2016.pdf) - Leon Denis(http://www.dm.ufrpe.br/prof/leon) - UFRPE, PE, Brasil
 ### Fall 2015
 
 1. [MA 2513: Cryptography 3](http://edu.bth.se/utbildning/utb_kursplan.asp?Kurskod=MA2513&RevisionsNr=6&format=pdf) - Robert Nyqvist - Blekinge Institute of Technology, Sweden
