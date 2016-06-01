@@ -6,6 +6,10 @@
 
 - A happy user.
 
+> "Are you seriously the founder and ceo" when William responded to support question. "Thank you for all your help, and good luck. Sage rocks!!"
+
+- A happy user.
+
 > This is a great environment and I really enjoy the setup. Amazing what you and your team have accomplished!
 
 - a student using SageMathCloud in a high performance computing course.
