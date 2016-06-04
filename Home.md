@@ -2,6 +2,7 @@
 
 ## General Help
 * [FAQ](FAQ) - Frequently Asked Questions
+* [Developer FAQ](Developer-FAQ)
 * [Troubleshooting](troubleshooting) - Common issues and their solutions
 * [Sage Worksheets](sagews) -- Using Sage Worksheets
 
