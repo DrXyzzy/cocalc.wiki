@@ -12,6 +12,7 @@ SMC is useful for tutoring in math, science, and information technology. Here is
 ## Hints for Effective Tutoring
 
 - If the student is new to SMC, allow most of the first session for orientation. A warm-up with the equivalent of "Hello World" will save time in the long run.
+- Setup for the next lesson can consist of either the teacher or the student adding a worksheet, which launches the content for the next live tutoring session.
 - Create a project-level chat file, for example "project-talk.sage-chat", for conversations outside the scope of a single file or session. Anytime you are logged into SMC, the notification indicator (the bell icon in project toolbar) will show the number of unread messages, whether or not you have the project with the chat open.
 - In SMC worksheets (.sagews files) use in-file chat (the bubble icon at upper right) for discussing that file.
 - Both .sage-chat files and .sagews in-file chat support HTML, [Markdown](https://daringfireball.net/projects/markdown/), and LaTeX (enclose equations between single dollar signs - "$" - for inline LaTeX and double dollar signs - "$$" - for display).
