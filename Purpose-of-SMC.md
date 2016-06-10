@@ -1,1 +1,1 @@
-The purpose of SageMathCloud is to generate a stable funding source for hiring developers to achieve Sage's mission of creating a viable free open source alternative to Magma, Maple, Mathematica and Matlab.
+The purpose of SageMathCloud is to generate a stable funding source for hiring mathematical developers to achieve Sage's mission of creating a viable free open source alternative to Magma, Maple, Mathematica and Matlab.
