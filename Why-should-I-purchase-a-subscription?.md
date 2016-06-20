@@ -1,6 +1,6 @@
 ## Purpose of SageMathCloud
 
-The purpose of SageMathCloud is to make it easy to use Sage collaboratively and to generate a stable revenue source to hire fulltime developers to develop Sage. Subscription revue currently is enough to pay for server infrastructure but not to cover employee costs. See http://wstein.org/talks/2016-06-sage-bp/bp.pdf for more info about the challenges of funding Sage development.
+The purpose of SageMathCloud is to make it easy to use SageMath and other open-source software like R, Octave and Latex, collaboratively and to generate a stable revenue source to hire fulltime developers to develop SageMathCloud and ultimately SageMath. Subscription revenue currently is enough to pay for server infrastructure but not to cover employee costs. See http://wstein.org/talks/2016-06-sage-bp/bp.pdf for more info about the challenges of funding Sage development.
 
 ## Reasons you should purchase a subscription
 
