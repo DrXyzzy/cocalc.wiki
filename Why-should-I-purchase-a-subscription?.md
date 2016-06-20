@@ -7,6 +7,7 @@ The purpose of SageMathCloud is to make it easy to use SageMath and other open-s
 1. Better support. Subscribers get higher feature request priority and more involved support responses.
 1. Members only hosting. The free servers are overloaded. They are cheap <a href='https://cloud.google.com/compute/docs/instances/preemptible'>Google preemptible instances</a>. A side effect of the cheapness is that the free servers are randomly restarted at least once every 24 hours. 
 1. Use of internet resources in code running on SMC. For example to download data directly to your SMC projects you must have an internet access upgrade applied to each project you want to download data to. To install software in your SMC projects directly from the internet requires an internet access upgrade. The whitelist for sites like Github was removed after abuse by a free user causing Google to temporarily shut down SMC. The $7/month minimum fee has been enough to prevent abuse. 
+1. Additional compute, memory, and storage resources.
 1. Share your upgrades with friends, co-workers and family. 
 1. Fund improvement of SMC and SageMath. Improvements are made daily. The development focus for Summer 2016 is making SMC reliable and high quality for use in teaching. See contribution graphs at https://github.com/sagemathinc/smc/graphs/contributors
 1. Help fund the free-tier offering for those who can't afford a subscription.
