@@ -4,4 +4,4 @@ Whenever a user makes a change — for some definition of change — a patch is 
 
 This is always well defined based on this diff-match-patch [library](https://code.google.com/p/google-diff-match-patch/) even when patches are distributed from various computers with varying connections. That is to say, the final application of all patches is consistent based on timestamps and changes alone.
 
-Mainly found in [syncstring.coffee](https://github.com/sagemathinc/smc/blob/master/src/smc-util/syncstring.coffee). It builds on [synctable.coffee](https://github.com/sagemathinc/smc/blob/master/src/smc-util/synctable.coffee), which provides an interface to rethinkdb, which supports writing when offline, syncing later, merging, etc.
+The core code for realtime sync in SMC is mainly found in [syncstring.coffee](https://github.com/sagemathinc/smc/blob/master/src/smc-util/syncstring.coffee). It builds on [synctable.coffee](https://github.com/sagemathinc/smc/blob/master/src/smc-util/synctable.coffee), which provides an interface to rethinkdb, which supports writing when offline, syncing later, merging, etc.
