@@ -1,0 +1,1 @@
+# How SageMathCloud's Realtime Synchronization works
