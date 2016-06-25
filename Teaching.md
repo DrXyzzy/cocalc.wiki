@@ -8,6 +8,7 @@ Please add your own course if you are using SMC, or send us an email at help@sag
 
 ### Summer 2016
 
+1. Number Theory, Summer Session 2 - UC Davis
 1. Calculus 1 - University of New England
 1. [Python for IASSIST](http://ucsdlib.github.io/workshops/posts/iassist-python/)
 1. [Laboratório de Matemática II](http://www.dm.ufrpe.br/sites/www.dm.ufrpe.br/files/u15/plano_de_ensino_matematica_lab2016.pdf) - [Leon Denis](http://www.dm.ufrpe.br/prof/leon) - UFRPE, PE, Brasil
