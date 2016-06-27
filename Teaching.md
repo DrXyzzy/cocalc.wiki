@@ -8,6 +8,7 @@ Please add your own course if you are using SMC, or send us an email at help@sag
 
 ### Summer 2016
 
+1. Computational Mathematics - [Andrew Thompson](https://people.maths.ox.ac.uk/thompson/) - Oxford, UK
 1. Number Theory, Summer Session 2 - UC Davis
 1. Calculus 1 - University of New England
 1. [Python for IASSIST](http://ucsdlib.github.io/workshops/posts/iassist-python/)
