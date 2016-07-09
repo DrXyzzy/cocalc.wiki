@@ -73,6 +73,7 @@
 
 * Misc
   * [I'm using the vim pentadactyl plugin, and the editor isn't working.](#pentadactyl)
+  * [My vim key bindings aren't working in SageMathCloud.](#vimium)
   * [Browse, view or edit files outside of my project's home directory](#browse-all-files)
   * [How is SageMathCloud backed up?](#backup)
 
@@ -462,6 +463,10 @@ at the top of a worksheet will make this automatic.
 ### <a name="pentadactyl"/> Question: I'm using the vim pentadactyl plugin, and the editor isn't working.
 
 The [Pentadactyl plugin](https://addons.mozilla.org/en-us/firefox/addon/pentadactyl/) is not compatible with the [Codemirror](http://codemirror.net/) editor in SageMathCloud.  You can disable Pentadactyl for a particular page, perhaps by pressing Control+Z.   SagemMathCloud has it's own Vim bindings for worksheets and editing files; to enable it, go to setting (click the gear by your name in the upper right), then select Vim next to Editor --> Bindings.
+
+### <a name="vimium"/> Question: My vim key bindings aren't working in SageMathCloud.
+
+If you have a browser extension that uses the vim keys it may intercept the 'Esc' character, preventing you from switching to command mode in SageMath Cloud.  Either remap 'Esc' to a different key for the browser extension or disable the extension on cloud.sagemath.com.
 
 ### <a name="#browse-all-files"/> Question: I want to browse and view (or edit) files outside of my project's home directory.
 
