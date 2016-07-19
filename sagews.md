@@ -324,4 +324,12 @@ See the answer to the question immediately above this one, which uses `FriCAS` a
 
 # <a name="not-answered" /> Question: What if my question isn't answered above?
 
+<<<<<<< HEAD
 Email [help@sagemath.com](mailto://help@sagemath.com) in case of problems. Do not hesitate to email us at any time. We want to know if anything is broken! Please include a link (the address in your browser) to any relevant project or document.
+=======
+Go to a terminal and type `ln -s <name>.sagews <name>.txt; open <name>.txt` It may seriously confuse the sync system – in any case, last save will update the other one.
+
+### How do I use a Jupyter kernel from a Sage worksheet?
+
+See [Sage Jupyter](sagejupyter)
+>>>>>>> 1ed1bf490717525ab1e223994e9ba95cb1b81080
