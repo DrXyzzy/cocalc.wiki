@@ -6,8 +6,17 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 Please add your own course if you are using SageMathCloud, or send us an email at help@sagemath.com and we'll do it for you.
 
+### Summer 2016
+
+1. Computational Mathematics - [Andrew Thompson](https://people.maths.ox.ac.uk/thompson/) - Oxford, UK
+1. Number Theory, Summer Session 2 - UC Davis
+1. Calculus 1 - University of New England
+1. [Python for IASSIST](http://ucsdlib.github.io/workshops/posts/iassist-python/)
+1. [Laboratório de Matemática II](http://www.dm.ufrpe.br/sites/www.dm.ufrpe.br/files/u15/plano_de_ensino_matematica_lab2016.pdf) - [Leon Denis](http://www.dm.ufrpe.br/prof/leon) - UFRPE, PE, Brasil
+
 ### Winter/Spring 2016
 
+1. Math 4370 Applied Algebra - [Luis David Garcia Puente](http://www.shsu.edu/ldg005/) - Sam Houston State University
 1. DCS S20 - Intro to Computer Programming - [Adriana Salerno](http://abacus.bates.edu/~asalerno/Adriana_Salerno/Welcome.html) - Bates, ME, US
 1. [AMath 483/583 - High Performance Scientific Computing](https://github.com/uwhpsc-2016) - Chris Swierczewski - Univ Washington, WA
 1. [Analizde Hesaplamalar II (Calculus 2)](https://onayg.wordpress.com/teaching/analizhesap2/) - Gönec Onay - Mimar Sinan Univ, Turkey
@@ -46,9 +55,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 1. [MAT 305 Mathematical Computation](http://www.math.usm.edu/perry/mat305sp16) - John Perry - University of Southern Mississippi
 1. [Math 582: Computational Number Theory](https://cloud.sagemath.com/projects/b85dd1b3-3f5f-4c2d-b503-242612561b9e/files/) - William Stein - University of Washington
 1. ENSP 437 Passive Solar Design - [Daniel Soto](http://danielrsoto.com/teaching.html) - Sonoma State University
-1. [Python for IASSIST](http://ucsdlib.github.io/workshops/posts/iassist-python/)
-1. [Laboratório de Matemática II](http://www.dm.ufrpe.br/sites/www.dm.ufrpe.br/files/u15/plano_de_ensino_matematica_lab2016.pdf) - [Leon Denis](http://www.dm.ufrpe.br/
-prof/leon) - UFRPE, PE, Brasil
+1. Mathématiques assistées par ordinateur, option Calcul formel (Computer assisted mathematics, specialty Computer algebra, 4th year course) - Stéphane Fischler & Samuel Lelièvre - Université Paris-Sud, Orsay, France
 
 ### Fall 2015
 

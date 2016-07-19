@@ -11,6 +11,7 @@
    * [Tips for Using more than one Account on SageMathCloud](TipsForMoreThanOneAccount.md)   
    * [General and Miscelleanous](FAQ.md)
    * [Permissions, Legalities, Authorizations, and Related Matters](LegalPermissions.md)
+   * [Developer FAQ](Developer-FAQ)
    * [Subscription and Pricing Information](https://cloud.sagemath.com/policies/pricing.html)
    * [Help! The SageMathCloud Website isn't Working Well (Debugging connectivity issues in SageMathCloud)](Troubleshooting.md)
 
@@ -24,6 +25,7 @@
 * [Usage](Usage.md) - Research projects where SageMathCloud has been used
 * [Quotes](Quotes.md) - what some users have to say about SageMathCloud
 * [Citations](Citations.md) - articles citing SageMathCloud (or being written using it)
+* [Tutoring](Tutoring) - notes on using SMC for one-on-one tutoring
 
 ## Other Documents related to SageMathCloud
 * [Marketing](Marketing.md) - Brainstorming about how to explain what SageMathCloud is

@@ -14,13 +14,17 @@ A highly related page is the FAQ for [Programming Software in SageMathCloud](Pro
 * [How do I convert R markdown to a PDF file in SageMathCloud?](#convert-R-markdown-to-PDF)
 * [I created an HTML form in .sagews file using HTML, CSS and JS. How can I connect my form with my Python code?](#worksheet-execute-code)
 * [I would like to use a customized version of FriCAS in a worksheet](#fricas)
-* [I want to use a Jupyter Notebook (with Sage support)](#ipython-nb)
-* [I want to use my own copy of Jupyter, which is part of my own Python stack](#own-ipython)
-* [I want to install the cite2c Jupyter extension, so I can use  Zotero](#cite2c)
-* [How can I add my own Jupyter kernel?](#jupyterownkernel)
+* Sage and Jupyter
+   * [I want to use a Jupyter Notebook (with Sage support)](#ipython-nb)
+   * [I want to use my own copy of Jupyter, which is part of my own Python stack](#own-ipython)
+   * [I want to install the cite2c Jupyter extension, so I can use Zotero](#cite2c)
+   * [How do I use a Jupyter kernel from a Sage worksheet?](#jupyter-in-general)
+   * [How can I add my own Jupyter kernel?](#jupyterownkernel)
 * [Is Scilab broken?](#scilab)
 * [How can I use the fish shell with correctly working Home/End keys?](#fishshell)
-* [I'm using the vim pentadactyl plugin, and the editor isn't working.](#pentadactyl)
+* Sage and vim
+   * [I'm using the vim pentadactyl plugin, and the editor isn't working.](#pentadactyl)
+   * [My vim key bindings aren't working in SageMathCloud!](#vimium)
 * [I want to XXX, but I don't see XXX above](#fundamental-theorem)
 
 ### <a name="ssh" /> Question: I would like to ssh into my project.
@@ -214,6 +218,10 @@ Do the following in a terminal:
 
 Now when you open a Jupyter notebook, there will be two new buttons at the end of the button bar, which will let you insert citations.
 
+### <a name="jupyter-in-general"/> How do I use a Jupyter kernel from a Sage worksheet?
+
+See [Sage Jupyter](sagejupyter)
+
 ### <a name="jupyterownkernel" /> Question: How can I add my own Jupyter Kernel?
 
 Jupyter Kernels are small JSON files, telling the Jupyter Notebook what program to start to communicate with the actual kernel that holds your working session and executes your code.
@@ -279,6 +287,10 @@ Next time you launch this terminal, or restart it via `exit` and pressing the re
 ### <a name="pentadactyl"/> Question: I'm using the vim pentadactyl plugin, and the editor isn't working.
 
 The [Pentadactyl plugin](https://addons.mozilla.org/en-us/firefox/addon/pentadactyl/) is not compatible with the [Codemirror](http://codemirror.net/) editor in SageMathCloud.  You can disable Pentadactyl for a particular page, perhaps by pressing Control+Z.   SagemMathCloud has it's own Vim bindings for worksheets and editing files; to enable it, go to setting (click the gear by your name in the upper right), then select Vim next to Editor --> Bindings.
+
+### <a name="vimium"/> Question: My vim key bindings aren't working in SageMathCloud.
+
+If you have a browser extension that uses the vim keys it may intercept the 'Esc' character, preventing you from switching to command mode in SageMath Cloud.  Either remap 'Esc' to a different key for the browser extension or disable the extension on cloud.sagemath.com.
 
 ### <a name="fundamental-theorem"/> Question: I want to XXX, but I don't see XXX above.
 
