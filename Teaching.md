@@ -14,14 +14,6 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 1. [Python for IASSIST](http://ucsdlib.github.io/workshops/posts/iassist-python/)
 1. [Laboratório de Matemática II](http://www.dm.ufrpe.br/sites/www.dm.ufrpe.br/files/u15/plano_de_ensino_matematica_lab2016.pdf) - [Leon Denis](http://www.dm.ufrpe.br/prof/leon) - UFRPE, PE, Brasil
 
-### Summer 2016
-
-1. Computational Mathematics - [Andrew Thompson](https://people.maths.ox.ac.uk/thompson/) - Oxford, UK
-1. Number Theory, Summer Session 2 - UC Davis
-1. Calculus 1 - University of New England
-1. [Python for IASSIST](http://ucsdlib.github.io/workshops/posts/iassist-python/)
-1. [Laboratório de Matemática II](http://www.dm.ufrpe.br/sites/www.dm.ufrpe.br/files/u15/plano_de_ensino_matematica_lab2016.pdf) - [Leon Denis](http://www.dm.ufrpe.br/prof/leon) - UFRPE, PE, Brasil
-
 ### Winter/Spring 2016
 
 1. Math 4370 Applied Algebra - [Luis David Garcia Puente](http://www.shsu.edu/ldg005/) - Sam Houston State University
