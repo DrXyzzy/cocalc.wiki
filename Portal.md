@@ -28,5 +28,5 @@ However, if you can't find the help that you need, then please email [help@sagem
 
 Three other useful links:
 * Highly related is the file ["How to SSH into your own SageMathCloud project"](SSH-Instructions.md)
-* Also related is the file named [SageMath-Development-on-SageMathCloud.md](SageMath-Development-on-SageMathCloud.md)
 * Users sometimes want to know [how to Install Sage on your personal computer](http://doc.sagemath.org/html/en/installation/index.html)
+* Advanced Users might be interested in [how to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud.md), if you want to add new features to Sage itself or SageMathCloud.

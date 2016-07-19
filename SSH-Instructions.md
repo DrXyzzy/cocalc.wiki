@@ -1,4 +1,6 @@
-To SSH into your SMC project you need to create public/private keys. 
+# How to SSH into your own SageMathCloud project
+
+To SSH into your SageMathCloud project you need to create public/private keys. 
 
 For **Microsoft Windows** users a free SSH client with key generator is <a href="http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html">Putty</a>; see <a href="https://support.rackspace.com/how-to/generating-rsa-keys-with-ssh-puttygen/">instructions for generating key with Putty</a>.
 

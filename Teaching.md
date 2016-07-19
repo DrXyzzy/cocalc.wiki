@@ -1,10 +1,10 @@
 Link should (if possible) point to the (public) course page and indicate, *what*, *who* and *where* is taught.
 
-## SMC in Teaching
+## SageMathCloud in Teaching
 
 (Either used directly for teaching or mentioned to be helpful/supplemental)
 
-Please add your own course if you are using SMC, or send us an email at help@sagemath.com and we'll do it for you.
+Please add your own course if you are using SageMathCloud, or send us an email at help@sagemath.com and we'll do it for you.
 
 ### Winter/Spring 2016
 

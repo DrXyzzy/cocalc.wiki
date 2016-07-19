@@ -1,3 +1,5 @@
+This is a (partial) list of features of SageMathCloud.
+
 * Worksheets: Sage, Python, R, GAP, Pari, etc.
   (use the default_mode command to set a worksheet mode)
 
