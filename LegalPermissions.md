@@ -1,6 +1,8 @@
 # Permissions, Legalities, Authorizations, and Related Matters
 
-Here is a list of questions answered in this FAQ.
+**Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
+
+**List of Questions:**
 
 * [I would like to use SageMathCloud with my 300+ Calculus Students. Can you handle that kind of load?](#massive)
 * [May I use SageMathCloud for commercial purposes?](#com)

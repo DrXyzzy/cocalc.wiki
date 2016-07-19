@@ -3,7 +3,9 @@
 This FAQ is all about connecting SageMathCloud to external resources.
 A highly related page is the FAQ for [Programming Software in SageMathCloud](Programming.md), with information about C, R, Fortran, Java, Octave, *et cetera*.
 
-Here is a list of questions answered in this FAQ.
+**Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
+
+**List of Questions:**
 * [I would like to ssh into my project.](#ssh)
 * [How can I sync my files with Dropbox or Google Drive?](#dropbox)
 * [I would like to push and pull from github using ssh.](#ssh-github)
@@ -23,11 +25,8 @@ Here is a list of questions answered in this FAQ.
 
 ### <a name="ssh" /> Question: I would like to ssh into my project.
 
-Under "Status" in project settings, you'll find a section labeled "SSH into your project", with the ssh command line that you can type (on any computer anywhere) to ssh to your project.
-
-For this to work, you *MUST* add an ssh public key to your project. There is a link "add a public key to ~/.ssh/authorized_keys" right there, so click on it, and paste an ssh public key into that file, then save it.  Now you can ssh to your project.
-
-Further information can also be found at [SSH-Instructions](SSH-Instructions.md)
+This is explained on the page "All about Projects."
+[Click here to jump there](AllAboutProjects.md#ssh-connect)
 
 ### <a name="dropbox"/>Question: How can I sync my files with Dropbox or Google Drive?
 

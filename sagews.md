@@ -1,6 +1,6 @@
 # SageMathCloud Worksheet (and User Interface) Help
 
-This page is for help when using worksheets in [SageMathCloud](https://cloud.sagemath.com). There is a [highly related page](MathematicalSyntaxErrors.md) for the mathematical syntax in SageMathCloud, (and Sage in general).
+This page is for help when using worksheets in [SageMathCloud](https://cloud.sagemath.com). There is a [highly related page](MathematicalSyntaxErrors.md) for the mathematical syntax, in SageMathCloud and in Sage generally.
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time.
 We'd love to hear from you!  Please include a link (the address in your browser) to any relevant project or document.
@@ -9,6 +9,7 @@ We'd love to hear from you!  Please include a link (the address in your browser)
 
 * [How do I create a Sage worksheet in SageMathCloud?](#create-worksheet)
 * [I think I've made a major mistake! How do I revert/undo changes?](#revert-undo)
+* [I did xyz and now I have this huge error message! Why?](#huge-message)
 * Working with Cells:
    * [All the input to one of the cells has suddenly vanished! How do I make it visible again?](#vanished-input)
    * [How do I insert a new cell between two existing cells in a Sage worksheet?](#simple-insert)
@@ -53,6 +54,14 @@ From any worksheet, click on Timetravel. There is a sliding bar, but it can be v
 Using the slider, look at all the versions. Find the revision that you want and then click "Revert live version to this."
 
 Also for tiny changes, control+Z (or command+Z on a mac) will give you an instantaneous undo.
+
+### <a name="huge-message" /> Question: I did xyz and now I have this huge error message! Why?
+
+In almost all cases, when something incorrect is inputted into Sage, an extremely long error message appears. This many-lined report can be extremely intimidating, and even moderately experienced Sage users might not know what to make of it.
+
+This is actually called a "stack trace" and it is very useful to experienced programmers, who can use it to locate a bug very rapidly. However (for new users) it can be very intimidating. The key is to realize that **the last line of the error message is usually the most useful.** 
+
+Whenever you have a huge error message, start with the very last line. That's often all you need. Alternatively, some users find it easier to ignore the error message entirely, read their own code, and figure out what is wrong themselves.
 
 ### <a name="vanished-input" /> Question: All the input to one of the cells has suddenly vanished! How do I make it visible again?
 

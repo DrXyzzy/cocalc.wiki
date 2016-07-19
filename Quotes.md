@@ -1,3 +1,15 @@
+> "SageMathCloud is the best programming tool I have ever had - better than Eclipse or LightTable or any other IDE. It, through both SageMath and the other languages available, replaces a truly mind-boggling amount of proprietary software: Mathematica/Maple/Magma (with SageMath), MATLAB (with octave), Microsoft Visual Studio (with support for C files, plus the fact that Python and Julia are way better than the non-C languages in Microsoft VS), and others. I am currently advertising this service to my friends and professors - it is useful to just about everyone who codes."
+
+- Konstantin Mckenna, Boston University undergraduate
+
+> "Wow that was fast!  Thanks for installing the package, that'll make several people around here very happy."
+
+- A happy user.
+
+> "Are you seriously the founder and ceo" when William responded to support question. "Thank you for all your help, and good luck. Sage rocks!!"
+
+- A happy user.
+
 > This is a great environment and I really enjoy the setup. Amazing what you and your team have accomplished!
 
 - a student using SageMathCloud in a high performance computing course.

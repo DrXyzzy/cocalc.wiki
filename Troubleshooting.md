@@ -7,6 +7,8 @@ This FAQ/Help page consists of
 * Question: [I don't see any icons, but everything else works.](#no-icons)
 * Question: [I can access some of my files/projects in my SageMathCloud account but not others in that same account. What's wrong?](#some-files-not-others)
 
+**Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
+
 ## The 7-Step Process for Debugging Connectivity
 
 Below are some ideas on what to check to diagnose the problem on your side, and most likely fix it:
@@ -78,3 +80,7 @@ The best solution is to disable the extension, in your browser.
 Sometimes this can happen if you are using multiple SageMathCloud accounts in the same browser. This can happen even if you are not using two different accounts simultaneously.
 
 We have a short help page, [Tips for using more than one SageMathCloud account](TipsForMoreThanOneAccount.md) which discusses this. The suggestions there will make it work very smoothly for you.
+
+-------
+
+**Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.

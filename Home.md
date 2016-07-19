@@ -12,10 +12,12 @@
    * [General and Miscelleanous](FAQ.md)
    * [Permissions, Legalities, Authorizations, and Related Matters](LegalPermissions.md)
    * [Subscription and Pricing Information](https://cloud.sagemath.com/policies/pricing.html)
-   * [Help! The SageMathCloud Website isn't Working Well](Troubleshooting.md)
-* Highly related is the file ["How to SSH into your own SageMathCloud project"](SSH-Instructions.md)
+   * [Help! The SageMathCloud Website isn't Working Well (Debugging connectivity issues in SageMathCloud)](Troubleshooting.md)
+
 * Users sometimes want to know [how to Install Sage on your personal computer](http://doc.sagemath.org/html/en/installation/index.html)
 * Advanced Users might be interested in [how to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud.md), if you want to add new features to Sage itself or SageMathCloud.
+
+** Remember:** if you can't find the help that you need, then please email [help@sagemath.com](mailto://help@sagemath.com) because we'd love to hear from you. In your email, please include a link to any relevant projects and/or files.
 
 ## Who uses SageMathCloud
 * [Teaching](Teachin.md) - A list of courses where SageMathCloud is used for teaching in classrooms

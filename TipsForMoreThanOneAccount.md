@@ -2,9 +2,9 @@
 
 If you have more than one SageMathCloud account, sometimes you might have problems when logged into both accounts simultaneously.
 
-The key fact is that you should not attempt to use two different sagemath.com accounts simultaneously, from the same browser. The cookies will interfere with each other. However, both Firefox and Chrome allow for two identities at once, where each identity has a distinct set (cookie jar?) of cookies. That approach works very well with SageMathCloud.
+The key fact is that you should not attempt to use two different sagemath.com accounts simultaneously, from the same browser. The cookies will interfere with each other. However, both Firefox and Chrome allow for two or more identities at once, where each identity has a distinct set (cookie jar?) of cookies. That approach works very well with SageMathCloud.
 
-By the way, an easier way to say "Support for using more than one SageMathCloud account" is "multiple identity support."
+By the way, an easier way to say "Support for using more than one SageMathCloud account simultaneously" is "multiple identity support."
 
 ### What Can go Wrong?
 
@@ -24,7 +24,7 @@ Or within Firefox alone, you can have one account in a normal window. Then open 
 
 Similarly, within Google Chrome alone, you can have one account in a normal window. Then open a "New Incognito Window" under the "File" menu and use the other account in that window. Again, the browser will keep those separate.
 
-If you have both Firefox and Google Chrome on the same machine, you can use four accounts this way!
+If you have both Firefox and Google Chrome on the same machine, you can use four accounts simultaneously this way!
 
 ### For Advanced Users, who wish to use more than one SageMathCloud account:
 

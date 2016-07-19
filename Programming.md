@@ -2,7 +2,10 @@
 
 This FAQ is all about programming your own software (C, R, Fortran, Java, Octave, etc...) from SageMathCloud. A highly related page is the FAQ for [Utilizing External Tools (and Jupyter) from SageMathCloud](UtilizingExternalTools.md).
 
-Here is a list of questions answered in this FAQ.
+**Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
+
+**List of Questions:**
+
 * [I would like to create, compile and run a C program.](#cprog)
 * [I would like to create, compile and run a Fortran F90 program.](#fortran-prog)
 * [I would like to create, compile and run a Java program.](#java-prog)

@@ -1,22 +1,44 @@
 # SageMathCloud: The Top Mathematical Syntax Errors in Sage
 
 This page is for help with the mathematical syntax used in Sage generally, and in particular inside [SageMathCloud](https://cloud.sagemath.com).
-There is a [highly related page](sagews.md) 
+There is a [highly related page](sagews.md)
 for working with and editing SageMathCloud worksheets,
 including help with the user-interface.
 
-**The Good News:** The twenty errors described here are easily responsible for over 95% of mistakes that I see students making in mid-level undergraduate math courses. (e.g. integral calculus, multivariable calculus, differential equations, matrix algebra, discrete math, ...) In fact, the first five errors might be responsible for 80% just by themselves.
+**The Good News:** The 16--20 errors described here (depending on how you count) are easily responsible for over 95% of mistakes that I see students making in mid-level undergraduate math courses. (e.g. integral calculus, multi-variable calculus, differential equations, matrix algebra, discrete math, ...) In fact, the first five errors might be responsible for 80% just by themselves.
 
-**Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time.
-We'd love to hear from you! Please include a link (the address in your browser) to any relevant project or document.
+**Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
 
 **Context:** A worksheet is a file ending in `.sagews` and is subdivided into cells. Each cell has an input region and an output region, which might be 0, 1, 2, or many lines long. The input can be mathematical, in the Sage syntax, or it could be in many other formats, including `markdown`, `html`, R, and so forth. This page deals with Sage, and not those other languages.
 
+**List of Categories:**
+
+* [Category 1. Implicit Multiplication](#implicit-multiply)
+* [Category 2. Did you forget to declare a variable?](#forget-declare)
+* [Category 3. Huge error messages appear](#huge-error-message)
+* [Category 4. Mismatched parentheses](#paren-mismatch)
+   * [Note 4$\frac{1}{3}$. Automatic Syntax Highlighting](#automatic-highlight)
+   * [Note 4$\frac{2}{3}$. Showing a Function](#show-function)
+* [Category 5. Commas in the middle of large numbers](#commas-middle-numbers)
+* [Category 6. Capitalizing the built-in functions](#capitalize-built-in)
+   * [Note 6$\frac{1}{2}$. A Note about "log" versus "ln"](#logarithms)
+* [Category 7. Parameters in the wrong order](#parameters-wrong-order)
+* [Category 8. Your internet connection has silently gone down](#disconnected)
+* [Category 9. Misspelling a command](#bad-spelling)
+* [Category 10. Scientific notation mistakes](#scientific-notation)
+   * [Note 10$\frac{1}{2}$. The tale of the damaged identity matrix](#i-matrix-story)
+* [Category 11. Using currency signs inside of equations](#currency)
+* [Category 12. Mistakes involving the percent sign](#percent-sign)
+* [Category 13. Line-breaks where they aren't permitted](#line-breaks)
+* [Category 14. Using indentation that Python doesn't approve of](#bad-indent)
+* [Category 15. Missing a colon in Python commands that have subordinate commands](#missing-colon)
+* [Category 16. Using brackets or braces as higher-order parentheses](#brackets-and-braces)
+
 **Citation:** By the way, much of this information has been taken from *Sage for Undergraduates*, a book written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is available for free, and the print version has an extremely low price.) This file is largely based on Appendix A: "What to do When Frustrated!" of that book.
 
----
+--------
 
-## 1. Implicit multiplication
+## <a name="implicit-multiply" />1. Implicit multiplication
 
 This particular case is best explained with an example:
 
@@ -60,7 +82,7 @@ Note that the definition of $g$ above does not have an asterisk between the 3 an
 ***Note about SageMathCell***: At this particular moment (July 6th, 2016) the `implicit_multiplication` trick will work in SageMathCloud, but not in SageMathCell.
 
 
-## 2. Did you forget to declare a variable?
+## <a name="forget-declare" />2. Did you forget to declare a variable?
 
 The declaration of variables can be something confusing to those who have not done a lot of programming in the years prior to learning Sage. In languages such as C, C++, and Java, all the variables must be declared---no exceptions. In Sage, the variable $x$ is pre-declared. All other variables have to be declared, except variables that are declared in a way that you could call "implicit declaration." I'll explain implicit declaration in a moment.
 
@@ -104,19 +126,19 @@ plot( [ f1(t), f2(t), f3(t) ], (t, 0, 2), gridlines="minor" )
 
 We have to declare $t$, because it is a variable, and we're not putting a value into it. The $f_1(t)$, $f_2(t)$, and $f_3(t)$ need not be declared, because they are functions. Lastly, we do not have to declare $g$, because when we assign 9.82 to $g$, we are declaring it implicitly.
 
-## 3. Huge error messages appear
+## <a name="huge-error-message" />3. Huge error messages appear
 
 In almost all cases, when something incorrect is inputted into Sage, an extremely long error message appears. This many-lined report can be extremely intimidating, and even moderately experienced Sage users might not know what to make of it.
 
 This is actually called a "stack trace" and it is very useful to experienced programmers, who can use it to locate a bug very rapidly. However (for new users) it can be very intimidating. The key is to realize that **the last line of the error message is usually the most useful.** 
 
-Whenever you have a huge error message, start with the very last line. That's often all you need. Alternatively, some of my students find it easier to ignore the error message entirely, read their own code, and figure out what is wrong themselves.
+Whenever you have a huge error message, start with the very last line. That's often all you need. Alternatively, some students find it easier to ignore the error message entirely, read their own code, and figure out what is wrong themselves.
 
-## 4. Mismatched Parentheses
+## <a name="paren-mismatch" />4. Mismatched Parentheses
 
 Matching parentheses can be tricky, and therefore some users can get frustrated by mismatched parentheses. Luckily, Sage has two great features to help you with this commonly performed task.
 
-#### 4$\frac{1}{3}$. Automatic syntax highlighting
+#### <a name="automatic-highlight" />4$\frac{1}{3}$. Automatic syntax highlighting
 
 This feature is better demonstrated by an example. With cut-and-paste, put the following code into a cell of a SageMathCloud worksheet.
 
@@ -136,7 +158,7 @@ v(t) = 1000*((1+0.005)^(12*t)-1)/0.005
 
 As you can see, there are six parentheses (three left and three right), and indeed, it can be tricky to get their placement exactly right.
 
-#### 4$\frac{2}{3}$. Showing a function
+#### <a name="show-function" />4$\frac{2}{3}$. Showing a function
 
 Sometimes, after entering a function, it can be a great help to use the `show(f(x))` command to see if you've got it right or not. For example,
 
@@ -150,7 +172,7 @@ produces the lovely (and correct) image below:
 
 <img src="Show_Screen_Shot.png" height=200>
 
-## 5. Commas in the middle of large numbers
+## <a name="commas-middle-numbers" />5. Commas in the middle of large numbers
 
 The comma is a very important symbol in most computer languages, including Python, on which Sage is based. That's why we do not use commas inside of large numbers when programming in almost any computer language.
 
@@ -198,7 +220,7 @@ solve( [15163*x + 20303*y == 7255881, 257*x + 257*y == 99459 ] , [x,y] )
 
 which correctly computes the answer $x=117$ and $y=270$.
 
-## 6. Capitalizing the built-in functions
+## 6. <a name="capitalize-built-in" />Capitalizing the built-in functions
 
 When using Sage, we should be very careful not to capitalize the built-in functions. For example, the following code is correct:
 
@@ -219,7 +241,7 @@ print Arctan(1)
 
 By the way, if you look in most calculus textbooks, you will see that it is a long-standing tradition not to capitalize those initial letters.
 
-#### 6$\frac{1}{2}$. A note about "log" vs "ln":
+#### 6$\frac{1}{2}$. <a name="logarithms" />A note about "log" vs "ln":
 While we're talking about the built-in functions, it might be nice to clarify an issue about log and ln. In higher mathematics, the useful logarithm is almost always the natural logarithm, not the common logarithm or the binary logarithm. For this reason, higher mathematics textbooks, such as those used in the university curriculum after the midpoint of a math degree, use `log(x)` to mean the natural logarithm of $x$.
 
 Yet, high-school mathematics textbooks, and many textbooks used in freshman calculus or precalculus, use the following notation:
@@ -233,7 +255,7 @@ In any case, to be compatible with higher mathematics textbooks, Sage uses `log(
 
 Yet, if you type `ln(x)`, Sage will understand and allow it. This leads to an odd situation. If you type `ln(17)` then Sage will respond `log(17)`, and that can be rather confusing to a precalculus student.
 
-## 7. Parameters in the wrong order
+## 7. <a name="parameters-wrong-order" />Parameters in the wrong order
 
 When programming, it is very easy to get the parameters in the wrong order.
 Consider the following example. Let's suppose that I'm asked to find the 4th-degree Taylor approximation to the function $f(x)=\sqrt{x}$ computed about the point $x=9$.
@@ -257,7 +279,7 @@ This whole episode shows you that the order of parameters matters a lot. Moreove
 
 The best way to painlessly avoid this problem is to type `taylor?` which will bring up a help window about the taylor command. You can glue a question mark to the end of any command, and Sage will bring up the help window for you.
 
-## 8. Your internet connection has silently gone down
+## 8. <a name="disconnected" />Your internet connection has silently gone down
 
 Few things can be more frustrating than a computer program which has become unresponsive, especially if you're working on something important. Sometimes, if working in a coffee-shop or a hotel, your wifi access will expire. This cuts off your internet connection, and severs the link between your computer and SageMathCloud.
 
@@ -271,7 +293,7 @@ That means I have a good connection, and the latency is 66 milliseconds. In othe
 
 and that's how I know that my internet connection has gone down. So if a command that normally works stops working, be sure and glance up and see---perhaps you've lost your internet connection!
 
-## 9. Misspelling a command
+## 9. <a name="bad-spelling" />Misspelling a command
 
 Let's say that I want to make a nice 3D plot of some algebraic surface which is defined implicitly. Yet, perhaps I have forgotten... is the command `implicit_plot3D`? `implicitplot3D`? `implicitplot3d`? `implicit_plot3d`? or `implicitPlot3D`?
 
@@ -288,9 +310,7 @@ The `rref` command "belongs" to `A`, because this command is only for matrices, 
 
 What if I forget that the command is `rref`? If you type the first two lines of the previous code block, and then type (on the third line) type only `A.r` followed by the tab button, then you get a rather long list of commands which would be suitable for that situation. Of course, `rref` is among them.
 
-blah: find out about `search_doc` and if it should be included here
-
-## 10. Scientific notation mistakes
+## 10. <a name="scientific-notation" />Scientific notation mistakes
 
 The letter `e` in Sage *usually* refers to 2.718281828... just like in calculus and related courses. However, it *sometimes* indicates scientific notation.
 
@@ -312,7 +332,7 @@ Now, if you want to multiply this answer by 2, ...
 
 * You might imagine that very few people might make the mistake which I describe in the previous bullet, but that's not true in practice. The next entry is a true story.
 
-#### 10$\frac{1}{2}$. The tale of the damaged identity matrix
+#### 10$\frac{1}{2}$. <a name="i-matrix-story" />The tale of the damaged identity matrix
 
 Sometimes, when working with matrix algebra (linear algebra), we might want to perform a check on our computation. We might multiply back two inputs and expect to see an identity matrix.
 
@@ -336,7 +356,7 @@ Once, in the third column of a $4\times 4$ identity matrix, we did not see the $
 
 Much to my horror, the class wasn't able to understand that $1.4572234780951267\times 10^{-14}$ is very near to zero. That's especially true because our original problem had numbers that were between 3 and 107. This "error" is $10^{-15}$ times as much as the original inputs. A good analogy is if you are trying to guess the salary of a computer programmer (roughly $10^5$ dollars), and your guess is off by ten billionths of a penny. Normally, you'd consider such a guess to be very correct.
 
-## 11. Using currency signs inside of equations
+## 11. <a name="currency" />Using currency signs inside of equations
 
 While Sage is *an excellent tool* for financial mathematics, be certain that you put no dollar signs in front of the numbers. Likewise, you should not put the Euro symbol after any numbers. You should not use any other currency symbols either.
 
@@ -359,15 +379,58 @@ $$ 450000(0.9) = x \frac{1 - \left (1+\frac{0.04}{12} \right)^{-(30)(12)}}{\frac
 for $x$ where $ 0 < x < 1,000,000 $. This is a general case of the formula for the present value of a decreasing annuity,
 $$ PV = c\frac{1 - (1+r/m)^{-mt}}{r/m} $$
 
-## 12. Mistakes involving the percent sign
+## 12. <a name="percent-sign" />Mistakes involving the percent sign
 
-blah blah blah
+The percent sign has a special meaning in Python, and therefore in Sage. It cannot be used to indicate a numerical percentage. When you wish to use a number like 5% or 7%, you must type 0.05 or 0.07.
 
-## 13. Placing line-breaks where they aren't permitted
+For example, if asked "How much should I invest today, at 7% compounded annually, to have \$ 25,000 available to me, 10 years from now?", you must not type 
+```
+find_root( 25000 == x*(1 + 7%)^10, 0, 1000000 )
+```
+because that use of the percent sign is illegal. You should type instead,
+```
+find_root( 25000 == x*(1 + 0.07)^10, 0, 1000000 )
+```
+which gives the correct answer of \$ 12,708.73...
 
-blah blah blah
+An extremely common error, seen frequently, is to use 7 in place of 0.07.
+The code
+```
+find_root( 25000 == x*(1 + 7)^10, 0, 1000000 )
+```
+gives the answer 2.3283064365386963e-05 dollars, which is less than 1/429th of a penny. This answer is completely absurd, but answers like this frequently appear on the quizzes and tests of business administration students.
 
-## 14. Using indentation that Python does not understand
+If you're curious, the % sign in Python is used to look up entries in a data structure that Python calls "a dictionary," and for some advanced print statements that carefully control the output formatting.
+
+## 13. <a name="line-breaks" />Placing line-breaks where they aren't permitted
+
+There are times when Python and Sage simply insist that certain spots not contain a line break.
+
+If you are typing code from some printed page, given by an instructor, a collaborator, or from *Sage for Undergraduates*, you might run into another inconsistency. Namely, the width of this printed page, in characters, is vastly smaller than a SageMathCell cell or the screen of SageMathCloud. Therefore, there are times when one must break the line in print (to make the code fit on the page) but it might not always make sense to do so on the screen.
+
+Here is an example. The following code
+```
+y = find_root( x^x == 7, 1, 4 )
+
+print "After searching numerically, for a real number x inside the interval 1 < x < 4, Sage has determined that the solution to x^x=7 is given by ", y
+```
+is legal if typed on two lines: a line beginning with `y = find_root(`, a blank line, and a line beginning with `print "After`. However, if you break up that large quote among two or more different lines, then Sage will respond with an error message. Nonetheless, on a printed page, it might be entirely necessary to break up that line, so that the code can fit on the line.
+
+One compromise is to type instead
+```
+y = find_root( x^x == 7, 1, 4 )
+
+print "After searching numerically, for",
+print "a real number x inside the",
+print "interval 1 < x < 4, Sage has",
+print "determined that the solution",
+print "to x^x=7 is given by ", y
+```
+which is equally readable both on screen and in print.
+
+My only word of advice is to experiment, and to be patient as you try various possibilities.
+
+## 14. <a name="bad-indent" />Using indentation that Python does not understand
 
 In many of the common programming languages, such as Java, C, C++, Pascal, and so forth, the indentation does not matter at all. While there are style guides, and some instructors enforce those, the compiler isn't interested in your indentation. However, in Python, **the exact opposite** is true. The indentation is very important, and it affects how the computer views your code. This can flummox experienced and semi-experienced programmers who come to Python, having learned other languages before.
 
@@ -398,9 +461,9 @@ def newton_method(f, x_old, max_iterate = 10, verbose=False):
     return x_old
 ```
 
-By the way, the above code was taken from *Sage for Undergraduates*, a book written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is available for free, and the print version has an extremely low price.) It was Figure 6 in Section 5.4. (blah: verify)
+By the way, the above code was taken from *Sage for Undergraduates*, a book written by Gregory V. Bard and published by The American Mathematical Society in 2015. The pdf-file of that book is available for free, and the print version has an extremely low price. It was Figure 6 in Section 5.4.1 (page 250 of the print version).
 
-Here's how it works:
+Here's how the indentation of the code informs Python of the relationships between the commands.
 
 * The `print` statements are subordinate to the `if` statement, which is subordinate to the `for` statement, which is subordinate to the `def` statement. Therefore, they are indented three times.
 
@@ -414,14 +477,14 @@ Here's how it works:
 
 The reader might find reading all of "Ch 5: Programming in Sage and Python" of *Sage for Undergraduates* to be a useful introduction to Python.
 
-## 15. Missing a colon in Python commands that have subordinate commands
+## 15. <a name="missing-colon" />Missing a colon in Python commands that have subordinate commands
 
 Look at the large block of code in the previous item. Do you see how the `def` command, the `for` command, and the `if` command each have a set of commands subordinate to them?
 
 Whenever a command (such as `def`, `for`, or `if`, but also `else`) has commands subordinate to it, there must be a colon (`:`) at the end of that line. This colon isn't optional, and it helps Python understand the syntax.
 While the colon makes the code more human readable, I find that sometimes programmers often forget it.
 
-## 16. Using braces and brackets as higher-order parentheses
+## 16. <a name="brackets-and-braces" />Using braces and brackets as higher-order parentheses
 
 A common question in a "college algebra" class might be to expand something like
 $$ -1 + 2x\left (5 - x\left (3 + x\left (2 - x\left (3 + x \right )\right )\right )\right ) $$
@@ -446,62 +509,8 @@ is with
 ```
 2*x^5 + 6*x^4 - 4*x^3 - 6*x^2 + 10*x - 1
 ```
-
----
-
-Greg's to-do list:
-
-* Because this **particular** wiki/FAQ page *might* be read serially, sort these items. **done!**
-
-* Is the multiple lines of output issue an issue in SageMathCell only? or also in SageMathCloud as well? (Only SageMathCell.) **done!**
-
-1. Implicit Multiplication **done!**
-2. Did you forget to declare a variable? **done!** 
-3. Huge error messages appear **done!**
-4. Mismatched parentheses **done!** (4 1/3. Automatic Syntax Highlighting, 4 2/3. Showing a Function)
-5. Commas in the middle of large numbers **done!**
-6. Capitalizing the built-in functions (6.5=A Note about "log" versus "ln") **done!**
-7. Parameters in the wrong order **done!**
-8. Your internet connection has silently gone down **done!**
-9. Misspelling a command **done!** (blah: search_doc)
-10. Scientific notation mistakes (10.5=The tale of the damaged identity matrix) **done!**
-11. Using currency signs inside of equations **done!**
-12. Mistakes involving the percent sign (blah)
-13. Line-breaks where they aren't permitted (blah)
-14. Using indentation that Python doesn't approve of **done!**
-15. Missing a colon in Python commands that have subordinate commands **done!**
-16. Using brackets or braces as higher-order parentheses **done!**
-17. (SageMathCell-only) multiple lines of output issue **declined!**
-
-----------------------
-
-* blah: Move "I'm getting this huge error message" elsewhere, in addition to being here.
-
-----------------------
-
-* [I am getting this huge error message...](#final-line)
-* [I am getting an error message, ending with blah](#implicit-multiplication)
-* [How can I tell if I have mismatched parentheses?](#parentheses-mismatch)
-* [Scientific notation appears to be broken. What am I doing wrong?](#scientific-notation)
-* [I have functions/commands which work with small numbers but not large ones. How do I fix that?](#mystery-unwanted-comma)
-* [I have functions/commands which work without coefficients, but when I put coefficents on the terms, they stop working. Why?](#implicit-multiplication)
-
-### <a name="implicit-multiplication" /> I am getting an error message, ending with blah
-
-blah blah blah --- implicit multiplication
-
-### <a name="parentheses-mismatch" /> How can I tell if I have mismatched parentheses?
-
-blah blah balh
-
-### <a name="implicit-multiplication" /> I am getting an error message, ending with blah
-
-blah blah blah --- forgot to declare a variable
-
-
-
-### <a name="mystery-unwanted-comma" /> The mystery of the unwanted comma: Question: I have functions/commands which work with small numbers but not large ones. How do I fix that?
-
 -----
 
+### Didn't find what you needed?
 
+**Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.

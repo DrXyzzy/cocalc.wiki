@@ -2,7 +2,9 @@
 
 This is a place for questions that do not fit on any of our topical FAQ/Help pages, which you can find on the [FAQ/Help portal](Portal.md).
 
-List of Questions:
+**Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
+
+**List of Questions:**
 
 * [What tools are available for course management?](#course-manage)
 * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
