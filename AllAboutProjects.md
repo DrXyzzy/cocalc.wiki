@@ -19,6 +19,8 @@ List of Questions:
 * Large-Scale Scientific Computations:
   * [I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?](#limits)
   * [I need some scratch space](#scratch)
+  * [Will my code keep running if I disconnect? Even if my computer is put to sleep? Or do I need to have a machine open in order for the process to run?](#kill-on-disconnect)
+  * [If I have code that has been running for a while, and it times out or is otherwise  "killed" (see previous question), what happens to the output?](#kill-and-output)
   * [I want to see all processes running in my project](#top)
   * [I want to know how much memory I am using](#smem)
   * [How do I raise the limit on the number of output messages per cell in a Sage worksheet?](#mesglimit)
@@ -124,9 +126,38 @@ Open your project and click on Settings.  The default limitations are listed und
 
 3. If a project isn't used (via the web-based UI) for the idle timeout (as listed in quotas), then all processes in that project are terminated and the user is removed (so ssh into the project also is not possible).  You can [pay to raise](https://cloud.sagemath.com/policies/pricing.html) the idle timeout.
 
+
 ### <a name="scratch"/> Question: I want some scratch space
 
 Use /tmp.  Files in /tmp may be deleted at any time, and aren't backed up.
+
+### <a name="kill-on-disconnect" /> Question: Will my code keep running if I disconnect? Even if my computer is put to sleep? Or do I need to have a machine open in order for the  process to run?
+
+Under project settings (that's the wrench icon) there is an entry under "Project Usage and 
+Quotas" (left-hand side), which
+will tell you how long the process will run "in the background." There is an idle timeout
+for each project, and it will be completely stopped (the technical term in UNIX is 
+"killed") if you don't actively edit a file for that amount of time.
+
+The default for free projects is 1 hour. You can increase this to 24 hours for only
+$7 per month. This means that if you use your project a little bit once per day, then it
+will *never* timeout. 
+
+However, free projects have another limitation. A free project can be "killed" (stopped)
+at any time, whatsoever. This will happen at least once per day. You have to keep this
+in mind when designing your project. (For example, use checkpointing.) In contrast, all
+paid projects are immune to this issue. See also [Subscription and Pricing Information](https://cloud.sagemath.com/policies/pricing.html).
+
+The next question will discuss the output of your processes.
+
+### <a name="kill-and-output" /> Question: If I have code that has been running for a  while, and it times out or is otherwise "killed" (see previous question), what happens to the output?
+
+If you are using a Jupyter notebook, then all output that is printed will be lost if no
+browser is viewing it. This is a major design flaw in Jupyter.
+
+In contrast, Sage worksheets will capture output even if no browser is observing them. 
+
+You can also (of course) write to a file on disk, which might be preferable in some cases.
 
 ### <a name="top"/> Question: I want to see all processes running in my project
 

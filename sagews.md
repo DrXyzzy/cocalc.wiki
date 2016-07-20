@@ -13,6 +13,7 @@ We'd love to hear from you!  Please include a link (the address in your browser)
 * Working with Cells:
    * [All the input to one of the cells has suddenly vanished! How do I make it visible again?](#vanished-input)
    * [How do I insert a new cell between two existing cells in a Sage worksheet?](#simple-insert)
+   * [How do I trim output, to protect against infinite loops?](#no_infinite_loop)
    * [Can you tell me how to insert HTML, LaTeX, or simple text between two cells in a Sage worksheet?](#typeset-between-cells)
    * [I want to annotate my worksheet with some `HTML`. How do I make an `HTML` cell inside of a worksheet?](#annotate-HTML)
    * [I want to annotate my worksheet with the `markdown` language. How do I make a markdown cell inside of a worksheet?](#annotate-markdown)
@@ -20,6 +21,7 @@ We'd love to hear from you!  Please include a link (the address in your browser)
    * [How do I execute all the code cells in the entire worksheet?](#execute-all)
    * [How do I execute code from a set of consecutive cells?](#execute-consecutive)   
    * [The output of one of my cells is getting cut off because there is too much output. How do I raise the limit on the number of output messages per cell in a Sage worksheet?](#output-cutoff)
+   * [How do I adjust the output size cut-off in a cell?](#no_infinite_loop)   
    * [How do I split a cell into two cells?](#split-cell)
 * [How do I jump to a specific line?](#jump-to-line)
 * [When outputting from a Sage Worksheet using show( ), print, and plot( ), the outputs are coming out of order; how do I fix this?!](#show-print-flushing-bug)
@@ -133,6 +135,32 @@ Just highlight those cells, then click run or hit "control+enter".
 See [this published worksheet](https://cloud.sagemath.com/projects/4a5f0542-5873-4eed-a85c-a18c706e8bcd/files/support/2014-11-01-155354-too-many-messages.sagews) for more details.
 
 Also, type `sage_server.[tab key]` to see information about other limitations. 
+
+### <a name="no_infinite_loop"/> Question: How do I adjust the output cut-offs, for example, to protect against infinite loops? 
+
+It is an extremely common programming mistake to write an infinite loop, particularly when first learning about loops. Because SageMathCloud assumes an experienced programmer, the "cutoff limits" are set rather high. Users new to programming might want to set that limit lower, so that their screen isn't overflowing with repeated lines in the event that they inadvertently code up an infinite loop. (By the way, this works *in all languages*, not just Sage, e.g. R, C, FORTRAN, whatever you'd like.)
+
+You can type 
+```
+print sage_server.MAX_STDOUT_SIZE
+```
+at any time to find out the current limit. By default, it is 40,000. 
+
+Then, you can change it by typing something like this:
+```
+sage_server.MAX_STDOUT_SIZE = 500
+```
+
+Note, this is 500 characters. Take care to ensure that the setting of this variable will be executed before your code starts. If you type
+```
+sage_server.MAX_STDOUT_SIZE = 500
+
+for i in range(0,1000):
+    print i
+```
+then it will be cut off somewhere in the middle of printing 152, because you need to count each digit, as well as the invisible "end of line" symbol. At the 501st character, the computation is stopped, and there is no more output.
+
+By the way, it isn't just the case that the output is truncated at this point. The computation is halted as well. (The technical term for this is that "the process is killed.")
 
 ### <a name="split-cell" /> Question: How do I split a cell into two cells?
 

@@ -11,6 +11,7 @@ This FAQ is all about programming your own software (C, R, Fortran, Java, Octave
 * [I would like to create, compile and run a Java program.](#java-prog)
 * [I would like to use Octave](#octave)
 * [I would like to use Julia in a Sage Worksheet](#useJulia)
+* [How do I trim output, to protect against infinite loops?](#no_infinite_loop)
 
 * Stuff about Python
      * [I want to install Python3 and use it as my default.](#python3)
@@ -49,8 +50,11 @@ This FAQ is all about programming your own software (C, R, Fortran, Java, Octave
 * Large-Scale Scientific Computations:
   * [I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?](#limits)
   * [I need some scratch space](#scratch)
+  * [Will my code keep running if I disconnect? Even if my computer is put to sleep? Or do I need to have a machine open in order for the process to run?](#kill-on-disconnect)
+  * [If I have code that has been running for a while, and it times out or is otherwise  "killed" (see previous question), what happens to the output?](#kill-and-output)
   * [I want to see all processes running in my project](#top)
   * [I want to know how much memory I am using](#smem)
+  * [How do I adjust the output size cut-off in a cell?](#no_infinite_loop)
   * [How do I raise the limit on the number of output messages per cell in a Sage worksheet?](#mesglimit)
 
 * [I want to XXX, but I don't see XXX above](#fundamental-theorem)
@@ -121,6 +125,32 @@ You might also find this useful: https://github.com/sagemath/cloud/issues/97
 2. To evaluate code using Julia, begin the cell with `%julia`, type the code, then press shift+enter.
 
 3. Type `%default_mode julia` in a cell and press shift+enter; now all cells will be evaluated using Julia by default.  If you need to switch back, use `%default_mode sage` (or `%sage` to just switch back for one cell).
+
+### <a name="no_infinite_loop"/> Question: How do I adjust the output cut-offs, for example, to protect against infinite loops? 
+
+It is an extremely common programming mistake to write an infinite loop, particularly when first learning about loops. Because SageMathCloud assumes an experienced programmer, the "cutoff limits" are set rather high. Users new to programming might want to set that limit lower, so that their screen isn't overflowing with repeated lines in the event that they inadvertently code up an infinite loop. (By the way, this works *in all languages*, not just Sage, e.g. R, C, FORTRAN, whatever you'd like.)
+
+You can type 
+```
+print sage_server.MAX_STDOUT_SIZE
+```
+at any time to find out the current limit. By default, it is 40,000. 
+
+Then, you can change it by typing something like this:
+```
+sage_server.MAX_STDOUT_SIZE = 500
+```
+
+Note, this is 500 characters. Take care to ensure that the setting of this variable will be executed before your code starts. If you type
+```
+sage_server.MAX_STDOUT_SIZE = 500
+
+for i in range(0,1000):
+    print i
+```
+then it will be cut off somewhere in the middle of printing 152, because you need to count each digit, as well as the invisible "end of line" symbol. At the 501st character, the computation is stopped, and there is no more output.
+
+By the way, it isn't just the case that the output is truncated at this point. The computation is halted as well. (The technical term for this is that "the process is killed.")
 
 ### <a name="python3" /> Question: I want to install Python3 and use it as my default.
 
@@ -415,6 +445,34 @@ Open your project and click on Settings.  The default limitations are listed und
 ### <a name="scratch"/>Question: I want some scratch space
 
 Use /tmp.  Files in /tmp may be deleted at any time, and aren't backed up.
+
+### <a name="kill-on-disconnect" /> Question: Will my code keep running if I disconnect? Even if my computer is put to sleep? Or do I need to have a machine open in order for the  process to run?
+
+Under project settings (that's the wrench icon) there is an entry under "Project Usage and 
+Quotas" (left-hand side), which
+will tell you how long the process will run "in the background." There is an idle timeout
+for each project, and it will be completely stopped (the technical term in UNIX is 
+"killed") if you don't actively edit a file for that amount of time.
+
+The default for free projects is 1 hour. You can increase this to 24 hours for only
+$7 per month. This means that if you use your project a little bit once per day, then it
+will *never* timeout. 
+
+However, free projects have another limitation. A free project can be "killed" (stopped)
+at any time, whatsoever. This will happen at least once per day. You have to keep this
+in mind when designing your project. (For example, use checkpointing.) In contrast, all
+paid projects are immune to this issue. See also [Subscription and Pricing Information](https://cloud.sagemath.com/policies/pricing.html).
+
+The next question will discuss the output of your processes.
+
+### <a name="kill-and-output" /> Question: If I have code that has been running for a  while, and it times out or is otherwise "killed" (see previous question), what happens to the output?
+
+If you are using a Jupyter notebook, then all output that is printed will be lost if no
+browser is viewing it. This is a major design flaw in Jupyter.
+
+In contrast, Sage worksheets will capture output even if no browser is observing them. 
+
+You can also (of course) write to a file on disk, which might be preferable in some cases.
 
 ### <a name="top"/>Question: I want to see all processes running in my project
 

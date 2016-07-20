@@ -14,13 +14,13 @@ The purpose of SageMathCloud is to make it easy to use SageMath and other open-s
 
 ## Making tax-deductible donations to fund SageMath development
 
-If you would like to make a tax-deductible donation to support the development of SageMath see the University of Washington's Sage Foundation donation page https://www.washington.edu/giving/make-a-gift/?page=make&Code=MATSAG Contact William Stein for more info wstein@sagemath.com
+If you would like to make a tax-deductible donation to support the development of SageMath see the University of Washington's [Sage Foundation Donation Page](https://www.washington.edu/giving/make-a-gift/?page=make&Code=MATSAG) Contact William Stein for more info wstein@sagemath.com
 
 The Sage Foundation account is a UW math department account. William Stein plans to be on unpaid leave for the next two
 years while he runs this company, during which time he's still fully affiliated with the university, but of course he can focus 100% on building a company. After two years he will have to resign though. However, there are three other faculty members in his department who are SageMath developers and ardent supporters of what he's doing, so he
 thinks things would be fine in two years. Also, he has a very good relationship with the math department itself. He's very much not quitting in disgust, but focusing 100% on his goals with SageMathCloud and a business.  (He has been trying for a long time to do both and it is too difficult for him to balance competing interests, in various ways.)
 
-The Sage Foundation budget pays for things like the SageMath booth at the Joint mathematics meetings, some travel towards Sage Days workshops (especially when grants can't cover the travel, due to US-only restrictions), significant student work on SageMath (usually paid at $20/hour), etc. The donations during the last year were a lot more than in all previous years (combined?), and have been $5K from Microsoft Research, $5K from the founder of an internet company, $50K from a
-retired Apple engineer, $25K from a Wall Street mathematician and a few other very small donations. Donated money doesn't expire, and the university does not charge any fees to administer it (like it does with big overhead fees on federal grants).
+The Sage Foundation budget pays for things like the SageMath booth at the Joint mathematics meetings, some travel towards Sage Days workshops (especially when grants can't cover the travel, due to US-only restrictions), significant student work on SageMath (usually paid at \$ 20/hour), etc. The donations during the last year were a lot more than in all previous years (combined?), and have been \$5K from Microsoft Research, \$ 5K from the founder of an internet company, \$ 50K from a
+retired Apple engineer, \$ 25K from a Wall Street mathematician and a few other very small donations. Donated money doesn't expire, and the university does not charge any fees to administer it (like it does with big overhead fees on federal grants).
 
 
