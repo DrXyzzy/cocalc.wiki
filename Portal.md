@@ -21,14 +21,18 @@ Welcome to the Sage Help & FAQ Portal. The following pages contain answers to ab
 * [Permissions, Legalities, Authorizations, and Related Matters](LegalPermissions.md)
 
 * [Subscription and Pricing Information](https://cloud.sagemath.com/policies/pricing.html)
-
+   
+* [Why Should I purchase a subscription?](Why-should-I-purchase-a-subscription.md)
+   
 * [Help! The SageMathCloud Website isn't Working Well (Debugging connectivity issues in SageMathCloud)](Troubleshooting.md)
 
-Two other useful links:
+Three other useful links:
 
 * Users sometimes want to know [how to Install Sage on your personal computer](http://doc.sagemath.org/html/en/installation/index.html)
+
 * Advanced Users might be interested in [how to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud.md), if you want to add new features to Sage itself or SageMathCloud.
 
+* The homepage for the entire FAQ/wiki system can be reached by [clicking here](Home.md).
 ------------
 
 ** Remember:** if you can't find the help that you need, then please email [help@sagemath.com](mailto://help@sagemath.com) because we'd love to hear from you. In your email, please include a link to any relevant projects and/or files.
