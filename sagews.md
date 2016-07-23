@@ -65,3 +65,7 @@ Go to a terminal and type `ln -s <name>.sagews <name>.txt; open <name>.txt` It m
 ### How do I use a Jupyter kernel from a Sage worksheet?
 
 See [Sage Jupyter](sagejupyter)
+
+### How do I create my own modes in a Sage worksheet, and what are they good for?
+
+See [Sage Custom Modes](sagews-custom-modes)
