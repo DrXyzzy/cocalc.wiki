@@ -41,6 +41,8 @@ We'd love to hear from you!  Please include a link (the address in your browser)
    * [How do I put the entire worksheet into "typeset" mode?](#typeset-worksheet)
    * [I would like nice typeset output from FriCAS mode in my Sage Worksheet. How do I do that?](#friCAS-typeset)
    * [I would like nice typeset output from non-Sage modes (other than FriCAS) in my Sage Worksheet. How do I do that?](#typeset-non-Sage-modes)
+* [How do I create my own modes in a Sage worksheet, and what are they good for?](#own_modes)
+* [How do I use a Jupyter kernel from a Sage worksheet?](#Jupyter-and-Sage)
 * [What if my question isn't answered above?](#not-answered)
 
 ### <a name="create-worksheet" /> Question: How do I create a Sage worksheet in SageMathCloud?
@@ -350,14 +352,14 @@ Therefore, you have to use the commands of "xxx" to do what you want, just like 
 
 See the answer to the question immediately above this one, which uses `FriCAS` as an example.
 
+### <a name="own_modes"/> Question: How do I create my own modes in a Sage worksheet, and what are they good for?
+
+See [Sage Custom Modes](sagews-custom-modes.md)
+
+### <a name="Jupyter-and-Sage"/> Question: How do I use a Jupyter kernel from a Sage worksheet?
+
+See [Sage Jupyter](sagejupyter.md)
+
 # <a name="not-answered" /> Question: What if my question isn't answered above?
 
-<<<<<<< HEAD
 Email [help@sagemath.com](mailto://help@sagemath.com) in case of problems. Do not hesitate to email us at any time. We want to know if anything is broken! Please include a link (the address in your browser) to any relevant project or document.
-=======
-Go to a terminal and type `ln -s <name>.sagews <name>.txt; open <name>.txt` It may seriously confuse the sync system – in any case, last save will update the other one.
-
-### How do I use a Jupyter kernel from a Sage worksheet?
-
-See [Sage Jupyter](sagejupyter)
->>>>>>> 1ed1bf490717525ab1e223994e9ba95cb1b81080

@@ -65,7 +65,7 @@ https://github.com/sagemath/cloud-examples/tree/master/sagews-jupyter.
 ## Known Issues
 
 1. Raw input hangs the worksheet: `a = raw_input("type here: ")`.
-1. If `default_mode` is enabled for the jupyter magic and a cell starts with a jupyter magic command, the cell needs to start with a comment or mode decorator, or the jupyter magic will be interpreted as a sagews magic.
+1. If `default_mode` is enabled for a jupyter mode and you would like a cell to start with a jupyter magic command, the first line of the cell should be a comment or mode decorator, or the jupyter magic will be interpreted as a sagews mode.
 1. Long docstring and `magic` create scrollable div, but there is no close button.
 1. If the jupyter kernel crashes, it must be restarted manually.
 1. `%load somefile` - hangs the .sagews
