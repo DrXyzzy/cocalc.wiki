@@ -12,10 +12,12 @@ Welcome to the Sage Help & FAQ Portal. The following pages contain answers to ab
 
 * [Programming Software (C, R, Fortran, Java, Octave, etc...) from SageMathCloud](Programming.md)
 
-* [Utilizing External Tools (and Jupyter) from SageMathCloud](UtilizingExternalTools.md)
+* [Utilizing External Tools from SageMathCloud](UtilizingExternalTools.md)
 
 * [Tips for Using more than one Account on SageMathCloud](TipsForMoreThanOneAccount.md)
 
+* [Sage and Jupyter](sagejupyter.md)
+   
 * [General and Miscelleanous](FAQ.md)
 
 * [Permissions, Legalities, Authorizations, and Related Matters](LegalPermissions.md)

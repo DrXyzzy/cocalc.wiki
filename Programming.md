@@ -1,6 +1,7 @@
 # Programming Software from SageMathCloud
 
-This FAQ is all about programming your own software (C, R, Fortran, Java, Octave, etc...) from SageMathCloud. A highly related page is the FAQ for [Utilizing External Tools (and Jupyter) from SageMathCloud](UtilizingExternalTools.md).
+This FAQ is all about programming your own software (C, R, Fortran, Java, Octave, etc...) from SageMathCloud. A highly related page is the FAQ for [Utilizing External Tools from SageMathCloud](UtilizingExternalTools.md).
+There is also a separate page for [Sage and Jupyter](sagejupyter.md).
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
 
@@ -16,7 +17,7 @@ This FAQ is all about programming your own software (C, R, Fortran, Java, Octave
 * Stuff about Python
      * [I want to install Python3 and use it as my default.](#python3)
      * [How to fix an exception related to Sage's Integer(...) vs. Python ints?](#integer)
-     * [How can I install Python packages from PyPi using pip?](#pip) 
+     * [How can I install Python packages from PyPi using pip?](#pip)
      * [I would like to develop a webserver in Python](#webserver)
 
 * Stuff about R
@@ -126,15 +127,15 @@ You might also find this useful: https://github.com/sagemath/cloud/issues/97
 
 3. Type `%default_mode julia` in a cell and press shift+enter; now all cells will be evaluated using Julia by default.  If you need to switch back, use `%default_mode sage` (or `%sage` to just switch back for one cell).
 
-### <a name="no_infinite_loop"/> Question: How do I adjust the output cut-offs, for example, to protect against infinite loops? 
+### <a name="no_infinite_loop"/> Question: How do I adjust the output cut-offs, for example, to protect against infinite loops?
 
 It is an extremely common programming mistake to write an infinite loop, particularly when first learning about loops. Because SageMathCloud assumes an experienced programmer, the "cutoff limits" are set rather high. Users new to programming might want to set that limit lower, so that their screen isn't overflowing with repeated lines in the event that they inadvertently code up an infinite loop. (By the way, this works *in all languages*, not just Sage, e.g. R, C, FORTRAN, whatever you'd like.)
 
-You can type 
+You can type
 ```
 print sage_server.MAX_STDOUT_SIZE
 ```
-at any time to find out the current limit. By default, it is 40,000. 
+at any time to find out the current limit. By default, it is 40,000.
 
 Then, you can change it by typing something like this:
 ```
@@ -448,15 +449,15 @@ Use /tmp.  Files in /tmp may be deleted at any time, and aren't backed up.
 
 ### <a name="kill-on-disconnect" /> Question: Will my code keep running if I disconnect? Even if my computer is put to sleep? Or do I need to have a machine open in order for the  process to run?
 
-Under project settings (that's the wrench icon) there is an entry under "Project Usage and 
+Under project settings (that's the wrench icon) there is an entry under "Project Usage and
 Quotas" (left-hand side), which
 will tell you how long the process will run "in the background." There is an idle timeout
-for each project, and it will be completely stopped (the technical term in UNIX is 
+for each project, and it will be completely stopped (the technical term in UNIX is
 "killed") if you don't actively edit a file for that amount of time.
 
 The default for free projects is 1 hour. You can increase this to 24 hours for only
 $7 per month. This means that if you use your project a little bit once per day, then it
-will *never* timeout. 
+will *never* timeout.
 
 However, free projects have another limitation. A free project can be "killed" (stopped)
 at any time, whatsoever. This will happen at least once per day. You have to keep this
@@ -470,7 +471,7 @@ The next question will discuss the output of your processes.
 If you are using a Jupyter notebook, then all output that is printed will be lost if no
 browser is viewing it. This is a major design flaw in Jupyter.
 
-In contrast, Sage worksheets will capture output even if no browser is observing them. 
+In contrast, Sage worksheets will capture output even if no browser is observing them.
 
 You can also (of course) write to a file on disk, which might be preferable in some cases.
 

@@ -7,13 +7,15 @@
    * [SageMathCloud Mathematical Syntax Help](MathematicalSyntaxErrors.md)
    * [All about Projects!](AllAboutProjects.md)
    * [Programming Software (C, R, Fortran, Java, Octave, etc...) from SageMathCloud](Programming.md)
-   * [Utilizing External Tools (and Jupyter) from SageMathCloud](UtilizingExternalTools.md)
-   * [Tips for Using more than one Account on SageMathCloud](TipsForMoreThanOneAccount.md)   
+   * [Utilizing External Tools from SageMathCloud](UtilizingExternalTools.md)
+   * [Tips for Using more than one Account on SageMathCloud](TipsForMoreThanOneAccount.md)
+   * [Sage and Jupyter](sagejupyter.md)
    * [General and Miscelleanous](FAQ.md)
    * [Permissions, Legalities, Authorizations, and Related Matters](LegalPermissions.md)
    * [Subscription and Pricing Information](https://cloud.sagemath.com/policies/pricing.html)
    * [Why Should I purchase a subscription?](Why-should-I-purchase-a-subscription.md)
    * [Help! The SageMathCloud Website isn't Working Well (Debugging connectivity issues in SageMathCloud)](Troubleshooting.md)
+
 
 * Users sometimes want to know [how to Install Sage on your personal computer](http://doc.sagemath.org/html/en/installation/index.html)
 
@@ -30,7 +32,6 @@
 * [Citations](Citations.md) - articles citing SageMathCloud (or being written using it)
 
 ## Other Documents related to SageMathCloud
-* [Sage and Jupyter](sagejupyter.md)
 * [The Purpose of SageMathCloud](Purpose-of-SMC.md)
 * [Marketing](Marketing.md) - Brainstorming about how to explain what SageMathCloud is
 * [Tutoring](Tutoring) - Tips and suggestions on using Sage Math Cloud for one-on-one tutoring

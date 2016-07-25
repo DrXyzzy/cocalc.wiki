@@ -1,7 +1,7 @@
-# Utilizing External Tools (and Jupyter) from SageMathCloud
+# Utilizing External Tools from SageMathCloud
 
 This FAQ is all about connecting SageMathCloud to external resources.
-A highly related page is the FAQ for [Programming Software in SageMathCloud](Programming.md), with information about C, R, Fortran, Java, Octave, *et cetera*.
+A highly related page is the FAQ for [Programming Software in SageMathCloud](Programming.md), with information about C, R, Fortran, Java, Octave, *et cetera*. There is also a separate page for [Sage and Jupyter](sagejupyter.md).
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
 
@@ -14,12 +14,6 @@ A highly related page is the FAQ for [Programming Software in SageMathCloud](Pro
 * [How do I convert R markdown to a PDF file in SageMathCloud?](#convert-R-markdown-to-PDF)
 * [I created an HTML form in .sagews file using HTML, CSS and JS. How can I connect my form with my Python code?](#worksheet-execute-code)
 * [I would like to use a customized version of FriCAS in a worksheet](#fricas)
-* Sage and Jupyter
-   * [I want to use a Jupyter Notebook (with Sage support)](#ipython-nb)
-   * [I want to use my own copy of Jupyter, which is part of my own Python stack](#own-ipython)
-   * [I want to install the cite2c Jupyter extension, so I can use Zotero](#cite2c)
-   * [How do I use a Jupyter kernel from a Sage worksheet?](#jupyter-in-general)
-   * [How can I add my own Jupyter kernel?](#jupyterownkernel)
 * [Is Scilab broken?](#scilab)
 * [How can I use the fish shell with correctly working Home/End keys?](#fishshell)
 * Sage and vim
@@ -173,86 +167,6 @@ The following Sage/Python command modifies the PATH variable to include $HOME/bi
     os.environ['PATH'] = '%s/bin:%s'%(os.environ['HOME'],os.environ['PATH'])
 
 Restart the worksheet to make sure the new version of FriCAS is started.
-
-### <a name="ipython-nb" /> Question: I want to use a Jupyter Notebook (with Sage support)
-
-Click "+New", then enter a filename and click `Jupyter Notebook`.   This is Jupyter, but enhanced with realtime synchronization.  You can also just run a standard Jupyter notebook server (no sync, not integrated into cloud) by
-(1) finding your project's id in project settings, then (2) visiting https://cloud.sagemath.com/[project_id]/port/jupyter (you will possibly have to refresh your browser if this takes too long the first time). Any collaborator on your project can securely use the Jupyter notebook server by visiting this link, but nobody else can.
-
-If you want to make Jupyter Sage-friendly, so the Sage preparser and library are available, type
-
-     %load_ext sage
-
-Note: nobody has added support for displaying plots yet to this mode (but Volker Braun just did a lot of work on this and it is coming soon!).  As a temporary workaround, this function will display a Sage plot:
-
-```
-def showplot(g):
-    import IPython.display
-    save(g, 'a.png')
-    display(IPython.display.Image('a.png'))
-```
-
-For example, this will now work:
-
-```
-g = plot(sin,(0,5)) + plot(cos, (0,5), color='red')
-showplot(g)
-```
-
-### <a name="own-ipython"/> Question: I want to use my own copy of Jupyter, which is part of my own Python stack
-
-You can install *any* version of Python you want into your own project -- just download and build it locally, and install Jupyter (and whatever you want) into it. Then, make a directory "bin" in the home directory of your project and put a symlink to your ipython there, e.g.,
-
-    cd ~/bin/
-    ln -s /path/to/your/ipython .
-
-In project settings, restart your project server (just to be sure), then make sure that when you type "ipython" on the command line, you get *your* Jupyter. Then clicking on existing Jupyter notebooks or creating new ones (through the gui) should use *your* copy of Jupyter.  It just uses the "Jupyter" that is in the path, since ipython-notebook just sets up some options and runs "ipython notebook" (look at ~/.smc/ipython-notebook).
-
-### <a name="cite2c" /> Question: I want to install the cite2c Jupyter extension, so I can use  Zotero
-
-(WARNING: Due to people launching attacks from SMC, you must [pay to enable](https://cloud.sagemath.com/policies/pricing.html) network access for your project in order to use github.)
-
-Do the following in a terminal:
-
-    git clone https://github.com/takluyver/cite2c.git && cd cite2c && sage install.py
-
-Now when you open a Jupyter notebook, there will be two new buttons at the end of the button bar, which will let you insert citations.
-
-### <a name="jupyter-in-general"/> How do I use a Jupyter kernel from a Sage worksheet?
-
-See [Sage Jupyter](sagejupyter)
-
-### <a name="jupyterownkernel" /> Question: How can I add my own Jupyter Kernel?
-
-Jupyter Kernels are small JSON files, telling the Jupyter Notebook what program to start to communicate with the actual kernel that holds your working session and executes your code.
-To install your own, they need to go into the directory:
-
-    $HOME/.local/share/jupyter/kernels/[name_of_your_kernel]/kernel.json
-
-For example, this is the content of `kernel.json` file is running Anaconda Python 3:
-
-```javascript
-{
- "display_name": "My Anaconda (Python 3)",
- "argv": [
-  "/projects/anaconda3/bin/python3",
-  "-E",
-  "-m",
-  "ipykernel",
-  "--matplotlib=inline",
-  "-f",
-  "{connection_file}"
- ],
- "language": "python",
- "env":{
-    "LD_LIBRARY_PATH" : "/projects/anaconda3/lib",
-    "PYTHONPATH" : "/projects/anaconda3/lib/python3.5:/projects/anaconda3/lib/python3.5/site-packages",
-    "PYTHONHOME" : "/projects/anaconda3/lib/python3.5"
- }
-}
-```
-
-Once that file is there, click the reload button (top right of the jupyter notebook) to let it search for kernels and find your configuration.
 
 ### <a name="scilab" /> Question: Is Scilab broken?
 
