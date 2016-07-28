@@ -428,3 +428,5 @@ See [Sage Jupyter](sagejupyter.md)
 # <a name="not-answered" /> Question: What if my question isn't answered above?
 
 Email [help@sagemath.com](mailto://help@sagemath.com) in case of problems. Do not hesitate to email us at any time. We want to know if anything is broken! Please include a link (the address in your browser) to any relevant project or document.
+
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/sagews.md)](https://github.com/igrigorik/ga-beacon)

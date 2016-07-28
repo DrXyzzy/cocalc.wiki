@@ -106,3 +106,6 @@ We have a short help page, [Tips for using more than one SageMathCloud account](
 -------
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
+
+
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Troubleshooting.md)](https://github.com/igrigorik/ga-beacon)

@@ -510,3 +510,6 @@ Also, type `sage_server.[tab key]` to see information about other limitations.
 ### <a name="fundamental-theorem"/> Question: I want to XXX, but I don't see XXX above.
 
 Do not hesitate to email THE LINK TO YOUR PROJECT to help@sagemath.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud>
+
+
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Programming.md)](https://github.com/igrigorik/ga-beacon)

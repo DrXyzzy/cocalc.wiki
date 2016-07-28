@@ -209,3 +209,5 @@ If you have a browser extension that uses the vim keys it may intercept the 'Esc
 ### <a name="fundamental-theorem"/> Question: I want to XXX, but I don't see XXX above.
 
 Do not hesitate to email THE LINK TO YOUR PROJECT TO help@sagemath.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud>
+
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/UtilizingExternalTools.md)](https://github.com/igrigorik/ga-beacon)

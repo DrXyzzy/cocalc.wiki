@@ -19,3 +19,6 @@ The following notable Python packages are installed:
  * [pandas](http://pandas.pydata.org/) - a multi-purpose data-structure for holding all kinds of data.
  * [statsmodels](http://statsmodels.sourceforge.net/) - statistics in Python
  * ... 
+
+
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Software.md)](https://github.com/igrigorik/ga-beacon)

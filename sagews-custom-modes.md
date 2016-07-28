@@ -288,3 +288,6 @@ Output: This will evaluate 'sqrt(2)/2+1' and display the result in both LaTeX fo
 # Remember:
 
 If you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
+
+
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/sagews-custom-modes.md)](https://github.com/igrigorik/ga-beacon)

@@ -34,3 +34,6 @@ This is a (partial) list of features of SageMathCloud.
   * view documents which are supported by the browser, e.g. pdf, svg, ...
 
 * Projects run in Ubuntu 12.04 VM
+
+
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Features.md)](https://github.com/igrigorik/ga-beacon)

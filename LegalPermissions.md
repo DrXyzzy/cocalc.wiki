@@ -74,3 +74,6 @@ When you click "Share Publicly" in the info dialog for a file or directory, then
 ### <a name-"no-answer"/>Question: What if my question isn't answered above?
 
 Email [help@sagemath.com](mailto://help@sagemath.com) with lots of details about your question. Do not hesitate to immediately email us, because we are eager to hear from you!
+
+
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/LegalPermissions.md)](https://github.com/igrigorik/ga-beacon)

@@ -56,3 +56,5 @@ Some other useful links:
 ------------
 
 ** Remember:** if you can't find the help that you need, then please email [help@sagemath.com](mailto://help@sagemath.com) because we'd love to hear from you. In your email, please include a link to any relevant projects and/or files.
+
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Portal.md)](https://github.com/igrigorik/ga-beacon)

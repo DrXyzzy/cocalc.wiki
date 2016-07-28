@@ -59,3 +59,6 @@ These documents mostly focus on SageMath, the mathematical engine behind Sage wo
 * [Software](Software.md) - What software is used "under the hood" by SageMathCloud?
 * [Features](Features.md) - A list of features found in SageMathCloud
 * There is also the **textbook** *Sage for Undergraduates*, written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price.)
+
+
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Home.md)](https://github.com/igrigorik/ga-beacon)

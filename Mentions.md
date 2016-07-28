@@ -15,3 +15,6 @@ Magazines:
 
 * [2015-08-08, Matlab – Alternativen: Die 3 besten Programme](http://praxistipps.chip.de/matlab-alternativen-die-3-besten-programme_42655)
 
+
+
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Mentions.md)](https://github.com/igrigorik/ga-beacon)
