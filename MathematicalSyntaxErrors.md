@@ -5,7 +5,7 @@ There is a [highly related page](sagews.md)
 for working with and editing SageMathCloud worksheets,
 including help with the user-interface.
 
-**The Good News:** The 16--20 errors described here (depending on how you count) are easily responsible for over 95% of mistakes that I see students making in mid-level undergraduate math courses. (e.g. integral calculus, multi-variable calculus, differential equations, matrix algebra, discrete math, ...) In fact, the first five errors might be responsible for 80% just by themselves.
+**The Good News:** The 16--21 errors described here (depending on how you count) are easily responsible for over 95% of mistakes that I see students making in mid-level undergraduate math courses. (e.g. integral calculus, multi-variable calculus, differential equations, matrix algebra, discrete math, ...) In fact, the first five errors might be responsible for 80% just by themselves.
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
 
@@ -25,6 +25,7 @@ including help with the user-interface.
 * [Category 7. Parameters in the wrong order](#parameters-wrong-order)
 * [Category 8. Your internet connection has silently gone down](#disconnected)
 * [Category 9. Misspelling a command](#bad-spelling)
+   * [Category 9$\frac{3}{4}$. Getting help without remembering the name of a command](#help-without-name)
 * [Category 10. Scientific notation mistakes](#scientific-notation)
    * [Note 10$\frac{1}{2}$. The tale of the damaged identity matrix](#i-matrix-story)
 * [Category 11. Using currency signs inside of equations](#currency)
@@ -34,7 +35,7 @@ including help with the user-interface.
 * [Category 15. Missing a colon in Python commands that have subordinate commands](#missing-colon)
 * [Category 16. Using brackets or braces as higher-order parentheses](#brackets-and-braces)
 
-**Citation:** By the way, much of this information has been taken from *Sage for Undergraduates*, a book written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is available for free, and the print version has an extremely low price.) This file is largely based on Appendix A: "What to do When Frustrated!" of that book.
+**Citation:** By the way, much of this information has been taken from *Sage for Undergraduates*, a book written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price.) This file is largely based on Appendix A: "What to do When Frustrated!" of that book.
 
 --------
 
@@ -310,6 +311,20 @@ The `rref` command "belongs" to `A`, because this command is only for matrices, 
 
 What if I forget that the command is `rref`? If you type the first two lines of the previous code block, and then type (on the third line) type only `A.r` followed by the tab button, then you get a rather long list of commands which would be suitable for that situation. Of course, `rref` is among them.
 
+In the next remark, we'll explain what you should do if you've forgotten the name of a command.
+
+#### 9$\frac{3}{4}$. <a name="help-without-name" />Getting help without remembering the name of a command
+
+If you remember the name of a command, such as `A.rref()`, then you can use the question mark operator to get help for it, as we discussed in the previous question above. However, if you've forgotten the command to compute a null space (just to pick an example), then you have several options.
+
+* Search in Google for: null space "sage reference manual"
+* Search in Google for: null space site:sagemath.org
+* Download a copy of the book *Sage for Undergraduates*, by Gregory Bard, published by the American Mathematical Society in 2015. The electronic version is [a 100% free pdf file](http://www.gregorybard.com/books.html).
+
+**Note:** That middle option deserves some further information. The term `site:sagemath.org`, with no spaces on either side of the colon, will restrict Google to search on webpages whose URL ends in `sagemath.org` and therefore your search is far more focused. Of course, you can use this with any URL that you like. Sometimes it is useful to search with `site:edu`.
+
+There used to be a command called `search_doc`, but in many cases it has been rendered inoperative, for technical reasons.
+
 ## 10. <a name="scientific-notation" />Scientific notation mistakes
 
 The letter `e` in Sage *usually* refers to 2.718281828... just like in calculus and related courses. However, it *sometimes* indicates scientific notation.
@@ -406,7 +421,7 @@ If you're curious, the % sign in Python is used to look up entries in a data str
 
 There are times when Python and Sage simply insist that certain spots not contain a line break.
 
-If you are typing code from some printed page, given by an instructor, a collaborator, or from *Sage for Undergraduates*, you might run into another inconsistency. Namely, the width of this printed page, in characters, is vastly smaller than a SageMathCell cell or the screen of SageMathCloud. Therefore, there are times when one must break the line in print (to make the code fit on the page) but it might not always make sense to do so on the screen.
+If you are typing code from some printed page, given by an instructor, a collaborator, or from the book *Sage for Undergraduates*, you might run into another inconsistency. Namely, the width of this printed page, in characters, is vastly smaller than a SageMathCell cell or the screen of SageMathCloud. Therefore, there are times when one must break the line in print (to make the code fit on the page) but it might not always make sense to do so on the screen.
 
 Here is an example. The following code
 ```
@@ -461,7 +476,7 @@ def newton_method(f, x_old, max_iterate = 10, verbose=False):
     return x_old
 ```
 
-By the way, the above code was taken from *Sage for Undergraduates*, a book written by Gregory V. Bard and published by The American Mathematical Society in 2015. The pdf-file of that book is available for free, and the print version has an extremely low price. It was Figure 6 in Section 5.4.1 (page 250 of the print version).
+By the way, the above code was taken from *Sage for Undergraduates*, a book written by Gregory V. Bard and published by The American Mathematical Society in 2015. The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price. The code above was Figure 6 in Section 5.4.1 (page 250 of the print version).
 
 Here's how the indentation of the code informs Python of the relationships between the commands.
 
@@ -475,7 +490,7 @@ Here's how the indentation of the code informs Python of the relationships betwe
 
 * In summary, the indentation shows which commands are subordinate to which other commands. The indentation is absolutely important. It is not a minor detail.
 
-The reader might find reading all of "Ch 5: Programming in Sage and Python" of *Sage for Undergraduates* to be a useful introduction to Python.
+You might find reading all of "Ch 5: Programming in Sage and Python" of the book *Sage for Undergraduates* to be a useful introduction to Python. That book was written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price.)
 
 ## 15. <a name="missing-colon" />Missing a colon in Python commands that have subordinate commands
 

@@ -2,12 +2,13 @@
 
 ## General Help/FAQ
 * [The FAQ/Help Portal](Portal.md) - This is the main portal for FAQ/Help pages. From it, you can reach these pages:
-   * [Debugging connectivity issues in SageMathCloud](Troubleshooting.md)
+   * [Troubleshooting Connectivity issues in SageMathCloud](Troubleshooting.md)
    * [SageMathCloud Worksheet (and User Interface) Help](sagews.md)
    * [SageMathCloud Mathematical Syntax Help](MathematicalSyntaxErrors.md)
    * [All about Projects!](AllAboutProjects.md)
    * [Programming Software (C, R, Fortran, Java, Octave, etc...) from SageMathCloud](Programming.md)
    * [Utilizing External Tools from SageMathCloud](UtilizingExternalTools.md)
+   * [Creating Custom "Mode Commands" in Sage Worksheets](sagews-custom-modes.md)
    * [Tips for Using more than one Account on SageMathCloud](TipsForMoreThanOneAccount.md)
    * [Sage and Jupyter](sagejupyter.md)
    * [General and Miscelleanous](FAQ.md)
@@ -35,7 +36,8 @@
 * [The Purpose of SageMathCloud](Purpose-of-SMC.md)
 * [Marketing](Marketing.md) - Brainstorming about how to explain what SageMathCloud is
 * [Tutoring](Tutoring) - Tips and suggestions on using Sage Math Cloud for one-on-one tutoring
-* [Realtime Synchronization in SMC](Realtime-Synchronization.md) Some information about how our real-time synchronization works.
+* [Realtime Synchronization in SageMathCloud](Realtime-Synchronization.md) Some information about how our real-time synchronization works.
 * [Mentions in the Media](Mentions.md) - Blogs, newspapers and magazines mentioning SageMathCloud
 * [Software](Software.md) - What software is used "under the hood" by SageMathCloud?
 * [Features](Features.md) - A list of features found in SageMathCloud
+* There is also the textbook *Sage for Undergraduates*, written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price.)

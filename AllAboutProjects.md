@@ -2,15 +2,29 @@
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
 
-List of Questions:
+**List of Questions:**
 
-* [I want to categorize my projects](#hashtags)
-* [How can I move a file from one project to another?](#move-between-projects)
-* [How can I create public projects on SageMathCloud?](#public)
-* [If I "share" a file, does it become public to everyone and/or searchable?  Or is the only way to get to it via a link and a SageMath account?](#share-file)
-* [How Do I Restart a project?](#"how-to-restart")
+* [What is a project?](#what-is-a-project)
+* [How do I add a new project?](#add-new-project)
+* [Why upgrade a project?](#why-upgrade-a-project)
+* [How do I switch between projects?](#switch-projects)
+* Collaborators and Projects
+   * [What is a collaborator and what can they do?](#what-is-collaborator)
+   * [How do I add collaborators?](#add-new-collaborator)
+   * [I want to categorize my projects](#hashtags)
+   * [How can I copy a file from one project to another?](#copy-between-projects)
+   * [How can I move a file from one project to another?](#move-between-projects)
+   * [How can I create public projects on SageMathCloud?](#public)
+   * [If I "share" a file, does it become public to everyone and/or searchable?  Or is the only way to get to it via a link and a SageMath account?](#share-file)
+   * [If I remove myself as a collaborator on a project that I've upgraded, what happens to the upgrade?](#remove-after-upgrade)
+* [How do I restart a project?](#"how-to-restart")
 * [I can access some of my files/projects in my SageMathCloud account but not others in that same account. What's wrong?](#some-files-not-others)
 * [What can I store in a project?](#storage-space)
+* Hiding and Deleting Projects
+   * [What is the difference between Hiding and Deleting a project?](#hide-delete-difference)
+   * [How do I Hide or Delete a Project?](#hide-project)
+   * [How do I unhide a hidden project?](#unhide-project)
+   * [How do I undelete a deleted project?](#undelete-project)
 * To SSH into your projects:
    * [How do I connect via SSH into one of my SageMathCloud projects?](#ssh-connect)
    * [How do I create public/private keys, so that I can SSH into my project?](#create-ssh-key)
@@ -20,6 +34,7 @@ List of Questions:
   * [I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?](#limits)
   * [I need some scratch space](#scratch)
   * [Will my code keep running if I disconnect? Even if my computer is put to sleep? Or do I need to have a machine open in order for the process to run?](#kill-on-disconnect)
+  * [What is an "idle timeout?"](#idle-timeout)
   * [If I have code that has been running for a while, and it times out or is otherwise  "killed" (see previous question), what happens to the output?](#kill-and-output)
   * [I want to see all processes running in my project](#top)
   * [I want to know how much memory I am using](#smem)
@@ -27,9 +42,96 @@ List of Questions:
 
 * [I want to XXX, but I don't see XXX above](#fundamental-theorem)
 
+
+### <a name="what-is-a-project"/> Question: What is a project?
+
+Projects are the fundamental way in which your files on SageMathCloud will be organized. A project is your own private computational work space that you can share with others and upgrade.
+
+For example, all of your files will live in a project (though it is easy to copy files between projects).
+
+Each project has a set of collaborators, who have the ability to read, write, delete, or modify anything in the project (except backups). (See also, [What is a collaborator and what can they do?](#what-is-collaborator).)
+
+Sometimes, you might rather give someone read-only access. In SageMathCloud, this is called "sharing" with non-collaborators. [Click here](#share-file) for details on how to share a file.
+
+Your resource limits (RAM, Disk Storage, CPUs, and the "[idle timeout](#idle-timeout)") will be set project-by-project, and can be elevated with upgrades by any collaborator. (See [Why upgrade a project?](#why-upgrade-a-project) for details.)
+
+Because projects can have folders in them (including folders-within-folders, folders-within-folders-within-folders, and so forth), the files in your project can be as organized or disorganized as you might like.
+
+Technical note: the folders are actually directories in the UNIX/Linux world.
+
+### <a name="add-new-project"/> Question: How do I add a new project?
+
+When logged into SageMathCloud, look in the far upper-left corner, and click on "Projects." Then click on the green button "+ Create new project."
+
+You'll be invited to set a project title and a project description, but don't worry too much about the wording. You can very easily change the title and description at any time later. (See also, [How do I change the Title and/or Description of a Project?](#change-title-description).)
+
+A project can be with or without upgrades. The upgrades are only available to paid subscribers. Free users must click "Create Project without Upgrades."
+
+In the next question, we'll discuss why you might want to upgrade a project.
+
+### <a name="why-upgrade-a-project"/> Question: Why upgrade a project?
+
+There are many reasons that you might want to have an upgraded project, and paid subscriptions start at \$ 7 per month.
+
+* To give your project access to the internet. For example,
+   * To download a software package from the internet.
+   * To use Github/Bitbucket/Gitlab with your project.
+   * To download datasets into your project.
+   * To connect to your project with SSH.
+* To get extra storage space (both RAM and disk space).
+* To get more compute resources.
+* To have a higher "idle timeout" threshold. (See also, [What is an "idle timeout?"](#idle-timeout).)
+
+You can share upgrades with any project that you are a collaborator on. You must be a collaborator (or owner) to update a project.
+
+For details on paid subscriptions, see [Subscription and Pricing Information](https://cloud.sagemath.com/policies/pricing.html).
+
+**You will not be charged** until you select a specific subscription then click "Add Subscription". 
+
+If you have any questions at all, email help@sagemath.com immediately.
+
+### <a name="what-is-collaborator"/> Question: What is a collaborator and what can they do?
+
+Collaborators can read, write, delete, and modify anything in the project, except backups. They can add and remove other collaborators, but cannot remove owners.
+
+Sometimes, you'd rather give someone read-only access. In SageMathCloud, this is called "sharing" with non-collaborators. [Click here](#share-file) for details on how to share a file.
+
+### <a name="add-new-collaborator"/> Question: How do I add collaborators?
+
+1. With the project open, you can see a wrench icon, toward the upper-left corner of the screen. Click that.
+1. In the upper-right part of the settings screen, under "Collaborators," you will see a box labeled: "Add Collaborators."
+1. You can type in a person's name, or their email address. Then SageMathCloud will search its database of known users and give you possible matches.
+1. After you select a name, don't forget to click "Invite User."
+1. The user has to accept the invitation.
+
+Pragmatically, it is better to use an email address. The reason is that some SageMathCloud users have multiple accounts. Also, if someone has a several month haitus from SageMathCloud, they might forget which email address they had used when they created their SageMathCloud account. This is often a point of confusion.
+
+If there are no matches for an email address, then you can send an invitation for the user to start using SageMathCloud. You can modify the standard email. It has useful links to make it easier for the other person to start using SageMathCloud.
+
+### <a name="change-title-description"/> Question: How do I change the Title and/or Description of a Project?
+
+1. With the project open, you can see a wrench icon, toward the upper-left corner of the screen. Click that.
+1. In the upper-left part of the settings screen you will see boxes for the project title and the project description.
+1. When you make a change, a green button marked "Save" will appear. Be certain to click it, otherwise your changes will not take effect.
+
+### <a name="copy-between-projects" /> Question: How can I copy a file from one project to another?
+
+1. In the upper-left corner of the screen, you'll see a folder icon. Click that.
+1. Click the check-box next to the file or files that you wish to copy.
+1. The "destination" pull-down menu is restricted to the current project... however...
+1. To the left, and slightly upward, you will see "Copy to a folder or a different project." Click on "a different project."
+1. Now you have two pulldown menus, one for the project, and one for the destination within the project.
+1. The button to make this actually happen is on the left, slightly downward, and says "Copy 1 item" or "Copy 3 items", etc...
+
 ### <a name="move-between-projects" /> Question: How can I move a file from one project to another?
 
 This is currently done with the "copy" command, not the "move" command. That's for the safety of your files. If you like, you can copy the file from one project to another, and then delete the original.
+
+### <a name="switch-projects"/>Question: How do I switch between projects?
+
+Look in the far upper-left corner, and click on "Projects." Then you will see a list of all of your projects (those that you own and those that you are a collaborator on).
+
+They are sorted by time. In other words, how long it has been since any collaborator made any change in the project. However, there are other ways to organize your projects, [using hashtags](#hashtags).
 
 ### <a name="public"/>Question: How can I create public projects on SageMathCloud?
 
@@ -39,7 +141,16 @@ You can also publish Jupyter notebooks via a Publish button -- see [this video](
 
 ### <a name="share-file" /> Question: If I "share" a file, does it become public to everyone and/or searchable?  Or is the only way to get to it via a link and a SageMath account?
 
-When you click "Share Publicly" in the info dialog for a file or directory, then yes, it does become public to everyone (as the name "publicly" suggests).   It is *NOT* searchable (via Google, say) right now, but may become searchable later, when I implement something to encourage that.  The only way to get it today is via a link, after you share it publicly.  But that is temporary. The person getting the link does *not* need a SageMath account -- try opening the link in private browsing mode to see.
+When you click "Share Publicly" in the info dialog for a file or directory, then yes, it does become public to everyone (as the name "publicly" suggests).
+
+It is *NOT* searchable (via Google, say) right now, but may become searchable later, when we implement something to encourage that.  The only way to get it today is via a link, after you share it publicly.  But that is temporary. 
+
+The person getting the link does *not* need a SageMath account -- try opening the link in private browsing mode to see.
+
+### <a name="remove-after-upgrade"/> Question: If I remove myself as a collaborator on a project that I've upgraded, what happens to the upgrade?
+
+The upgrade is also removed.
+
 
 ### <a name="how-to-restart"/>Question: How Do I Restart a project?
 
@@ -69,6 +180,42 @@ We have a short help page, [Tips for using more than one SageMathCloud account](
 ### <a name="storage-space"/> Question: What can I store in a project?
 
 The available webspace is a courtesy to be able to run your computational projects online. It's not for downloading arbitrary stuff from the internet. For more details about our policies, please read https://cloud.sagemath.com/policies/terms.html
+
+### <a name="hide-delete-difference"/> Question: What is the difference between Hiding and Deleting a project?
+
+If you delete a project, then you delete it for everyone---for all your collaborators. The good news is that this can be undone.
+
+Alternatively, if you hide a project, then you will not see it in your projects listing, but your collaborators are unaffected.
+
+### <a name="hide-project"/> Question: How do I Hide or Delete a Project?
+
+Note, the previous question describes the difference between hiding a project and deleting a project.
+
+When the project is open, you can see a wrench icon toward the upper-left corner of the screen. Click that and scroll all the way down. In the lower-left part of the settings screen, you will see "Hide or Delete project", with a button for hiding the project and a button for deleting the project.
+
+Actually, if you have one or more hidden projects, then in your projects listing (found by clicking on projects in the far upper-left corner of the screen), there will be a check-box marked "Hidden." Clicking that check-box will show the hidden projects (and no other projects). Similarly, if you have one or more deleted projects, then in your projects listing, there will be a check-box marked "Deleted."
+
+### <a name="unhide-project"/> Question: How do I unhide a hidden project?
+
+1. Click on projects, in the far upper-left hand corner of the screen.
+1. If you have one or more hidden projects, there will be a check-box labeled "hidden" near the center of the top of the screen. Click that.
+1. Now you should see all of your hidden projects. Click on the project that you want to unhide.
+1. Click on the wrench icon to get the settings menu.
+1. Scroll all the way to the bottom. In the lower-left corner, you will see an area called "Hide or Delete project."
+1. There is a button marked "unhide project." Click that button.
+
+**Note:** A project can be both hidden and deleted. In that case, during Step 2 above, be sure both the "hidden" and "deleted" check boxes are both checked.
+
+### <a name="undelete-project"/> Question: How do I undelete a deleted project?
+
+1. Click on projects, in the far upper-left hand corner of the screen.
+1. If you have one or more deleted projects, there will be a check-box labeled "deleted" near the center of the top of the screen. Click that.
+1. Now you should see all of your deleted projects. Click on the project that you want to undelete.
+1. Click on the wrench icon to get the settings menu.
+1. Scroll all the way to the bottom. In the lower-left corner, you will see an area called "Hide or Delete project."
+1. There is a button marked "undelete project." Click that button.
+
+**Note:** A project can be both hidden and deleted. In that case, during Step 2 above, be sure both the "hidden" and "deleted" check boxes are both checked.
 
 ### <a name="ssh-connect"/> Question: How do I connect via SSH into one of my SageMathCloud projects?
 
@@ -125,13 +272,18 @@ Open your project and click on Settings.  The default limitations are listed und
 1. Projects on free non-members only Virtual Machines will get restarted regularly (these are hosted on Google preemtible instances).  You can check if a VM rebooted by typing "uptime".   crontab files are persistent.
 
 3. If a project isn't used (via the web-based UI) for the idle timeout (as listed in quotas), then all processes in that project are terminated and the user is removed (so ssh into the project also is not possible).  You can [pay to raise](https://cloud.sagemath.com/policies/pricing.html) the idle timeout.
-
+See also, [What is an "idle timeout?"](#idle-timeout).
 
 ### <a name="scratch"/> Question: I want some scratch space
 
 Use /tmp.  Files in /tmp may be deleted at any time, and aren't backed up.
 
+
 ### <a name="kill-on-disconnect" /> Question: Will my code keep running if I disconnect? Even if my computer is put to sleep? Or do I need to have a machine open in order for the  process to run?
+
+You definitely do not need to have your computer awake, or a window open, for your project to keep working. However, this is controlled by something called an "idle timeout," described in the next question.
+
+### <a name="idle-timeout"/> Question: What is an "idle timeout?"
 
 Under project settings (that's the wrench icon) there is an entry under "Project Usage and 
 Quotas" (left-hand side), which

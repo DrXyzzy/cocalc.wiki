@@ -2,21 +2,20 @@
 
 This page is for help when using worksheets in [SageMathCloud](https://cloud.sagemath.com). There is a [highly related page](MathematicalSyntaxErrors.md) for the mathematical syntax, in SageMathCloud and in Sage generally.
 
-**Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time.
-We'd love to hear from you!  Please include a link (the address in your browser) to any relevant project or document.
+**Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you!  Please include a link (the address in your browser) to any relevant project or document.
 
 **Note:** A worksheet is a file ending in `.sagews` and is subdivided into cells. Each cell has an input region and an output region, which might be 0, 1, 2, or many lines long. The input can be mathematical, in the Sage syntax, or it could be in many other formats, including `markdown`, `html`, R, and so forth.
 
 * [How do I create a Sage worksheet in SageMathCloud?](#create-worksheet)
 * [I think I've made a major mistake! How do I revert/undo changes?](#revert-undo)
 * [I did xyz and now I have this huge error message! Why?](#huge-message)
+* [How can I get help for a command, if I've remembered the name of that command?](#help-with-name)
+* [How can I get help for a command, if I've forgotten the name of that command?](#help-without-name)
+* [Is there an online or printed book where I can find some nice examples of doing math in Sage?](#sell-my-book)
 * Working with Cells:
    * [All the input to one of the cells has suddenly vanished! How do I make it visible again?](#vanished-input)
    * [How do I insert a new cell between two existing cells in a Sage worksheet?](#simple-insert)
    * [How do I trim output, to protect against infinite loops?](#no_infinite_loop)
-   * [Can you tell me how to insert HTML, LaTeX, or simple text between two cells in a Sage worksheet?](#typeset-between-cells)
-   * [I want to annotate my worksheet with some `HTML`. How do I make an `HTML` cell inside of a worksheet?](#annotate-HTML)
-   * [I want to annotate my worksheet with the `markdown` language. How do I make a markdown cell inside of a worksheet?](#annotate-markdown)
    * [Can I configure one or more cells to run automatically when I open a worksheet?](#auto-run-cells)
    * [How do I execute all the code cells in the entire worksheet?](#execute-all)
    * [How do I execute code from a set of consecutive cells?](#execute-consecutive)   
@@ -24,9 +23,17 @@ We'd love to hear from you!  Please include a link (the address in your browser)
    * [How do I adjust the output size cut-off in a cell?](#no_infinite_loop)   
    * [How do I split a cell into two cells?](#split-cell)
 * [How do I jump to a specific line?](#jump-to-line)
-* [When outputting from a Sage Worksheet using show( ), print, and plot( ), the outputs are coming out of order; how do I fix this?!](#show-print-flushing-bug)
-* [Can I split the editor into two? So that I can look at one region while working on another region?](#split-editor)
-
+* Annotation, Typesetting, and other "Modes":<a name="mode-help"/>
+   * [How can I insert `HTML`, `LaTeX`, `markdown`, or simple text between two cells in a Sage worksheet?](#typeset-between-cells)
+   * [I want to annotate my worksheet with some `HTML`. How do I make an `HTML` cell inside of a worksheet?](#annotate-HTML)
+   * [I want to annotate my worksheet with the `markdown` language. How do I make a `markdown` cell inside of a worksheet?](#annotate-markdown)
+   * [I want to annotate my worksheet with the `LaTeX` language. How do I make a `LaTeX` cell inside of a worksheet?](#annotate-latex)
+   * [In the standard Sage notebook there is a checkbox to switch on the typesetting of  math. How do I turn on typesetting of math output in SageMathCloud?](#typeset-local)
+   * [How do I put the entire worksheet into "typeset" mode?](#typeset-worksheet)
+   * [I would like nice typeset output from FriCAS mode in my Sage Worksheet. How do I do that?](#friCAS-typeset)
+   * [I would like nice typeset output from non-Sage modes (other than FriCAS) in my Sage Worksheet. How do I do that?](#typeset-non-Sage-modes)
+   * [Is there a list of all currently supported % modes in SageMathCloud?](#show_all_modes)
+   * [How do I create my own modes in a Sage worksheet, and what are they good for?](#own_modes)
 * About hiding things:
    * [How do I un-hide the input of a cell?](#vanished-input)
    * [How do I hide a cell's input?](#hide-input)
@@ -35,13 +42,8 @@ We'd love to hear from you!  Please include a link (the address in your browser)
    * [How do I delete/hide the output of a selected range of cells?](#hide-several-cells)
    * [How do I hide the toolbar?](#hide-toolbar)
    * [How do I hide the menu bar?](#hide-menu-bar)
-
-* About "typeset" mode:
-   * [In the standard Sage notebook there is a checkbox to switch on the typesetting of  math. How do I turn on typesetting of math output in SageMathCloud?](#typeset-local)
-   * [How do I put the entire worksheet into "typeset" mode?](#typeset-worksheet)
-   * [I would like nice typeset output from FriCAS mode in my Sage Worksheet. How do I do that?](#friCAS-typeset)
-   * [I would like nice typeset output from non-Sage modes (other than FriCAS) in my Sage Worksheet. How do I do that?](#typeset-non-Sage-modes)
-* [How do I create my own modes in a Sage worksheet, and what are they good for?](#own_modes)
+* [When outputting from a Sage Worksheet using show( ), print, and plot( ), the outputs are coming out of order; how do I fix this?!](#show-print-flushing-bug)
+* [Can I split the editor into two? So that I can look at one region while working on another region?](#split-editor)
 * [How do I use a Jupyter kernel from a Sage worksheet?](#Jupyter-and-Sage)
 * [What if my question isn't answered above?](#not-answered)
 
@@ -67,7 +69,36 @@ This is actually called a "stack trace" and it is very useful to experienced pro
 
 Whenever you have a huge error message, start with the very last line. That's often all you need. Alternatively, some users find it easier to ignore the error message entirely, read their own code, and figure out what is wrong themselves.
 
-### <a name="vanished-input" /> Question: All the input to one of the cells has suddenly vanished! How do I make it visible again?
+### <a name="help-with-name"/> Question: How can I get help for a command, if I've remembered the name of that command?
+
+To get help on a Sage command, you can type the name of the command, followed by a question mark. For example, to get help on `plot`, just type `plot?` and press shift-enter. 
+
+This even works if the command is a property of an object, like a matrix or a vector. For example, if you type
+```
+A = matrix(3, 3, [1, 2, 3, 4, 5, 6, 7, 8, 9])
+print A
+```
+and evaluate that, then Sage knows that $A$ is a matrix. Then if you type `A.right_kernel?`, you'll get help for the `right_kernel` command, even though that command is inside the object $A$. (The technical way of saying this is that `right_kernel` is a method of the object $A$, which is of class matrix.)
+
+In the next question, we'll explain what to do if you've forgotten the name of a command.
+
+### <a name="help-without-name"/> Question: How can I get help for a command, if I've forgotten the name of that command?
+
+If you remember the name of a command, such as A.right_kernal(), then you can use the question mark operator to get help for it, as we discussed in the previous question above. However, if you've forgotten the command to compute a null space, then you have several options.
+
+* Search in Google for: null space "sage reference manual"
+* Search in Google for: null space site:sagemath.org
+* Download a copy of the book *Sage for Undergraduates*, by Gregory Bard, published by the American Mathematical Society in 2015. The electronic version is [a 100% free pdf file](http://www.gregorybard.com/books.html).
+
+**Note:** That middle option deserves some further information. The term `site:sagemath.org`, with no spaces on either side of the colon, will restrict Google to search on webpages whose URL ends in `sagemath.org` and therefore your search is far more focused. Of course, you can use this with any URL that you like. Sometimes it is useful to search with `site:edu`.
+
+There used to be a command called `search_doc`, but in many cases it has been rendered inoperative, for technical reasons.
+
+### <a name="sell-my-book"/> Question: Is there an online or printed book where I can find some nice examples of doing math in Sage?
+
+Yes! There is *Sage for Undergraduates*, a book written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price.)
+
+### <a name="vanished-input"/> Question: All the input to one of the cells has suddenly vanished! How do I make it visible again?
 
 If you double click on some text in the output region of a cell, then all the *input* for that cell will become hidden. It is very easy to do this by accident.
 
@@ -78,42 +109,6 @@ It is more intuitive to click on the icon with a toggle switch and the word "in"
 ### <a name="simple-insert" /> Question: How do I insert a new cell between two existing cells in a Sage worksheet?
 
 Click the boundary between the output of the first cell and the input of the second cell.
-
-### <a name="typeset-between-cells" /> Question: Can you tell me how to insert HTML, LaTeX, or simple text between two cells in a Sage worksheet?
-
-To do this, first insert a cell between those two cells. (To do that, click the boundary between the output of the first cell and the input of the second cell.) Then put
-
-    %md
-
-at the top of this newly created cell to use `markdown` formatting (which fully supports LaTeX formulas).
-
-When you press shift-enter, the output is displayed. Double click the output to edit the input.
-
-See <http://daringfireball.net/projects/markdown/> about markdown. 
-
-You can also use `%html` in a similar way to the above, which also supports LaTeX.
-
-No graphical editor is available *yet* to edit `%html` cells, but I hope to change that soon.
-
-### <a name="annotate-HTML" /> Question: I want to annotate my worksheet with some `HTML`. How do I make an `HTML` cell inside of a worksheet?
-
-Just type `%html` as the first line of input to that cell. 
-
-Most of HTML, and even Javascript, should work.
-
-### <a name="annotate-markdown" /> Question: I want to annotate my worksheet with the `markdown` language. How do I make a markdown cell inside of a worksheet?
-
-Just type `%md` as the first line of input for your cell.
-
-By the way, markdown comes in several flavors. SageMathCloud uses Github-flavored Markdown. 
-
-(See https://guides.github.com/features/mastering-markdown/ )
-
-You can add mathematical expressions. For example, create a cell with:
-```
-%md
-$e^{i \pi} = -1$
-```
 
 ### <a name="auto-run-cells" /> Question: Can I configure one or more cells to run automatically when I open a worksheet?
 
@@ -171,6 +166,159 @@ Just put your cursor in the input region of the cell, at the spot where you want
 ### <a name="jump-to-line" /> Question: How do I jump to a specific line?
 
 Just press control+L (or command+L on a Mac).
+
+### <a name="typeset-between-cells" /> Question: How can I insert HTML, LaTeX, or simple text between two cells in a Sage worksheet?
+
+This is a great way to annotate your worksheet, whether for others to be able to read it and understand it, for students, or just for yourself.
+
+To do this, first insert a cell between those two cells. (To do that, click the boundary between the output of the first cell and the input of the second cell.) Then put
+
+    %md
+
+at the top of this newly created cell to use `markdown` formatting (which fully supports LaTeX formulas).
+
+When you press shift-enter, the output is displayed. Double click the output to edit the input.
+
+See <http://daringfireball.net/projects/markdown/> about markdown.
+
+You can also use `%html` in a similar way to the above, to use HTML instead of markdown. The `%html` mode also supports LaTeX.
+
+More details on HTML and markdown follow in the next three questions.
+
+### <a name="annotate-HTML" /> Question: I want to annotate my worksheet with some `HTML`. How do I make an `HTML` cell inside of a worksheet?
+
+Just type `%html` as the first line of input to that cell.
+
+Most of HTML, and even Javascript, should work. No graphical editor is available *yet* to edit `%html` cells, but we hope to change that soon.
+
+### <a name="annotate-markdown" /> Question: I want to annotate my worksheet with the `markdown` language. How do I make a markdown cell inside of a worksheet?
+
+Just type `%md` as the first line of input for your cell.
+
+By the way, markdown comes in several flavors. SageMathCloud uses Github-flavored Markdown.
+
+(See <https://guides.github.com/features/mastering-markdown/> )
+
+You can add mathematical expressions. For example, create a cell with:
+```
+%md
+# Cool Formulas:
+
+My *absolute* favorite formula is
+$e^{i \pi} = -1$
+but some people write it as
+$$ e^{i \pi} +1 = 0 $$
+which is clearly the same thing.
+```
+
+That code produces the following output
+
+<img src="markdown_example.png" width=600>
+
+### <a name="annotate-latex"/> Question: I want to annotate my worksheet with the `LaTeX` language. How do I make a `LaTeX` cell inside of a worksheet?
+
+Just type `%latex` as the first line of input for your cell. Then you can write as much or as little LaTeX as you like. For example,
+
+```
+%latex
+
+Sometimes it is \emph{much easier} to typeset mathematical formulas using LaTeX than {\bf any other tool}.
+
+Consider, as an example, how easy it is to define a polynomial: $x^3 - 2x^2 - 7x - 6$.
+
+Or better yet, an integral:
+$$ \int_2^5 \left ( x^3 - 2x^2 - 7x - 6 \right )\sin 5x \; dx $$
+```
+
+That code produces the following output
+
+<img src="latex_example.png" width=600>
+
+### <a name="typeset-local" /> Question: In the standard Sage notebook there is a checkbox to switch on the typesetting of math. How do I turn on typesetting of math output in SageMathCloud?
+
+Turn it on with
+
+    typeset_mode(True)
+
+and off with
+
+    typeset_mode(False)
+
+Alternatively, you can add `%typeset_mode True` to the top of your cell, or `%typeset_mode False` as needed.
+
+Note, that this works *across multiple cells*, so keep that in mind. 
+
+This means that if you execute your cells out of order, you might get different results each time. To avoid confusion, it is useful to make sure that one of these commands (setting typeset either to true or to false) appears at the top of each cell, if you intend to execute your cells out of order.
+
+### <a name="typeset-worksheet" /> Question: How do I put the entire worksheet into "typeset" mode?
+
+The previous question dealt with putting individual cells into "typeset" mode. To put all the cells into "typeset" mode, simply put
+
+    %auto
+    typeset_mode(True)
+
+at the top of a worksheet. This will make typseting automatic.
+
+### <a name="friCAS-typeset" /> Question: I would like nice typeset output from FriCAS mode in my Sage Worksheet. How do I do that?
+
+A mode xxx specified by %xxx in the first line of a cell in SageMathCloud is just a Python function xxx that takes the cell input as a string and does something visible with it. We've written [an entire FAQ page](sagews-custom-modes.md) about this capability to make your own modes. You can find a very functional implementation for FriCAS mode as [Example 7 of that FAQ page](sagews-custom-modes.md#fricas-example).
+
+**Note:** The current version of Sage (6.6 and earlier) requires a [patch](https://github.com/billpage/sage/commit/237df92ef4e6b5117654f3a3ff71b4aa10b0aa36#diff-60c84efff9cc620d4d8bbd8110321ffd) to correct a bug in the fricas/axiom interface.
+
+### <a name="typeset-non-Sage-modes" /> Question: I would like nice typeset output from non-Sage modes (other than FriCAS) in my Sage Worksheet. How do I do that?
+
+A mode "xxx" specified by `%xxx` in the first line of a cell in SageMathCloud is just a Python function `xxx` that takes the cell input as a string and does something visible with it.
+
+Therefore, you have to use the commands of "xxx" to do what you want, just like any other time you are using language "xxx."
+
+We've written [an entire FAQ page](sagews-custom-modes.md) about this capability to make your own modes, with seven detailed examples.
+
+### <a name="show_all_modes"/> Question: Is there a list of all currently supported % modes in SageMathCloud?
+
+There are many built-in modes (e.g. Cython, GAP, Pari, R, Python, Markdown, HTML, etc...)
+
+You can view available built-in modes by selecting _Help > Mode commands_ in the Sage toolbar while cursor is in a sage cell. That will
+insert the line `print('\n'.join(modes()))` into the current cell.
+
+### <a name="own_modes"/> Question: How do I create my own modes in a Sage worksheet, and what are they good for?
+
+See [Sage Custom Modes](sagews-custom-modes.md) for an explanation, and seven detailed examples.
+
+### <a name="hide-input" /> Question: How do I hide a cell's input?
+
+There are two ways to do this.
+
+1. You can double click on any text in the output region of that cell
+
+2. You can type control+\, both on a mac and on non-macs.
+
+### <a name="prevent-hiding" /> Question: How do I keep `HTML` or `markdown` code blocks from being hidden?
+
+**For `HTML` Cells:** Instead of using `%html` as the first line of the cell, simply
+use `%html(hide=False)` instead.
+
+**For `markdown` Cells:** Instead of using `%md` as the first line of the cell, simply
+use `%md(hide=False)` instead.
+
+### <a name="hide-delete-output" /> Question: How do I delete/hide all output in a worksheet?
+
+**Delete:** Press control+A (or command+A on a mac), then click the little circular x in the bar at the top.
+
+**Hide:** Press control+A (or command+A on a mac), then click "out" to toggle the displaying of output. (Likewise you can click "in" to toggle the displaying of input).
+
+### <a name="hide-several-cells" /> Question: How do I delete/hide the output of a selected range of cells?
+
+**Delete:** Highlight those cells with the mouse, then click the little circular x in the bar at the top.
+
+**Hide:** Highlight those cells with the mouse, then click "out" to toggle the displaying of output. (Likewise you can click "in" to toggle the displaying of input).
+
+### <a name="hide-toolbar" /> Question: How do I hide the toolbar?
+
+Under account settings, uncheck "Extra button bar."
+
+### <a name="hide-menu-bar" /> Question: How do I hide the menu bar?
+
+Click the full-screen toggle arrows in the far upper-right corner. The icon looks like two small diagonal arrows, pointing head to head.
 
 ### <a name="show-print-flushing-bug" /> Question: When outputting from a Sage Worksheet using show( ), print, and plot( ), the outputs are coming out of order; how do I fix this?!
 
@@ -249,112 +397,6 @@ If you do that, you'll get two editors, one above the editor.
 Press that keyboard shortcut again, and you'll get two editors that are side by side.
 
 Press that keyboard shortcut a third time, and you'll return to the normal situation of having one editor for the entire window.
-
-### <a name="hide-input" /> Question: How do I hide a cell's input?
-
-There are two ways to do this.
-
-1. You can double click on any text in the output region of that cell
-
-2. You can type control+\, both on a mac and on non-macs.
-
-### <a name="prevent-hiding" /> Question: How do I keep `HTML` or `markdown` code blocks from being hidden?
-
-**For `HTML` Cells:** Instead of using `%html` as the first line of the cell, simply
-use `%html(hide=False)` instead.
-
-**For `markdown` Cells:** Instead of using `%md` as the first line of the cell, simply
-use `%md(hide=False)` instead.
-
-### <a name="hide-delete-output" /> Question: How do I delete/hide all output in a worksheet?
-
-**Delete:** Press control+A (or command+A on a mac), then click the little circular x in the bar at the top.
-
-**Hide:** Press control+A (or command+A on a mac), then click "out" to toggle the displaying of output. (Likewise you can click "in" to toggle the displaying of input).
-
-### <a name="hide-several-cells" /> Question: How do I delete/hide the output of a selected range of cells?
-
-**Delete:** Highlight those cells with the mouse, then click the little circular x in the bar at the top.
-
-**Hide:** Highlight those cells with the mouse, then click "out" to toggle the displaying of output. (Likewise you can click "in" to toggle the displaying of input).
-
-### <a name="hide-toolbar" /> Question: How do I hide the toolbar?
-
-Under account settings, uncheck "Extra button bar."
-
-### <a name="hide-menu-bar" /> Question: How do I hide the menu bar?
-
-Click the full-screen toggle arrows in the far upper-right corner. The icon looks like two small diagonal arrows, pointing head to head. 
-
-### <a name="typeset-local" /> Question: In the standard Sage notebook there is a checkbox to switch on the typesetting of math. How do I turn on typesetting of math output in SageMathCloud?
-
-Turn it on with
-
-    typeset_mode(True)
-
-and off with
-
-    typeset_mode(False)
-
-Alternatively, you can add `%typeset_mode True` to the top of your cell, or `%typeset_mode False` as needed.
-
-Note, that this works *across multiple cells*, so keep that in mind. 
-
-This means that if you execute your cells out of order, you might get different results each time. To avoid confusion, it is useful to make sure that one of these commands (setting typeset either to true or to false) appears at the top of each cell, if you intend to execute your cells out of order.
-
-### <a name="typeset-worksheet" /> Question: How do I put the entire worksheet into "typeset" mode?
-
-The previous question dealt with putting individual cells into "typeset" mode. To put all the cells into "typeset" mode, simply put
-
-    %auto
-    typeset_mode(True)
-
-at the top of a worksheet. This will make typsetting automatic.will make this automatic.
-
-### <a name="friCAS-typeset" /> Question: I would like nice typeset output from FriCAS mode in my Sage Worksheet. How do I do that?
-
-A mode xxx specified by %xxx in the first line of a cell in SageMathCloud is just a Python function xxx that takes the cell input as a string and does something visible with it. 
-
-For example, the following function takes whatever the cell input is, executes the code in `FriCAS`, performs some simple substitutions on the `FriCAS` output and then displays it using `Markdown`:
-
-    %sage
-    def fricas_tex(s):
-        import re
-        t = fricas.eval(s)
-        t=re.compile(r'\r').sub('',t)
-        # mathml overbar
-        t=re.compile(r'&#x000AF;').sub('&#x203E;',t,count=0)
-        # cleanup FriCAS LaTeX
-        t=re.compile(r'\\leqno\(.*\)\n').sub('',t)
-        t=re.compile(r'\\sb ').sub('_',t,count=0)
-        t=re.compile(r'\\sp ').sub('^',t,count=0)
-        md(t, hide=False)
-
-`FriCAS` can generate output that is (almost) compatible with `Markdown` format.
-
-For example you can use this new mode in a cell with the following contents:
-
-    %fricas_tex
-    )set output algebra off
-    )set output mathml on
-    )set output tex on
-    sqrt(2)/2+1
-
-This will evaluate 'sqrt(2)/2+1' and display the result in both LaTeX format and MathML formats (in a MathML capable browser).
-
-**Note:** The current version of Sage (6.6 and earlier) requires a [patch](https://github.com/billpage/sage/commit/237df92ef4e6b5117654f3a3ff71b4aa10b0aa36#diff-60c84efff9cc620d4d8bbd8110321ffd) to correct a bug in the fricas/axiom interface.
-
-### <a name="typeset-non-Sage-modes" /> Question: I would like nice typeset output from non-Sage modes (other than FriCAS) in my Sage Worksheet. How do I do that?
-
-A mode "xxx" specified by `%xxx` in the first line of a cell in SageMathCloud is just a Python function `xxx` that takes the cell input as a string and does something visible with it. 
-
-Therefore, you have to use the commands of "xxx" to do what you want, just like any other time you are using language "xxx."
-
-See the answer to the question immediately above this one, which uses `FriCAS` as an example.
-
-### <a name="own_modes"/> Question: How do I create my own modes in a Sage worksheet, and what are they good for?
-
-See [Sage Custom Modes](sagews-custom-modes.md)
 
 ### <a name="Jupyter-and-Sage"/> Question: How do I use a Jupyter kernel from a Sage worksheet?
 

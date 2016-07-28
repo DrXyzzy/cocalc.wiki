@@ -52,6 +52,7 @@ There is also a separate page for [Sage and Jupyter](sagejupyter.md).
   * [I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?](#limits)
   * [I need some scratch space](#scratch)
   * [Will my code keep running if I disconnect? Even if my computer is put to sleep? Or do I need to have a machine open in order for the process to run?](#kill-on-disconnect)
+  * [What is an "idle timeout?"](#idle-timeout)
   * [If I have code that has been running for a while, and it times out or is otherwise  "killed" (see previous question), what happens to the output?](#kill-and-output)
   * [I want to see all processes running in my project](#top)
   * [I want to know how much memory I am using](#smem)
@@ -181,7 +182,7 @@ By default, Sage parses the input commands and replaces some elements with its o
 
 ### <a name="pip"/> Question: How can I install Python packages from [PyPi](https://pypi.python.org/pypi)  using pip?
 
-WARNING: Due to people launching attacks from SMC, using `pip install --user` will not work unless you [pay to enable](https://cloud.sagemath.com/policies/pricing.html) network access for your project.
+WARNING: Due to people launching attacks from SageMathCloud, using `pip install --user` will not work unless you [pay to enable](https://cloud.sagemath.com/policies/pricing.html) network access for your project.
 
 Let's suppose the package is called `ggplot`.  Create a new Terminal in a project (+New-->Terminal) and type
 
@@ -373,7 +374,7 @@ To build, do the following in your terminal (no need to worry about screen or tm
 
     tar xvf sage-6.10.tar.gz && cd sage-6.10 && make
 
-**WARNING:** Building can easily take more than 2 hours. By default SageMathCloud projects have an idle timeout that is smaller.  If you aren't editing files in the project, your build will get killed part of the way through.   If you're doing legit Sage development, email THE LINK TO YOUR PROJECT to help@sagemath.com and we will increase the idle timeout, disk space, RAM, etc, so you can contribute to Sage.
+**WARNING:** Building can easily take more than 2 hours. By default SageMathCloud projects have an idle timeout that is smaller. (See [What is an "idle timeout?"](#idle-timeout).) If you aren't editing files in the project, your build will get killed part of the way through.   If you're doing legit Sage development, email THE LINK TO YOUR PROJECT to help@sagemath.com and we will increase the idle timeout, disk space, RAM, etc, so you can contribute to Sage.
 
 After doing that, do something like this in the terminal:
 
@@ -442,12 +443,17 @@ Open your project and click on Settings.  The default limitations are listed und
 1. Projects on free non-members only Virtual Machines will get restarted regularly (these are hosted on Google preemtible instances).  You can check if a VM rebooted by typing "uptime".   crontab files are persistent.
 
 3. If a project isn't used (via the web-based UI) for the idle timeout (as listed in quotas), then all processes in that project are terminated and the user is removed (so ssh into the project also is not possible).  You can [pay to raise](https://cloud.sagemath.com/policies/pricing.html) the idle timeout.
+See also, [What is an "idle timeout?"](#idle-timeout).
 
 ### <a name="scratch"/>Question: I want some scratch space
 
 Use /tmp.  Files in /tmp may be deleted at any time, and aren't backed up.
 
 ### <a name="kill-on-disconnect" /> Question: Will my code keep running if I disconnect? Even if my computer is put to sleep? Or do I need to have a machine open in order for the  process to run?
+
+You definitely do not need to have your computer awake, or a window open, for your project to keep working. However, this is controlled by something called an "idle timeout," described in the next question.
+
+### <a name="idle-timeout"/> Question: What is an "idle timeout?"
 
 Under project settings (that's the wrench icon) there is an entry under "Project Usage and
 Quotas" (left-hand side), which
@@ -492,7 +498,6 @@ Type exactly the following in a full terminal (+New--> Terminal):
 It lists all processes and the bottom line shows the total sum.
 The last `RSS` column is probably the most interesting one, for more consult `man smem`.   The total used memory is also listed under 'Project usage and quotas" in project settings.
 
-
 ### <a name="mesglimit"/>Question: How do I raise the limit on the number of output messages per cell in a Sage worksheet?
 
     import sage_server
@@ -502,7 +507,6 @@ See [this published worksheet](https://cloud.sagemath.com/projects/4a5f0542-5873
 
 Also, type `sage_server.[tab key]` to see information about other limitations.
 
-
 ### <a name="fundamental-theorem"/> Question: I want to XXX, but I don't see XXX above.
 
-Do not hesitate to email THE LINK TO YOUR PROJECT TO help@sagemath.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud>
+Do not hesitate to email THE LINK TO YOUR PROJECT to help@sagemath.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud>

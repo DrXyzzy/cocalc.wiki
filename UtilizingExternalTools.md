@@ -34,7 +34,7 @@ It is currently **not** possible to sync files in a SageMathCloud project with e
 
 First, despite the fact that you are accessing SageMathCloud through the internet, you are actually working in a highly restricted environment. Processes running inside a free project are not allowed to directly access the internet. (We do not allow such access for free users, since when we did, malicious users launched attacks on other computers from SageMathCloud.) Enable internet access by adding the "internet access" quota.  See  https://cloud.sagemath.com/policies/pricing.html
 
-Once you have enabled network access for your project, to use ssh from SMC to connect to github you need to create an ssh key and explicitly allow that account/key access to github.
+Once you have enabled network access for your project, to use ssh from SageMathCloud to connect to github you need to create an ssh key and explicitly allow that account/key access to github.
 
 1. Make a terminal:  "+New --> Terminal"
 

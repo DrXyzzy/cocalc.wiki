@@ -2,9 +2,11 @@
 
 These are instructions on how to quickly (ie., in a few minutes) get started with Sage development on SageMathCloud.
 
-1. Open the SMC project that you intend to use for development, or create a new project. Send an email with THE LINK TO YOUR PROJECT (under Settings) to help@sagemath.com and say that you are using this project for legit Sage development. Wait for the reply before continuing.  You **MUST DO THIS SINCE DEFAULT PROJECTS DO NOT HAVE SUFFICIENT DISK SPACE OR NETWORK ACCESS**.
+1. Open the SageMathCloud project that you intend to use for development, or create a new project. 
+2. Send an email with THE LINK TO YOUR PROJECT (under Settings) to help@sagemath.com and say that you are using this project for legit Sage development. 
+3. Wait for the reply before continuing.  You **MUST DO THIS SINCE DEFAULT PROJECTS DO NOT HAVE SUFFICIENT DISK SPACE OR NETWORK ACCESS**.
 
-2. Create an ssh key and upload the ssh key to the Sage trac server:
+4. Create an ssh key and upload the ssh key to the Sage trac server:
 
     - generate an ssh key using the command `ssh-keygen` (for more details, see [Manually generating your ssh keys](http://doc.sagemath.org/html/en/developer/trac.html#manually-generating-your-ssh-keys) in the [Sage Developer's Guide](http://doc.sagemath.org/html/en/developer/))
 
@@ -13,15 +15,14 @@ These are instructions on how to quickly (ie., in a few minutes) get started wit
         - [Generating and uploading your ssh keys](http://doc.sagemath.org/html/en/developer/trac.html#generating-and-uploading-your-ssh-keys)
         - [Manually linking your public key to your trac account](http://doc.sagemath.org/html/en/developer/trac.html#manually-linking-your-public-key-to-your-trac-account)
 
-3. Obtain the sage source code and build Sage in the standard way from scratch.   Or, and this may not fully work, do the following:
+5. Obtain the sage source code and build Sage in the standard way from scratch.   Or, and this may not fully work, do the following:
 
         rsync -axH /projects/sage/sage-dev/  sage-dev/
         cd sage-dev
         echo `pwd` > local/lib/sage-current-location.txt
         ./sage -br  # starts quickly (but singular warning)
 
-
-4. Add your trac account username and password:
+6. Add your trac account username and password:
 
         git trac config --user username --pass 'password'
 

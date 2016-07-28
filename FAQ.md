@@ -15,7 +15,7 @@ This is a place for questions that do not fit on any of our topical FAQ/Help pag
 
 ### <a name="course-manage"/>Question: What tools are available for course management?
 
-[This blog post](http://sagemath.blogspot.com/2014/10/sagemathcloud-course-management.html) describes some new SMC features for course management - e.g. setting up student projects, adding assignments, etc. There is also a video tutorial at the end of the post.
+[This blog post](http://sagemath.blogspot.com/2014/10/sagemathcloud-course-management.html) describes some new SageMathCloud features for course management - e.g. setting up student projects, adding assignments, etc. There is also a video tutorial at the end of the post.
 
 ### <a name="ssh-key-copy"/> Question: I created an ssh key in my project; how do I easily copy it?
 

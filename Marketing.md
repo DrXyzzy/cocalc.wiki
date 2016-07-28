@@ -1,10 +1,10 @@
 Marketing
 =========
 
-The following is a collection of various ideas, data or files for promoting SMC,
+The following is a collection of various ideas, data or files for promoting SageMathCloud,
 learning more about its users and gathering various feedback, distribution, etc.
 
-Key Features / What SMC does for you?
+Key Features / What does SageMathCloud do for you?
 -------------------------------------
 
 Software:

@@ -1,8 +1,8 @@
 # The Sage Help & FAQ Portal
 
-Welcome to the Sage Help & FAQ Portal. The following pages contain answers to about 8--24 questions each. 
+Welcome to the Sage Help & FAQ Portal. The following pages contain answers to about 8--24 questions each.
 
-* [Debugging connectivity issues in SageMathCloud](Troubleshooting.md)
+* [Troubleshooting Connectivity issues in SageMathCloud](Troubleshooting.md)
 
 * [SageMathCloud Worksheet (and User Interface) Help](sagews.md)
 
@@ -14,10 +14,12 @@ Welcome to the Sage Help & FAQ Portal. The following pages contain answers to ab
 
 * [Utilizing External Tools from SageMathCloud](UtilizingExternalTools.md)
 
+* [Creating Custom "Mode Commands" in Sage Worksheets](sagews-custom-modes.md)
+
 * [Tips for Using more than one Account on SageMathCloud](TipsForMoreThanOneAccount.md)
 
 * [Sage and Jupyter](sagejupyter.md)
-   
+
 * [General and Miscelleanous](FAQ.md)
 
 * [Permissions, Legalities, Authorizations, and Related Matters](LegalPermissions.md)
@@ -28,9 +30,11 @@ Welcome to the Sage Help & FAQ Portal. The following pages contain answers to ab
    
 * [Help! The SageMathCloud Website isn't Working Well (Debugging connectivity issues in SageMathCloud)](Troubleshooting.md)
 
-Three other useful links:
+Four other useful links:
 
 * Users sometimes want to know [how to Install Sage on your personal computer](http://doc.sagemath.org/html/en/installation/index.html)
+
+* To learn more about doing math with Sage, but not necessarily in SageMathCloud only, there is *Sage for Undergraduates*, a book written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price.)
 
 * Advanced Users might be interested in [how to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud.md), if you want to add new features to Sage itself or SageMathCloud.
 

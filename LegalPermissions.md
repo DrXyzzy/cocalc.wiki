@@ -16,17 +16,19 @@
 
 ### <a name="massive"/>Question: I would like to use SageMathCloud with my 300+ Calculus Students. Can you handle that kind of load?
 
-Go for it!  We have substantial excess capacity.   For example, [UCLA used SMC in their 400+  Calculus class](http://www.math.ucla.edu/~dupuy/calc2fall2013/calc2.html), and dozens of other 100+ courses are using SMC.  See https://github.com/sagemathinc/smc/wiki/Teaching
+Go for it!  We have substantial excess capacity.   For example, [UCLA used SageMathCloud in their 400+  Calculus class](http://www.math.ucla.edu/~dupuy/calc2fall2013/calc2.html), and dozens of other 100+ courses are using SageMathCloud.  See https://github.com/sagemathinc/smc/wiki/Teaching
 
 ### <a name="com"/>Question: May I use SageMathCloud for commercial purposes?
 
 (Updated May 13, 2015).
 
-**YES**.   You may use all SMC projects for commercial purposes (e.g., "for personal or company gain").  SMC runs entirely on Google Compute Engine Virtual Machines that are paid for by a private company (SageMath, Inc.).   Also, all data is stored and offsite backups are done on hardware owned by SageMath, Inc.    Please see our [privacy policy](https://cloud.sagemath.com/policies/privacy.html).
+**YES**. You may use all SageMathCloud projects for commercial purposes (e.g., "for personal or company gain"). SageMathCloud runs entirely on Google Compute Engine Virtual Machines that are paid for by a private company (SageMath, Inc.). Also, all data is stored and offsite backups are done on hardware owned by SageMath, Inc. 
+
+Please see our [privacy policy](https://cloud.sagemath.com/policies/privacy.html).
 
 ### <a name="sagedev"/>Question: May I use SageMathCloud for Sage development?
 
-**YES**. You may use SMC projects for Sage development. Instructions on how to go about doing this can be at the page
+**YES**. You may use SageMathCloud projects for Sage development. Instructions on how to go about doing this can be at the page
 [SageMath-Development-on-SageMathCloud.md](SageMath-Development-on-SageMathCloud.md)
 
 ### <a name="citations"/>Question: How do I cite SageMathCloud?
