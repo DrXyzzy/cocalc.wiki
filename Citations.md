@@ -18,4 +18,4 @@ Articles citing SageMathCloud or having used it for creating them
 
 * K.-D. Crisman, M. Orrison, **Representation Theory of the Symmetric Group in Voting Theory and Game Theory**, preprint 2015, http://arxiv.org/abs/1508.05891
 
-[Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Citations)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Citations)](https://github.com/igrigorik/ga-beacon)
