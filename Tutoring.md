@@ -28,7 +28,7 @@ Here is one way to get started:
 
 - In SageMathCloud worksheets (.sagews files), you can use in-file chat (the bubble icon at upper right) for discussing that particular file.
 
-- Both .sage-chat files and .sagews in-file chat support HTML, [Markdown](https://daringfireball.net/projects/markdown/), and LaTeX (enclose equations between single dollar signs - "\$" - for inline LaTeX and double dollar signs - "\$\$" - for display).
+- Both .sage-chat files and .sagews in-file chat support HTML, [Markdown](https://daringfireball.net/projects/markdown/), and LaTeX (enclose equations between single dollar signs - `$` - for inline LaTeX and double dollar signs - `$$` - for display).
 
    - A quick example. The polynomial $x^2 - 3x + 2 = 0$ can be written as `$x^2 - 3x + 2 = 0$`. 
    
