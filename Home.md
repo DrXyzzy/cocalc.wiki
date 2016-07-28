@@ -24,7 +24,7 @@
 
 * Advanced Users might be interested in [How to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud.md), if you want to add new features to Sage itself or SageMathCloud. There is also the [SageMath Developer's Guide](http://doc.sagemath.org/html/en/developer/index.html) and the [SageMathCloud Developer FAQ](Developer-FAQ), as well as a [Flow Chart for SageMath Development](http://doc.sagemath.org/pdf/en/developer/flowchart.pdf).
 
-** Remember:** if you can't find the help that you need, then please email [help@sagemath.com](mailto://help@sagemath.com) because we'd love to hear from you. In your email, please include a link to any relevant projects and/or files.
+**Remember:** if you can't find the help that you need, then please email [help@sagemath.com](mailto://help@sagemath.com) because we'd love to hear from you. In your email, please include a link to any relevant projects and/or files.
 
 ## Resources for Sage Math
 
