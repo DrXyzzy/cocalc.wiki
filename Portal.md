@@ -30,13 +30,27 @@ Welcome to the Sage Help & FAQ Portal. The following pages contain answers to ab
    
 * [Help! The SageMathCloud Website isn't Working Well (Debugging connectivity issues in SageMathCloud)](Troubleshooting.md)
 
-Four other useful links:
+These documents mostly focus on SageMath, the mathematical engine behind Sage worksheets.
+
+* Need help **in a language other than English**? You can go to <http://doc.sagemath.org/> where there are links to many documents in HTML and PDF formats, written in ten (!) different languages (eleven if you count English).
+
+* The web-based [SageMath Tutorial](http://doc.sagemath.org/html/en/tutorial/index.html) is great way to learn Sage. Some parts of it require upper-level undergraduate mathematics or computer science courses, but large parts of it should be understandable by a much broader audience. (It is available in several languages [here](http://doc.sagemath.org/).)
+
+* There are two large collections of handy tutorials for SageMath that deal with undergraduate math courses ([click here](http://doc.sagemath.org/html/en/prep/index.html)) as well as mathematical research areas or advanced math courses ([click here](http://doc.sagemath.org/html/en/thematic_tutorials/index.html)).
+
+* The enormous technical [SageMath Reference Manual](http://doc.sagemath.org/html/en/reference/index.html) is also on the web. Hint: the best way to use this document is with the "Quick Search" window in the lower-left hand corner.
+
+* The "[The SageMath Constructions Document](http://doc.sagemath.org/html/en/constructions/index.html)" collects answers to some questions along the lines of "How do I construct ... in Sage?"
+
+* SageMath maintains its own large [FAQ](http://doc.sagemath.org/html/en/faq/index.html).
+
+Some other useful links:
 
 * Users sometimes want to know [how to Install Sage on your personal computer](http://doc.sagemath.org/html/en/installation/index.html)
 
 * To learn more about doing math with Sage, but not necessarily in SageMathCloud only, there is *Sage for Undergraduates*, a book written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price.)
 
-* Advanced Users might be interested in [how to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud.md), if you want to add new features to Sage itself or SageMathCloud.
+* Advanced Users might be interested in [How to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud.md), if you want to add new features to Sage itself or SageMathCloud. There is also the [SageMath Developer's Guide](http://doc.sagemath.org/html/en/developer/index.html) and the [SageMathCloud Developer FAQ](Developer-FAQ), as well as a [Flow Chart for SageMath Development](http://doc.sagemath.org/pdf/en/developer/flowchart.pdf).
 
 * The homepage for the entire FAQ/wiki system can be reached by [clicking here](Home.md).
 ------------

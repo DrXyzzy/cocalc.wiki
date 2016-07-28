@@ -11,6 +11,7 @@ This page is for help when using worksheets in [SageMathCloud](https://cloud.sag
 * [I did xyz and now I have this huge error message! Why?](#huge-message)
 * [How can I get help for a command, if I've remembered the name of that command?](#help-with-name)
 * [How can I get help for a command, if I've forgotten the name of that command?](#help-without-name)
+* [How can I get the source code for a command?](#source-for-command)
 * [Is there an online or printed book where I can find some nice examples of doing math in Sage?](#sell-my-book)
 * Working with Cells:
    * [All the input to one of the cells has suddenly vanished! How do I make it visible again?](#vanished-input)
@@ -80,6 +81,15 @@ print A
 ```
 and evaluate that, then Sage knows that $A$ is a matrix. Then if you type `A.right_kernel?`, you'll get help for the `right_kernel` command, even though that command is inside the object $A$. (The technical way of saying this is that `right_kernel` is a method of the object $A$, which is of class matrix.)
 
+Help is also available on an object-by-object basis. Try this example:
+```
+A = matrix(3, 3, [1, 2, 3, 4, 5, 6, 7, 8, 9])
+
+help(A)
+```
+
+The above code will display so much information about matrices in Sage that SageMathCloud will have trouble displaying it all. For this reason, most users prefer the `?` operator.
+
 In the next question, we'll explain what to do if you've forgotten the name of a command.
 
 ### <a name="help-without-name"/> Question: How can I get help for a command, if I've forgotten the name of that command?
@@ -93,6 +103,19 @@ If you remember the name of a command, such as A.right_kernal(), then you can us
 **Note:** That middle option deserves some further information. The term `site:sagemath.org`, with no spaces on either side of the colon, will restrict Google to search on webpages whose URL ends in `sagemath.org` and therefore your search is far more focused. Of course, you can use this with any URL that you like. Sometimes it is useful to search with `site:edu`.
 
 There used to be a command called `search_doc`, but in many cases it has been rendered inoperative, for technical reasons.
+
+### <a name="source-for-command"/> Question: How can I get the source code for a command?
+
+One of the advantages of open-source software is that you can see the source code actually being used to calculate your computations.
+
+As you might recall from the question "[How can I get help for a command, if I've remembered the name of that command?](#help-with-name)" somewhere above, you can put a question mark at the end of a command, to get help on that command. To get the source code, you merely put two question marks instead.
+
+Here's an example:
+
+```
+A = matrix( 3,3, [1,2,3,4,5,6,7,8,9])
+A.rref??
+```
 
 ### <a name="sell-my-book"/> Question: Is there an online or printed book where I can find some nice examples of doing math in Sage?
 

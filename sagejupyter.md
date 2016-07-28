@@ -18,6 +18,7 @@ Note: Running Jupyter kernels from a Sage Worksheet is also known as "the Sage w
    * [What features are supported?](#features)
    * [How can I get help on running a Jupyter kernel from a Sage worksheet?](#get-help)
    * [Are there any known issues with running a Jupyter kernel from a Sage worksheet?](#known_issues)
+   * [What Jupyter kernels are pre-installed?](#pre-install-kernel)
 * Questions about both interfaces for Jupyter kernels
    * [How can I add my own Jupyter kernel?](#jupyterownkernel)
    * [I want to XXX, but I don't see XXX above](#fundamental-theorem)
@@ -143,6 +144,14 @@ jupyter?
 1. Embedded youtube widget is rendered multiple times.
 1. ipywidgets are not supported.
 1. `jupyter?` calls \_get_doc() three times
+
+### <a name="pre-install-kernel" /> Question: Which Jupyter kernels are pre-installed?
+
+From any Sage worksheet cell, just type the following to get a full and up-to-date listing.
+```
+%sage
+print(jupyter.available_kernels())
+```
 
 ### <a name="jupyterownkernel" /> Question: How can I add my own Jupyter kernel?
 

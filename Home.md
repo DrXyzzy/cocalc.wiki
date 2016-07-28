@@ -20,11 +20,29 @@
 
 * Users sometimes want to know [how to Install Sage on your personal computer](http://doc.sagemath.org/html/en/installation/index.html)
 
-* Advanced Users might be interested in [How to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud.md), if you want to add new features to Sage itself or SageMathCloud.
+* Need help **in a language other than English**? You can go to <http://doc.sagemath.org/> where there are links to many documents in HTML and PDF formats, written in ten (!) different languages (eleven if you count English). These documents mostly focus on SageMath, the mathematical engine behind Sage worksheets.
 
-* For very advanced users, working on SageMathCloud development, there is the [Developer FAQ](Developer-FAQ).
+* Advanced Users might be interested in [How to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud.md), if you want to add new features to Sage itself or SageMathCloud. There is also the [SageMath Developer's Guide](http://doc.sagemath.org/html/en/developer/index.html) and the [SageMathCloud Developer FAQ](Developer-FAQ), as well as a [Flow Chart for SageMath Development](http://doc.sagemath.org/pdf/en/developer/flowchart.pdf).
 
 ** Remember:** if you can't find the help that you need, then please email [help@sagemath.com](mailto://help@sagemath.com) because we'd love to hear from you. In your email, please include a link to any relevant projects and/or files.
+
+## Resources for Sage Math
+
+These documents mostly focus on SageMath, the mathematical engine behind Sage worksheets.
+
+* Need help **in a language other than English**? You can go to <http://doc.sagemath.org/> where there are links to many documents in HTML and PDF formats, written in ten (!) different languages (eleven if you count English).
+
+* The web-based [SageMath Tutorial](http://doc.sagemath.org/html/en/tutorial/index.html) is great way to learn Sage. Some parts of it require upper-level undergraduate mathematics or computer science courses, but large parts of it should be understandable by a much broader audience. (It is available in several languages [here](http://doc.sagemath.org/).)
+
+* There are two large collections of handy tutorials for SageMath that deal with undergraduate math courses ([click here](http://doc.sagemath.org/html/en/prep/index.html)) as well as mathematical research areas or advanced math courses ([click here](http://doc.sagemath.org/html/en/thematic_tutorials/index.html)).
+
+* The enormous technical [SageMath Reference Manual](http://doc.sagemath.org/html/en/reference/index.html) is also on the web. Hint: the best way to use this document is with the "Quick Search" window in the lower-left hand corner.
+
+* The "[The SageMath Constructions Document](http://doc.sagemath.org/html/en/constructions/index.html)" collects answers to some questions along the lines of "How do I construct ... in Sage?"
+
+* A very short [Tour of SageMath](http://doc.sagemath.org/html/en/a_tour_of_sage/index.html) exists, and is a brief introduction to what SageMath can do, for someone who perhaps isn't familiar at all with Computer Algebra Systems.
+
+* SageMath maintains its own large [FAQ](http://doc.sagemath.org/html/en/faq/index.html).
 
 ## Who uses SageMathCloud
 * [Teaching](Teaching.md) - A list of courses where SageMathCloud is used for teaching in classrooms
@@ -40,4 +58,4 @@
 * [Mentions in the Media](Mentions.md) - Blogs, newspapers and magazines mentioning SageMathCloud
 * [Software](Software.md) - What software is used "under the hood" by SageMathCloud?
 * [Features](Features.md) - A list of features found in SageMathCloud
-* There is also the textbook *Sage for Undergraduates*, written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price.)
+* There is also the **textbook** *Sage for Undergraduates*, written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price.)
