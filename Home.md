@@ -1,28 +1,28 @@
 # Welcome to the SageMathCloud Wiki!
 
 ## General Help/FAQ
-* [The FAQ/Help Portal](Portal.md) - This is the main portal for FAQ/Help pages. From it, you can reach these pages:
-   * [Troubleshooting Connectivity issues in SageMathCloud](Troubleshooting.md)
-   * [SageMathCloud Worksheet (and User Interface) Help](sagews.md)
-   * [SageMathCloud Mathematical Syntax Help](MathematicalSyntaxErrors.md)
-   * [All about Projects!](AllAboutProjects.md)
-   * [Programming Software (C, R, Fortran, Java, Octave, etc...) from SageMathCloud](Programming.md)
-   * [Utilizing External Tools from SageMathCloud](UtilizingExternalTools.md)
-   * [Creating Custom "Mode Commands" in Sage Worksheets](sagews-custom-modes.md)
-   * [Tips for Using more than one Account on SageMathCloud](TipsForMoreThanOneAccount.md)
-   * [Sage and Jupyter](sagejupyter.md)
-   * [General and Miscelleanous](FAQ.md)
-   * [Permissions, Legalities, Authorizations, and Related Matters](LegalPermissions.md)
+* [The FAQ/Help Portal](Portal) - This is the main portal for FAQ/Help pages. From it, you can reach these pages:
+   * [Troubleshooting Connectivity issues in SageMathCloud](Troubleshooting)
+   * [SageMathCloud Worksheet (and User Interface) Help](sagews)
+   * [SageMathCloud Mathematical Syntax Help](MathematicalSyntaxErrors)
+   * [All about Projects!](AllAboutProjects)
+   * [Programming Software (C, R, Fortran, Java, Octave, etc...) from SageMathCloud](Programming)
+   * [Utilizing External Tools from SageMathCloud](UtilizingExternalTools)
+   * [Creating Custom "Mode Commands" in Sage Worksheets](sagews-custom-modes)
+   * [Tips for Using more than one Account on SageMathCloud](TipsForMoreThanOneAccount)
+   * [Sage and Jupyter](sagejupyter)
+   * [General and Miscelleanous](FAQ)
+   * [Permissions, Legalities, Authorizations, and Related Matters](LegalPermissions)
    * [Subscription and Pricing Information](https://cloud.sagemath.com/policies/pricing.html)
-   * [Why Should I purchase a subscription?](Why-should-I-purchase-a-subscription.md)
-   * [Help! The SageMathCloud Website isn't Working Well (Debugging connectivity issues in SageMathCloud)](Troubleshooting.md)
+   * [Why Should I purchase a subscription?](Why-should-I-purchase-a-subscription)
+   * [Help! The SageMathCloud Website isn't Working Well (Debugging connectivity issues in SageMathCloud)](Troubleshooting)
 
 
 * Users sometimes want to know [how to Install Sage on your personal computer](http://doc.sagemath.org/html/en/installation/index.html)
 
 * Need help **in a language other than English**? You can go to <http://doc.sagemath.org/> where there are links to many documents in HTML and PDF formats, written in ten (!) different languages (eleven if you count English). These documents mostly focus on SageMath, the mathematical engine behind Sage worksheets.
 
-* Advanced Users might be interested in [How to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud.md), if you want to add new features to Sage itself or SageMathCloud. There is also the [SageMath Developer's Guide](http://doc.sagemath.org/html/en/developer/index.html) and the [SageMathCloud Developer FAQ](Developer-FAQ), as well as a [Flow Chart for SageMath Development](http://doc.sagemath.org/pdf/en/developer/flowchart.pdf).
+* Advanced Users might be interested in [How to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud), if you want to add new features to Sage itself or SageMathCloud. There is also the [SageMath Developer's Guide](http://doc.sagemath.org/html/en/developer/index.html) and the [SageMathCloud Developer FAQ](Developer-FAQ), as well as a [Flow Chart for SageMath Development](http://doc.sagemath.org/pdf/en/developer/flowchart.pdf).
 
 **Remember:** if you can't find the help that you need, then please email [help@sagemath.com](mailto://help@sagemath.com) because we'd love to hear from you. In your email, please include a link to any relevant projects and/or files.
 
@@ -45,20 +45,20 @@ These documents mostly focus on SageMath, the mathematical engine behind Sage wo
 * SageMath maintains its own large [FAQ](http://doc.sagemath.org/html/en/faq/index.html).
 
 ## Who uses SageMathCloud
-* [Teaching](Teaching.md) - A list of courses where SageMathCloud is used for teaching in classrooms
-* [Usage](Usage.md) - Research projects where SageMathCloud has been used
-* [Quotes](Quotes.md) - what some users have to say about SageMathCloud
-* [Citations](Citations.md) - articles citing SageMathCloud (or being written using it)
+* [Teaching](Teaching) - A list of courses where SageMathCloud is used for teaching in classrooms
+* [Usage](Usage) - Research projects where SageMathCloud has been used
+* [Quotes](Quotes) - what some users have to say about SageMathCloud
+* [Citations](Citations) - articles citing SageMathCloud (or being written using it)
 
 ## Other Documents related to SageMathCloud
-* [The Purpose of SageMathCloud](Purpose-of-SMC.md)
-* [Marketing](Marketing.md) - Brainstorming about how to explain what SageMathCloud is
+* [The Purpose of SageMathCloud](Purpose-of-SMC)
+* [Marketing](Marketing) - Brainstorming about how to explain what SageMathCloud is
 * [Tutoring](Tutoring) - Tips and suggestions on using Sage Math Cloud for one-on-one tutoring
-* [Realtime Synchronization in SageMathCloud](Realtime-Synchronization.md) Some information about how our real-time synchronization works.
-* [Mentions in the Media](Mentions.md) - Blogs, newspapers and magazines mentioning SageMathCloud
-* [Software](Software.md) - What software is used "under the hood" by SageMathCloud?
+* [Realtime Synchronization in SageMathCloud](Realtime-Synchronization) Some information about how our real-time synchronization works.
+* [Mentions in the Media](Mentions) - Blogs, newspapers and magazines mentioning SageMathCloud
+* [Software](Software) - What software is used "under the hood" by SageMathCloud?
 * [Features](Features) - A list of features found in SageMathCloud
 * There is also the **textbook** *Sage for Undergraduates*, written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price.)
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Home.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Home)](https://github.com/igrigorik/ga-beacon)
