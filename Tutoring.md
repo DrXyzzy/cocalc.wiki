@@ -42,3 +42,6 @@ instead, which is nice for important or complicated equations.
 - If users have different shell preferences, these can be configured using the rocket icon just left of the terminal name in the terminal toolbar; all users logged into a project have the Linux user ID of the project, but individual .term files can use a custom file to set environment variables and aliases. It's necessary to exit the terminal session and let it restart for .term initialization changes to take effect.
 
 - Sometimes it's helpful to switch modes within a SageMathCloud worksheet, say between _R_ and _python_ or _sage_ or _md_. It can be helpful to the student to point out that there is an indicator of the current cell type at upper right, just under the chat bubble icon.
+
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Tutoring)](https://github.com/igrigorik/ga-beacon)
+
