@@ -22,4 +22,4 @@ SMC is useful for tutoring in math, science, and information technology. Here is
 - Sometimes it's helpful to switch modes within an SMC worksheet, say between _r_ and _python_ or _sage_ or _md_. It can be helpful to the student to point out that there is an indicator of the current cell type at upper right, just under the chat bubble icon.
 - Encourage experimentation! You can recover work if something goes wrong using Backups (upper right in the Files viewer). SMC worksheets also have time travel, allowing you to restore to a previous version - see [Sage Worksheets](sagews) for details.
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Tutoring)](https://github.com/igrigorik/ga-beacon)
+[Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Tutoring)
