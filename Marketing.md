@@ -40,4 +40,4 @@ For T-Shirts, Stickers, …
 
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Marketing.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Marketing)](https://github.com/igrigorik/ga-beacon)

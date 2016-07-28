@@ -1,7 +1,7 @@
 # Utilizing External Tools from SageMathCloud
 
 This FAQ is all about connecting SageMathCloud to external resources.
-A highly related page is the FAQ for [Programming Software in SageMathCloud](Programming.md), with information about C, R, Fortran, Java, Octave, *et cetera*. There is also a separate page for [Sage and Jupyter](sagejupyter.md).
+A highly related page is the FAQ for [Programming Software in SageMathCloud](Programming), with information about C, R, Fortran, Java, Octave, *et cetera*. There is also a separate page for [Sage and Jupyter](sagejupyter.md).
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
 
@@ -101,7 +101,7 @@ library(markdown)
 library(knitr)
 knit("myproject.Rmd")
 ```
-The last step above produces an ordinary markdown (.md) file. The following shell command converts it to a PDF file.
+The last step above produces an ordinary markdown () file. The following shell command converts it to a PDF file.
 ```
 %sh
 pandoc myproject.md -o myproject.pdf
@@ -210,4 +210,4 @@ If you have a browser extension that uses the vim keys it may intercept the 'Esc
 
 Do not hesitate to email THE LINK TO YOUR PROJECT TO help@sagemath.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud>
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/UtilizingExternalTools.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/UtilizingExternalTools)](https://github.com/igrigorik/ga-beacon)

@@ -14,7 +14,7 @@ There are many built-in modes (e.g. Cython, GAP, Pari, R, Python, Markdown, HTML
 
 Alternatively, you can make any mode the default for all cells in the worksheet using `%default_mode <some_mode>`. Then all cells will be using that chosen mode. If you choose this approach, you may still explicitly use `%sage` for cells you want processed by the Sage interpreter (or `%foo` to explicitly switch to any non-default mode).
 
-There is [an entire section](sagews.md#mode-help) of the FAQ page [SageMathCloud Worksheet (and User Interface) Help](sagews.md) dedicated to questions about the built-in modes. It had 10 questions-and-answers in it as of July 28, 2016.
+There is [an entire section](sagews.md#mode-help) of the FAQ page [SageMathCloud Worksheet (and User Interface) Help](sagews) dedicated to questions about the built-in modes. It had 10 questions-and-answers in it as of July 28, 2016.
 
 ## Is there a list of all currently supported % modes in SageMathCloud?
 
@@ -165,7 +165,7 @@ GCAT
 
 Suppose you want several bash processes with different working directories or environment variables controlled from the same worksheet. You can use the built-in `jupyter` command to create several custom modes.
 
-More information on "the sage-jupyter bridge" is available at [Sage Jupyter](sagejupyter.md). Code creating a mode for _anaconda3_ is available by selecting _Modes > Jupyter bridge_. You can view available Jupyter kernels by selecting _Help > Jupyter kernels_ in the Sage toolbar while cursor is in a sage cell. That will
+More information on "the sage-jupyter bridge" is available at [Sage Jupyter](sagejupyter). Code creating a mode for _anaconda3_ is available by selecting _Modes > Jupyter bridge_. You can view available Jupyter kernels by selecting _Help > Jupyter kernels_ in the Sage toolbar while cursor is in a sage cell. That will
 insert the line `print(jupyter.available_kernels())` into the current cell.
 
 Define the modes:
@@ -203,7 +203,7 @@ commands to be run on a remote server. The same session is used
 for all cells in the given mode.
 
 Notes:
-- The SageMathCloud project must have Internet access. This is an upgrade, only available to users with a paid subscription. (See also "[Why Should I Purchase a Subscription?"](Why-should-I-purchase-a-subscription?.md).)
+- The SageMathCloud project must have Internet access. This is an upgrade, only available to users with a paid subscription. (See also "[Why Should I Purchase a Subscription?"](Why-should-I-purchase-a-subscription?).)
 - Configure ssh public and private keys with empty passphrase.
 - Set _host_ and _user_ for the remote connection.
 - You may want to set _IdentityFile_ in your ~/.ssh/config file.
@@ -290,4 +290,4 @@ Output: This will evaluate 'sqrt(2)/2+1' and display the result in both LaTeX fo
 If you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/sagews-custom-modes.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/sagews-custom-modes)](https://github.com/igrigorik/ga-beacon)

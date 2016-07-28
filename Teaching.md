@@ -255,4 +255,4 @@ Ruth Vanderpool](http://faculty.washington.edu/rvanderp/index.html) - UW Tacoma,
 1. [Math 724: Enumerative Combinatorics - Jeremy Martin](http://math.ku.edu/~jmartin/math724/)
 1. [Calculus, Univ. of Pittsburgh, USA](http://calculus.math.pitt.edu/)
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Teaching.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Teaching)](https://github.com/igrigorik/ga-beacon)

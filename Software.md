@@ -21,4 +21,4 @@ The following notable Python packages are installed:
  * ... 
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Software.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Software)](https://github.com/igrigorik/ga-beacon)

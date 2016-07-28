@@ -29,7 +29,7 @@ Please see our [privacy policy](https://cloud.sagemath.com/policies/privacy.html
 ### <a name="sagedev"/>Question: May I use SageMathCloud for Sage development?
 
 **YES**. You may use SageMathCloud projects for Sage development. Instructions on how to go about doing this can be at the page
-[SageMath-Development-on-SageMathCloud.md](SageMath-Development-on-SageMathCloud.md)
+[SageMath-Development-on-SageMathCloud.md](SageMath-Development-on-SageMathCloud)
 
 ### <a name="citations"/>Question: How do I cite SageMathCloud?
 
@@ -76,4 +76,4 @@ When you click "Share Publicly" in the info dialog for a file or directory, then
 Email [help@sagemath.com](mailto://help@sagemath.com) with lots of details about your question. Do not hesitate to immediately email us, because we are eager to hear from you!
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/LegalPermissions.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/LegalPermissions)](https://github.com/igrigorik/ga-beacon)

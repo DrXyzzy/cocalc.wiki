@@ -17,4 +17,4 @@ Go to a terminal and type `ln -s <name>.sagews <name>.txt; open <name>.txt`
 
 **Warning:** It may seriously confuse the sync system, adversely affecting Timetravel. In any case, last save will update the other one.
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Developer-FAQ.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Developer-FAQ)](https://github.com/igrigorik/ga-beacon)

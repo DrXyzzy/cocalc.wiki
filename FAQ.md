@@ -1,6 +1,6 @@
 # General and Miscellaneous Questions
 
-This is a place for questions that do not fit on any of our topical FAQ/Help pages, which you can find on the [FAQ/Help portal](Portal.md).
+This is a place for questions that do not fit on any of our topical FAQ/Help pages, which you can find on the [FAQ/Help portal](Portal).
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
 
@@ -84,4 +84,4 @@ E-mail [wstein@sagemath.com](mailto://wstein@sagemath.com) to set this up.
 Email [help@sagemath.com](mailto://help@sagemath.com) with lots of details about your question. Do not hesitate to immediately email us, because we are eager to hear from you!
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/FAQ.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/FAQ)](https://github.com/igrigorik/ga-beacon)

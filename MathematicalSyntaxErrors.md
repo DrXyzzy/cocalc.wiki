@@ -1,7 +1,7 @@
 # SageMathCloud: The Top Mathematical Syntax Errors in Sage
 
 This page is for help with the mathematical syntax used in Sage generally, and in particular inside [SageMathCloud](https://cloud.sagemath.com).
-There is a [highly related page](sagews.md)
+There is a [highly related page](sagews)
 for working with and editing SageMathCloud worksheets,
 including help with the user-interface.
 
@@ -531,4 +531,4 @@ is with
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/MathematicalSyntaxErrors.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/MathematicalSyntaxErrors)](https://github.com/igrigorik/ga-beacon)

@@ -6,4 +6,4 @@ This is always well defined based on this diff-match-patch [library](https://cod
 
 The core code for realtime sync in SageMathCloud is mainly found in [syncstring.coffee](https://github.com/sagemathinc/smc/blob/master/src/smc-util/syncstring.coffee). It builds on [synctable.coffee](https://github.com/sagemathinc/smc/blob/master/src/smc-util/synctable.coffee), which provides an interface to rethinkdb, which supports writing when offline, syncing later, merging, etc.
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Realtime-Synchronization.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Realtime-Synchronization)](https://github.com/igrigorik/ga-beacon)

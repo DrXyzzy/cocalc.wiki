@@ -1,7 +1,7 @@
 # Programming Software from SageMathCloud
 
-This FAQ is all about programming your own software (C, R, Fortran, Java, Octave, etc...) from SageMathCloud. A highly related page is the FAQ for [Utilizing External Tools from SageMathCloud](UtilizingExternalTools.md).
-There is also a separate page for [Sage and Jupyter](sagejupyter.md).
+This FAQ is all about programming your own software (C, R, Fortran, Java, Octave, etc...) from SageMathCloud. A highly related page is the FAQ for [Utilizing External Tools from SageMathCloud](UtilizingExternalTools).
+There is also a separate page for [Sage and Jupyter](sagejupyter).
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
 
@@ -512,4 +512,4 @@ Also, type `sage_server.[tab key]` to see information about other limitations.
 Do not hesitate to email THE LINK TO YOUR PROJECT to help@sagemath.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud>
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Programming.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Programming)](https://github.com/igrigorik/ga-beacon)

@@ -6,4 +6,4 @@ This page collects usages of SageMathCloud for research projects, authoring publ
 
 * ...
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Usage.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Usage)](https://github.com/igrigorik/ga-beacon)

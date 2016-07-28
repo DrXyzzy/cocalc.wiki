@@ -53,7 +53,7 @@ Browser caches are an important way of speeding up your internet connection. How
 
 ### Step 4: Does the problem relate to stale cookies?
 
-This situation can happen to users who are attempting to use two different SageMathCloud accounts, even if they are not attempting to do so simultaneously. We have an [entire page](RevisedVersionTipsForMoreThanOneAccount.md) devoted to strategies to make it easy to painlessly operate with multiple SageMathCloud accounts.
+This situation can happen to users who are attempting to use two different SageMathCloud accounts, even if they are not attempting to do so simultaneously. We have an [entire page](RevisedVersionTipsForMoreThanOneAccount) devoted to strategies to make it easy to painlessly operate with multiple SageMathCloud accounts.
 
 For a quick fix, try to connect to SageMathCloud by opening up a "new private browsing window" or "new incognito window." While inside those special windows, your old cookies will not be active and any new cookies you are given will not affect the main browser.
 
@@ -101,11 +101,11 @@ The best solution is to disable the extension, in your browser.
 
 Sometimes this can happen if you are using multiple SageMathCloud accounts in the same browser. This can happen even if you are not using two different accounts simultaneously.
 
-We have a short help page, [Tips for using more than one SageMathCloud account](TipsForMoreThanOneAccount.md) which discusses this. The suggestions there will make it work very smoothly for you.
+We have a short help page, [Tips for using more than one SageMathCloud account](TipsForMoreThanOneAccount) which discusses this. The suggestions there will make it work very smoothly for you.
 
 -------
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Troubleshooting.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Troubleshooting)](https://github.com/igrigorik/ga-beacon)

@@ -192,4 +192,4 @@ For more information, read [Jupyter Kernel Specs](https://jupyter-client.readthe
 Do not hesitate to email THE LINK TO YOUR PROJECT to help@sagemath.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud>
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/sagejupyter.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/sagejupyter)](https://github.com/igrigorik/ga-beacon)

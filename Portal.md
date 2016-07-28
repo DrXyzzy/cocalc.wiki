@@ -2,33 +2,33 @@
 
 Welcome to the Sage Help & FAQ Portal. The following pages contain answers to about 8--24 questions each.
 
-* [Troubleshooting Connectivity issues in SageMathCloud](Troubleshooting.md)
+* [Troubleshooting Connectivity issues in SageMathCloud](Troubleshooting)
 
-* [SageMathCloud Worksheet (and User Interface) Help](sagews.md)
+* [SageMathCloud Worksheet (and User Interface) Help](sagews)
 
-* [SageMathCloud Mathematical Syntax Help](MathematicalSyntaxErrors.md)
+* [SageMathCloud Mathematical Syntax Help](MathematicalSyntaxErrors)
 
-* [All about Projects!](AllAboutProjects.md)
+* [All about Projects!](AllAboutProjects)
 
-* [Programming Software (C, R, Fortran, Java, Octave, etc...) from SageMathCloud](Programming.md)
+* [Programming Software (C, R, Fortran, Java, Octave, etc...) from SageMathCloud](Programming)
 
-* [Utilizing External Tools from SageMathCloud](UtilizingExternalTools.md)
+* [Utilizing External Tools from SageMathCloud](UtilizingExternalTools)
 
-* [Creating Custom "Mode Commands" in Sage Worksheets](sagews-custom-modes.md)
+* [Creating Custom "Mode Commands" in Sage Worksheets](sagews-custom-modes)
 
-* [Tips for Using more than one Account on SageMathCloud](TipsForMoreThanOneAccount.md)
+* [Tips for Using more than one Account on SageMathCloud](TipsForMoreThanOneAccount)
 
-* [Sage and Jupyter](sagejupyter.md)
+* [Sage and Jupyter](sagejupyter)
 
-* [General and Miscelleanous](FAQ.md)
+* [General and Miscelleanous](FAQ)
 
-* [Permissions, Legalities, Authorizations, and Related Matters](LegalPermissions.md)
+* [Permissions, Legalities, Authorizations, and Related Matters](LegalPermissions)
 
 * [Subscription and Pricing Information](https://cloud.sagemath.com/policies/pricing.html)
    
-* [Why Should I purchase a subscription?](Why-should-I-purchase-a-subscription.md)
+* [Why Should I purchase a subscription?](Why-should-I-purchase-a-subscription)
    
-* [Help! The SageMathCloud Website isn't Working Well (Debugging connectivity issues in SageMathCloud)](Troubleshooting.md)
+* [Help! The SageMathCloud Website isn't Working Well (Debugging connectivity issues in SageMathCloud)](Troubleshooting)
 
 These documents mostly focus on SageMath, the mathematical engine behind Sage worksheets.
 
@@ -50,11 +50,11 @@ Some other useful links:
 
 * To learn more about doing math with Sage, but not necessarily in SageMathCloud only, there is *Sage for Undergraduates*, a book written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price.)
 
-* Advanced Users might be interested in [How to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud.md), if you want to add new features to Sage itself or SageMathCloud. There is also the [SageMath Developer's Guide](http://doc.sagemath.org/html/en/developer/index.html) and the [SageMathCloud Developer FAQ](Developer-FAQ), as well as a [Flow Chart for SageMath Development](http://doc.sagemath.org/pdf/en/developer/flowchart.pdf).
+* Advanced Users might be interested in [How to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud), if you want to add new features to Sage itself or SageMathCloud. There is also the [SageMath Developer's Guide](http://doc.sagemath.org/html/en/developer/index.html) and the [SageMathCloud Developer FAQ](Developer-FAQ), as well as a [Flow Chart for SageMath Development](http://doc.sagemath.org/pdf/en/developer/flowchart.pdf).
 
-* The homepage for the entire FAQ/wiki system can be reached by [clicking here](Home.md).
+* The homepage for the entire FAQ/wiki system can be reached by [clicking here](Home).
 ------------
 
 ** Remember:** if you can't find the help that you need, then please email [help@sagemath.com](mailto://help@sagemath.com) because we'd love to hear from you. In your email, please include a link to any relevant projects and/or files.
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Portal.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Portal)](https://github.com/igrigorik/ga-beacon)

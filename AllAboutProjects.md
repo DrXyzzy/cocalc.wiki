@@ -175,7 +175,7 @@ Fifth, give the project a good 30 seconds to restart. A lot has to happen, and i
 
 Sometimes this can happen if you are using multiple SageMathCloud accounts in the same browser. This can happen even if you are not using two different accounts simultaneously.
 
-We have a short help page, [Tips for using more than one SageMathCloud account](TipsForMoreThanOneAccount.md) which discusses this. The suggestions there will make it work very smoothly for you.
+We have a short help page, [Tips for using more than one SageMathCloud account](TipsForMoreThanOneAccount) which discusses this. The suggestions there will make it work very smoothly for you.
 
 ### <a name="storage-space"/> Question: What can I store in a project?
 
@@ -343,4 +343,4 @@ Also, type `sage_server.[tab key]` to see information about other limitations.
 Do not hesitate to email THE LINK TO YOUR PROJECT TO help@sagemath.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud> and ask a question.
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/AllAboutProjects.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/AllAboutProjects)](https://github.com/igrigorik/ga-beacon)

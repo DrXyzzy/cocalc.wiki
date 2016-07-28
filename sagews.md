@@ -1,6 +1,6 @@
 # SageMathCloud Worksheet (and User Interface) Help
 
-This page is for help when using worksheets in [SageMathCloud](https://cloud.sagemath.com). There is a [highly related page](MathematicalSyntaxErrors.md) for the mathematical syntax, in SageMathCloud and in Sage generally.
+This page is for help when using worksheets in [SageMathCloud](https://cloud.sagemath.com). There is a [highly related page](MathematicalSyntaxErrors) for the mathematical syntax, in SageMathCloud and in Sage generally.
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you!  Please include a link (the address in your browser) to any relevant project or document.
 
@@ -284,7 +284,7 @@ at the top of a worksheet. This will make typseting automatic.
 
 ### <a name="friCAS-typeset" /> Question: I would like nice typeset output from FriCAS mode in my Sage Worksheet. How do I do that?
 
-A mode xxx specified by %xxx in the first line of a cell in SageMathCloud is just a Python function xxx that takes the cell input as a string and does something visible with it. We've written [an entire FAQ page](sagews-custom-modes.md) about this capability to make your own modes. You can find a very functional implementation for FriCAS mode as [Example 7 of that FAQ page](sagews-custom-modes.md#fricas-example).
+A mode xxx specified by %xxx in the first line of a cell in SageMathCloud is just a Python function xxx that takes the cell input as a string and does something visible with it. We've written [an entire FAQ page](sagews-custom-modes) about this capability to make your own modes. You can find a very functional implementation for FriCAS mode as [Example 7 of that FAQ page](sagews-custom-modes.md#fricas-example).
 
 **Note:** The current version of Sage (6.6 and earlier) requires a [patch](https://github.com/billpage/sage/commit/237df92ef4e6b5117654f3a3ff71b4aa10b0aa36#diff-60c84efff9cc620d4d8bbd8110321ffd) to correct a bug in the fricas/axiom interface.
 
@@ -294,7 +294,7 @@ A mode "xxx" specified by `%xxx` in the first line of a cell in SageMathCloud is
 
 Therefore, you have to use the commands of "xxx" to do what you want, just like any other time you are using language "xxx."
 
-We've written [an entire FAQ page](sagews-custom-modes.md) about this capability to make your own modes, with seven detailed examples.
+We've written [an entire FAQ page](sagews-custom-modes) about this capability to make your own modes, with seven detailed examples.
 
 ### <a name="show_all_modes"/> Question: Is there a list of all currently supported % modes in SageMathCloud?
 
@@ -305,7 +305,7 @@ insert the line `print('\n'.join(modes()))` into the current cell.
 
 ### <a name="own_modes"/> Question: How do I create my own modes in a Sage worksheet, and what are they good for?
 
-See [Sage Custom Modes](sagews-custom-modes.md) for an explanation, and seven detailed examples.
+See [Sage Custom Modes](sagews-custom-modes) for an explanation, and seven detailed examples.
 
 ### <a name="hide-input" /> Question: How do I hide a cell's input?
 
@@ -423,10 +423,10 @@ Press that keyboard shortcut a third time, and you'll return to the normal situa
 
 ### <a name="Jupyter-and-Sage"/> Question: How do I use a Jupyter kernel from a Sage worksheet?
 
-See [Sage Jupyter](sagejupyter.md)
+See [Sage Jupyter](sagejupyter)
 
 # <a name="not-answered" /> Question: What if my question isn't answered above?
 
 Email [help@sagemath.com](mailto://help@sagemath.com) in case of problems. Do not hesitate to email us at any time. We want to know if anything is broken! Please include a link (the address in your browser) to any relevant project or document.
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/sagews.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/sagews)](https://github.com/igrigorik/ga-beacon)

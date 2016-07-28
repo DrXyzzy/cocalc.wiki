@@ -17,4 +17,4 @@ Magazines:
 
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Mentions.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Mentions)](https://github.com/igrigorik/ga-beacon)

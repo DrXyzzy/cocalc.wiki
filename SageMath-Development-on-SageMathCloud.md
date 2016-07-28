@@ -67,4 +67,4 @@ These are instructions on how to quickly (ie., in a few minutes) get started wit
 - For more information about the general Sage development process, see the [Sage Developer's Guide](http://doc.sagemath.org/html/en/developer/)).
 - For more information about the `git trac` command, see [Collaborative Development with Git-Trac](http://doc.sagemath.org/html/en/developer/git_trac.html)
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/SageMath-Development-on-SageMathCloud.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/SageMath-Development-on-SageMathCloud)](https://github.com/igrigorik/ga-beacon)

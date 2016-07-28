@@ -120,4 +120,4 @@
 
 -- T. Bensky, [sage-cloud](https://groups.google.com/d/msg/sage-cloud/qtlBbO10pTI/aBN6XOwyJcUJ), 2013-09-12
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Quotes.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Quotes)](https://github.com/igrigorik/ga-beacon)

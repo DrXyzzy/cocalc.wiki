@@ -34,4 +34,4 @@ Some Firefox users manage their multiple identities via the plug-in "Multifox."
 Here is a [link to multifox](https://addons.mozilla.org/en-US/firefox/addon/multifox/).
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/TipsForMoreThanOneAccount.md)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/TipsForMoreThanOneAccount)](https://github.com/igrigorik/ga-beacon)
