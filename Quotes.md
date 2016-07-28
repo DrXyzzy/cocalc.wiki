@@ -2,99 +2,119 @@
 
 - Konstantin Mckenna, Boston University undergraduate
 
+----
 > "Wow that was fast!  Thanks for installing the package, that'll make several people around here very happy."
 
 - A happy user.
 
+----
 > "Are you seriously the founder and ceo" when William responded to support question. "Thank you for all your help, and good luck. Sage rocks!!"
 
 - A happy user.
 
+----
 > This is a great environment and I really enjoy the setup. Amazing what you and your team have accomplished!
 
 - a student using SageMathCloud in a high performance computing course.
 
+----
 > To my funded colleagues: if you use Sage as much as (or more than) I do, I propose that you do what I did: get a professional membership to SageMathCloud as a way to promote further Sage development.
 
 - Kiran Kedlaya, UCSD, http://www.kskedlaya.org/
 
+----
 > I just completed the course "Python for Data analysis" and found that SageMathCloud is much more capable as a front-end and back-end tool than Ipython/Jupyter, numpy, scipy, pandas and scikit together. 
 
 - Arshpreet Singh, who runs http://sdpublic.org/ in India.
 
+----
 > SageMathCloud is a great system; it's so much easier than having to maintain a local python! Keep up the good work!
 
 - Chris Muktar
 
-
+----
 > SageMathCloud is the future preferred math software for physicists everywhere!
 
 - Todd Zimmerman
 
+----
 > SMC Support is f*cking awesome!!! I asked for a package to be installed and minutes later it was installed. 
 
 -- [Tim Clemans, April 2016](https://twitter.com/tandrewclemans/status/724061713662758912)
 
+----
 > You guys at SMC are incredibly awesome. It’s 6:48am Eastern time and you took the time to actually look in my student’s code and find a LaTeX error. It’s things like this that keep my $7/month flowing in your direction. 
 
 -- Robert Talbert, April 2016
 
-
+----
 > I am a big fan of SageMathCloud and preach its virtues to everyone I meet, including my professors at Montana State University in the Mechanical Engineering Department. So far there has been a lot of interest when I tell them of all the features, especially the fact that you can use Octave or R or whatever you need/ are used to. I bet they are probably pretty busy and haven't gotten on to really check it out, but are intrigued. *I can't believe this isn't the de facto cloud computing service. It's incredible!* If only it could be advertised or something. I had been specifically looking for something just like this service for a long time and only stumbled upon it by chance, I don't remember what pointed me here. The Latex editor is stunning, especially with the ability to run Sage code right in the document and reference the values. I understand that you are an advanced mathematician and my elementary uses of the service are probably not what you envisioned, but this service is really great just for homework and group collaboration at school.
 
 -- Justin Alexander, April 2016
 
-
+----
 > Keep up the great work!  I really like Sage. It’s a great alternative to Maple and Mathematica for my students.
 
 -- a teacher at a small college.
 
+----
 > From doing this lab in SageMathCloud, I learned just a few of the numerous helpful operations that can be performed in Sage. I'm familiar with Python from my classes, and have used it in the past to aid with math. However, from my experience while it was possible it was tedious and always very messy. With sage, solving math problems feels much more smooth and the syntax is much easier to follow.
 
 -- A student whose course uses SageMathCloud.
 
+----
 > I am extremely grateful for the work you and your colleagues have done with SageMathCloud.  It is a vast improvement over using MATLAB or Mathematica because the students can work from wherever, and the expense is greatly reduced for the department.  And I don't have to deal with our !#$&!^ IT department to install anything.  Thank you!  SageMathCloud is a major step forward in teaching computing at any level.
 
 -- A professor who teaches using SageMathCloud.
 
-
+----
 > And then as you know, I discovered SMC.  To be honest with you, it totally blew my mind.  The GUI is so clean and it already comes with all packages I want so that I dont need to do any terminal installation myself.  I can just start a notebook to script examples in the machine learning book.  **It is a heaven to me.**
 
 -- Chon Hou Wai - private email
 
+----
 > It is astounding to me that you have put online such an amazing resource for all things math and programming related. I am an engineer trying to reinforce my programming and mathematics skills. Your SageMathCloud is a veritable playground. Plus, one does not need to get involved with the intricacies of having the right compilers/interpreters for the various programming languages and get right down to the fun part. Many many thanks!
 
 -- Kyriakos Moditis - private email
 
+----
 > SageMath/Cloud, in my view, is an absolutely brilliant and entirely wonderful gift to science - in all dimensions: technical, ethical, educational. Thank you Dr. Stein.
 
 -- Elbert Branscomb - Department of Physics, University of Illinois
 
+----
 > My 150+ students are now actively using SMC. This time last year I was running around in a panicked state rebooting servers and various other things as our local Sage Mathematical Software System server kept crashing. This year it's been completely painless with all the students using SageMathCloud. Even had the opportunity to teach some markdown to some students and also heard of a group of 3 who were collaboratively writing revision notes using a shared +IPython notebook. Great tool. 
 
 --  Vincent Knight - Computing for Mathematics - Cardiff University
 
+----
 > SMC (sage math cloud) is a great way to get going quickly and efficiently...no setup problems. I used it almost exclusively last year, and my students did use it exclusively. SMC is a full-blown unix env. with dozens of tools if you or your students are interested in other areas of technical computing
 
 -- [Singlet on sage-edu](https://groups.google.com/d/msg/sage-edu/kTn6n2I88hw/hPg4SOSj0U4J)
 
+----
 > SMC offers both the numerical capabilities of MatLab and the analytical tools of Mathematica that will meet the students' needs. It also will provide a great introduction to programming via Python that will expose students to this essential skill as the go through their coursework.
 
 -- quote just now from a college teacher evaluating using SageMathCloud, 2014-09-15
 
+----
 > I wanted to say thanks for installing those compilers I asked about a few weeks ago. I'm using Sage Cloud in my Programming Languages course, and I have one big project with all 34 students on it. I tested out a teaching idea this week where the entire class collectively writes some code to solve an exercise problem (after first working it out in small groups), and it worked really well. I could say things like "OK, what do we do next" and then I could have a student type something in while the whole class watches, and then another student could fix something from the first student's code, etc. The students thought it was pretty cool, and I did too. I'm really looking forward to using this the rest of the semester.
 
 > Thanks for making this system available!
 
--- [Eric Manley, Ass. Prof. of CS, Drake University](https://groups.google.com/d/msg/sage-cloud/BtGdLiTB3N8/QBb-1OHpjMgJ)
+-- [Eric Manley, Asst. Prof. of CS, Drake University](https://groups.google.com/d/msg/sage-cloud/BtGdLiTB3N8/QBb-1OHpjMgJ)
 
+----
 > *A kind and peaceful service which gives opportunities to learn and enjoy math for everyone.*
 
 -- [join request sage-cloud@googlegroups](https://plus.google.com/u/0/115360165819500279592/posts/GdzHVm7UTzR)
 
+----
 > *The LaTeX in SMC is phenomenal and I really love the ability to store all of my files together in a project.  **It's hard to say how awesome these features are!**  This is handy for any kind of work; from a teaching perspective, I think this will be particularly useful in sharing information and providing an unified workspace.*
 
 -- Jeff Denny, private e-mail, 2013-09-25
+
+----
 
 > *I have definitely noticed the recent hardware upgrades. I am using cloud.sagemath in a classroom of 36 students (undergraduate physics), and cloud.sagemath has been nice and fast...very zippy. Results are coming right back at us.  It's great!*
 
