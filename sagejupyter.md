@@ -69,7 +69,7 @@ You can copy the file at this link [Examples of drawing scientific diagrams with
 
 Notes:
 
-1. You may get the message, `UserWarning: %install_ext` is deprecated` on installing the IPython magic extension in the first cell. You can still run the rest of the notebook.
+1. You may get the message, `UserWarning: %install_ext is deprecated` on installing the IPython magic extension in the first cell. You can still run the rest of the notebook.
 1. To avoid `freeglut (asy): failed to open display ''` error when calling `show()`, add file `config.asy` to the directory with the notebook, with these two lines:
 ```
 import settings;
