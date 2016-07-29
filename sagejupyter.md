@@ -13,6 +13,7 @@ Note: Running Jupyter kernels from a Sage Worksheet is also known as "the Sage w
    * [I want to use a Jupyter Notebook (with Sage support)](#ipython-nb)
    * [I want to use my own copy of Jupyter, which is part of my own Python stack](#own-ipython)
    * [I want to install the cite2c Jupyter extension, so I can use Zotero](#cite2c)
+   * [How do I use Asymptote for vector graphics in a Jupyter notebook?](#asymptote) 
 * Questions about Running Jupyter kernels from a Sage Worksheet
    * [How do I start a Jupyter kernel?](#starting-kernel)
    * [What features are supported?](#features)
@@ -61,6 +62,19 @@ Do the following in a terminal:
     git clone https://github.com/takluyver/cite2c.git && cd cite2c && sage install.py
 
 Now when you open a Jupyter notebook, there will be two new buttons at the end of the button bar, which will let you insert citations.
+
+### <a name="asymptote"> Question: How do I use [Asymptote](http://asymptote.sourceforge.net/) for vector graphics in a Jupyter notebook?
+
+You can copy the file at this link [Examples of drawing scientific diagrams with Asymptote in IPython notebook](http://nbviewer.jupyter.org/github/azjps/ipython-asymptote/blob/master/examples/asymptote_magic_examples.ipynb) into your SMC project and run it.
+
+Notes:
+
+1. You may get the message, `UserWarning: %install_ext` is deprecated` on installing the IPython magic extension in the first cell. You can still run the rest of the notebook.
+1. To avoid `freeglut (asy): failed to open display ''` error when calling `show()`, add file `config.asy` to the directory with the notebook, with these two lines:
+```
+import settings;
+offscreen=true;
+```
 
 ### <a name="starting-kernel" /> Question: How do I start a Jupyter kernel?
 
