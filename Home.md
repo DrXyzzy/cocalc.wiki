@@ -20,6 +20,8 @@
 
 * Users sometimes want to know [how to Install Sage on your personal computer](http://doc.sagemath.org/html/en/installation/index.html)
 
+* Mike Croucher has posted an [excellent tutorial about SageMathCloud's course management system](https://github.com/mikecroucher/SMC_tutorial/blob/master/README.md).
+
 * Need help **in a language other than English**? You can go to <http://doc.sagemath.org/> where there are links to many documents in HTML and PDF formats, written in ten (!) different languages (eleven if you count English). These documents mostly focus on SageMath, the mathematical engine behind Sage worksheets.
 
 * Advanced Users might be interested in [How to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud), if you want to add new features to Sage itself or SageMathCloud. There is also the [SageMath Developer's Guide](http://doc.sagemath.org/html/en/developer/index.html) and the [SageMathCloud Developer FAQ](Developer-FAQ), as well as a [Flow Chart for SageMath Development](http://doc.sagemath.org/pdf/en/developer/flowchart.pdf).
@@ -58,6 +60,7 @@ These documents mostly focus on SageMath, the mathematical engine behind Sage wo
 * [Mentions in the Media](Mentions) - Blogs, newspapers and magazines mentioning SageMathCloud
 * [Software](Software) - What software is used "under the hood" by SageMathCloud?
 * [Features](Features) - A list of features found in SageMathCloud
+* Because SageMathCloud is 100% open-source, you can get [all of the source code](https://github.com/sagemathinc/smc).
 * There is also the **textbook** *Sage for Undergraduates*, written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price.)
 
 

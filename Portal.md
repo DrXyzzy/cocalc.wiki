@@ -38,6 +38,8 @@ These documents mostly focus on SageMath, the mathematical engine behind Sage wo
 
 * There are two large collections of handy tutorials for SageMath that deal with undergraduate math courses ([click here](http://doc.sagemath.org/html/en/prep/index.html)) as well as mathematical research areas or advanced math courses ([click here](http://doc.sagemath.org/html/en/thematic_tutorials/index.html)).
 
+* Mike Croucher has posted an [excellent tutorial about SageMathCloud's course management system](https://github.com/mikecroucher/SMC_tutorial/blob/master/README.md).
+
 * The enormous technical [SageMath Reference Manual](http://doc.sagemath.org/html/en/reference/index.html) is also on the web. Hint: the best way to use this document is with the "Quick Search" window in the lower-left hand corner.
 
 * The "[The SageMath Constructions Document](http://doc.sagemath.org/html/en/constructions/index.html)" collects answers to some questions along the lines of "How do I construct ... in Sage?"
