@@ -1,6 +1,8 @@
 # The Sage Help & FAQ Portal
 
-Welcome to the Sage Help & FAQ Portal. The following pages contain answers to about 8--24 questions each.
+Welcome to the Sage Help & FAQ Portal. The following pages contain answers to about 8--24 questions each. However, many users might find it easier to simply search the entire system.
+
+[Click here](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis) to search the entire Help/FAQ/Wiki System.
 
 * [Troubleshooting Connectivity issues in SageMathCloud](Troubleshooting)
 

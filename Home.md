@@ -1,4 +1,10 @@
-# Welcome to the SageMathCloud Wiki!
+# The complete index to the SageMathCloud Help/FAQ/Wiki System
+
+#### There's a lot of information here!
+
+There are more than 50 links on this page. Many users might find it easier to simply search the entire system.
+
+[Click here](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis) to search the entire Help/FAQ/Wiki System.
 
 ## General Help/FAQ
 * [The FAQ/Help Portal](Portal) - This is the main portal for FAQ/Help pages. From it, you can reach these pages:
@@ -53,7 +59,16 @@ These documents mostly focus on SageMath, the mathematical engine behind Sage wo
 
 * SageMath maintains its own large [FAQ](http://doc.sagemath.org/html/en/faq/index.html).
 
+## SageMathCloud on Social Media
+
 * There is a [SageMath Blog](http://sagemath.blogspot.com/) on blogspot.
+
+* GooglePlus:
+   * [SageMathCloud Page](https://plus.google.com/117696122667171964473/posts)
+   * [William Stein's Page](https://plus.google.com/115360165819500279592/posts)
+
+
+* William Stein's [Twitter Feed](https://twitter.com/wstein389) is mostly about SageMathCloud.
 
 ## Who uses SageMathCloud
 * [Teaching](Teaching) - A list of courses where SageMathCloud is used for teaching in classrooms

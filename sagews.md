@@ -12,6 +12,7 @@ This page is for help when using worksheets in [SageMathCloud](https://cloud.sag
 * [How can I get help for a command, if I've remembered the name of that command?](#help-with-name)
 * [How can I get help for a command, if I've forgotten the name of that command?](#help-without-name)
 * [How can I get the source code for a command?](#source-for-command)
+* [Is there a way for me to search the entire Help/FAQ/Wiki System of SageMathCloud?](#search-wiki)
 * [Is there an online or printed book where I can find some nice examples of doing math in Sage?](#sell-my-book)
 * Working with Cells:
    * [All the input to one of the cells has suddenly vanished! How do I make it visible again?](#vanished-input)
@@ -116,6 +117,12 @@ Here's an example:
 A = matrix( 3,3, [1,2,3,4,5,6,7,8,9])
 A.rref??
 ```
+
+### <a name="search-wiki"/> Question: Is there a way for me to search the entire Help/FAQ/Wiki System of SageMathCloud?
+
+Certainly. [Click here](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis) to search the entire Help/FAQ/Wiki System.
+
+Alternatively, the [Index Page](Home) is like a table of contents.
 
 ### <a name="sell-my-book"/> Question: Is there an online or printed book where I can find some nice examples of doing math in Sage?
 
