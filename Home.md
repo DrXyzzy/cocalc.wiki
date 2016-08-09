@@ -24,7 +24,14 @@
 
 * Need help **in a language other than English**? You can go to <http://doc.sagemath.org/> where there are links to many documents in HTML and PDF formats, written in ten (!) different languages (eleven if you count English). These documents mostly focus on SageMath, the mathematical engine behind Sage worksheets.
 
-* Advanced Users might be interested in [How to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud), if you want to add new features to Sage itself or SageMathCloud. There is also the [SageMath Developer's Guide](http://doc.sagemath.org/html/en/developer/index.html) and the [SageMathCloud Developer FAQ](Developer-FAQ), as well as a [Flow Chart for SageMath Development](http://doc.sagemath.org/pdf/en/developer/flowchart.pdf).
+* Advanced users might be interested in 
+   * [How to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud), if they want to add new features to Sage itself or SageMathCloud. 
+   * There is also the [SageMath Developer's Guide](http://doc.sagemath.org/html/en/developer/index.html)
+   * The [SageMathCloud Developer FAQ](Developer-FAQ)
+   * A work-flow style [Flow Chart for SageMath Development](http://doc.sagemath.org/pdf/en/developer/flowchart.pdf)
+   * Two Google Groups:
+      * One [Google Group for SageMathCloud](https://groups.google.com/forum/?fromgroups#!forum/sage-cloud) in general.
+      * Another [Google Group for SageMathCloud developers](https://groups.google.com/forum/?fromgroups#!forum/sage-cloud-devel).
 
 **Remember:** if you can't find the help that you need, then please email [help@sagemath.com](mailto://help@sagemath.com) because we'd love to hear from you. In your email, please include a link to any relevant projects and/or files.
 
@@ -45,6 +52,8 @@ These documents mostly focus on SageMath, the mathematical engine behind Sage wo
 * A very short [Tour of SageMath](http://doc.sagemath.org/html/en/a_tour_of_sage/index.html) exists, and is a brief introduction to what SageMath can do, for someone who perhaps isn't familiar at all with Computer Algebra Systems.
 
 * SageMath maintains its own large [FAQ](http://doc.sagemath.org/html/en/faq/index.html).
+
+* There is a [SageMath Blog](http://sagemath.blogspot.com/) on blogspot.
 
 ## Who uses SageMathCloud
 * [Teaching](Teaching) - A list of courses where SageMathCloud is used for teaching in classrooms
