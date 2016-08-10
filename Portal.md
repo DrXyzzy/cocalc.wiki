@@ -24,7 +24,9 @@ Welcome to the Sage Help & FAQ Portal. The following pages contain answers to ab
 
 * [General and Miscelleanous](FAQ)
 
-* [Permissions, Legalities, Authorizations, and Related Matters](LegalPermissions)
+* [Our four key policies: Terms of Service, Privacy, Copyright, and Pricing](https://cloud.sagemath.com/policies/index.html)
+
+* [Other Permissions, Legalities, Authorizations, and Related Matters](LegalPermissions)
 
 * [Subscription and Pricing Information](https://cloud.sagemath.com/policies/pricing.html)
    
@@ -34,7 +36,7 @@ Welcome to the Sage Help & FAQ Portal. The following pages contain answers to ab
 
 These documents mostly focus on SageMath, the mathematical engine behind Sage worksheets.
 
-* Need help **in a language other than English**? You can go to <http://doc.sagemath.org/> where there are links to many documents in HTML and PDF formats, written in ten (!) different languages (eleven if you count English).
+* Need help **in a language other than English**? You can go to <http://doc.sagemath.org/> where there are links to many documents in HTML and PDF formats, written in ten (!) different languages (eleven if you count English). Also, the SageMath [help pages](http://www.sagemath.org/help.html) include several languages other than English.
 
 * The web-based [SageMath Tutorial](http://doc.sagemath.org/html/en/tutorial/index.html) is great way to learn Sage. Some parts of it require upper-level undergraduate mathematics or computer science courses, but large parts of it should be understandable by a much broader audience. (It is available in several languages [here](http://doc.sagemath.org/).)
 
@@ -46,7 +48,7 @@ These documents mostly focus on SageMath, the mathematical engine behind Sage wo
 
 * The "[The SageMath Constructions Document](http://doc.sagemath.org/html/en/constructions/index.html)" collects answers to some questions along the lines of "How do I construct ... in Sage?"
 
-* SageMath maintains its own large [FAQ](http://doc.sagemath.org/html/en/faq/index.html).
+* SageMath maintains its own large [FAQ](http://doc.sagemath.org/html/en/faq/index.html) and [help system](http://www.sagemath.org/help.html).
 
 Some other useful links:
 

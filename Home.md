@@ -18,7 +18,8 @@ There are more than 50 links on this page. Many users might find it easier to si
    * [Tips for Using more than one Account on SageMathCloud](TipsForMoreThanOneAccount)
    * [Sage and Jupyter](sagejupyter)
    * [General and Miscelleanous](FAQ)
-   * [Permissions, Legalities, Authorizations, and Related Matters](LegalPermissions)
+   * [Our four key policies: Terms of Service, Privacy, Copyright, and Pricing](https://cloud.sagemath.com/policies/index.html)
+   * [Other Permissions, Legalities, Authorizations, and Related Matters](LegalPermissions)
    * [Subscription and Pricing Information](https://cloud.sagemath.com/policies/pricing.html)
    * [Why Should I purchase a subscription?](Why-should-I-purchase-a-subscription)
    * [Help! The SageMathCloud Website isn't Working Well (Debugging connectivity issues in SageMathCloud)](Troubleshooting)
@@ -30,8 +31,8 @@ There are more than 50 links on this page. Many users might find it easier to si
 
 * Need help **in a language other than English**? You can go to <http://doc.sagemath.org/> where there are links to many documents in HTML and PDF formats, written in ten (!) different languages (eleven if you count English). These documents mostly focus on SageMath, the mathematical engine behind Sage worksheets.
 
-* Advanced users might be interested in 
-   * [How to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud), if they want to add new features to Sage itself or SageMathCloud. 
+* Advanced users might be interested in
+   * [How to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud), if they want to add new features to Sage itself or SageMathCloud.
    * There is also the [SageMath Developer's Guide](http://doc.sagemath.org/html/en/developer/index.html)
    * The [SageMathCloud Developer FAQ](Developer-FAQ)
    * A work-flow style [Flow Chart for SageMath Development](http://doc.sagemath.org/pdf/en/developer/flowchart.pdf)
@@ -45,7 +46,7 @@ There are more than 50 links on this page. Many users might find it easier to si
 
 These documents mostly focus on SageMath, the mathematical engine behind Sage worksheets.
 
-* Need help **in a language other than English**? You can go to <http://doc.sagemath.org/> where there are links to many documents in HTML and PDF formats, written in ten (!) different languages (eleven if you count English).
+* Need help **in a language other than English**? You can go to <http://doc.sagemath.org/> where there are links to many documents in HTML and PDF formats, written in ten (!) different languages (eleven if you count English). Also, the SageMath [help pages](http://www.sagemath.org/help.html) include several languages other than English.
 
 * The web-based [SageMath Tutorial](http://doc.sagemath.org/html/en/tutorial/index.html) is great way to learn Sage. Some parts of it require upper-level undergraduate mathematics or computer science courses, but large parts of it should be understandable by a much broader audience. (It is available in several languages [here](http://doc.sagemath.org/).)
 
@@ -57,7 +58,7 @@ These documents mostly focus on SageMath, the mathematical engine behind Sage wo
 
 * A very short [Tour of SageMath](http://doc.sagemath.org/html/en/a_tour_of_sage/index.html) exists, and is a brief introduction to what SageMath can do, for someone who perhaps isn't familiar at all with Computer Algebra Systems.
 
-* SageMath maintains its own large [FAQ](http://doc.sagemath.org/html/en/faq/index.html).
+* SageMath maintains its own large [FAQ](http://doc.sagemath.org/html/en/faq/index.html) and [help system](http://www.sagemath.org/help.html).
 
 ## SageMathCloud on Social Media
 
@@ -69,6 +70,13 @@ These documents mostly focus on SageMath, the mathematical engine behind Sage wo
 
 
 * William Stein's [Twitter Feed](https://twitter.com/wstein389) is mostly about SageMathCloud.
+
+* SageMath's [Facebook Page](https://www.facebook.com/sagemathorg/)
+
+* Developer Homepages:
+   * [William Stein](http://wstein.org/)
+   * [Harald Schilly](http://harald.schil.ly/)
+   * [Gregory Bard](http://www.gregorybard.com/)
 
 ## Who uses SageMathCloud
 * [Teaching](Teaching) - A list of courses where SageMathCloud is used for teaching in classrooms
