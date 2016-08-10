@@ -4,7 +4,7 @@
 
 There are more than 50 links on this page. Many users might find it easier to simply search the entire system.
 
-[Click here](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis) to search the entire Help/FAQ/Wiki System.
+[Click here](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis) to search the entire Help/FAQ/Wiki System. Also, some users might prefer [Talks and Videos about SageMathCloud](TalksAndVideos).
 
 ## General Help/FAQ
 * [The FAQ/Help Portal](Portal) - This is the main portal for FAQ/Help pages. From it, you can reach these pages:
@@ -24,6 +24,8 @@ There are more than 50 links on this page. Many users might find it easier to si
    * [Why Should I purchase a subscription?](Why-should-I-purchase-a-subscription)
    * [Help! The SageMathCloud Website isn't Working Well (Debugging connectivity issues in SageMathCloud)](Troubleshooting)
 
+
+* Some users might prefer [Talks and Videos about SageMathCloud](TalksAndVideos)
 
 * Users sometimes want to know [how to Install Sage on your personal computer](http://doc.sagemath.org/html/en/installation/index.html)
 

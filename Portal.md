@@ -4,6 +4,8 @@ Welcome to the Sage Help & FAQ Portal. The following pages contain answers to ab
 
 [Click here](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis) to search the entire Help/FAQ/Wiki System.
 
+* [Talks and Videos about SageMathCloud](TalksAndVideos)
+
 * [Troubleshooting Connectivity issues in SageMathCloud](Troubleshooting)
 
 * [SageMathCloud Worksheet (and User Interface) Help](sagews)
