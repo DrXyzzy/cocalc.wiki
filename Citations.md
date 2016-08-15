@@ -1,6 +1,6 @@
 This is a list of articles citing SageMathCloud, or articles that were created with SageMathCloud.
 
-* Bharathwaj Palvannan, ** Height one specializations of Selmer groups ** http://arxiv.org/abs/1510.08386
+* Bharathwaj Palvannan, **Height one specializations of Selmer groups** http://arxiv.org/abs/1510.08386
 
 * Mani Chandra, Charles F. Gammie, Francois Foucart and Eliot Quataert, **An Extended Magnetohydrodynamics Model for Relativistic Weakly Collisional Plasmas**, The Astrophysical Journal 810/2, 2015, http://iopscience.iop.org/article/10.1088/0004-637X/810/2/162/pdf
 
