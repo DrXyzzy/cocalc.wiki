@@ -6,6 +6,10 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 Please add your own course if you are using SageMathCloud, or send us an email at help@sagemath.com and we'll do it for you.
 
+### Fall 2016
+
+1. [Math 205 - Calculus 1 Lecture & Lab](http://www2.hawaii.edu/~tresham/Math%20205%20Lecture/math205.html) - Aaron Tresham - Univ. Hawaii
+
 ### Summer 2016
 
 1. Computational Mathematics - [Andrew Thompson](https://people.maths.ox.ac.uk/thompson/) - Oxford, UK
