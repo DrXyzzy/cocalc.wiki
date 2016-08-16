@@ -93,6 +93,7 @@ These documents mostly focus on SageMath, the mathematical engine behind Sage wo
 * [Realtime Synchronization in SageMathCloud](Realtime-Synchronization) Some information about how our real-time synchronization works.
 * [Mentions in the Media](Mentions) - Blogs, newspapers and magazines mentioning SageMathCloud
 * [Software](Software) - What software is used "under the hood" by SageMathCloud?
+* [Sage in the Calculus Classroom](SageInCalculus) - a document about using Sage in calculus classes.
 * [Features](Features) - A list of features found in SageMathCloud
 * Because SageMathCloud is 100% open-source, you can get [all of the source code](https://github.com/sagemathinc/smc).
 * There is also the **textbook** *Sage for Undergraduates*, written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price.)
