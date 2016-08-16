@@ -7,6 +7,7 @@ by Gregory V. Bard,
 Associate Professor of Mathematics
 
 Dept. of Math., Stat., and Comp. Sci.,
+
 University of Wisconsin---Stout,
 
 (Wisconsin's Polytechnic University)
