@@ -8,6 +8,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 
 ### Fall 2016
 
+1. [Math 243 Discrete Foundations](http://home.manhattan.edu/~andrew.greene/243/) - Andrew Greene - Manhattan Coll
 1. Graph Theory - Matthew Zeckner - Adrian College
 1. [T-317-CAST - Calculus and Statistics](http://myschool.ru.is/myschool2/public/default.aspx?Page=Emp&Lang=1&ID=henningu) - Henning Ulfarsson - Reykjavik University
 1. [PHYS 312 - Optics Lab](http://www.duq.edu/academics/faculty/michael-huster) - Michael E. Huster - Duquesne Univ
