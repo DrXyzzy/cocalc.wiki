@@ -8,6 +8,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 
 ### Fall 2016
 
+1. MAT/CSC 332: Cryptology - [Elizabeth Wilcox](https://www.oswego.edu/mathematics/content/elizabeth-wilcox) - OSWEGO
 1. [Math 243 Discrete Foundations](http://home.manhattan.edu/~andrew.greene/243/) - Andrew Greene - Manhattan Coll
 1. Graph Theory - Matthew Zeckner - Adrian College
 1. [T-317-CAST - Calculus and Statistics](http://myschool.ru.is/myschool2/public/default.aspx?Page=Emp&Lang=1&ID=henningu) - Henning Ulfarsson - Reykjavik University
