@@ -45,7 +45,7 @@
 
 ### <a name="what-is-a-project"/> Question: What is a project?
 
-Projects are the fundamental way in which your files on SageMathCloud will be organized. A project is your own private computational work space that you can share with others and upgrade.
+Projects are the fundamental way in which your files on SageMathCloud will be organized. A project is your own **private** computational work space that you can share with others and upgrade. This means, even files in free projects aren't publicly available unless you explicitly share/publish files.
 
 For example, all of your files will live in a project (though it is easy to copy files between projects).
 
