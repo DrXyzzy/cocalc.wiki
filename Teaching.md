@@ -8,7 +8,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 
 ### Fall 2016
 
-1. [ATMS 406 - Tropical Meteorology](https://courses.illinois.edu/schedule/2016/fall/ATMS/406) - Nesbitt - U Illinois at Urbana-Champaign
+1. [ATMS 406 - Tropical Meteorology](https://courses.illinois.edu/schedule/2016/fall/ATMS/406) - [Nesbitt](https://publish.illinois.edu/snesbitt/steve-nesbitt/) - U Illinois at Urbana-Champaign
 1. [MATH 1152Q: Honors Calculus II](http://www.math.uconn.edu/courses/course-info/?Course=1152Q) - Cabrera, Wallace, Giambrone - Univ of Connecticut
 1. MAT-252 Calculus III - [Braxton Carrigan](https://www.southernct.edu/academics/schools/arts/departments/mathematics/CarriganB.html) - Southern Connecticut State U
 1. [MTH 2450 - Topics in Computer Mathematics](http://catalog.msmc.edu/preview_course_nopop.php?catoid=8&coid=5494) - [Christina Alvey](http://www.msmc.edu/Academics/Academic_Divisions/Mathematics_Information_Tech/faculty/christina_alvey.be) - MSMC, NY
