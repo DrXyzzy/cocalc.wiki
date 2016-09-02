@@ -8,6 +8,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 
 ### Fall 2016
 
+1. [Cryptographic Protocols Practice Session](http://kodu.ut.ee/~fauzi/teaching/CP2016/lab01.html) - [Prastudy Fauzi](http://kodu.ut.ee/~fauzi/) - Unive of Tartu, Estonia
 1. [MATH 242 Calculus II](http://www.marist.edu/compscimath/mathdept/mathlab.html) - [Scott Frank](http://www.marist.edu/compscimath/facviewer.html?uid=234) - Marist Coll, NY
 1. [MATH 215: Object Oriented Math Programming](http://luc.edu/math/academics/courses/math215/) - Aaron Lauve - Loyola Univ Chicago
 1. [GEOG 30323: Data Analysis & Visualization](https://github.com/walkerke/geog30323) and [homepage](http://personal.tcu.edu/kylewalker/preview.html) - [Kyle Walker](http://personal.tcu.edu/kylewalker/) - Texas Christian Univ
