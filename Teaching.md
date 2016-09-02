@@ -8,6 +8,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 
 ### Fall 2016
 
+1. [MATH 231 Linear Algebra](http://butros.info/Butros/MATH_231.html) - [Michael Butros](http://butros.info/Butros/MICHAEL_BUTROS.html) - Victor Valley Coll, CA
 1. [MAT 361 - Numerical Analysis](https://www.gallaudet.edu/academic-catalog/undergraduate-education/depts-majors-minors/science-technology-and-math/mathematics/department-courses.html) - Mohammad Obiedat - Gallaudet Univ, DC
 1. [Projets pluridisciplinaires, modélisation mathématique et informatique](https://www.lri.fr/~pons/teaching-mathinfo-l1.html) - Viviane Pons - Univ Paris-Sud, Orsay, France
 1. [Cryptographic Protocols Practice Session](http://kodu.ut.ee/~fauzi/teaching/CP2016/lab01.html) - [Prastudy Fauzi](http://kodu.ut.ee/~fauzi/) - Unive of Tartu, Estonia
