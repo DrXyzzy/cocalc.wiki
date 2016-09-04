@@ -8,6 +8,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 
 ### Fall 2016
 
+1. [INFO I368: Introduction to Network Science](https://docs.google.com/document/d/1JbabaodfGXSzuvxJVNUopC8j6Mcrc6C4pe2-1LyvOIs/edit) - [Filippo Menczer](http://cnets.indiana.edu/fil/) - Indiana Univ 
 1. [MS 142 - Physical Oceanography](https://www.mlml.calstate.edu/course_catalog#MS142) - Tom Connolly - MLML CalState
 1. [MATH 231 Linear Algebra](http://butros.info/Butros/MATH_231.html) - [Michael Butros](http://butros.info/Butros/MICHAEL_BUTROS.html) - Victor Valley Coll, CA
 1. [MAT 361 - Numerical Analysis](https://www.gallaudet.edu/academic-catalog/undergraduate-education/depts-majors-minors/science-technology-and-math/mathematics/department-courses.html) - Mohammad Obiedat - Gallaudet Univ, DC
