@@ -15,6 +15,8 @@ SMC uses a number of third party services. This a maybe incomplete or outdated l
 
 * Zendesk
 
+* Stripe
+
 * Appear.in
 
 * Gravatar
