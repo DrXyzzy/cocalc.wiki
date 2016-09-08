@@ -21,4 +21,6 @@ SMC uses a number of third party services. This a maybe incomplete or outdated l
 
 * Gravatar
 
+* Google Apps
+
 * Offsite-backup
