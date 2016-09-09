@@ -9,6 +9,7 @@ This page is for help when using worksheets in [SageMathCloud](https://cloud.sag
 * [How do I create a Sage worksheet in SageMathCloud?](#create-worksheet)
 * [I think I've made a major mistake! How do I revert/undo changes?](#revert-undo)
 * [I did xyz and now I have this huge error message! Why?](#huge-message)
+* [Hitting Shift+Enter does not evaluate the cell. Nothing happens!](#shift-enter)
 * [How can I get help for a command, if I've remembered the name of that command?](#help-with-name)
 * [How can I get help for a command, if I've forgotten the name of that command?](#help-without-name)
 * [How can I get the source code for a command?](#source-for-command)
@@ -70,6 +71,13 @@ In almost all cases, when something incorrect is inputted into Sage, an extremel
 This is actually called a "stack trace" and it is very useful to experienced programmers, who can use it to locate a bug very rapidly. However (for new users) it can be very intimidating. The key is to realize that **the last line of the error message is usually the most useful.** 
 
 Whenever you have a huge error message, start with the very last line. That's often all you need. Alternatively, some users find it easier to ignore the error message entirely, read their own code, and figure out what is wrong themselves.
+
+### <a name="shift-enter"/> Question: Hitting shift+enter does not evaluate the cell. Nothing works!
+
+Furthermore, the shift key does capitalize letters, but it just behaves like the enter button when I hit shift+enter.
+
+**Answer:** Make sure that the file you have open ends in `.sagews` exactly. If not, close the editor tab, rename the file to end in `.sagews` and open it again. The file acts as a Sage Worksheet only if it ends in `.sagews` **exactly**.
+
 
 ### <a name="help-with-name"/> Question: How can I get help for a command, if I've remembered the name of that command?
 
