@@ -21,8 +21,9 @@ There is also a separate page for [Sage and Jupyter](sagejupyter).
      * [I would like to develop a webserver in Python](#webserver)
 
 * Stuff about R
-     * [I would like to use R in a Sage Worksheet](#useR)
      * [I would like to install new R packages.](#Rpack)
+     * [I would like to process an R Markdown (.Rmd) document](#Rmd)
+     * [I would like to use R in a Sage Worksheet](#useR)
      * [I would like to override the default width and height for R svg figures in a Sage Worksheet](#setRwh)
 
 * Stuff about LaTeX
@@ -222,6 +223,46 @@ Just paste it into your browser.
 
 If you just want an http view of your files, use the raw servers, which is already available by default at `https://cloud.sagemath.com/project_id/raw/`.  The point of the above script is that you could modify it to provide all sorts of interesting functionality.
 
+### <a name="Rpack" /> Question: I would like to install new R packages.
+Open a terminal windows and type
+```
+sage -R
+```
+
+Then you can install packages as usual
+
+```
+install.packages('packagename')
+```
+
+Note that you must also upgrade your project to have network access (requires a subscription).
+
+### <a name="Rmd" /> Question: I would like to process an R Markdown (.Rmd) document.
+
+Suppose you have folder "RMD" under your home directory in SMC containing file "myproject.Rmd", and you would like to create a .pdf file from the R markdown.
+
+Then open a Sage worksheet, i.e. a .sagews file and do these two steps:
+
+#### 1. Use `knitr` in an R cell to create a plain markdown file.
+```
+%r
+# change working directory and show .Rmd files
+setwd(file.path(Sys.getenv("HOME"),"RMD"))
+dir(pattern = "*.Rmd")
+
+# create .md from .Rmd
+library(markdown)
+library(knitr)
+knit("myproject.Rmd")
+```
+#### 2. Use `pandoc` in an sh cell to generate the .pdf.
+```
+%sh
+pandoc myproject.md -V geometry:margin=0.75in -o myproject.pdf
+```
+
+View or download the generated .md and .pdf files from the SMC file browser.
+
 ### <a name="useR" /> Question: I would like to use R in a Sage Worksheet.
 
 [Video](http://youtu.be/2LaCUrXkb-0)
@@ -232,17 +273,6 @@ If you just want an http view of your files, use the raw servers, which is alrea
 
 3. Type `%default_mode r` in a cell and press shift+enter; now all cells will be evaluated using R by default.  If you need to switch back, use `%default_mode sage`.
 
-
-### <a name="Rpack" /> Question: I would like to install new R packages.
-Open a terminal windows and type
-
-        `sage -R`
-
-Then you can install packages as usual
-
-        `install.packages('packagename')`
-
-Note that you must also upgrade your project to have network access (requires a subscription).
 
 ### <a name="setRwh" /> Question: I would like to override the default width and height for R svg figures in a Sage Worksheet.
 
