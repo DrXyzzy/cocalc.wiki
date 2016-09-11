@@ -258,6 +258,7 @@ knit("myproject.Rmd")
 #### 2. Use `pandoc` in an sh cell to generate the .pdf.
 ```
 %sh
+cd ~/RMD
 pandoc myproject.md -V geometry:margin=0.75in -o myproject.pdf
 ```
 
