@@ -8,6 +8,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 
 ### Fall 2016
 
+1. [Math 2500 Linear Algebra](http://theronhitchman.github.io/linear-algebra/course-materials/workbook/LinAlgWorkbook.html) - Theron Hitchman - Univ of Northern Iowa
 1. [MATH/CSCI 408: Cryptography](https://www.coastal.edu/math/academics/coursedescriptions/) - - Coastal Carolina Univ
 1. [INFO I368: Introduction to Network Science](https://docs.google.com/document/d/1JbabaodfGXSzuvxJVNUopC8j6Mcrc6C4pe2-1LyvOIs/edit) - [Filippo Menczer](http://cnets.indiana.edu/fil/) - Indiana Univ 
 1. [MS 142 - Physical Oceanography](https://www.mlml.calstate.edu/course_catalog#MS142) - Tom Connolly - MLML CalState
