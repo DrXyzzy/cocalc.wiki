@@ -7,7 +7,7 @@ The following software is used by SageMathCloud under the hood. It's either inst
 
 * [IPython](http://www.ipython.org) - This is a shell, a notebook and a distributed computing environment built on top of Python.
 
-* [R Statistical Software](http://r-project.org/) - the R-project provides a statistical programming language and a vast plethora of packages on top of it to extend it's core functionalities.
+* [R Statistical Software](http://r-project.org/) - the R-project provides a statistical programming language and a vast plethora of packages on top of it to extend its core functionalities.
 
 * [LaTeX](http://www.latex-project.org/) - SageMathCloud provides the capability to author LaTeX documents online. This is a typesetting system with a focus for high-quality layout and formulas. Besides `pdflatex`, also other variants like `XeTeX` and [LuaTeX](http://www.luatex.org/) are installed and available.
 
