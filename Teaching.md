@@ -34,6 +34,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 1. [Math 205 - Calculus 1 Lecture & Lab](http://www2.hawaii.edu/~tresham/Math%20205%20Lecture/math205.html) - Aaron Tresham - Univ. Hawaii
 1. PHYS-281 - University Physics I - Todd Zimmerman - University of Wisconsin - Stout
 1. PHYS-291 - Statics - Todd Zimmerman - University of Wisconsin - Stout
+1. PHYS-216 - Computational Physics - Jeff Oishi - Bates College
 
 ### Summer 2016
 
