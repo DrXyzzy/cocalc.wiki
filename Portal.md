@@ -34,7 +34,6 @@ Welcome to the Sage Help & FAQ Portal. The following pages contain answers to ab
    
 * [Why Should I purchase a subscription?](Why-should-I-purchase-a-subscription)
    
-* [Help! The SageMathCloud Website isn't Working Well (Debugging connectivity issues in SageMathCloud)](Troubleshooting)
 
 These documents mostly focus on SageMath, the mathematical engine behind Sage worksheets.
 
