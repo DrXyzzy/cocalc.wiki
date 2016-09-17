@@ -1,6 +1,6 @@
 # SageMathCloud Documentation
 
-Welcome to the Sage Help & FAQ Portal. The following pages contain answers to about 8--24 questions each. However, many users might find it easier to [search the entire help system](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis).
+Welcome to the SageMathCloud documentation. The following pages contain answers to about 8--24 questions each. However, many users might find it easier to [search the entire help system](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis).
 
 * [Talks and Videos about SageMathCloud](TalksAndVideos)
 
