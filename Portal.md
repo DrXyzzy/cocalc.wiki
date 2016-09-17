@@ -51,7 +51,7 @@ These documents mostly focus on SageMath, the mathematical engine behind Sage wo
 
 * SageMath maintains its own large [FAQ](http://doc.sagemath.org/html/en/faq/index.html) and [help system](http://www.sagemath.org/help.html).
 
-Some other useful links:
+**Some other useful links:**
 
 * Users sometimes want to know [how to Install Sage on your personal computer](http://doc.sagemath.org/html/en/installation/index.html)
 
