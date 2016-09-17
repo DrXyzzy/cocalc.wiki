@@ -1,4 +1,4 @@
-# SageMathCloud Frequent questions
+# SageMathCloud frequent questions
 
 Welcome to the SageMathCloud frequent questions page. The following pages contain answers to about 8-24 questions each. However, many users might find it easier to [search the entire help system](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis).
 
