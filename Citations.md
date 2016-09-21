@@ -1,4 +1,4 @@
-This is a list of articles citing SageMathCloud, or articles that were created with SageMathCloud.  There were far more that were created using SMC than are listed here.  Email help@sagemath.com if you cite SageMathCloud, or just add your paper here.
+This is a list of articles citing SageMathCloud, or articles that were created with SageMathCloud.  There were far more that were created using SMC than are listed here.  Email help@sagemath.com if you cite SageMathCloud, or just add your paper here, and cite [SageMathCloud this way](LegalPermissions#citations).
 
 * Bharathwaj Palvannan, **Height one specializations of Selmer groups** http://arxiv.org/abs/1510.08386
 
