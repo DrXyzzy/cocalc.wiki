@@ -36,6 +36,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 1. PHYS-281 - University Physics I - Todd Zimmerman - University of Wisconsin - Stout
 1. PHYS-291 - Statics - Todd Zimmerman - University of Wisconsin - Stout
 1. PHYS-216 - Computational Physics - Jeff Oishi - Bates College
+1. MATH-261 - Calculus III - Jan Hlavacek - Saginaw Valley State University
 
 ### Summer 2016
 
@@ -87,6 +88,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 1. [Math 582: Computational Number Theory](https://cloud.sagemath.com/projects/b85dd1b3-3f5f-4c2d-b503-242612561b9e/files/) - William Stein - University of Washington
 1. ENSP 437 Passive Solar Design - [Daniel Soto](http://danielrsoto.com/teaching.html) - Sonoma State University
 1. Mathématiques assistées par ordinateur, option Calcul formel (Computer assisted mathematics, specialty Computer algebra, 4th year course) - Stéphane Fischler & Samuel Lelièvre - Université Paris-Sud, Orsay, France
+1. MATH-223 Matrix Algebra - Jan Hlavacek - Saginaw Valley State University
 
 ### Fall 2015
 
