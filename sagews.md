@@ -138,11 +138,9 @@ Yes! There is *Sage for Undergraduates*, a book written by Gregory V. Bard and p
 
 ### <a name="vanished-input"/> Question: All the input to one of the cells has suddenly vanished! How do I make it visible again?
 
-If you double click on some text in the output region of a cell, then all the *input* for that cell will become hidden. It is very easy to do this by accident.
+You can hide and show input by hitting control+\, for both Macs and non-Mac, by clicking the triangle to the left of the input divider, or by clicking the "In" button at the top.
 
-The keyboard shortcut for re-displaying the output is control+\, for both Macs and non-Macs. That can be hard to remember.
-
-It is more intuitive to click on the icon with a toggle switch and the word "in" but you have to ensure that your cursor is on the line above where your input used to be.
+NOTE: Double click in the output used to toggle visibility of the input, but this is no longer the case.
 
 ### <a name="simple-insert" /> Question: How do I insert a new cell between two existing cells in a Sage worksheet?
 
@@ -215,7 +213,7 @@ To do this, first insert a cell between those two cells. (To do that, click the 
 
 at the top of this newly created cell to use `markdown` formatting (which fully supports LaTeX formulas).
 
-When you press shift-enter, the output is displayed. Double click the output to edit the input.
+When you press shift-enter, the output is displayed.  Type `md(hide=True)` or use the triangle to the left of the input if you would like to hide the input for display purposes. 
 
 See <http://daringfireball.net/projects/markdown/> about markdown.
 
@@ -324,11 +322,13 @@ See [Sage Custom Modes](sagews-custom-modes) for an explanation, and seven detai
 
 ### <a name="hide-input" /> Question: How do I hide a cell's input?
 
-There are two ways to do this.
+There are three ways to do this.
 
-1. You can double click on any text in the output region of that cell
+1. Click the triangle to the left of the input line to toggle display of the input
 
 2. You can type control+\, both on a mac and on non-macs.
+
+3. Click the "In" toggle button at the top of screen with the cel selected.
 
 ### <a name="prevent-hiding" /> Question: How do I keep `HTML` or `markdown` code blocks from being hidden?
 
