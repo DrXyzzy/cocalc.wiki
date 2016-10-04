@@ -1,5 +1,7 @@
 # SageMathCloud frequent questions
 
+**Do not use Chrome Audio EQ extension:** SMC is not compatible with Chrome Audio EQ extension and users of it are unable to log into SMC.
+
 Welcome to the SageMathCloud frequent questions page. The following pages contain answers to about 8-24 questions each. However, many users might find it easier to [search the entire help system](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis).
 
 * [Talks and Videos about SageMathCloud](TalksAndVideos)
