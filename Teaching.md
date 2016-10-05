@@ -22,7 +22,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 1. [MATH 242 Calculus II](http://www.marist.edu/compscimath/mathdept/mathlab.html) - [Scott Frank](http://www.marist.edu/compscimath/facviewer.html?uid=234) - Marist Coll, NY
 1. [MATH 215: Object Oriented Math Programming](http://luc.edu/math/academics/courses/math215/) - Aaron Lauve - Loyola Univ Chicago
 1. [GEOG 30323: Data Analysis & Visualization](https://github.com/walkerke/geog30323) and [homepage](http://personal.tcu.edu/kylewalker/preview.html) - [Kyle Walker](http://personal.tcu.edu/kylewalker/) - Texas Christian Univ
-1. [MATH 314: Intro to Cryptography](http://orion.towson.edu/~mzimand/aucrypto/crypto314.htm) - [Nathan McNew](http://www.nathanmcnew.com/) - Towson U
+1. [MATH 314: Intro to Cryptography](http://tigerweb.towson.edu/nmcnew/m314f16/) - [Nathan McNew](http://www.nathanmcnew.com/) - Towson U
 1. [ATMS 406 - Tropical Meteorology](https://courses.illinois.edu/schedule/2016/fall/ATMS/406) - [Nesbitt](https://publish.illinois.edu/snesbitt/steve-nesbitt/) - U Illinois at Urbana-Champaign
 1. [MATH 1152Q: Honors Calculus II](http://www.math.uconn.edu/courses/course-info/?Course=1152Q) - Cabrera, Wallace, Giambrone - Univ of Connecticut
 1. MAT-252 Calculus III - [Braxton Carrigan](https://www.southernct.edu/academics/schools/arts/departments/mathematics/CarriganB.html) - Southern Connecticut State U
