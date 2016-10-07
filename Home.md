@@ -32,6 +32,7 @@ There are more than 50 links on this page. Many users might find it easier to [s
 * Need help **in a language other than English**? You can go to <http://doc.sagemath.org/> where there are links to many documents in HTML and PDF formats, written in ten (!) different languages (eleven if you count English). These documents mostly focus on SageMath, the mathematical engine behind Sage worksheets.
 
 * Advanced users might be interested in
+   * [Who Works on SageMathCloud](Team)
    * [How to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud), if they want to add new features to Sage itself or SageMathCloud.
    * There is also the [SageMath Developer's Guide](http://doc.sagemath.org/html/en/developer/index.html)
    * The [SageMathCloud Developer FAQ](Developer-FAQ)
