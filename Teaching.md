@@ -39,7 +39,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 1. PHYS-291 - Statics - Todd Zimmerman - University of Wisconsin - Stout
 1. PHYS-216 - Computational Physics - Jeff Oishi - Bates College
 1. MATH-261 - Calculus III - Jan Hlavacek - Saginaw Valley State University
-
+1. [6G6Z3012: Group Theory](https://www.youtube.com/playlist?list=PLKe0BrRP7v-K7DFgxd-NNRr7OtbusapLS), [Killian O'Brien](http://www2.mmu.ac.uk/scmdt/staff/profile/index.php?id=2402), [Manchester Metropolitan University](http://www2.mmu.ac.uk/scmdt/), UK
 ### Summer 2016
 
 1. Computational Mathematics - [Andrew Thompson](https://people.maths.ox.ac.uk/thompson/) - Oxford, UK
@@ -289,6 +289,5 @@ Ruth Vanderpool](http://faculty.washington.edu/rvanderp/index.html) - UW Tacoma,
 1. [Math 124 - Greg Warrington - CEMS, University of Vermont](http://www.cems.uvm.edu/~gswarrin/math124/)
 1. [Math 724: Enumerative Combinatorics - Jeremy Martin](http://math.ku.edu/~jmartin/math724/)
 1. [Calculus, Univ. of Pittsburgh, USA](http://calculus.math.pitt.edu/)
-1. [6G6Z3012: Group Theory](https://www.youtube.com/playlist?list=PLKe0BrRP7v-K7DFgxd-NNRr7OtbusapLS), [Killian O'Brien](http://www2.mmu.ac.uk/scmdt/staff/profile/index.php?id=2402), [Manchester Metropolitan University](http://www2.mmu.ac.uk/scmdt/), UK
 
 [![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Teaching)](https://github.com/igrigorik/ga-beacon)
