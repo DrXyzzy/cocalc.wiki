@@ -40,6 +40,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 1. PHYS-216 - Computational Physics - Jeff Oishi - Bates College
 1. MATH-261 - Calculus III - Jan Hlavacek - Saginaw Valley State University
 1. [6G6Z3012: Group Theory](https://www.youtube.com/playlist?list=PLKe0BrRP7v-K7DFgxd-NNRr7OtbusapLS), [Killian O'Brien](http://www2.mmu.ac.uk/scmdt/staff/profile/index.php?id=2402), [Manchester Metropolitan University](http://www2.mmu.ac.uk/scmdt/), UK
+
 ### Summer 2016
 
 1. Computational Mathematics - [Andrew Thompson](https://people.maths.ox.ac.uk/thompson/) - Oxford, UK
