@@ -6,7 +6,7 @@ This FAQ is for advanced questions, only of interest to those working on develop
 
 - [Pull Request Checklist](dev-pr-checklist)
 
-List of Questions:
+## Frequently Asked Questions:
 
 * [How do I test stuff involving subscriptions/billing?](#billing-test)
 * [How do I edit a Sage worksheet in raw mode?](#raw-mode)
