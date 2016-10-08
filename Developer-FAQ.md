@@ -2,6 +2,10 @@
 
 This FAQ is for advanced questions, only of interest to those working on developing SageMathCloud.
 
+## Pull Requests
+
+- [Pull Request Checklist](dev-pr-checklist)
+
 List of Questions:
 
 * [How do I test stuff involving subscriptions/billing?](#billing-test)
