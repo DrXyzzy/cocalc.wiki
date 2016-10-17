@@ -20,7 +20,7 @@ This page contains videos and talks organized into the following categories:
 
 * [SageMathCloud: An Introduction](https://youtu.be/lPWMODAZfug) by Frankie Skaggs (14:37)
 
-* [Introduction to SageMathCloud](https://youtu.be/kaS_4SwTZUY) by John Underwood (13:04)
+* [Introduction to SageMathCloud](https://youtu.be/kaS_4SwTZUY) by Bret Underwood (13:04)
 
 * [Sage and the SageMathCloud: an Introduction (for REU students)](https://www.youtube.com/watch?v=qjQuPSTzIKc) by William Stein (49:42)
 
@@ -42,13 +42,13 @@ This page contains videos and talks organized into the following categories:
 
 #### <a name="math"/> Working with SageMath in SageMathCloud
 
-* [Making Plots in Sage](https://www.youtube.com/watch?v=pKkUZ8yiXjU) by John Underwood (6:57)
+* [Making Plots in Sage](https://www.youtube.com/watch?v=pKkUZ8yiXjU) by Bret Underwood (6:57)
 
 * [Making a 3d Animation in the Sagemath Cloud](https://www.youtube.com/watch?v=lhirRHCW1q0) by William Stein (1:17)
 
-* [Differential Equations in SageMath, Part 1](https://youtu.be/KdXKW6IP_Qc) by John Underwood (6:40)
+* [Differential Equations in SageMath, Part 1](https://youtu.be/KdXKW6IP_Qc) by Bret Underwood (6:40)
 
-* [Differential Equations in SageMath, Part 2](https://www.youtube.com/watch?v=546in5004jU) by John Underwood (8:32)
+* [Differential Equations in SageMath, Part 2](https://www.youtube.com/watch?v=546in5004jU) by Bret Underwood (8:32)
 
 * [SageMath -- Open source is ready to compete with Mathematica for use in the classroom ](https://www.youtube.com/watch?v=AEKOjac9obk) by William Stein (3:25)
 
