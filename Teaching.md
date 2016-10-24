@@ -8,6 +8,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 
 ### Fall 2016
 
+1. [TCSS 321 A: Discrete Structures I] - [Erik R. Tou](http://faculty.washington.edu/etou/) - UW
 1. [6G5Z3006: Number Theory And Cryptography](http://lists.lib.mmu.ac.uk/units/6g5z3006.html) - [Killian O'Brien](https://www2.mmu.ac.uk/scmdt/staff/profile/index.php?id=2402) - Manchaster Metropolitan Univ
 1. PHY340-350 - Susan Cartwright - Sheffield, UK
 1. [Math 121: Calculus 3](http://www.uvm.edu/~tdupuy/calc3fall2016/calc3fall2016.html) - Taylor Dupuy - Univ of Vermont
