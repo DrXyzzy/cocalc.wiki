@@ -13,7 +13,8 @@ Note: Running Jupyter kernels from a Sage Worksheet is also known as "the Sage w
    * [I want to use a Jupyter Notebook (with Sage support)](#ipython-nb)
    * [I want to use my own copy of Jupyter, which is part of my own Python stack](#own-ipython)
    * [I want to install the cite2c Jupyter extension, so I can use Zotero](#cite2c)
-   * [How do I use Asymptote for vector graphics in a Jupyter notebook?](#asymptote) 
+   * [How do I use Asymptote for vector graphics in a Jupyter notebook?](#asymptote)
+   * [How can I install Jupyter's nbextensions configurator?](#nbextensions)
 * Questions about Running Jupyter kernels from a Sage Worksheet
    * [How do I start a Jupyter kernel?](#starting-kernel)
    * [What features are supported?](#features)
@@ -75,6 +76,21 @@ Notes:
 import settings;
 offscreen=true;
 ```
+
+### <a name="nbextensions" /> Question: How can I install Jupyter's nbextensions configurator?
+
+You can install it in your own project. For that, you need internet access enabled or somehow upload the code into your project. Then, install it like this in a terminal (create a new file `terminal.term`)
+
+     pip install --user --no-deps jupyter_nbextensions_configurator
+     jupyter nbextensions_configurator enable --user
+
+and restart the Jupyter server in SMC
+
+    smc-jupyter restart
+
+Then, in order to see the configurator, you have to open an ipynb file. Click on the the "About" button in the top right click on the link there to open the version of jupyter without the synchronization. There, either go to the main page or the one dedicated for the nbextensions. The URL looks like this:
+
+    https://cloud.sagemath.com/<your_project_id>/port/jupyter/nbextensions
 
 ### <a name="starting-kernel" /> Question: How do I start a Jupyter kernel?
 
