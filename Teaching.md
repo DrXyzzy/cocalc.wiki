@@ -8,7 +8,8 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 
 ### Fall 2016
 
-1. [CS 410Introduction to Computer Graphics](http://www.cs.colostate.edu/~cs410/yr2016fa/home_progress.php) - [Ross Beveridge](http://www.cs.colostate.edu/~ross) - Colorado State Univ
+1. Math2415, Calculus III - James “Joe” McCarry at Laredo Community College, Texas.
+1. [CS 410: Introduction to Computer Graphics](http://www.cs.colostate.edu/~cs410/yr2016fa/home_progress.php) - [Ross Beveridge](http://www.cs.colostate.edu/~ross) - Colorado State Univ
 1. TCSS 321 A: Discrete Structures I - [Erik R. Tou](http://faculty.washington.edu/etou/) - UW
 1. [6G5Z3006: Number Theory And Cryptography](http://lists.lib.mmu.ac.uk/units/6g5z3006.html) - [Killian O'Brien](https://www2.mmu.ac.uk/scmdt/staff/profile/index.php?id=2402) - Manchaster Metropolitan Univ
 1. PHY340-350 - Susan Cartwright - Sheffield, UK
