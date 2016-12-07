@@ -1,4 +1,8 @@
-> Thanks for getting to it so quickly. SMC continues to be a fantastic means of engaging students without all the tech hassles and license nightmares.
+>  TensorFlow is a fast moving target. But it is a really incredible library--amazing what all you can do with it.  Thanks for getting [it installed in SageMathCloud] so quickly. S MC continues to be a fantastic means of engaging students without all the tech hassles and license nightmares. 
+
+Thanks again!
+
+Jeff
 
 - Jeff Randall Knisley, Professor and Computational Applied Mathematics Advisor, East Tennessee State University
 
