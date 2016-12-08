@@ -22,6 +22,8 @@ Welcome to the SageMathCloud frequent questions page. The following pages contai
 
 * [Tips for Using more than one Account on SageMathCloud](TipsForMoreThanOneAccount)
 
+* [Run SageMathCloud on your own computer!](https://github.com/sagemathinc/smc/blob/master/src/dev/docker/README.md)
+
 * [Sage and Jupyter](sagejupyter)
 
 * [General and Miscelleanous](FAQ)
