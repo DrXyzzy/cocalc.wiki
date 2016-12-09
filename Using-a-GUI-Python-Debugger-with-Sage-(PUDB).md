@@ -160,7 +160,7 @@ Then PUDB can be run on our sample test script from above by typing `sage-debug 
           mpowupper = 12
           constant_term = 2
           ppoly_pows_list = []
-          for m in range(0, mpowupper + 1): 
+          for m in range(1, mpowupper + 1): 
                phipoly_expr = (golden_ratio + constant_term) ** m
                phipoly = PhiPoly.fromexpr(phipoly_expr)
                ppoly_pows_list += [(m, phipoly)]
@@ -170,22 +170,35 @@ Then PUDB can be run on our sample test script from above by typing `sage-debug 
           print ppoly_pows_list
      ##
 
+## Description of the Program
 
+The `PhiPoly` class represents a polynomial in the `golden_ratio` constant with integer coefficients. 
+Since we know the identity that `golden_ratio ** p = fibonacci(p) * golden_ratio + fibonacci(p-1)` whenever `p >= 1` is integer-valued, we can always reduce the polynomial expansions of this type as an integer linear combination of the `golden_ratio`. The main runner function `pudb-main-runner.py` is loop-based (as opposed to using, say, `map` to get the same result) to demonstrate the debugging features of PUDB when interfacing with code using built-in Sage types and functions. It computes a list of the first `12` mth powers of `golden_ratio + 2` and stores these resulting linear combinations of the `golden_ratio` as tuples of the form `(m, (golden_ratio+2) ** m)`. Notice that at the top of the `PhiPoly.py` file we are particularly selective about which built-in Sage types and functions we allow in our program (instead of, say, including them all with `from sage.all import *`). The reason for this is that the variables list in the PUDB interface is far to long for the purposes of instruction when all of the built-in Sage machinery is imported at once. 
 
-.python.py
-> Block quote 1
-> BQ 2
+To enter the PUDB debugger, we issue the following command at our terminal (or use the alias `sage-debug` defined above):
 
-## Core Features of PUDB
+     $ sage -python -m pudb pudb-main-runner.py
 
-### Shortcut Keys 
+# Core Features of PUDB
 
-### Setting Breakpoints
+## Setting Preferences
 
-## Configuration of PUDB
+Once inside PUDB, we can tweak several initial settings in the preferences menu with the shortcut `<CTRL+p>`. The image below shows an example of setting the theme for PUDB and turning on line numbers in the display of our working code. 
 
-### Line Numbers 
+[![Preferences Dialog](https://s30.postimg.org/6ndkmep9d/preferences_dialog.png)](https://postimg.org/image/dqlg20uot/)
 
-### Configuring Printed Variable Representations
+## Shortcut Keys 
+
+## Setting Breakpoints
+
+## Printing Variables on the Python Command Line
+
+## Changing Printed Variable Representations
 
 # Other Sage Debugging Links
+
+* [Interactively tracing execution of a command](http://doc.sagemath.org/html/en/reference/repl/sage/misc/trace.html)
+* Handling [errors and exceptions](http://doc.sagemath.org/html/en/tutorial/interactive_shell.html#errors-and-exceptions) in Sage with `pdb`
+* [Step-by-step debugging with IPython](http://stackoverflow.com/questions/16867347/step-by-step-debugging-with-ipython)
+* [pdb — The Python Debugger](https://docs.python.org/2/library/pdb.html) documentation
+* The [pykdedebugger](https://github.com/miguelmarco/pykdedebugger) utility
