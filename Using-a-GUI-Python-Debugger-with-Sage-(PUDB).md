@@ -98,6 +98,7 @@ class PhiPoly(object):
 
      def __float__(self):
           return n(self.a * golden_ratio + self.b)
+     
      def __list__(self):
           return [self.a, self.b]
      ##
