@@ -41,7 +41,7 @@ Once this operation is complete, it should be possible to start up PUDB by typin
 # An Example Program
 **PhiPoly.py:**
 
-```
+```python
 from sage.all import Integer, golden_ratio, var, fibonacci, binomial, sgn
 def AssertVType(obj, vtype, excpt = ValueError):
      if not isinstance(obj, vtype):
@@ -163,7 +163,7 @@ class PhiPoly(object):
 
 **pudb-main-runner.py:**
 
-```
+```python
 from PhiPoly import *
 if __name__ == "__main__":
      mpowupper = 12
