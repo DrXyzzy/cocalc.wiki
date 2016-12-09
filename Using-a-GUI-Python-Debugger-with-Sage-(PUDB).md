@@ -4,6 +4,17 @@ The [PUDB Python debugger](https://pypi.python.org/pypi/pudb) provides a colorfu
 
 # Installation of PUDB in Sage
 
+The actual installation of the PUDB module in Python is straightforward once you know a couple of tricks about how the Sage shell can be used to install new packages in its own local chroot-like environment. In particular, assuming you have the OpenSSL development libraries installed on your system (try `apt-get install libssl-dev` on a Debian variant Linux box), we can issue the following commands in sequence to get Sage's local Python to recognize the PUDB add-on: 
+     $ sage -i openssl
+     $ sage -f python2
+     $ sage -sh
+     (sage-sh) pip install --upgrade pip
+     (sage-sh) pip install pudb
+     (sage-sh) exit
+This method also works to install other Python add-on modules into Sage's Python, for example, such as the useful `memory_profiler` module that is not yet installed in Sage by default. To verify that the install of PUDB is working correctly, consider any fairly simple Python script `test-script.py` and then issue the following command: 
+     $ sage -python -m pudb test-script.py
+This should bring up the 
+
 ## Add the sage-pudb alias to the local .bashrc
 
 # An Example Program
