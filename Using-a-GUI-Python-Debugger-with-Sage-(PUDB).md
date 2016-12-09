@@ -1,0 +1,1 @@
+The PUDB Python debugger provides a colorful ncurses-based "text-GUI" debugger that can be called 
