@@ -209,6 +209,7 @@ The execution of PUDB is easy enough to follow if you are familiar with another 
 * **q:** Opens dialog to either quit or to restart the running program
 * **o:** Show the original console / standard output screen
 * **m:** Open a module in a different file
+* **L:** Go to line
 * **!:** Go to the Python command line subwindow at the bottom of the screen
 * **?:** Display the help dialog which includes a complete listing of shortcut commands
 * **\<SHIFT+V\>:** Switch context to the variables subwindow on the right of the screen
@@ -220,6 +221,8 @@ The execution of PUDB is easy enough to follow if you are familiar with another 
 Once focused on a line of code in the PUDB display, pressing **b** will set a breakpoint at that line where execution stops after continuing with the **c** shortcut. By navigating to the Breakpoints subwindow by pressing **\<SHIFT+B\>**, we can press enter on each of the set breakpoints to configure additional properties about them. One particularly useful option is to setup a variable condition under which the breakpoint applies. The next image shows one example of configuring such a condition.
 
 [![edit-breakpoint.png](https://s23.postimg.org/k1asy15i3/edit_breakpoint.png)](https://postimg.org/image/gug9eel1z/)
+
+There are other ways to set breakpoints within the program. For example, from within the Python source file, we can call `from pudb import set_trace as bp; bp()` to launch the PUDB debugger at a set point in the code. A list of previously stored breakpoints is stored in the configuration file `~/.config/pudb/saved-breakpoints-2.7` which stores breakpoint entries like the one set in the previous image in the form of `b /path/to/source/files/pudb-main-runner.py:15, (m % 4) == 0`, though this format can run into problems if the source code is modified and the line numbers change in the file. 
 
 ## Printing Variables on the Python Command Line
 
