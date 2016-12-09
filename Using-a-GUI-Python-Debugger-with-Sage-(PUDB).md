@@ -1,6 +1,6 @@
 # Introduction 
 
-The [PUDB Python debugger](https://pypi.python.org/pypi/pudb) provides a colorful ncurses-based "text-GUI" debugger that can be called by the local Sage python interpreter to debug Python scripts that interface with built-in Sage functions and types. In this tutorial, we provide a small sample script that interfaces with Sage and detail howto debug with PUDB in this case. The separate non-math-related tutorial for PUDB located at [this link](http://heather.cs.ucdavis.edu/~matloff/pudb.html) is a primary reference here, though we only reproduce the highlights of that full introduction to PUDB in this tutorial. We also cover installation of the PUDB module with the separate local Python that comes bundled with Sage in the next section, which is somewhat different than installing the module with a package-manager such as `apt`. Another video tutorial giving a concise overview of the PUDB debugger is found at [this link](https://vimeo.com/5255125). 
+The [PUDB Python debugger](https://pypi.python.org/pypi/pudb) provides a colorful ncurses-based "text-GUI" debugger that can be called by the local Sage python interpreter to debug Python scripts that interface with built-in Sage functions and types. In this tutorial, we provide a small sample script that interfaces with Sage and detail howto debug with PUDB in this case. The separate non-math-related tutorial for PUDB located at [this link](http://heather.cs.ucdavis.edu/~matloff/pudb.html) is a primary reference here, though we only reproduce the highlights of that full introduction to PUDB in this tutorial. We also cover installation of the PUDB module with the separate local Python that comes bundled with Sage in the next section, which is somewhat different than installing the module with a package manager such as `apt`. Another video tutorial giving a concise overview of the PUDB debugger is found at [this link](https://vimeo.com/5255125). 
 
 # Installation of PUDB in Sage
 
@@ -19,14 +19,14 @@ This method also works to install other Python add-on modules into Sage's Python
 
      $ sage -python -m pudb test-script.py
 
-This should bring up the colorful vim-like ncurses interface to our new GUI debugger for Sage. To exit this screen, type *q* and navigate to the `< Quit >` link to leave the application (more on these shortcuts in the next sections). 
+This should bring up the colorful vim-like ncurses interface to our new GUI debugger for Sage. To exit this screen, type **q** and navigate to the `< Quit >` link to leave the application (more on these shortcuts in the next sections). 
 
 Another convenience when using the long sage `-python` command is to add an alias to your local `~/.bashrc` file using the next commands. 
 
      $ echo "alias sage-debug='sage -python -m pudb'" >> ~/.bashrc
      $ source ~/.bashrc
 
-Then PUDB can be run on our sample test script from above by typing `sage-debug test-script.py` from within your terminal. Additional information on customizing PUDB with themes, hacks, and including other add-ons to PUDB itself (such as a custom "stringifier" for displaying variables) are detailed in the following blog posts: 
+Then PUDB can be run on our sample test script from above by typing `sage-debug test-script.py` from within your terminal. Additional information on customizing PUDB with themes, hacks, including other add-ons to PUDB itself (such as a custom "stringifier" for displaying variables) are detailed in the following blog posts: 
 * [PuDB, a better Python debugger](https://asmeurersympy.wordpress.com/2010/06/04/pudb-a-better-python-debugger/)
 * [Hacking PuDB: Now an even better Python debugger](https://asmeurersympy.wordpress.com/2011/08/08/hacking-pudb-now-an-even-better-python-debugger/)
 
@@ -183,7 +183,7 @@ Once this operation is complete, it should be possible to start up PUDB by typin
 ## Description of the Program
 
 The `PhiPoly` class represents a polynomial in the `golden_ratio` constant with integer coefficients. 
-Since we know the identity that `golden_ratio ** p = fibonacci(p) * golden_ratio + fibonacci(p-1)` whenever `p >= 1` is integer-valued, we can always reduce the polynomial expansions of this type as an integer linear combination of the `golden_ratio`. The main runner function `pudb-main-runner.py` is loop-based (as opposed to using, say, `map` to get the same result) to demonstrate the debugging features of PUDB when interfacing with code using built-in Sage types and functions. It computes a list of the first `12` mth powers of `golden_ratio + 2` and stores these resulting linear combinations of the `golden_ratio` as tuples of the form `(m, (golden_ratio+2) ** m)`. Notice that at the top of the `PhiPoly.py` file we are particularly selective about which built-in Sage types and functions we allow in our program (instead of, say, including them all with `from sage.all import *`). The reason for this is that the variables list in the PUDB interface is far to long for the purposes of instruction when all of the built-in Sage machinery is imported at once. 
+Since we know the identity that `golden_ratio ** p = fibonacci(p) * golden_ratio + fibonacci(p-1)` whenever `p >= 1` is integer-valued, we can always reduce the polynomial expansions of this type as an integer linear combination of the `golden_ratio`. The main runner function `pudb-main-runner.py` is loop-based (as opposed to using, say, `map` to obtain the same result) to demonstrate the debugging features of PUDB when interfacing with code using built-in Sage types and functions. It computes a list of the first `12` mth powers of `golden_ratio + 2` and stores these resulting linear combinations of the `golden_ratio` as tuples of the form `(m, (golden_ratio+2) ** m)`. Notice that at the top of the `PhiPoly.py` file we are particularly selective about which built-in Sage types and functions we allow in our program (instead of, say, including them all with `from sage.all import *`). The reason for this is that the variables list in the PUDB interface is far to long for the purposes of instruction when all of the built-in Sage machinery is imported at once. 
 
 To enter the PUDB debugger, we issue the following command at our terminal (or use the alias `sage-debug` defined above):
 
@@ -205,7 +205,7 @@ The execution of PUDB is easy enough to follow if you are familiar with another 
 * **n:** Execute next command
 * **s:** Step into a function
 * **c:** Continue execution 
-* **b:** Set a breakpoint on the current line (
+* **b:** Set a breakpoint on the current line 
 * **e:** Show the traceback from a thrown exception 
 * **q:** Opens dialog to either quit or to restart the running program 
 * **o:** Show the original console / standard output screen
