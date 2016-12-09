@@ -32,17 +32,14 @@ Then PUDB can be run on our sample test script from above by typing `sage-debug 
 
 ## On SageMathCloud
 
-SageMathCloud has PUDB available after a small amount of configuration. To setup PUDB for use in SMC large terminal application, first open up a new terminal and run the following:
-
-     $ pip install pudb
-
-Once this operation is complete, it should be possible to start up PUDB by typing the command `pudb myscript.py` (we notice that we can also call `import pudb` from within the Python source file itself). Note that the full sage command `sage -python -m pudb myscript.py` suggested in the previous install notes __does not__ work in the SMC terminal.
+SageMathCloud has PUDB pre-installed systemwide so it is possible to start up PUDB by typing the command `pudb myscript.py` (we notice that we can also call `import pudb` from within the Python source file itself). Note that the full sage command `sage -python -m pudb myscript.py` suggested in the previous install notes __does not__ work in the SMC terminal.
 
 # An Example Program
 **PhiPoly.py:**
 
 ```python
-from sage.all import Integer, golden_ratio, var, fibonacci, binomial, sgn
+from sage.all import Integer, golden_ratio, var, fibonacci, binomial, sgn, n
+
 def AssertVType(obj, vtype, excpt = ValueError):
      if not isinstance(obj, vtype):
           raise excpt('Object should be of type ' + vtype)
@@ -239,6 +236,27 @@ One last matter of configuration in PUDB to cover is how to setup the way that i
 The next screenshot image provides a view into the new displays for the `PhiPoly` and Sage `Expression` objects after we change the `phipoly`, `phipoly_expr`, and `ppoly_pows_list` variables using the previous dialog. Note that in order for these variables to appear in the Variables subwindow, we need to have started the execution of the program into the loop by repeatedly pressing **n**, or by pressing **c** in conjunction with set breakpoints in the source.
 
 [![String-Printed Variables](https://s24.postimg.org/5e6oc8bdh/string_printed_variables.png)](https://postimg.org/image/y3tk8vfdd/)
+
+Note that we can configure the Variables list to always display string representations, as well as set other subwindow sizing properties, using the example `~/.config/pudb/pudb.cfg` file given below: 
+
+```python
+     [pudb]
+     breakpoints_weight = 0.5
+     current_stack_frame = top
+     custom_stringifier = 
+     custom_theme = 
+     display = auto
+     line_numbers = True
+     prompt_on_quit = True
+     seen_welcome = e027
+     shell = internal
+     sidebar_width = 0.75
+     stack_weight = 0.5
+     stringifier = str
+     theme = classic
+     variables_weight = 1.5
+     wrap_variables = True
+```
 
 # Other Sage Debugging Links
 
