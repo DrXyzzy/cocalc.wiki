@@ -191,9 +191,17 @@ Once inside PUDB, we can tweak several initial settings in the preferences menu 
 
 ## Setting Breakpoints
 
+[![edit-breakpoint.png](https://s23.postimg.org/k1asy15i3/edit_breakpoint.png)](https://postimg.org/image/gug9eel1z/)
+
 ## Printing Variables on the Python Command Line
 
+[![The Built-In Python Command Line](https://s30.postimg.org/4ntr9cbup/python_cmdline.png)](https://postimg.org/image/i4qps7m65/)
+
 ## Changing Printed Variable Representations
+
+[![Variable Inspection Options](https://s18.postimg.org/iadhxajvt/variable_inspection_options.png)](https://postimg.org/image/iadhxajvp/)
+
+[![String-Printed Variables](https://s24.postimg.org/5e6oc8bdh/string_printed_variables.png)](https://postimg.org/image/y3tk8vfdd/)
 
 # Other Sage Debugging Links
 
