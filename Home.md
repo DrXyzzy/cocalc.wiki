@@ -13,6 +13,7 @@ There are more than 50 links on this page. Many users might find it easier to [s
    * [Programming Software (C, R, Fortran, Java, Octave, etc...) from SageMathCloud](Programming)
    * [Utilizing External Tools from SageMathCloud](UtilizingExternalTools)
    * [Creating Custom "Mode Commands" in Sage Worksheets](sagews-custom-modes)
+   * [Bash Fortunes in the Sage Math Cloud Terminal](https://github.com/sagemathinc/smc/wiki/Bash-Fortunes-in-the-Sage-Math-Cloud-Terminal)
    * [Tips for Using more than one Account on SageMathCloud](TipsForMoreThanOneAccount)
    * [Sage and Jupyter](sagejupyter)
    * [General and Miscelleanous](FAQ)
@@ -36,7 +37,7 @@ There are more than 50 links on this page. Many users might find it easier to [s
    * [How to Get Started with Sage Development on SageMathCloud](SageMath-Development-on-SageMathCloud), if they want to add new features to Sage itself or SageMathCloud.
    * There is also the [SageMath Developer's Guide](http://doc.sagemath.org/html/en/developer/index.html)
    * The [SageMathCloud Developer FAQ](Developer-FAQ)
-   * Using the [GUI debugger PUDB](https://github.com/sagemathinc/smc/wiki/Using-a-GUI-Python-Debugger-with-Sage-(PUDB)) with Sage
+   * [Using the GUI debugger PUDB with Sage](https://github.com/sagemathinc/smc/wiki/Using-a-GUI-Python-Debugger-with-Sage-(PUDB)) 
    * A work-flow style [Flow Chart for SageMath Development](http://doc.sagemath.org/pdf/en/developer/flowchart.pdf)
    * Two Google Groups:
       * One [Google Group for SageMathCloud](https://groups.google.com/forum/?fromgroups#!forum/sage-cloud) in general.
