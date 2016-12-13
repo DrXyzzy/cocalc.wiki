@@ -58,7 +58,17 @@ The first and third of the previous commands should print output similar (though
 
 # Installation 
 
-## Installing Packages on Debian / Ubuntu
+
+##Configuring the .bashrc File
+
+If we desire to have a friendly bit of "mathy" wisdom printed out each time we open a bash terminal, either on the SMC or on our local box, we can append a `fortune` line to the end of the configuration file `~/.bashrc`: 
+     
+     $ echo -e "/usr/games/fortune math.fortunes | /usr/games/cowsay -f Sigma\n" >> ~/.bashrc
+     $ source ~/.bashrc
+
+If all went well in the installation, you should now have a Sigma-symbol-spoken math quote printed to the command line every time you open a new terminal. This behavior can be reversed by removing the corresponding `fortune` line at the end of `~/.bashrc`.
+
+## Installing Packages on a Local Debian / Ubuntu Box
 
 SageMathCloud (SMC) has both the `fortune` command, `cowsay`, and the auxiliary math fortune packages installed for use in the SMC terminal applications. In order to get `fortune` and `cowsay` installed on your local Debian-based Linux box, we need to install a few packages with `apt`: 
      
@@ -81,12 +91,3 @@ Next, we need to install the `math.fortunes*` fortune cookie messages and the `S
      $ sudo cp math.fortunes{,.dat} /usr/share/games/fortunes/
      $ sudo cp Sigma.cow /usr/share/cowsay/cows/
      $ /usr/games/fortune math.fortunes | /usr/games/cowsay -f Sigma
-
-##Configuring the .bashrc File
-
-If we desire to have a friendly bit of "mathy" wisdom printed out each time we open a bash terminal, either on the SMC or on our local box, we can append a `fortune` line to the end of the configuration file `~/.bashrc`: 
-     
-     $ echo -e "/usr/games/fortune math.fortunes | /usr/games/cowsay -f Sigma\n" >> ~/.bashrc
-     $ source ~/.bashrc
-
-If all went well in the installation, you should now have a Sigma-symbol-spoken math quote printed to the command line every time you open a new terminal. This behavior can be reversed by removing the corresponding `fortune` line at the end of `~/.bashrc`.
