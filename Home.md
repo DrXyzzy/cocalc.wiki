@@ -13,7 +13,7 @@ There are more than 50 links on this page. Many users might find it easier to [s
    * [Programming Software (C, R, Fortran, Java, Octave, etc...) from SageMathCloud](Programming)
    * [Utilizing External Tools from SageMathCloud](UtilizingExternalTools)
    * [Creating Custom "Mode Commands" in Sage Worksheets](sagews-custom-modes)
-   * [Bash Fortunes in the Sage Math Cloud Terminal](https://github.com/sagemathinc/smc/wiki/Bash-Fortunes-in-the-Sage-Math-Cloud-Terminal)
+   * [Bash Fortunes in SageMathCloud's Terminal](https://github.com/sagemathinc/smc/wiki/Bash-Fortunes-in-the-Sage-Math-Cloud-Terminal)
    * [Tips for Using more than one Account on SageMathCloud](TipsForMoreThanOneAccount)
    * [Sage and Jupyter](sagejupyter)
    * [General and Miscelleanous](FAQ)
