@@ -236,7 +236,7 @@ On **OS X**, open a Terminal, then type `cat .ssh/id_rsa.pub` to see if you alre
 
 Once you have your public key, convert it into the format below---which **must** all be on one long line!   I'll say that again, since people constantly mess this up:
 
-** THE ENTIRE SSH KEY MUST ALL BE ON ONE LONG LINE.  IF THERE ARE LINE BREAKS, IT WILL NOT WORK. **
+**THE ENTIRE SSH KEY MUST ALL BE ON ONE LONG LINE.  IF THERE ARE LINE BREAKS, IT WILL NOT WORK.**
 
 Next, you **must** add an ssh public key to your project. After that's done, under "Project Control" in project settings (the wrench icon), you'll find a button labeled "SSH into your project." Click it, and you will see a link "add a public key to ~/.ssh/authorized_keys" right there. Now click on that, and paste an ssh public key into that file, then save it.
 
