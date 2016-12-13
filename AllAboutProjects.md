@@ -232,9 +232,11 @@ For **Microsoft Windows** users, a free SSH client with key generator is <a href
 
 On **OS X**, open a Terminal, then type `cat .ssh/id_rsa.pub` to see if you already have a public key.  If not type `ssh-keygen` to create a public key.  Then type `cat .ssh/id_rsa.pub` to see your key; you may then copy and paste it into the file `.ssh/authorized_keys` inside your SageMathCloud project.
 
-** Next Steps:**
+#### Next Steps:
 
-Once you have your public key, convert it into the format below---which **must** all be on one long line! 
+Once you have your public key, convert it into the format below---which **must** all be on one long line!   I'll say that again, since people constantly mess this up:
+
+** THE ENTIRE SSH KEY MUST ALL BE ON ONE LONG LINE.  IF THERE ARE LINE BREAKS, IT WILL NOT WORK. **
 
 Next, you **must** add an ssh public key to your project. After that's done, under "Project Control" in project settings (the wrench icon), you'll find a button labeled "SSH into your project." Click it, and you will see a link "add a public key to ~/.ssh/authorized_keys" right there. Now click on that, and paste an ssh public key into that file, then save it.
 
