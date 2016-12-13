@@ -4,6 +4,58 @@ One of the most entertaining games available on a Unix / Linux system is the `fo
 
 ## Examples of the Fortune Command
 
+The fortune command can be run by issuing the following at your terminal: 
+
+     $ /usr/games/fortune math.fortunes
+     $ ls /usr/share/games/fortunes
+     $ /usr/games/fortune debian
+
+We can customize the printing of the fortunes with the `cowsay` command: 
+
+     $ /usr/games/fortune math.fortunes | /usr/games/cowsay -f Sigma
+     $ ls /usr/share/cowsay/cows
+     $ /usr/games/fortune debian | /usr/games/cowsay -f tux
+
+The first and third of the previous commands should print output similar (though not identical) to the following ascii text: 
+
+     _______________________________________
+     / TRIVIAL:                              \
+     |                                       |
+     | If I have to show you how to do this, |
+     \ you're in the wrong class.            /
+      ---------------------------------------
+      \
+        \
+             -/////////////////:             
+             +mMMMMMddddddddddMM             
+              .omMMMh-`       +d             
+                `+dMMMy:`                    
+                  `/dMMMh/`                  
+                    `:hMMMd/                 
+                      `hMMh:                 
+                    `/hNh:`                  
+                  `/dNy-`                    
+                `+mMy-`       :s             
+              `omMMdsooooooooyNM             
+             /mMMMMMMMMMMMMMMMMM             
+             -::::::::::::::::::  
+
+      _________________________________________
+     / revision 1.17.2.7 date: 2001/05/31      \
+     | 21:32:44; author: branden; state: Exp;  |
+     | lines: +1 -1 ARRRRGH!! GOT THE G** D*** |
+     \ SENSE OF A F******* TEST BACKWARDS!     /
+      -----------------------------------------
+        \
+         \
+             .--.
+            |o_o |
+            |:_/ |
+           //   \ \
+          (|     | )
+         /'\_   _/`\
+         \___)=(___/
+
 # Installation 
 
 ## Installing Packages on Debian / Ubuntu
@@ -11,15 +63,15 @@ One of the most entertaining games available on a Unix / Linux system is the `fo
 The Sage Math Cloud (SMC) has both the `fortune` command, `cowsay`, and the auxiliary math fortune packages installed for use in the SMC terminal applications. In order to get `fortune` and `cowsay` installed on your local Debian-based Linux box, we need to install a few packages with `apt`: 
      
      $ sudo apt-get install fortunes fortune-mod cowsay
-     $ ls /usr/share/games/fortunes/*
-     $ ls /usr/share/cowsay/cows/*
+     $ ls /usr/share/games/fortunes
+     $ ls /usr/share/cowsay/cows
 
 More `fortune` and `cowsay`-related packages can be found by running the following search commands: 
 
      $ apt-cache search fortune
      $ apt-cache search cowsay
 
-In particular, we didn't install the offensive `fortune` and `cowsay` sets by default. Heed the warnings before you install these for use on your system, some of these fortune messages and quotes are truly offensive. 
+In particular, we didn't install the offensive `fortune` and `cowsay` sets by default. Heed the warnings before you install these for use on your system: some of these fortune messages and quotes are truly offensive. 
 
 Next, we need to install the `math.fortunes*` fortune cookie messages and the `Sigma.cow` speaking Sigma symbol on the local system (again, SMC has these, ~~or will soon have these~~, installed by default). We can install this extra data for use with `fortune` by running the next commands (if you do not have `git` installed, try running `$ sudo apt-get install git-all` first). 
 
