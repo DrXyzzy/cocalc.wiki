@@ -4,7 +4,7 @@
 
 There are more than 50 links on this page. Many users might find it easier to [simply search the entire system](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis).  Also, some users might prefer [Talks and Videos about SageMathCloud](TalksAndVideos).
 
-Get SageMathCloud stickers at https://www.stickermule.com/user/1070701063/stickers
+Get SageMathCloud stickers at [the SageMath sticker store](https://www.stickermule.com/user/1070701063/stickers).
 
 ## General Help/FAQ
 * [The FAQ/Help Portal](Portal) - This is the main portal for FAQ/Help pages. From it, you can reach these pages:
