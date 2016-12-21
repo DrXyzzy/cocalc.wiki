@@ -224,9 +224,10 @@ Just paste it into your browser.
 If you just want an http view of your files, use the raw servers, which is already available by default at `https://cloud.sagemath.com/project_id/raw/`.  The point of the above script is that you could modify it to provide all sorts of interesting functionality.
 
 ### <a name="Rpack" /> Question: I would like to install new R packages.
+
 Open a terminal windows and type
 ```
-sage -R
+R
 ```
 
 Then you can install packages as usual
@@ -234,6 +235,8 @@ Then you can install packages as usual
 ```
 install.packages('packagename')
 ```
+
+The above will install R packages for use with Sage worksheets (`%r` mode) and Jupyter notebooks using default R. The Sage binary may be built with a different release of R. Use `R-sage` instead of `R` to install packages for it.
 
 Note that you must also upgrade your project to have network access (requires a subscription).
 
