@@ -281,6 +281,7 @@ Ruth Vanderpool](http://faculty.washington.edu/rvanderp/index.html) - UW Tacoma,
 
 ### Fall 2013
 
+1. Electromagnetics - [Hsin-Luen Tsai](https://www.researchgate.net/profile/Hsin-Luen_Tsai) - Kao Yuan University (Department of Electronics)
 1. [Math 255 + 501 - Craig Larson - Virginia Commonwealth University](http://www.people.vcu.edu/~clarson/)
 1. [Math 122 - John Ringland (?) - Buffalo, NY](http://copper.math.buffalo.edu/122/)
 1. [Linear Algebra Math 290A&B - Bob Beezer - U of Puget Sound, Tacoma, WA, USA](http://buzzard.pugetsound.edu/courses/2013fall/290f2013.html)
