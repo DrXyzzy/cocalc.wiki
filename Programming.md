@@ -242,17 +242,13 @@ Note that you must also upgrade your project to have network access (requires a 
 
 ### <a name="Rmd" /> Question: I would like to process an R Markdown (.Rmd) document.
 
-Suppose you have folder "RMD" under your home directory in SMC containing file "myproject.Rmd", and you would like to create a .pdf file from the R markdown.
+Suppose you have folder "RMD" under your home directory in SMC containing file "myproject.Rmd", and you would like to create a .pdf or .html file from the R markdown.
 
 Then open a Sage worksheet, i.e. a .sagews file and do these two steps:
 
 #### 1. Use `knitr` in an R cell to create a plain markdown file.
 ```
 %r
-# change working directory and show .Rmd files
-setwd(file.path(Sys.getenv("HOME"),"RMD"))
-dir(pattern = "*.Rmd")
-
 # create .md from .Rmd
 library(markdown)
 library(knitr)
@@ -261,11 +257,11 @@ knit("myproject.Rmd")
 #### 2. Use `pandoc` in an sh cell to generate the .pdf.
 ```
 %sh
-cd ~/RMD
 pandoc myproject.md -V geometry:margin=0.75in -o myproject.pdf
 ```
 
-View or download the generated .md and .pdf files from the SMC file browser.
+For .html output, change the file extension at the end of the last line from `.pdf` to `.html`.
+View or download the generated .md and .pdf or .html files from the SMC file browser.
 
 ### <a name="useR" /> Question: I would like to use R in a Sage Worksheet.
 
