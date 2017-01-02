@@ -1,4 +1,4 @@
-# SageMathCloud frequent questions
+# SageMathCloud Documentation
 
 **Do not use Chrome Audio EQ extension:** SMC is not compatible with Chrome Audio EQ extension and users of it are unable to log into SMC.
 
