@@ -8,7 +8,8 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 
 ### Fall 2016
 
-1.  [MATH1235: Python Programming & Mathematical Software](http://www.bb-math.com/bernd/sage/sage.html) -- Bernd Sing - University of the West Indies, Cave Hill, Barbados
+1. [Mathematics and Digital Art](http://vincematsko.com/Fall2016/MAT195/2016F_DigArt.html) - [Vince Matsko](https://www.usfca.edu/faculty/vincent-matsko) - Univ of San Francisco
+1. [MATH1235: Python Programming & Mathematical Software](http://www.bb-math.com/bernd/sage/sage.html) -- Bernd Sing - University of the West Indies, Cave Hill, Barbados
 1. Math2415, Calculus III - James “Joe” McCarry at Laredo Community College, Texas.
 1. [CS 410: Introduction to Computer Graphics](http://www.cs.colostate.edu/~cs410/yr2016fa/home_progress.php) - [Ross Beveridge](http://www.cs.colostate.edu/~ross) - Colorado State Univ
 1. TCSS 321 A: Discrete Structures I - [Erik R. Tou](http://faculty.washington.edu/etou/) - UW
