@@ -15,6 +15,7 @@ Note: Running Jupyter kernels from a Sage Worksheet is also known as "the Sage w
    * [I want to install the cite2c Jupyter extension, so I can use Zotero](#cite2c)
    * [How do I use Asymptote for vector graphics in a Jupyter notebook?](#asymptote)
    * [How can I install Jupyter's nbextensions configurator?](#nbextensions)
+   * [How can I customize the default Jupyter kernel or template?](#template)
 * Questions about Running Jupyter kernels from a Sage Worksheet
    * [How do I start a Jupyter kernel?](#starting-kernel)
    * [What features are supported?](#features)
@@ -91,6 +92,19 @@ and restart the Jupyter server in SMC
 Then, in order to see the configurator, you have to open an ipynb file. Click on the the "About" button in the top right click on the link there to open the version of jupyter without the synchronization. There, either go to the main page or the one dedicated for the nbextensions. The URL looks like this:
 
     https://cloud.sagemath.com/<your_project_id>/port/jupyter/nbextensions
+
+### <a name="template" /> Question: How can I customize the default Jupyter kernel or template?
+
+I just realized we already have a supported mechanism for creating templates for files, which provides a way to make a default Jupyter kernel!  In short, just make a file `~/templates/linux/default.ipynb`.  For example, just do this in a terminal:
+
+```
+cd; mkdir -p templates/linux/; open templates/linux
+```
+
+then create a file `default.ipynb`.     Set the kernel to anything you want, and save the file.  
+Now any jupyter notebook you create will have that kernel.   Of course, you can further customize this file however you want.  The same templates work for any file type, by the way.
+
+See https://github.com/sagemathinc/smc/issues/424
 
 ### <a name="starting-kernel" /> Question: How do I start a Jupyter kernel?
 
