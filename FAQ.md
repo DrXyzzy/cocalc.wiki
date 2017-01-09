@@ -75,7 +75,7 @@ encrypted USB drive that is kept in a locked office elsewhere.
 
 ### <a name="paypal"/>Question: Can I pay with Paypal?
 
-** YES! ** The only restriction is that because it is a manual process, at this time, we can accept only paypal for course subscriptions and 1-year subscriptions.
+**YES** The only restriction is that because it is a manual process, at this time, we can accept only paypal for course subscriptions and 1-year subscriptions.
 
 E-mail [wstein@sagemath.com](mailto://wstein@sagemath.com) to set this up.
 
