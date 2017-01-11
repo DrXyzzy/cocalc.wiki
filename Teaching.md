@@ -6,6 +6,10 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 Please add your own course if you are using SageMathCloud, or send us an email at help@sagemath.com and we'll do it for you.
 
+### Sprint 2017
+
+1. Math 209: Numerical Analysis using SAGE- Thomas Clark - Dordt College
+
 ### Fall 2016
 
 1. [Mathematics and Digital Art](http://vincematsko.com/Fall2016/MAT195/2016F_DigArt.html) - [Vince Matsko](https://www.usfca.edu/faculty/vincent-matsko) - Univ of San Francisco
