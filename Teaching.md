@@ -8,7 +8,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 
 ### Sprint 2017
 
-1. Math 209: Numerical Analysis using SAGE- Thomas Clark - Dordt College
+1. Math 209: Numerical Analysis using SAGE - Thomas Clark - Dordt College
 
 ### Fall 2016
 
