@@ -29,6 +29,7 @@
    * [How do I connect via SSH into one of my SageMathCloud projects?](#ssh-connect)
    * [How do I create public/private keys, so that I can SSH into my project?](#create-ssh-key)
    * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
+   * [How do I use mosh?](#mosh)
 * [I would like to use hashtags to describe my projects](#hashtags)
 * Large-Scale Scientific Computations:
   * [I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?](#limits)
@@ -262,6 +263,16 @@ If you type `ssh-keygen` in a terminal, then you'll generate an ssh key, which y
 Alternatively, type this into the small "terminal command" box in "files": `cat ~/.ssh/*.pub`. Below the box, you can conveniently copy/paste it!
 
 You can also type the following into a full terminal: `open ~/.ssh/id_rsa.pub`
+
+### <a name="mosh"/> Question: How do I use mosh?
+
+Instead of ssh'ing to your project, you might want to use [Mosh](https://mosh.org/), which is a "remote terminal application that allows roaming, supports intermittent connectivity, and provides intelligent local echo and line editing of user keystrokes."
+
+Mosh is a replacement for SSH. It's more robust and responsive, especially over Wi-Fi, cellular, and long-distance links.
+
+0. Setup ssh access to your project as described above.
+1. Install [mosh](https://mosh.org/) on your own computer, e.g., `apt-get install mosh` or some other method.
+2. Replace 'ssh' with 'mosh' in the command to connect to your project.
 
 ### <a name="hashtags"/> Question: "I would like to use hashtags to describe my projects" or "I want to categorize my projects"
 
