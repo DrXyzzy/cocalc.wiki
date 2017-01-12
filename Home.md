@@ -2,7 +2,9 @@
 
 #### There's a lot of information here!
 
-There are more than 50 links on this page.   You might find it easier to [simply search the entire system](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis).  Also, you might prefer [Talks and Videos about SageMathCloud](TalksAndVideos).
+** [Click there to search our help system](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis). **
+
+There are many links on this page; we also have [Talks and Videos about SageMathCloud](TalksAndVideos) about SageMathCloud.
 
 Get SageMathCloud stickers at [the SageMath sticker store](https://www.stickermule.com/user/1070701063/stickers).
 
