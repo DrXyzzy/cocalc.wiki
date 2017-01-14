@@ -15,12 +15,7 @@ These are instructions on how to quickly (ie., in a few minutes) get started wit
         - [Generating and uploading your ssh keys](http://doc.sagemath.org/html/en/developer/trac.html#generating-and-uploading-your-ssh-keys)
         - [Manually linking your public key to your trac account](http://doc.sagemath.org/html/en/developer/trac.html#manually-linking-your-public-key-to-your-trac-account)
 
-5. Obtain the sage source code and build Sage in the standard way from scratch.   Or, and this may not fully work, do the following:
-
-        rsync -axH /projects/sage/sage-dev/  sage-dev/
-        cd sage-dev
-        echo `pwd` > local/lib/sage-current-location.txt
-        ./sage -br  # starts quickly (but singular warning)
+5. Obtain the Sage source code and build Sage in the standard way from scratch; for more details, see  [[this|http://doc.sagemath.org/html/en/developer/walk_through.html#obtaining-the-sage-source-code]].
 
 6. Add your trac account username and password:
 
