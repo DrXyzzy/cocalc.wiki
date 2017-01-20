@@ -13,6 +13,7 @@ There is also a separate page for [Sage and Jupyter](sagejupyter).
 * [I would like to use Octave](#octave)
 * [I would like to use Julia in a Sage Worksheet](#useJulia)
 * [How do I trim output, to protect against infinite loops?](#no_infinite_loop)
+* [How do I use the PostgreSQL database?](Using-PostgreSQL-in-SageMathCloud)
 
 * Stuff about Python
      * [I want to install Python3 and use it as my default.](#python3)
