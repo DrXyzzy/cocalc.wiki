@@ -34,7 +34,7 @@ pg_ctl -D data status
 
 **Tipp**: you can add the last line for starting PostgreSQL at the bottom of your `~.bashrc` file.
 
-## Step 2: Connect to the database
+## Step 3: Connect to the database
 
 ```
 export PGHOST=localhost
@@ -77,7 +77,7 @@ See https://wiki.postgresql.org/wiki/Psycopg2_Tutorial
 
 **WARNING:** If you are going to store sensitive data, consider learning about passwords and users of your PostgreSQL server!
 
-## Step 3: shutting down
+## Step 4: shutting down
 
 After you have finished working with PostgreSQL, this prevents data loss and makes you a good citizen on SMC:
 
