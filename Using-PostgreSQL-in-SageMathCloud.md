@@ -42,3 +42,6 @@ for row in rows:
     print "   ", row[0]
 ```
 See https://wiki.postgresql.org/wiki/Psycopg2_Tutorial
+
+
+**WARNING:** If you are going to store sensitive data, consider learning about passwords and users of your PostgreSQL server!
