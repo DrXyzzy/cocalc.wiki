@@ -1,11 +1,13 @@
 You can use PostgreSQL inside an SMC project to manage data (or just learn about SQL and databases).   You must run your own copy of a PostgreSQL server, then connect to it.  In a terminal type something like
 ```
-pg_createcluster -d data
-postgres -p 45412 -D data    
+initdb -D data
+postgres -p 45412 -D data
 ```
+
 You may need to change 45412 to something random between 2000 and 60000 until it works.
 
 Then in another terminal type
+
 ```
 $ createdb -p 45412 test
 $ psql -p 45412 test 
