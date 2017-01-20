@@ -38,8 +38,12 @@ pg_ctl -D data status
 
 ```
 export PGHOST=localhost
-$ createdb -p 45412 test
-$ psql -p 45412 test 
+createdb -p 45412 test
+psql -p 45412 test 
+```
+
+Output:
+```
 psql (9.6.1)
 Type "help" for help.
  
