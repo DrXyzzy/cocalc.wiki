@@ -10,7 +10,7 @@ pg_ctl initdb -D data
 pg_ctl -D data -l logfile -o "-p 34321 -c unix_socket_directories=$HOME/data" start
 ```
 
-You may need to change 45412 to something random between 2000 and 60000 until it works and the `DATA` variable points to the subdirectory where the data files and the communication socket will be stored.
+You may need to change 45412 to something random between 2000 and 60000 until it works and `data` is the subdirectory where the data files and the communication socket will be stored.
 
 To check the status, either `cat logfile` to see the logfile's content or run 
 
