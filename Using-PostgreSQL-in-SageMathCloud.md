@@ -1,6 +1,8 @@
 You can use PostgreSQL inside an SMC project to manage data (or just learn about SQL and databases).   You must run your own copy of a PostgreSQL server, then connect to it.
 
-## Step 1: start the server
+## Step 1: Setup
+
+(only needed once)
 
 In a terminal type something like
 
@@ -9,25 +11,30 @@ cd
 pg_ctl initdb -D data
 echo "unix_socket_directories = '$HOME/data'" >> data/postgresql.conf
 echo "unix_socket_permissions = 0700" >> data/postgresql.conf
-pg_ctl -D data -l logfile -o "-p 45412" start
 ```
 
-You may need to change 45412 to something random between 2000 and 60000 until it works and `data` is the subdirectory where the data files and the communication socket will be stored.
+The `data` is the subdirectory where the data files and the communication socket will be stored.
 
 The `unix_socket_*` settings make sure, that the local communication with the database runs through the files
 in your own project. The `*_permissions` setting disables reading and writing for anyone else.
 
-To check the status, either `cat logfile` to see the logfile's content or run 
+## Step 2: Start
 
 ```
-pg_ctl -D $DATA status
+pg_ctl -D data -l logfile -o "-p 45412" start
+```
+
+You may need to change 45412 to something random between 2000 and 60000 until it works.
+
+To check the status, either run `cat logfile` to see the logfile's content or run 
+
+```
+pg_ctl -D data status
 ```
 
 **Tipp**: you can add the last line for starting PostgreSQL at the bottom of your `~.bashrc` file.
 
-## Step 2
-
-Connect to the database
+## Step 2: Connect to the database
 
 ```
 export PGHOST=localhost
