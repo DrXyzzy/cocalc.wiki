@@ -1,14 +1,31 @@
-You can use PostgreSQL inside an SMC project to manage data (or just learn about SQL and databases).   You must run your own copy of a PostgreSQL server, then connect to it.  In a terminal type something like
+You can use PostgreSQL inside an SMC project to manage data (or just learn about SQL and databases).   You must run your own copy of a PostgreSQL server, then connect to it.
+
+## Step 1: start the server
+
+In a terminal type something like
+
 ```
+cd
 pg_ctl initdb -D data
-postgres -p 45412 -D data
+pg_ctl -D data -l logfile -o "-p 34321 -c unix_socket_directories=$HOME/data" start
 ```
 
-You may need to change 45412 to something random between 2000 and 60000 until it works.
+You may need to change 45412 to something random between 2000 and 60000 until it works and the `DATA` variable points to the subdirectory where the data files and the communication socket will be stored.
 
-Then in another terminal type
+To check the status, either `cat logfile` to see the logfile's content or run 
 
 ```
+pg_ctl -D $DATA status
+```
+
+**Tipp**: you can add the last line for starting PostgreSQL at the bottom of your `~.bashrc` file.
+
+## Step 2
+
+Connect to the database
+
+```
+export PGHOST=localhost
 $ createdb -p 45412 test
 $ psql -p 45412 test 
 psql (9.6.1)
@@ -47,3 +64,11 @@ See https://wiki.postgresql.org/wiki/Psycopg2_Tutorial
 
 
 **WARNING:** If you are going to store sensitive data, consider learning about passwords and users of your PostgreSQL server!
+
+## Step 3: shutting down
+
+After you have finished working with PostgreSQL, this prevents data loss and makes you a good citizen on SMC:
+
+```
+pg_ctl -D data stop
+```
