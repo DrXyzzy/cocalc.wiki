@@ -1,2 +1,0 @@
-- screenshots
-- how to test
