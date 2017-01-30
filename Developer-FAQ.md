@@ -4,7 +4,7 @@ This FAQ is for advanced questions, only of interest to those working on develop
 
 ## Pull Requests
 
-- [Pull Request Checklist](dev-pr-checklist)
+- [Pull Request Checklist](PR-Checklist)
 
 ## Frequently Asked Questions:
 
