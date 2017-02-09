@@ -31,6 +31,7 @@ This page is for help when using worksheets in [SageMathCloud](https://cloud.sag
    * [I want to annotate my worksheet with some `HTML`. How do I make an `HTML` cell inside of a worksheet?](#annotate-HTML)
    * [I want to annotate my worksheet with the `markdown` language. How do I make a `markdown` cell inside of a worksheet?](#annotate-markdown)
    * [I want to annotate my worksheet with the `LaTeX` language. How do I make a `LaTeX` cell inside of a worksheet?](#annotate-latex)
+   * [How can I add additional definitions to the preamble of `LaTeX` cells?](#preamble-latex)
    * [In the standard Sage notebook there is a checkbox to switch on the typesetting of  math. How do I turn on typesetting of math output in SageMathCloud?](#typeset-local)
    * [How do I put the entire worksheet into "typeset" mode?](#typeset-worksheet)
    * [I would like nice typeset output from FriCAS mode in my Sage Worksheet. How do I do that?](#friCAS-typeset)
@@ -269,6 +270,25 @@ $$ \int_2^5 \left ( x^3 - 2x^2 - 7x - 6 \right )\sin 5x \; dx $$
 That code produces the following output
 
 <img src="latex_example.png" width=600>
+
+### <a name="preamble-latex" /> How can I add additional definitions to the preamble of `LaTeX` cells?
+
+Run a cell with `%latex.add_to_preamble` in the first line.
+It adds the given block of \LaTeX{} to the preamble.
+After that, it can be used in other cells.
+
+Use `%auto` as a convenience to automatically run this cells each time the session starts.
+Also, if your definitions are faulty, you have to restart the worksheet to get rid of the already defined definitions!
+
+Example:
+
+```
+%auto
+%latex.add_to_preamble
+\usepackage[parfill]{parskip}
+\DeclareMathOperator{\Ext}{Ext}
+\newcommand{\truth}[2]{if \texttt{#1} is true $\rightarrow$ \texttt{#2} is also true.}
+```
 
 ### <a name="typeset-local" /> Question: In the standard Sage notebook there is a checkbox to switch on the typesetting of math. How do I turn on typesetting of math output in SageMathCloud?
 
