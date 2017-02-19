@@ -11,6 +11,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 1. [CPSC 219 - Foundations of Data Science](http://libcal.umw.edu/event/2323438) - Stephen Davies - UMW
 1. Math 209: Numerical Analysis using SAGE - Thomas Clark - Dordt College
 1. Math 3380: Algorithms for Applied Mathematics - Steve Graves - The University of Texas at tyler
+1. [ATMS 305 - Computing and Data Analysis(https://github.com/swnesbitt/ATMS-305) - Steve Nesbitt - University of Illinois at Urbana-Champaign
 
 ### Fall 2016
 
