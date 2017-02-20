@@ -13,6 +13,7 @@ This page is for help when using worksheets in [SageMathCloud](https://cloud.sag
 * [How can I get help for a command, if I've remembered the name of that command?](#help-with-name)
 * [How can I get help for a command, if I've forgotten the name of that command?](#help-without-name)
 * [How can I get the source code for a command?](#source-for-command)
+* [How long are definitions saved in a .sagews file?](#defns-saved)
 * [Is there a way for me to search the entire Help/FAQ/Wiki System of SageMathCloud?](#search-wiki)
 * [Is there an online or printed book where I can find some nice examples of doing math in Sage?](#sell-my-book)
 * Working with Cells:
@@ -126,6 +127,23 @@ Here's an example:
 A = matrix( 3,3, [1,2,3,4,5,6,7,8,9])
 A.rref??
 ```
+
+### <a name="defns-saved"/> Question: How long are definitions saved in a .sagews file?
+
+Definitions are stored in the worksheet process
+and are retained until that process terminates.
+The worksheet process may end by itself, for example when "Restart"
+is clicked at the top
+of the .sagews file.
+It is also terminated when
+the sage worksheet server terminates or is restarted,
+when the project is stopped or restarted,
+and when the host virtual machine restarts.
+
+Projects are stopped after some number of hours of non-interactive use, determined by the "Idle timeout" on project Settings and configuration (wrench icon). If your project is on a free server, it will be stopped whenever the Google pre-emptible server instance restarts, typically once per 24 hours.
+For more information, see [[What is an "idle timeout?|AllAboutProjects#idle-timeout]]
+
+Sage built-in functions `save`, `load`, `save_session` and `load_session` are quite useful for saving and restoring state. See [Loading and saving sessions and listing all variables](http://doc.sagemath.org/html/en/reference/misc/sage/misc/session.html).
 
 ### <a name="search-wiki"/> Question: Is there a way for me to search the entire Help/FAQ/Wiki System of SageMathCloud?
 
