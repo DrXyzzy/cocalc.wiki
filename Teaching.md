@@ -6,8 +6,9 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 Please add your own course if you are using SageMathCloud, or send us an email at help@sagemath.com and we'll do it for you.
 
-### Spring 2017
+### Winter/Spring 2017
 
+1. [MATH 187/187A: Introduction to Cryptography](http://www.math.ucsd.edu/~alina/187a/) - Alina Bucur - University of California San Diego
 1. MAT 110: Foundations of Mathematics - Jacob Koehler - Borough of Manhattan Community College
 1. [CPSC 219 - Foundations of Data Science](http://libcal.umw.edu/event/2323438) - Stephen Davies - UMW
 1. Math 209: Numerical Analysis using SAGE - Thomas Clark - Dordt College
