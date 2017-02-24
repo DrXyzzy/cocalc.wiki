@@ -8,6 +8,9 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 
 ### Winter/Spring 2017
 
+1. Optica Fisica II (Physicial Optics): Oscar G Calderon - Complutense University of Madrid
+1. Abstract Algebra - Tom Edgar - Pacific Lutheran University
+1. MATH 202: Calculus II: [Kyle Calderhead](http://www.malone.edu/faculty/kyle-calderhead.php) - Malone University
 1. MATH 272: Calculus II: - Cathy Holl-Cross - South Piedmont community college
 1. Course Álgebra y Geometría (2016-2017) - University of Cantabria
 1. [MATH 187/187A: Introduction to Cryptography](http://www.math.ucsd.edu/~alina/187a/) - Alina Bucur - University of California San Diego
@@ -19,6 +22,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 
 ### Fall 2016
 
+1. Math Experimentation - [Matt Thomas](https://mthomas7.github.io/) - Ithaca College
 1. [Mathematics and Digital Art](http://vincematsko.com/Fall2016/MAT195/2016F_DigArt.html) - [Vince Matsko](https://www.usfca.edu/faculty/vincent-matsko) - Univ of San Francisco
 1. [MATH1235: Python Programming & Mathematical Software](http://www.bb-math.com/bernd/sage/sage.html) -- Bernd Sing - University of the West Indies, Cave Hill, Barbados
 1. Math2415, Calculus III - James “Joe” McCarry at Laredo Community College, Texas.
@@ -69,6 +73,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 
 ### Winter/Spring 2016
 
+1. Math 726: [The Mathematics of Data and Networks ](https://www.math.ksu.edu/~pietro/M725/resources.html) - [Pietro Poggi-Corradini](https://www.math.ksu.edu/~pietro/) - Kansas State University
 1. Math 4370 Applied Algebra - [Luis David Garcia Puente](http://www.shsu.edu/ldg005/) - Sam Houston State University
 1. DCS S20 - Intro to Computer Programming - [Adriana Salerno](http://abacus.bates.edu/~asalerno/Adriana_Salerno/Welcome.html) - Bates, ME, US
 1. [AMath 483/583 - High Performance Scientific Computing](https://github.com/uwhpsc-2016) - Chris Swierczewski - Univ Washington, WA
