@@ -19,6 +19,48 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 1. Math 209: Numerical Analysis using SAGE - Thomas Clark - Dordt College
 1. Math 3380: Algorithms for Applied Mathematics - Steve Graves - The University of Texas at tyler
 1. [ATMS 305 - Computing and Data Analysis](https://github.com/swnesbitt/ATMS-305) - Steve Nesbitt - University of Illinois at Urbana-Champaign
+1. [Course 18.783 Elliptic Curves - MIT](https://ocw.mit.edu/courses/mathematics/18-783-elliptic-curves-spring-2015/) 
+<!--
+1. Computational Mathematics Spring 2017
+1. Intelligent Systems 
+1. CSCI360
+1. Optimisation - L3 IMI UPEM
+1. Sage-Tutorial-9
+1. IS 2017-1
+CSCI360-02-spring2017.course	CSCI360-02-Friday
+Spring-2017-Algebra-Course.course	Abstract Algebra - Spring 2017
+2017-02-08-155628.course	18.783 Elliptic Curves
+MAT315.course	MAT 315
+Spring-2016/Calculus3.course	Courses
+PHYS-48T-Spring-2017.course	PHYS 48T - Spring 2017
+curso discretas III.course	Discretas III 20171
+math_patterns_in_nature.course	math_patterns
+2017_course.course	COM6012_Scalable_ML
+CSCI360.course	CSCI360_01_Spring2017
+Lucky25-17S.course	TheLucky25
+ENSP-439-Spring-2017.course	ENSP-439-SP2017
+2017-01-31-144035.course	quantitative_reasoning
+2017-01-30-093021.course	Computational Mathematics HT17
+01405_coding_theory.course	01405: Algebraic Error-Correcting Codes, Spring 2017
+Integración y Series - Universidad Sergio Arboleda.course	Integración y Series
+S17 COSC 290.course	COSC 290
+CoursMathInfoS2-2017.course	2016_2017_Info123
+cs591_spring17.course	Applied Cryptography: Design & Practice
+Laboration Kryptering 2.course	Kryptering 2 - 2017
+eda.course	Equações Diferenciais Aplicadas
+Math 124 Sp 2017.course	124 Lab1 43
+Spring2017_CDS101_CDS102.course	Introduction to Computational and Data Sciences (Spring 2017)
+MTH 337-001 Spring 2017.course	MTH 337 Differential Equations
+CEE 4324/5384 Open Channel  Flow.course	2017 Open Channel Flow
+M725S17/M725S17.course	Math 725/726
+Math353_Spring17.course	Math 353 - Spring 2017
+2017-01-17-145432.course	Calculus 3 (Spring 2017)
+MAT 272 2W1 SP 17.course	MAT 272
+Cryptography Spring 2017, Langley.course	Cryptography Spring 2017
+ENSP-202-Spring-2017.course	ENSP-202-SP2017
+APM 485_Spring 2017.course	Differential Equations Course
+Econ324.course	Corporate
+-->
 
 ### Fall 2016
 
