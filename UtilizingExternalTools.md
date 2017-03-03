@@ -88,7 +88,7 @@ type "alt-u" for undo:
 Note that undo is also available by default through other key bindings, like C-x u and C-/. (Execute "M-x where-is undo".) So there are other options available.
 
 
-### < a name="convert-R-markdown-to-PDF"/> How do I convert R markdown to a PDF file in SageMathCloud?
+### <a name="convert-R-markdown-to-PDF"/> How do I convert R markdown to a PDF file in SageMathCloud?
 
 Run ```knit``` in R and ```pandoc``` as a shell command.
 
