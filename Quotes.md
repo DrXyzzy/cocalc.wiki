@@ -1,8 +1,8 @@
->  TensorFlow is a fast moving target. But it is a really incredible library--amazing what all you can do with it.  Thanks for getting [it installed in SageMathCloud] so quickly.  SMC continues to be a fantastic means of engaging students without all the tech hassles and license nightmares. 
+> I'm using the SMC video chat function to hold "virtual office hours" for my Arizona Winter School project group. I like the fact that the participants can come and go as they please, which might be possible with Google Hangouts but I haven't figured out how. Also, the quality of the audio/video is surprisingly good (I was on from work, where I have excellent bandwidth, but some of the others were on from home and it didn't seem to hurt)."
 
-Thanks again!
+- Kiran Kedlaya, UC San Diego
 
-Jeff
+>  "TensorFlow is a fast moving target. But it is a really incredible library--amazing what all you can do with it.  Thanks for getting [it installed in SageMathCloud] so quickly.  SMC continues to be a fantastic means of engaging students without all the tech hassles and license nightmares.  Thanks again!"
 
 - Jeff Randall Knisley, Professor and Computational Applied Mathematics Advisor, East Tennessee State University
 
