@@ -1,10 +1,10 @@
-# Jupyter and Sage on SageMathCloud
+# Jupyter and Sage on CoCalc
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
 
 #### Two Ways of Using Jupyter Processes:
 
-SageMathCloud lets you use back-end Jupyter processes, or _kernels_, such as the languages Python and R, from both Jupyter notebooks and Sage worksheets.
+CoCalc lets you use back-end Jupyter processes, or _kernels_, such as the languages Python and R, from both Jupyter notebooks and Sage worksheets.
 
 Note: Running Jupyter kernels from a Sage Worksheet is also known as "the Sage worksheet Jupyter bridge."
 
@@ -57,7 +57,7 @@ In project settings, restart your project server (just to be sure), then make su
 
 ### <a name="cite2c" /> Question: I want to install the cite2c Jupyter extension, so I can use  Zotero
 
-**Note:** Due to some unfriendly users launching attacks from SageMathCloud, you must [pay to enable](https://cloud.sagemath.com/policies/pricing.html) internet access from within your project in order to access online resources like GitHub.
+**Note:** Due to some unfriendly users launching attacks from CoCalc, you must [pay to enable](https://cloud.sagemath.com/policies/pricing.html) internet access from within your project in order to access online resources like GitHub.
 
 Do the following in a terminal:
 

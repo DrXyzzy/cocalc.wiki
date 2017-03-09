@@ -1,10 +1,10 @@
-# Tips for using more than one SageMathCloud account
+# Tips for using more than one CoCalc account
 
-If you have more than one SageMathCloud account, sometimes you might have problems when logged into both accounts simultaneously.
+If you have more than one CoCalc account, sometimes you might have problems when logged into both accounts simultaneously.
 
-The key fact is that you should not attempt to use two different sagemath.com accounts simultaneously, from the same browser. The cookies will interfere with each other. However, both Firefox and Chrome allow for two or more identities at once, where each identity has a distinct set (cookie jar?) of cookies. That approach works very well with SageMathCloud.
+The key fact is that you should not attempt to use two different sagemath.com accounts simultaneously, from the same browser. The cookies will interfere with each other. However, both Firefox and Chrome allow for two or more identities at once, where each identity has a distinct set (cookie jar?) of cookies. That approach works very well with CoCalc.
 
-By the way, an easier way to say "Support for using more than one SageMathCloud account simultaneously" is "multiple identity support."
+By the way, an easier way to say "Support for using more than one CoCalc account simultaneously" is "multiple identity support."
 
 ### What Can go Wrong?
 
@@ -16,7 +16,7 @@ For example, you might see the error message "Opening `'filename'` publically no
 
 Make sure you close all sagemath.com windows in a given browser, log out of sagemath.com entirely, and then log in again with the account that you want to use.
 
-### For Beginners, who wish to use more than one SageMathCloud account:
+### For Beginners, who wish to use more than one CoCalc account:
 
 There are some easy ways to do this. For example, you might use one account in one browser, like FireFox, and the other account in a different browser, perhaps Google Chrome.
 
@@ -26,7 +26,7 @@ Similarly, within Google Chrome alone, you can have one account in a normal wind
 
 If you have both Firefox and Google Chrome on the same machine, you can use four accounts simultaneously this way!
 
-### For Advanced Users, who wish to use more than one SageMathCloud account:
+### For Advanced Users, who wish to use more than one CoCalc account:
 
 Google Chrome refers to having multiple identities as "multiple people." Here is a link to some [Google Chrome Support Pages](https://support.google.com/chrome/answer/2364824?hl=en) that discuss this.
 

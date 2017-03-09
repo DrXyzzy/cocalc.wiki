@@ -1,10 +1,10 @@
 Link should (if possible) point to the (public) course page and indicate, *what*, *who* and *where* is taught.
 
-## SageMathCloud in Teaching
+## CoCalc in Teaching
 
 (Either used directly for teaching or mentioned to be helpful/supplemental)
 
-Please add your own course if you are using SageMathCloud, or send us an email at help@sagemath.com and we'll do it for you.
+Please add your own course if you are using CoCalc, or send us an email at help@sagemath.com and we'll do it for you.
 
 ### Winter/Spring 2017
 
@@ -102,7 +102,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 1. [Math 259: Calculus]() - [Jeffrey Wand](https://sites.google.com/a/ucr.edu/jeffrey-wand-home-page/) - Gonzaga Univ
 1. [MTH 270/395: Topics in Data Science](http://www.math.rochester.edu/people/grads/kotok/) - Malcolm Kotok - Univ Rochester
 1. [MTH 437: Algebra II](http://www.math.rochester.edu/courses/current/437/homework/) - Douglas Haessig - Univ Rochester
-1. [MATH 4530-100 (4216): Statistical Computing](http://www.ohio.edu/people/mohlenka/20162/4530-5530/) - Martin J. Mohlenkamp - Ohio University: "We will do our computations in SageMathCloud using the language R."
+1. [MATH 4530-100 (4216): Statistical Computing](http://www.ohio.edu/people/mohlenka/20162/4530-5530/) - Martin J. Mohlenkamp - Ohio University: "We will do our computations in CoCalc using the language R."
 1. [Math 150: Linear Algebra](http://math.mercyhurst.edu/~lwilliams/index.html) - Lauren Kelly Williams - Mercyhurst Univ
 1. [Math 422: Introduction to Number Theory](http://public.csusm.edu/ssharif/422/PythonTutorial.pdf) - [Shahed Sharif](http://public.csusm.edu/ssharif/) - Cal State University San Marcos
 1. [G4079: Nonlinear Option Pricing](http://www.columbia.edu/cu/bulletin/uwb/subj/MATH/G4079-20161-001/) - [Sylvain Corlay](http://www.proba.jussieu.fr/pageperso/corlay/) - Columbia Univ
@@ -151,7 +151,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 1. [Math 2803: Number Theory and Cryptography](http://www.math2803.gatech.edu/wp-content/uploads/Math2803Syllabus2015.pdf) - Matt Baker - Georgia Tech
 1. [MA1003: Computing for mathematics](http://vknight.org/Computing_for_mathematics/) - Vince Knight - Cardiff University
 1. PHYS-335: Applied Optics and Photonics - Todd Zimmerman - University of Wisconsin-Stout
-1. [MATH431: Linear Algebra in SageMathCloud](https://blogs.uoregon.edu/math341fa15lipshitz/) - Robert Lipshitz - Oregon
+1. [MATH431: Linear Algebra in CoCalc](https://blogs.uoregon.edu/math341fa15lipshitz/) - Robert Lipshitz - Oregon
 1. [Mathematics Fundamentals](https://plus.google.com/109559065456893224383/posts) - Killian O'Brien - Manchester Metropolitan University, UK
 1. [Bioinformatics](http://genmic.unipv.eu/site/en/home/teaching/articolo80004907.html#BIOINFORMATICA) - Luca Beltrame and Fiorenzo Peverali, Università degli Studi di Pavia, Italy
 1. Linear Algebra - MAT 372 - Joe Fields, Southern Connecticut State University
@@ -248,7 +248,7 @@ Ruth Vanderpool](http://faculty.washington.edu/rvanderp/index.html) - UW Tacoma,
 1. [Calculus III - James M. Hammer, III  - Auburn University, AL](http://auburn.edu/~jmh0036/CurrentlyTeaching/F2014CalculusIII/)
 1. [MATH 265: Differential Equations & Linear Algebra - California State Univ Monterey Bay](http://math.otterlabs.org/math265/files/math265_sagecloudv01.pdf)
 1. [Computerorientierte Mathematik - Prof. Dr. Thomas Gerstner - Göthe Universität, Frankfurt, DE](http://www.uni-frankfurt.de/52690414/ECM_Blatt3.pdf)
-1. [Computing for Mathematics - Vincent Knight - Cardiff University](http://drvinceknight.github.io/Computing_for_mathematics/) - *My 150+ students are now actively using SMC.  This time last year I was running around in a panicked state rebooting servers and various other things as our local Sage Mathematical Software System server kept crashing. This year it's been completely painless with all the students using SageMathCloud.  Even had the opportunity to teach some markdown to some students and also heard of a group of 3 who were collaboratively writing revision notes using a shared +IPython notebook. Great tool.*
+1. [Computing for Mathematics - Vincent Knight - Cardiff University](http://drvinceknight.github.io/Computing_for_mathematics/) - *My 150+ students are now actively using SMC.  This time last year I was running around in a panicked state rebooting servers and various other things as our local Sage Mathematical Software System server kept crashing. This year it's been completely painless with all the students using CoCalc.  Even had the opportunity to teach some markdown to some students and also heard of a group of 3 who were collaboratively writing revision notes using a shared +IPython notebook. Great tool.*
 1. [Applied Number Theory & Cryptography - M 343 L - Felipe Voloch - University of Texas](https://www.ma.utexas.edu/users/voloch/343L-14.html)
 1. [Linear Algebra - Math 2500 - Theron J Hitchman - University of Northern Iowa](http://theronhitchman.github.io/linear-algebra/syllabus/)
 1. [MAT 215, Lineer Cebir - Özer Öztürk - Mimar Sinan Güzel Sanatlar Üniversitesi](http://mat.msgsu.edu.tr/~ozer/215.html)

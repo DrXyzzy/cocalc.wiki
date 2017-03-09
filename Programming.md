@@ -1,6 +1,6 @@
-# Programming Software from SageMathCloud
+# Programming Software from CoCalc
 
-This FAQ is all about programming your own software (C, R, Fortran, Java, Octave, etc...) from SageMathCloud. A highly related page is the FAQ for [Utilizing External Tools from SageMathCloud](UtilizingExternalTools).
+This FAQ is all about programming your own software (C, R, Fortran, Java, Octave, etc...) from CoCalc. A highly related page is the FAQ for [Utilizing External Tools from CoCalc](UtilizingExternalTools).
 There is also a separate page for [Sage and Jupyter](sagejupyter).
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
@@ -13,7 +13,7 @@ There is also a separate page for [Sage and Jupyter](sagejupyter).
 * [I would like to use Octave](#octave)
 * [I would like to use Julia in a Sage Worksheet](#useJulia)
 * [How do I trim output, to protect against infinite loops?](#no_infinite_loop)
-* [How do I use the PostgreSQL database?](Using-PostgreSQL-in-SageMathCloud)
+* [How do I use the PostgreSQL database?](Using-PostgreSQL-in-CoCalc)
 
 * Stuff about Python
      * [I want to install Python3 and use it as my default.](#python3)
@@ -38,20 +38,20 @@ There is also a separate page for [Sage and Jupyter](sagejupyter).
 
 * [I would like that all of my worksheets know where to find a given module that I write or install](#own-module)
 
-* [How can I tell if my code is running in a SageMathCloud Worksheet (a sagews file)?](#sagews-var)
+* [How can I tell if my code is running in a CoCalc Worksheet (a sagews file)?](#sagews-var)
 
-* [How do I access functionality specific to SageMathCloud Worksheets (sagews files)?](#sagews-functions)
+* [How do I access functionality specific to CoCalc Worksheets (sagews files)?](#sagews-functions)
 
 * [I want to run Sage locally, on my own machine. How do I do that?](#local-sage)
 
-* [I want to use my own custom built Sage binaries on SageMathCloud.](#own-sage-binary)
+* [I want to use my own custom built Sage binaries on CoCalc.](#own-sage-binary)
 
 * [I want to use my own custom built-from-source copy of Sage. (Warning: this takes hours.)](#own-sage)
 
-* [How do I install some software into my own **"Anaconda"** environment in SageMathCloud?](#anaconda-sage)
+* [How do I install some software into my own **"Anaconda"** environment in CoCalc?](#anaconda-sage)
 
 * Large-Scale Scientific Computations:
-  * [I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?](#limits)
+  * [I want to start long-running numerically intensive computations on CoCalc.  What are the current limitations?](#limits)
   * [I need some scratch space](#scratch)
   * [Will my code keep running if I disconnect? Even if my computer is put to sleep? Or do I need to have a machine open in order for the process to run?](#kill-on-disconnect)
   * [What is an "idle timeout?"](#idle-timeout)
@@ -75,7 +75,7 @@ There is also a separate page for [Sage and Jupyter](sagejupyter).
 #include<stdio.h>
 int main(void) {
     printf("Hello World\n");
-    printf("this is SageMathCloud!\n");
+    printf("this is CoCalc!\n");
 }
 ```
 
@@ -132,7 +132,7 @@ You might also find this useful: https://github.com/sagemath/cloud/issues/97
 
 ### <a name="no_infinite_loop"/> Question: How do I adjust the output cut-offs, for example, to protect against infinite loops?
 
-It is an extremely common programming mistake to write an infinite loop, particularly when first learning about loops. Because SageMathCloud assumes an experienced programmer, the "cutoff limits" are set rather high. Users new to programming might want to set that limit lower, so that their screen isn't overflowing with repeated lines in the event that they inadvertently code up an infinite loop. (By the way, this works *in all languages*, not just Sage, e.g. R, C, FORTRAN, whatever you'd like.)
+It is an extremely common programming mistake to write an infinite loop, particularly when first learning about loops. Because CoCalc assumes an experienced programmer, the "cutoff limits" are set rather high. Users new to programming might want to set that limit lower, so that their screen isn't overflowing with repeated lines in the event that they inadvertently code up an infinite loop. (By the way, this works *in all languages*, not just Sage, e.g. R, C, FORTRAN, whatever you'd like.)
 
 You can type
 ```
@@ -184,7 +184,7 @@ By default, Sage parses the input commands and replaces some elements with its o
 
 ### <a name="pip"/> Question: How can I install Python packages from [PyPi](https://pypi.python.org/pypi)  using pip?
 
-WARNING: Due to people launching attacks from SageMathCloud, using `pip install --user` will not work unless you [pay to enable](https://cloud.sagemath.com/policies/pricing.html) network access for your project.
+WARNING: Due to people launching attacks from CoCalc, using `pip install --user` will not work unless you [pay to enable](https://cloud.sagemath.com/policies/pricing.html) network access for your project.
 
 Let's suppose the package is called `ggplot`.  Create a new Terminal in a project (+New-->Terminal) and type
 
@@ -300,7 +300,7 @@ Seeing a list of alternative words (correct spellings) isn't supported directly 
 
 ### <a name="latex-multidocument"/> Question: How can I properly work with multi-document LaTeX projects?
 
-Suppose, your LaTeX project is composed of one `master.tex` file and several `chapter-1.tex`, `chapter-2.tex`, etc. SageMathCloud's LaTeX editor only knows about the currently opened file, and using `\import{}` doesn't work, because the `chapter-*.tex` parts are not proper documents.
+Suppose, your LaTeX project is composed of one `master.tex` file and several `chapter-1.tex`, `chapter-2.tex`, etc. CoCalc's LaTeX editor only knows about the currently opened file, and using `\import{}` doesn't work, because the `chapter-*.tex` parts are not proper documents.
 
 To solve this, **use the [subfiles](http://www.ctan.org/tex-archive/macros/latex/contrib/subfiles) package** instead. It does not only collect the partial documents into one, but also extracts the preamble of the `master.tex` file for each `chapter-*.tex` in order to create valid subdocuments.
 
@@ -379,11 +379,11 @@ That is, one installs a module with "sage -python setup.py install --user" and i
 
 This is location is searched automatically by Sage's Python without any intervention on the part of the user.  (However, I did have to restart the worksheet server to access newly installed modules from a worksheet.)  One can also put modules into the user's site-packages by hand and Sage will find them.
 
-### <a name="sagews-var"/> Question: How can I tell if my code is running in a SageMathCloud Worksheet (a sagews file)?
+### <a name="sagews-var"/> Question: How can I tell if my code is running in a CoCalc Worksheet (a sagews file)?
 
-If your code is running in a SageMathCloud worksheet, then the global variable `__SAGEWS__` will be defined.
+If your code is running in a CoCalc worksheet, then the global variable `__SAGEWS__` will be defined.
 
-### <a name="sagews-functions"/> Question: How do I access functionality specific to SageMathCloud worksheets (sagews files)?
+### <a name="sagews-functions"/> Question: How do I access functionality specific to CoCalc worksheets (sagews files)?
 
 Type `salvus.[tab key]`.
 
@@ -393,7 +393,7 @@ There is a lovely tutorial on the web to help you do exactly that:
 
 <http://doc.sagemath.org/html/en/installation/index.html>
 
-### <a name="own-sage-binary"/> Question: I want to use my own custom built Sage binaries on SageMathCloud
+### <a name="own-sage-binary"/> Question: I want to use my own custom built Sage binaries on CoCalc
 
 See the instructions, immediately below, on using a custom built-from-scratch copy of Sage. Just substitute your own tar.gz file for the official build of Sage.
 
@@ -405,7 +405,7 @@ To build, do the following in your terminal (no need to worry about screen or tm
 
     tar xvf sage-6.10.tar.gz && cd sage-6.10 && make
 
-**WARNING:** Building can easily take more than 2 hours. By default SageMathCloud projects have an idle timeout that is smaller. (See [What is an "idle timeout?"](#idle-timeout).) If you aren't editing files in the project, your build will get killed part of the way through.   If you're doing legit Sage development, email THE LINK TO YOUR PROJECT to help@sagemath.com and we will increase the idle timeout, disk space, RAM, etc, so you can contribute to Sage.
+**WARNING:** Building can easily take more than 2 hours. By default CoCalc projects have an idle timeout that is smaller. (See [What is an "idle timeout?"](#idle-timeout).) If you aren't editing files in the project, your build will get killed part of the way through.   If you're doing legit Sage development, email THE LINK TO YOUR PROJECT to help@sagemath.com and we will increase the idle timeout, disk space, RAM, etc, so you can contribute to Sage.
 
 After doing that, do something like this in the terminal:
 
@@ -425,7 +425,7 @@ If you want to do Sage development see <http://mathandhats.blogspot.com/2014/06/
 
 and fix whatever error you see.      Also look at log files in `~/.smc/sage_server/`
 
-### <a name="anaconda-sage"/> Question: How do I install some software into my own **"Anaconda"** environment in SageMathCloud?
+### <a name="anaconda-sage"/> Question: How do I install some software into my own **"Anaconda"** environment in CoCalc?
 
 The task below is to create a custom Anaconda overlay environment called `myconda` and, just for the sake of explanation,
 
@@ -467,7 +467,7 @@ Successfully installed plotly requests six pytz
 
 Note, that since I'm still in my own "myconda" overlay environment, the `--user` switch in `pip install` wasn't necessary. (Otherwise, it would be necessary.)
 
-### <a name="limits"/>Question: I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?
+### <a name="limits"/>Question: I want to start long-running numerically intensive computations on CoCalc.  What are the current limitations?
 
 Open your project and click on Settings.  The default limitations are listed under "Quotas" in the lower left.  These can be raised, as mentioned there.  Notes:
 

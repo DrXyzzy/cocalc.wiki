@@ -60,5 +60,5 @@ It seems to be a shame for students to go through a great deal of effort to lear
 
 Unlike Maple and Mathematica, which have their own unique programming languages, Sage uses Python. The computer language Python is one of the most widely used programming languages in industry. (Ranked #3 in [this article](http://spectrum.ieee.org/computing/software/the-2016-top-programming-languages) published in IEEE Spectrum.)
 
-Moreover, the cost of Mathematica or Maple is enormous in comparison to the cost of using Sage. Large parts of Sage are free, and [SageMathCloud](https://cloud.sagemath.com) is extremely inexpensive.
+Moreover, the cost of Mathematica or Maple is enormous in comparison to the cost of using Sage. Large parts of Sage are free, and [CoCalc](https://cloud.sagemath.com) is extremely inexpensive.
 

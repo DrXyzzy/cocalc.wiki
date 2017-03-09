@@ -1,11 +1,11 @@
-# Debugging connectivity issues in SageMathCloud
+# Debugging connectivity issues in CoCalc
 
-There are numerous reasons why you could experience a problematic connection when accessing [SageMathCloud](https://cloud.sagemath.com).
+There are numerous reasons why you could experience a problematic connection when accessing [CoCalc](https://cloud.sagemath.com).
 
 This FAQ/Help page consists of
 * The 8-Step Process for Debugging Connectivity
 * Question: [I don't see any icons, but everything else works.](#no-icons)
-* Question: [I can access some of my files/projects in my SageMathCloud account but not others in that same account. What's wrong?](#some-files-not-others)
+* Question: [I can access some of my files/projects in my CoCalc account but not others in that same account. What's wrong?](#some-files-not-others)
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
 
@@ -15,7 +15,7 @@ Below are some ideas on what to check to diagnose the problem on your side, and 
 
 ### Step 1: Double check if are you connected at all.
 
-Look in the upper-right hand corner of any SageMathCloud web page. You will see there the "wifi symbol" and to the right of it, a number of milliseconds (e.g. 43 ms). This means that you are connected to SageMathCloud, with a latency of 43 ms. (For those unfamiliar with the idea of latency, after your computer sends some data packet, it will take 43 ms to arrive at the SageMathCloud server.)
+Look in the upper-right hand corner of any CoCalc web page. You will see there the "wifi symbol" and to the right of it, a number of milliseconds (e.g. 43 ms). This means that you are connected to CoCalc, with a latency of 43 ms. (For those unfamiliar with the idea of latency, after your computer sends some data packet, it will take 43 ms to arrive at the CoCalc server.)
 
 Many times, it can happen that your internet connection is cut off. For example, in a cafe or coffee shop, the internet access may be shutdown during peak hours. Alternatively, in a residence, a roommate might have inadverently unplugged the wireless router. When this happens, the wifi symbol and the latency indicator will be replaced by a red rectangle with the word "disconnected." If you restore your wireless connection, then you'll see a yellow rectangle with the word "connecting..." 
 
@@ -23,57 +23,57 @@ Once a broken connection is re-established, your files will be saved and everyth
 
 ### Step 2: Do you have tons of tabs open?
 
-Some power users will have several tabs of SageMathCloud open
+Some power users will have several tabs of CoCalc open
 simultaneously, which is fine. However, having too many open tabs of
-SageMathCloud causes high memory usage by your web browser, which might
+CoCalc causes high memory usage by your web browser, which might
 make your browser stall. After closing a few tabs, reloading the tab that
 you are currently working on (just like you might reload any other web page)
 will clean that process and possibly free up some memory.
 
 Alternatively, you might have other tabs that are completely unrelated to
-SageMathCloud. It is possible that these tabs might be using up a great deal
+CoCalc. It is possible that these tabs might be using up a great deal
 of memory in your web browser, particularly if they contain advertisements.
 This can ruin the performance of your web browser, including the tab or tabs
-with SageMathCloud. Using Firefox with the plugin AdBlockerPlus can mitigate
+with CoCalc. Using Firefox with the plugin AdBlockerPlus can mitigate
 this problem.
 
 If you are using Google Chrome, you can see cpu and memory usage for each
 and every tab in the [Google Task Manager](
 https://www.google.com/search?q=chrome+task+manager&rlz=1C5CHFA_enUS691US691&oq=chrome+task+ma&aqs=chrome.0.0j69i57j0l4.1898j0j7&sourceid=chrome&ie=UTF-8
-). This way, you can see which tabs are memory hogs (whether they are SageMathCloud
+). This way, you can see which tabs are memory hogs (whether they are CoCalc
 or something else) and decide for yourself if you wish to close them.
 
 ### Step 3: Is your browser (or an intermediate server) attempting to cache too much?
 
-The symptom for this malady is if you can load the page but it keeps timing out, or if it doesn't load up properly. If you are experiencing those symptoms, then either old copies of the page that you are working on are cached on some server, between yourself and the SageMathCloud server, or perhaps your browser is caching them locally.
+The symptom for this malady is if you can load the page but it keeps timing out, or if it doesn't load up properly. If you are experiencing those symptoms, then either old copies of the page that you are working on are cached on some server, between yourself and the CoCalc server, or perhaps your browser is caching them locally.
 
 In this situation, the fix is easy. Just **reload the website with the Shift-key held down** (that tells the browser to ignore your local cache), or clean your browser's cache directly via its interface.
 
-Browser caches are an important way of speeding up your internet connection. However, the methods and strategies that work for static web content and relatively straightforward websites do not always work well for sophisticated and complex systems like SageMathCloud. For example, hotels often have aggressive cache servers, because a large portion of their guests will access the same handful of websites (e.g. to check the weather, get navigation, or print boarding passes.)
+Browser caches are an important way of speeding up your internet connection. However, the methods and strategies that work for static web content and relatively straightforward websites do not always work well for sophisticated and complex systems like CoCalc. For example, hotels often have aggressive cache servers, because a large portion of their guests will access the same handful of websites (e.g. to check the weather, get navigation, or print boarding passes.)
 
 ### Step 4: Does the problem relate to stale cookies?
 
-This situation can happen to users who are attempting to use two different SageMathCloud accounts, even if they are not attempting to do so simultaneously. We have an [entire page](RevisedVersionTipsForMoreThanOneAccount) devoted to strategies to make it easy to painlessly operate with multiple SageMathCloud accounts.
+This situation can happen to users who are attempting to use two different CoCalc accounts, even if they are not attempting to do so simultaneously. We have an [entire page](RevisedVersionTipsForMoreThanOneAccount) devoted to strategies to make it easy to painlessly operate with multiple CoCalc accounts.
 
-For a quick fix, try to connect to SageMathCloud by opening up a "new private browsing window" or "new incognito window." While inside those special windows, your old cookies will not be active and any new cookies you are given will not affect the main browser.
+For a quick fix, try to connect to CoCalc by opening up a "new private browsing window" or "new incognito window." While inside those special windows, your old cookies will not be active and any new cookies you are given will not affect the main browser.
 
 ### Step 5: Have you installed some browser extensions (sometimes called "add on"s)?
 
-Another source of problems are **installed browser extensions**. Extensions might inject JavaScript code into the website. In such a situation, it is likely that the injected code does not play along well with the JavaScript code of SageMathCloud. 
+Another source of problems are **installed browser extensions**. Extensions might inject JavaScript code into the website. In such a situation, it is likely that the injected code does not play along well with the JavaScript code of CoCalc. 
 
 With Google Chrome, you can go to the Settings and disable some. Alternatively, you can run Google Chrome with the command-line switch `--disable-extensions`. Incidentally, extensions are disabled in "incognito mode", so "Step 3" above should have taken care of this.
 
 In Firefox, it is very easy to [disable add-ons](https://support.mozilla.org/en-US/kb/disable-or-remove-add-ons) by clicking on that link.
 
-### Step 6: Are the SageMathCloud servers down?
+### Step 6: Are the CoCalc servers down?
 
-This is extremely unlikely. One of the advantages of cloud computing is that if a server goes down, then you can automatically be reconnected to some other server. Since SageMathCloud always has extra capacity, it is difficult to imagine something going wrong, though there were isolated cases in the early days of SageMathCloud.
+This is extremely unlikely. One of the advantages of cloud computing is that if a server goes down, then you can automatically be reconnected to some other server. Since CoCalc always has extra capacity, it is difficult to imagine something going wrong, though there were isolated cases in the early days of CoCalc.
 
 This webpage will show you a bit of technical information about the running servers, but it is not very human-readable.
 
 https://cloud.sagemath.com/stats
 
-However, if that link were to time out, or if there is nothing to see, then there is a problem with either your internet connectivity or the SageMathCloud website. If your browser tells you about any issues while loading that link, then the problem is likely to be on your end.
+However, if that link were to time out, or if there is nothing to see, then there is a problem with either your internet connectivity or the CoCalc website. If your browser tells you about any issues while loading that link, then the problem is likely to be on your end.
 
 ### Step 7: Is your computer infected with malware?
 
@@ -97,11 +97,11 @@ You are most likely using a customized font or an extension to customize fonts v
 
 The best solution is to disable the extension, in your browser.
 
-### <a name="some-files-not-others"/>Question: I can access some of my files/projects in my SageMathCloud account but not others in that same account. What's wrong?
+### <a name="some-files-not-others"/>Question: I can access some of my files/projects in my CoCalc account but not others in that same account. What's wrong?
 
-Sometimes this can happen if you are using multiple SageMathCloud accounts in the same browser. This can happen even if you are not using two different accounts simultaneously.
+Sometimes this can happen if you are using multiple CoCalc accounts in the same browser. This can happen even if you are not using two different accounts simultaneously.
 
-We have a short help page, [Tips for using more than one SageMathCloud account](TipsForMoreThanOneAccount) which discusses this. The suggestions there will make it work very smoothly for you.
+We have a short help page, [Tips for using more than one CoCalc account](TipsForMoreThanOneAccount) which discusses this. The suggestions there will make it work very smoothly for you.
 
 -------
 

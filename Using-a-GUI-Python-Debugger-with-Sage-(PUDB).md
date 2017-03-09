@@ -30,9 +30,9 @@ Then PUDB can be run on our sample test script from above by typing `sage-debug 
 * [PuDB, a better Python debugger](https://asmeurersympy.wordpress.com/2010/06/04/pudb-a-better-python-debugger/)
 * [Hacking PuDB: Now an even better Python debugger](https://asmeurersympy.wordpress.com/2011/08/08/hacking-pudb-now-an-even-better-python-debugger/)
 
-## On SageMathCloud
+## On CoCalc
 
-SageMathCloud has PUDB pre-installed systemwide so it is possible to start up PUDB by typing the command `pudb myscript.py` (we notice that we can also call `import pudb` from within the Python source file itself). Note that the full sage command `sage -python -m pudb myscript.py` suggested in the previous install notes __does not__ work in the SMC terminal.
+CoCalc has PUDB pre-installed systemwide so it is possible to start up PUDB by typing the command `pudb myscript.py` (we notice that we can also call `import pudb` from within the Python source file itself). Note that the full sage command `sage -python -m pudb myscript.py` suggested in the previous install notes __does not__ work in the SMC terminal.
 
 # An Example Program
 **PhiPoly.py:**

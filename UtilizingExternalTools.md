@@ -1,7 +1,7 @@
-# Utilizing External Tools from SageMathCloud
+# Utilizing External Tools from CoCalc
 
-This FAQ is all about connecting SageMathCloud to external resources.
-A highly related page is the FAQ for [Programming Software in SageMathCloud](Programming), with information about C, R, Fortran, Java, Octave, *et cetera*. There is also a separate page for [Sage and Jupyter](sagejupyter.md).
+This FAQ is all about connecting CoCalc to external resources.
+A highly related page is the FAQ for [Programming Software in CoCalc](Programming), with information about C, R, Fortran, Java, Octave, *et cetera*. There is also a separate page for [Sage and Jupyter](sagejupyter.md).
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
 
@@ -11,14 +11,14 @@ A highly related page is the FAQ for [Programming Software in SageMathCloud](Pro
 * [I would like to push and pull from github using ssh.](#ssh-github)
 * [I would like to edit files (with sync) that are on some remote server that I have ssh access to](#sshfs)
 * [I would like to use Emacs in a Terminal on Chrome](#emacs-on-chrome)
-* [How do I convert R markdown to a PDF file in SageMathCloud?](#convert-R-markdown-to-PDF)
+* [How do I convert R markdown to a PDF file in CoCalc?](#convert-R-markdown-to-PDF)
 * [I created an HTML form in .sagews file using HTML, CSS and JS. How can I connect my form with my Python code?](#worksheet-execute-code)
 * [I would like to use a customized version of FriCAS in a worksheet](#fricas)
 * [Is Scilab broken?](#scilab)
 * [How can I use the fish shell with correctly working Home/End keys?](#fishshell)
 * Sage and vim
    * [I'm using the vim pentadactyl plugin, and the editor isn't working.](#pentadactyl)
-   * [My vim key bindings aren't working in SageMathCloud!](#vimium)
+   * [My vim key bindings aren't working in CoCalc!](#vimium)
 * [I want to XXX, but I don't see XXX above](#fundamental-theorem)
 
 ### <a name="ssh" /> Question: I would like to ssh into my project.
@@ -28,13 +28,13 @@ This is explained on the page "All about Projects."
 
 ### <a name="dropbox"/>Question: How can I sync my files with Dropbox or Google Drive?
 
-It is currently **not** possible to sync files in a SageMathCloud project with either Dropbox or Google Drive.
+It is currently **not** possible to sync files in a CoCalc project with either Dropbox or Google Drive.
 
 ### <a name="ssh-github" /> Question: I would like to push and pull from github using ssh.
 
-First, despite the fact that you are accessing SageMathCloud through the internet, you are actually working in a highly restricted environment. Processes running inside a free project are not allowed to directly access the internet. (We do not allow such access for free users, since when we did, malicious users launched attacks on other computers from SageMathCloud.) Enable internet access by adding the "internet access" quota.  See  https://cloud.sagemath.com/policies/pricing.html
+First, despite the fact that you are accessing CoCalc through the internet, you are actually working in a highly restricted environment. Processes running inside a free project are not allowed to directly access the internet. (We do not allow such access for free users, since when we did, malicious users launched attacks on other computers from CoCalc.) Enable internet access by adding the "internet access" quota.  See  https://cloud.sagemath.com/policies/pricing.html
 
-Once you have enabled network access for your project, to use ssh from SageMathCloud to connect to github you need to create an ssh key and explicitly allow that account/key access to github.
+Once you have enabled network access for your project, to use ssh from CoCalc to connect to github you need to create an ssh key and explicitly allow that account/key access to github.
 
 1. Make a terminal:  "+New --> Terminal"
 
@@ -44,7 +44,7 @@ Once you have enabled network access for your project, to use ssh from SageMathC
 
 ### <a name="sshfs"/>Question: I would like to edit files (with sync) or manipulate data files that are on some remote server that I have ssh access to
 
-**WARNING:** The following will only work if your project has outgoing network access, i.e., it says "Network access: true" under project settings.  (Outgoing network access is blocked by default due to people using SageMathCloud as a platform to attack other computers.  Please [sign up for a membership](https://cloud.sagemath.com/policies/pricing.html) in order to get network access.)
+**WARNING:** The following will only work if your project has outgoing network access, i.e., it says "Network access: true" under project settings.  (Outgoing network access is blocked by default due to people using CoCalc as a platform to attack other computers.  Please [sign up for a membership](https://cloud.sagemath.com/policies/pricing.html) in order to get network access.)
 
 Suppose you have an account on some computer that you can ssh to, e.g, so this works for you:
 
@@ -70,7 +70,7 @@ to unmount foo.   Whenever the project server is restarted, foo/ will also be un
 Chrome absolutely doesn't allow normal web applications to intercept certain keystrokes, which
 makes Emacs-in-a-terminal painful on some operating systems (esp. Linux/Windows).   E.g., Ctrl-N brings up a new window, instead of going
 to the next line!   (It is possible to eventually get around this by creating a Chrome extension,
-but I haven't done this yet.)   In the meantime, you can [install the SageMathCloud
+but I haven't done this yet.)   In the meantime, you can [install the CoCalc
 chrome app](https://chrome.google.com/webstore/detail/the-sagemath-cloud/eocdndagganmilahaiclppjigemcinmb) from the app store or on Linux, type
 `google-chrome --app=https://cloud.sagemath.com`
 to local the website as an app (if you use chromium instead, type
@@ -88,7 +88,7 @@ type "alt-u" for undo:
 Note that undo is also available by default through other key bindings, like C-x u and C-/. (Execute "M-x where-is undo".) So there are other options available.
 
 
-### <a name="convert-R-markdown-to-PDF"/> How do I convert R markdown to a PDF file in SageMathCloud?
+### <a name="convert-R-markdown-to-PDF"/> How do I convert R markdown to a PDF file in CoCalc?
 
 Run ```knit``` in R and ```pandoc``` as a shell command.
 
@@ -112,7 +112,7 @@ Note: make sure that the R and the sh cells have the same working directory.
 
 To create a connection between your HTML form in a .sagews file created using HTML, CSS and JS, you need to use the `worksheet.execute_code()` function in your JS code.
 
-Because `worksheet.execute_code` isn't a standard JS function, but special SageMathCloud function, you need to load your JS code with `worksheet.execute_code()`.  In particular do NOT use
+Because `worksheet.execute_code` isn't a standard JS function, but special CoCalc function, you need to load your JS code with `worksheet.execute_code()`.  In particular do NOT use
 
 ```
 load('path/to/js/code.js')
@@ -200,9 +200,9 @@ Next time you launch this terminal, or restart it via `exit` and pressing the re
 
 ### <a name="pentadactyl"/> Question: I'm using the vim pentadactyl plugin, and the editor isn't working.
 
-The [Pentadactyl plugin](https://addons.mozilla.org/en-us/firefox/addon/pentadactyl/) is not compatible with the [Codemirror](http://codemirror.net/) editor in SageMathCloud.  You can disable Pentadactyl for a particular page, perhaps by pressing Control+Z.   SagemMathCloud has it's own Vim bindings for worksheets and editing files; to enable it, go to setting (click the gear by your name in the upper right), then select Vim next to Editor --> Bindings.
+The [Pentadactyl plugin](https://addons.mozilla.org/en-us/firefox/addon/pentadactyl/) is not compatible with the [Codemirror](http://codemirror.net/) editor in CoCalc.  You can disable Pentadactyl for a particular page, perhaps by pressing Control+Z.   SagemMathCloud has it's own Vim bindings for worksheets and editing files; to enable it, go to setting (click the gear by your name in the upper right), then select Vim next to Editor --> Bindings.
 
-### <a name="vimium"/> Question: My vim key bindings aren't working in SageMathCloud.
+### <a name="vimium"/> Question: My vim key bindings aren't working in CoCalc.
 
 If you have a browser extension that uses the vim keys it may intercept the 'Esc' character, preventing you from switching to command mode in SageMath Cloud.  Either remap 'Esc' to a different key for the browser extension or disable the extension on cloud.sagemath.com.
 

@@ -14,9 +14,9 @@ There are many built-in modes (e.g. Cython, GAP, Pari, R, Python, Markdown, HTML
 
 Alternatively, you can make any mode the default for all cells in the worksheet using `%default_mode <some_mode>`. Then all cells will be using that chosen mode. If you choose this approach, you may still explicitly use `%sage` for cells you want processed by the Sage interpreter (or `%foo` to explicitly switch to any non-default mode).
 
-There is [an entire section](sagews.md#mode-help) of the FAQ page [SageMathCloud Worksheet (and User Interface) Help](sagews) dedicated to questions about the built-in modes. It had 10 questions-and-answers in it as of July 28, 2016.
+There is [an entire section](sagews.md#mode-help) of the FAQ page [CoCalc Worksheet (and User Interface) Help](sagews) dedicated to questions about the built-in modes. It had 10 questions-and-answers in it as of July 28, 2016.
 
-## Is there a list of all currently supported % modes in SageMathCloud?
+## Is there a list of all currently supported % modes in CoCalc?
 
 You can view available built-in modes by selecting _Help > Mode commands_ in the Sage toolbar while cursor is in a sage cell. That will
 insert the line `print('\n'.join(modes()))` into the current cell.
@@ -140,7 +140,7 @@ Output:
 
 #### Example 4: Display Reverse Complement of Nucleotide Sequences
 
-This example uses [Biopython](http://biopython.org/wiki/Documentation), which is already installed on SageMathCloud.
+This example uses [Biopython](http://biopython.org/wiki/Documentation), which is already installed on CoCalc.
 
 Define the mode:
 ```
@@ -203,7 +203,7 @@ commands to be run on a remote server. The same session is used
 for all cells in the given mode.
 
 Notes:
-- The SageMathCloud project must have Internet access. This is an upgrade, only available to users with a paid subscription. (See also "[Why Should I Purchase a Subscription?"](Why-should-I-purchase-a-subscription?).)
+- The CoCalc project must have Internet access. This is an upgrade, only available to users with a paid subscription. (See also "[Why Should I Purchase a Subscription?"](Why-should-I-purchase-a-subscription?).)
 - Configure ssh public and private keys with empty passphrase.
 - Set _host_ and _user_ for the remote connection.
 - You may want to set _IdentityFile_ in your ~/.ssh/config file.

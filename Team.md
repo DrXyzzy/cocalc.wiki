@@ -1,6 +1,6 @@
-# The SageMathCloud Team
+# The CoCalc Team
 
-This page lists people who have significantly contributed to SageMathCloud.
+This page lists people who have significantly contributed to CoCalc.
 
 ## Current Active Developers
 

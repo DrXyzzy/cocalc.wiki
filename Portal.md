@@ -1,26 +1,26 @@
-# The SageMathCloud Portal
+# The CoCalc Portal
 
-Welcome to the SageMathCloud frequent questions page. The following pages contain answers to about 8-24 questions each. However, many users might find it easier to [search the entire help system](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis).
+Welcome to the CoCalc frequent questions page. The following pages contain answers to about 8-24 questions each. However, many users might find it easier to [search the entire help system](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis).
 
-* [Talks and Videos about SageMathCloud](TalksAndVideos)
+* [Talks and Videos about CoCalc](TalksAndVideos)
 
-* [Troubleshooting Connectivity issues in SageMathCloud](Troubleshooting)
+* [Troubleshooting Connectivity issues in CoCalc](Troubleshooting)
 
-* [SageMathCloud Worksheet (and User Interface) Help](sagews)
+* [CoCalc Worksheet (and User Interface) Help](sagews)
 
-* [SageMathCloud Mathematical Syntax Help](MathematicalSyntaxErrors)
+* [CoCalc Mathematical Syntax Help](MathematicalSyntaxErrors)
 
 * [All about Projects!](AllAboutProjects)
 
-* [Programming Software (C, R, Fortran, Java, Octave, etc...) from SageMathCloud](Programming)
+* [Programming Software (C, R, Fortran, Java, Octave, etc...) from CoCalc](Programming)
 
-* [Utilizing External Tools from SageMathCloud](UtilizingExternalTools)
+* [Utilizing External Tools from CoCalc](UtilizingExternalTools)
 
 * [Creating Custom "Mode Commands" in Sage Worksheets](sagews-custom-modes)
 
-* [Tips for Using more than one Account on SageMathCloud](TipsForMoreThanOneAccount)
+* [Tips for Using more than one Account on CoCalc](TipsForMoreThanOneAccount)
 
-* [Run SageMathCloud on your own computer!](https://github.com/sagemathinc/smc/blob/master/src/dev/docker/README.md)
+* [Run CoCalc on your own computer!](https://github.com/sagemathinc/smc/blob/master/src/dev/docker/README.md)
 
 * [Sage and Jupyter](sagejupyter)
 
@@ -43,7 +43,7 @@ These documents mostly focus on SageMath, the mathematical engine behind Sage wo
 
 * There are two large collections of handy tutorials for SageMath that [deal with undergraduate math courses](http://doc.sagemath.org/html/en/prep/index.html) as well as [mathematical research areas for advanced math courses](http://doc.sagemath.org/html/en/thematic_tutorials/index.html).
 
-* Mike Croucher has posted an [excellent tutorial about SageMathCloud's course management system](https://github.com/mikecroucher/SMC_tutorial/blob/master/README.md).
+* Mike Croucher has posted an [excellent tutorial about CoCalc's course management system](https://github.com/mikecroucher/SMC_tutorial/blob/master/README.md).
 
 * The enormous technical [SageMath Reference Manual](http://doc.sagemath.org/html/en/reference/index.html) is also on the web. Hint: the best way to use this document is with the "Quick Search" window in the lower-left hand corner.
 
@@ -55,9 +55,9 @@ These documents mostly focus on SageMath, the mathematical engine behind Sage wo
 
 * Users sometimes want to know [how to Install Sage on your personal computer](http://doc.sagemath.org/html/en/installation/index.html)
 
-* To learn more about doing math with Sage, but not necessarily in SageMathCloud only, there is *Sage for Undergraduates*, a book written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price.)
+* To learn more about doing math with Sage, but not necessarily in CoCalc only, there is *Sage for Undergraduates*, a book written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price.)
 
-[Homepage for the SageMathCloud wiki](Home)
+[Homepage for the CoCalc wiki](Home)
 ------------
 
 **Remember:** if you can't find the help that you need, then please email [help@sagemath.com](mailto://help@sagemath.com) because we'd love to hear from you. In your email, please include a link to any relevant projects and/or files.

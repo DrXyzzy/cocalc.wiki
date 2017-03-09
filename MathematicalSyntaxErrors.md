@@ -1,8 +1,8 @@
-# SageMathCloud: The Top Mathematical Syntax Errors in Sage
+# CoCalc: The Top Mathematical Syntax Errors in Sage
 
-This page is for help with the mathematical syntax used in Sage generally, and in particular inside [SageMathCloud](https://cloud.sagemath.com).
+This page is for help with the mathematical syntax used in Sage generally, and in particular inside [CoCalc](https://cloud.sagemath.com).
 There is a [highly related page](sagews)
-for working with and editing SageMathCloud worksheets,
+for working with and editing CoCalc worksheets,
 including help with the user-interface.
 
 **The Good News:** The 16--21 errors described here (depending on how you count) are easily responsible for over 95% of mistakes that I see students making in mid-level undergraduate math courses. (e.g. integral calculus, multi-variable calculus, differential equations, matrix algebra, discrete math, ...) In fact, the first five errors might be responsible for 80% just by themselves.
@@ -69,7 +69,7 @@ In defense of Sage, it should be noted that Java, C, C++, Python, FORTRAN, Pasca
 
 `implicit_multiplication(True)`
 
-at the start of a SageMathCloud session, then you will be in "implicit multiplication mode."
+at the start of a CoCalc session, then you will be in "implicit multiplication mode."
 
 Consider the following code:
 ```
@@ -80,7 +80,7 @@ plot( g, 2, 8, ymin=-30, ymax=30 )
 
 Note that the definition of $g$ above does not have an asterisk between the 3 and the first $x$ nor between the 2 and the second $x$. Because we are in "implicit multiplication mode," those two missing asterisks are forgiven.
 
-***Note about SageMathCell***: At this particular moment (July 6th, 2016) the `implicit_multiplication` trick will work in SageMathCloud, but not in SageMathCell.
+***Note about SageMathCell***: At this particular moment (July 6th, 2016) the `implicit_multiplication` trick will work in CoCalc, but not in SageMathCell.
 
 
 ## <a name="forget-declare" />2. Did you forget to declare a variable?
@@ -105,7 +105,7 @@ For stylistic reasons, some users like to declare $x$ anyway. They would
 therefore type `var("x y z")` in place of `var("y z")` because there is no impact in Sage to the redundant declaration of $x$. Of course, visually there is a difference---it treats $x$ in a more egalitarian way among $x$, $y$, and $z$. 
 
 Similar to the previous section, for users who find declaring variables to be 
-frustrating, there is a way out of the requirement. At the start of a SageMathCloud 
+frustrating, there is a way out of the requirement. At the start of a CoCalc 
 session or a Sage Cell Server window, typing 
 
 ` automatic_names(True) `
@@ -141,7 +141,7 @@ Matching parentheses can be tricky, and therefore some users can get frustrated 
 
 #### <a name="automatic-highlight" />4$\frac{1}{3}$. Automatic syntax highlighting
 
-This feature is better demonstrated by an example. With cut-and-paste, put the following code into a cell of a SageMathCloud worksheet.
+This feature is better demonstrated by an example. With cut-and-paste, put the following code into a cell of a CoCalc worksheet.
 
 ```
 f(x) = 1/(1 + 1/(3 + 1/(5 + 1/(7 + 1/(1 + 1/(3 + 1/(5 + 1/(7 + x))))))))
@@ -282,13 +282,13 @@ The best way to painlessly avoid this problem is to type `taylor?` which will br
 
 ## 8. <a name="disconnected" />Your internet connection has silently gone down
 
-Few things can be more frustrating than a computer program which has become unresponsive, especially if you're working on something important. Sometimes, if working in a coffee-shop or a hotel, your wifi access will expire. This cuts off your internet connection, and severs the link between your computer and SageMathCloud.
+Few things can be more frustrating than a computer program which has become unresponsive, especially if you're working on something important. Sometimes, if working in a coffee-shop or a hotel, your wifi access will expire. This cuts off your internet connection, and severs the link between your computer and CoCalc.
 
-SageMathCloud has a very handy feature. If you look in the upper-right corner of your web-browser window, you'll see a wifi-symbol, followed by a number, the unit "milliseconds" (abbreviated as "ms") and then a pair of diagonal arrows point at each other. Here's an example:
+CoCalc has a very handy feature. If you look in the upper-right corner of your web-browser window, you'll see a wifi-symbol, followed by a number, the unit "milliseconds" (abbreviated as "ms") and then a pair of diagonal arrows point at each other. Here's an example:
 
 <img src="Tiny_Screen_Shot.png">
 
-That means I have a good connection, and the latency is 66 milliseconds. In other words, a packet leaving SageMathCloud will arrive at my computer about 0.066 sec after it was sent. Alternatively, if my internet connection were to go down suddenly, I'd see something that looks like this:
+That means I have a good connection, and the latency is 66 milliseconds. In other words, a packet leaving CoCalc will arrive at my computer about 0.066 sec after it was sent. Alternatively, if my internet connection were to go down suddenly, I'd see something that looks like this:
 
 <img src="Disconnected_Screen_Shot.png">
 
@@ -421,7 +421,7 @@ If you're curious, the % sign in Python is used to look up entries in a data str
 
 There are times when Python and Sage simply insist that certain spots not contain a line break.
 
-If you are typing code from some printed page, given by an instructor, a collaborator, or from the book *Sage for Undergraduates*, you might run into another inconsistency. Namely, the width of this printed page, in characters, is vastly smaller than a SageMathCell cell or the screen of SageMathCloud. Therefore, there are times when one must break the line in print (to make the code fit on the page) but it might not always make sense to do so on the screen.
+If you are typing code from some printed page, given by an instructor, a collaborator, or from the book *Sage for Undergraduates*, you might run into another inconsistency. Namely, the width of this printed page, in characters, is vastly smaller than a SageMathCell cell or the screen of CoCalc. Therefore, there are times when one must break the line in print (to make the code fit on the page) but it might not always make sense to do so on the screen.
 
 Here is an example. The following code
 ```

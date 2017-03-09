@@ -1,10 +1,10 @@
 Marketing
 =========
 
-The following is a collection of various ideas, data or files for promoting SageMathCloud,
+The following is a collection of various ideas, data or files for promoting CoCalc,
 learning more about its users and gathering various feedback, distribution, etc.
 
-Key Features / What does SageMathCloud do for you?
+Key Features / What does CoCalc do for you?
 -------------------------------------
 
 Software:

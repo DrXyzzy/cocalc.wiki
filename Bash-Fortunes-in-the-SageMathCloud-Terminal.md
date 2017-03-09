@@ -1,6 +1,6 @@
 # Introduction 
 
-One of the most entertaining games available on a Unix / Linux system is the `fortune` command which prints random fortune cookies, or short messages, to the terminal. Many system administrators prefer to setup the `fortune` utility to print a new fortune every time a new terminal is opened. The printed fortunes can be customized further with the `cowsay` command which provides an ascii art figure speaking the fortune. We provide instructions for installing this `fortune` setup both on SageMathCloud and on a local Linux box in the next section. We also document the usage of the new `math-fortune-mod` add-ons available for download [here](https://github.com/maxieds/math-fortune-mod). 
+One of the most entertaining games available on a Unix / Linux system is the `fortune` command which prints random fortune cookies, or short messages, to the terminal. Many system administrators prefer to setup the `fortune` utility to print a new fortune every time a new terminal is opened. The printed fortunes can be customized further with the `cowsay` command which provides an ascii art figure speaking the fortune. We provide instructions for installing this `fortune` setup both on CoCalc and on a local Linux box in the next section. We also document the usage of the new `math-fortune-mod` add-ons available for download [here](https://github.com/maxieds/math-fortune-mod). 
 
 ## Examples of the Fortune Command
 
@@ -70,7 +70,7 @@ If all went well in the installation, you should now have a Sigma-symbol-spoken 
 
 ## Installing Packages on a Local Debian / Ubuntu Box
 
-SageMathCloud (SMC) has both the `fortune` command, `cowsay`, and the auxiliary math fortune packages installed for use in the SMC terminal applications. In order to get `fortune` and `cowsay` installed on your local Debian-based Linux box, we need to install a few packages with `apt`: 
+CoCalc (SMC) has both the `fortune` command, `cowsay`, and the auxiliary math fortune packages installed for use in the SMC terminal applications. In order to get `fortune` and `cowsay` installed on your local Debian-based Linux box, we need to install a few packages with `apt`: 
      
      $ sudo apt-get install fortunes fortune-mod cowsay
      $ ls /usr/share/games/fortunes

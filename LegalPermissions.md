@@ -4,52 +4,52 @@
 
 **List of Questions:**
 
-* [I would like to use SageMathCloud with my 300+ Calculus Students. Can you handle that kind of load?](#massive)
-* [May I use SageMathCloud for commercial purposes?](#com)
-* [May I use SageMathCloud for SageMath development?](#sagedev)
-* [How Do I Cite SageMathCloud?](#citations)
+* [I would like to use CoCalc with my 300+ Calculus Students. Can you handle that kind of load?](#massive)
+* [May I use CoCalc for commercial purposes?](#com)
+* [May I use CoCalc for SageMath development?](#sagedev)
+* [How Do I Cite CoCalc?](#citations)
 * [What can I store in a project?](#storage-space)
 * [What's my sudo/root password?](#root)
-* [How can I create public projects on SageMathCloud?](#public)
+* [How can I create public projects on CoCalc?](#public)
 * [If I "share" a file, does it become public to everyone and/or searchable?  Or is the only way to get to it via a link and a SageMath account?](#share-file)
 * [What if my question isn't answered above?](#no-answer)
 
-### <a name="massive"/>Question: I would like to use SageMathCloud with my 300+ Calculus Students. Can you handle that kind of load?
+### <a name="massive"/>Question: I would like to use CoCalc with my 300+ Calculus Students. Can you handle that kind of load?
 
-Go for it!  We have substantial excess capacity.   For example, [UCLA used SageMathCloud in their 400+  Calculus class](http://www.math.ucla.edu/~dupuy/calc2fall2013/calc2.html), and dozens of other 100+ courses are using SageMathCloud.  See https://github.com/sagemathinc/smc/wiki/Teaching
+Go for it!  We have substantial excess capacity.   For example, [UCLA used CoCalc in their 400+  Calculus class](http://www.math.ucla.edu/~dupuy/calc2fall2013/calc2.html), and dozens of other 100+ courses are using CoCalc.  See https://github.com/sagemathinc/smc/wiki/Teaching
 
-### <a name="com"/>Question: May I use SageMathCloud for commercial purposes?
+### <a name="com"/>Question: May I use CoCalc for commercial purposes?
 
 (Updated May 13, 2015).
 
-**YES**. You may use all SageMathCloud projects for commercial purposes (e.g., "for personal or company gain"). SageMathCloud runs entirely on Google Compute Engine Virtual Machines that are paid for by a private company (SageMath, Inc.). Also, all data is stored and offsite backups are done on hardware owned by SageMath, Inc. 
+**YES**. You may use all CoCalc projects for commercial purposes (e.g., "for personal or company gain"). CoCalc runs entirely on Google Compute Engine Virtual Machines that are paid for by a private company (SageMath, Inc.). Also, all data is stored and offsite backups are done on hardware owned by SageMath, Inc. 
 
 Please see our [privacy policy](https://cloud.sagemath.com/policies/privacy.html).
 
-### <a name="sagedev"/>Question: May I use SageMathCloud for Sage development?
+### <a name="sagedev"/>Question: May I use CoCalc for Sage development?
 
-**YES**. You may use SageMathCloud projects for Sage development. Instructions on how to go about doing this can be at the page
-[SageMath-Development-on-SageMathCloud.md](SageMath-Development-on-SageMathCloud)
+**YES**. You may use CoCalc projects for Sage development. Instructions on how to go about doing this can be at the page
+[SageMath-Development-on-CoCalc.md](SageMath-Development-on-CoCalc)
 
-### <a name="citations"/>Question: How do I cite SageMathCloud?
+### <a name="citations"/>Question: How do I cite CoCalc?
 
-When writing a research paper, a conference talk, or a book, it is very helpful and appropriate to cite SageMathCloud. In the `BibTeX` language, one could write.
+When writing a research paper, a conference talk, or a book, it is very helpful and appropriate to cite CoCalc. In the `BibTeX` language, one could write.
 
 ```
 @manual{sage,
-  Key          = {SageMathCloud},
+  Key          = {CoCalc},
   Author       = {SageMath, Inc.},
-  Title        = {SageMathCloud Online Computational Mathematics},
+  Title        = {CoCalc Online Computational Mathematics},
   note         = {{\tt https://cloud.sagemath.com/}},
   Year         = {2016},
 }
 ```
 
-Of course, you should change 2016 to whatever year (or years) during which you used SageMathCloud.
+Of course, you should change 2016 to whatever year (or years) during which you used CoCalc.
 
 In ordinary text, one would write
 
-SageMath, Inc., *SageMathCloud Online Computational Mathematics*, 2016. https://cloud.sagemath.com/.
+SageMath, Inc., *CoCalc Online Computational Mathematics*, 2016. https://cloud.sagemath.com/.
 
 ### <a name="storage-space"/>Question: What can I store in a project?
 
@@ -61,7 +61,7 @@ The available webspace is a courtesy to be able to run your computational projec
 1. To get internet access, please subscribe to one of the memberships. This page tells you more about this. https://cloud.sagemath.com/policies/pricing.html
 1. If you tell us which package you need, we might be able to install it system wide for you.
 
-### <a name="public"/>Question: How can I create public projects on SageMathCloud?
+### <a name="public"/>Question: How can I create public projects on CoCalc?
 
 You can make individual files and folders public.  Pull up information for a file (click the info icon), and click on "Share Publicly".  Once you do this, simply share the URL that is displayed in the top of your browser when you look at the file (or directory).  Anybody else who views that link will see the file, and can create an account and copy it to their own project.
 

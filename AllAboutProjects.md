@@ -14,11 +14,11 @@
    * [I want to categorize my projects](#hashtags)
    * [How can I copy a file from one project to another?](#copy-between-projects)
    * [How can I move a file from one project to another?](#move-between-projects)
-   * [How can I create public projects on SageMathCloud?](#public)
+   * [How can I create public projects on CoCalc?](#public)
    * [If I "share" a file, does it become public to everyone and/or searchable?  Or is the only way to get to it via a link and a SageMath account?](#share-file)
    * [If I remove myself as a collaborator on a project that I've upgraded, what happens to the upgrade?](#remove-after-upgrade)
 * [How do I restart a project?](#"how-to-restart")
-* [I can access some of my files/projects in my SageMathCloud account but not others in that same account. What's wrong?](#some-files-not-others)
+* [I can access some of my files/projects in my CoCalc account but not others in that same account. What's wrong?](#some-files-not-others)
 * [What can I store in a project?](#storage-space)
 * Hiding and Deleting Projects
    * [What is the difference between Hiding and Deleting a project?](#hide-delete-difference)
@@ -26,13 +26,13 @@
    * [How do I unhide a hidden project?](#unhide-project)
    * [How do I undelete a deleted project?](#undelete-project)
 * To SSH into your projects:
-   * [How do I connect via SSH into one of my SageMathCloud projects?](#ssh-connect)
+   * [How do I connect via SSH into one of my CoCalc projects?](#ssh-connect)
    * [How do I create public/private keys, so that I can SSH into my project?](#create-ssh-key)
    * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
    * [How do I use mosh?](#mosh)
 * [I would like to use hashtags to describe my projects](#hashtags)
 * Large-Scale Scientific Computations:
-  * [I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?](#limits)
+  * [I want to start long-running numerically intensive computations on CoCalc.  What are the current limitations?](#limits)
   * [I need some scratch space](#scratch)
   * [Will my code keep running if I disconnect? Even if my computer is put to sleep? Or do I need to have a machine open in order for the process to run?](#kill-on-disconnect)
   * [What is an "idle timeout?"](#idle-timeout)
@@ -46,13 +46,13 @@
 
 ### <a name="what-is-a-project"/> Question: What is a project?
 
-Projects are the fundamental way in which your files on SageMathCloud will be organized. A project is your own **private** computational work space that you can share with others and upgrade. This means, even files in free projects aren't publicly available unless you explicitly share/publish files.
+Projects are the fundamental way in which your files on CoCalc will be organized. A project is your own **private** computational work space that you can share with others and upgrade. This means, even files in free projects aren't publicly available unless you explicitly share/publish files.
 
 For example, all of your files will live in a project (though it is easy to copy files between projects).
 
 Each project has a set of collaborators, who have the ability to read, write, delete, or modify anything in the project (except backups). (See also, [What is a collaborator and what can they do?](#what-is-collaborator).)
 
-Sometimes, you might rather give someone read-only access. In SageMathCloud, this is called "sharing" with non-collaborators. [Click here](#share-file) for details on how to share a file.
+Sometimes, you might rather give someone read-only access. In CoCalc, this is called "sharing" with non-collaborators. [Click here](#share-file) for details on how to share a file.
 
 Your resource limits (RAM, Disk Storage, CPUs, and the "[idle timeout](#idle-timeout)") will be set project-by-project, and can be elevated with upgrades by any collaborator. (See [Why upgrade a project?](#why-upgrade-a-project) for details.)
 
@@ -62,7 +62,7 @@ Technical note: the folders are actually directories in the UNIX/Linux world.
 
 ### <a name="add-new-project"/> Question: How do I add a new project?
 
-When logged into SageMathCloud, look in the far upper-left corner, and click on "Projects." Then click on the green button "+ Create new project."
+When logged into CoCalc, look in the far upper-left corner, and click on "Projects." Then click on the green button "+ Create new project."
 
 You'll be invited to set a project title and a project description, but don't worry too much about the wording. You can very easily change the title and description at any time later. (See also, [How do I change the Title and/or Description of a Project?](#change-title-description).)
 
@@ -95,19 +95,19 @@ If you have any questions at all, email help@sagemath.com immediately.
 
 Collaborators can read, write, delete, and modify anything in the project, except backups. They can add and remove other collaborators, but cannot remove owners.
 
-Sometimes, you'd rather give someone read-only access. In SageMathCloud, this is called "sharing" with non-collaborators. [Click here](#share-file) for details on how to share a file.
+Sometimes, you'd rather give someone read-only access. In CoCalc, this is called "sharing" with non-collaborators. [Click here](#share-file) for details on how to share a file.
 
 ### <a name="add-new-collaborator"/> Question: How do I add collaborators?
 
 1. With the project open, you can see a wrench icon, toward the upper-left corner of the screen. Click that.
 1. In the upper-right part of the settings screen, under "Collaborators," you will see a box labeled: "Add Collaborators."
-1. You can type in a person's name, or their email address. Then SageMathCloud will search its database of known users and give you possible matches.
+1. You can type in a person's name, or their email address. Then CoCalc will search its database of known users and give you possible matches.
 1. After you select a name, don't forget to click "Invite User."
 1. The user has to accept the invitation.
 
-Pragmatically, it is better to use an email address. The reason is that some SageMathCloud users have multiple accounts. Also, if someone has a several month haitus from SageMathCloud, they might forget which email address they had used when they created their SageMathCloud account. This is often a point of confusion.
+Pragmatically, it is better to use an email address. The reason is that some CoCalc users have multiple accounts. Also, if someone has a several month haitus from CoCalc, they might forget which email address they had used when they created their CoCalc account. This is often a point of confusion.
 
-If there are no matches for an email address, then you can send an invitation for the user to start using SageMathCloud. You can modify the standard email. It has useful links to make it easier for the other person to start using SageMathCloud.
+If there are no matches for an email address, then you can send an invitation for the user to start using CoCalc. You can modify the standard email. It has useful links to make it easier for the other person to start using CoCalc.
 
 ### <a name="change-title-description"/> Question: How do I change the Title and/or Description of a Project?
 
@@ -134,7 +134,7 @@ Look in the far upper-left corner, and click on "Projects." Then you will see a 
 
 They are sorted by time. In other words, how long it has been since any collaborator made any change in the project. However, there are other ways to organize your projects, [using hashtags](#hashtags).
 
-### <a name="public"/>Question: How can I create public projects on SageMathCloud?
+### <a name="public"/>Question: How can I create public projects on CoCalc?
 
 You can make individual files and folders public.  Pull up information for a file (click the info icon), and click on "Share Publicly".  Once you do this, simply share the URL that is displayed in the top of your browser when you look at the file (or directory).  Anybody else who views that link will see the file, and can create an account and copy it to their own project.
 
@@ -172,11 +172,11 @@ Fourth, after you click on the "Restart Project..." icon, a warning pops up. Rea
 
 Fifth, give the project a good 30 seconds to restart. A lot has to happen, and it might take some time.
 
-### <a name="some-files-not-others"/> Question: I can access some of my files/projects in my SageMathCloud account but not others in that same account. What's wrong?
+### <a name="some-files-not-others"/> Question: I can access some of my files/projects in my CoCalc account but not others in that same account. What's wrong?
 
-Sometimes this can happen if you are using multiple SageMathCloud accounts in the same browser. This can happen even if you are not using two different accounts simultaneously.
+Sometimes this can happen if you are using multiple CoCalc accounts in the same browser. This can happen even if you are not using two different accounts simultaneously.
 
-We have a short help page, [Tips for using more than one SageMathCloud account](TipsForMoreThanOneAccount) which discusses this. The suggestions there will make it work very smoothly for you.
+We have a short help page, [Tips for using more than one CoCalc account](TipsForMoreThanOneAccount) which discusses this. The suggestions there will make it work very smoothly for you.
 
 ### <a name="storage-space"/> Question: What can I store in a project?
 
@@ -218,11 +218,11 @@ Actually, if you have one or more hidden projects, then in your projects listing
 
 **Note:** A project can be both hidden and deleted. In that case, during Step 2 above, be sure both the "hidden" and "deleted" check boxes are both checked.
 
-### <a name="ssh-connect"/> Question: How do I connect via SSH into one of my SageMathCloud projects?
+### <a name="ssh-connect"/> Question: How do I connect via SSH into one of my CoCalc projects?
 
 This is about the Secure SHell (SSH), a tool for connecting securely between two computers. If you're unfamiliar with SSH, then you probably don't want to attempt this.
 
-To SSH into your SageMathCloud project you need to create public/private keys. That's covered by the next question, immediately below. You only have to do this once per project.
+To SSH into your CoCalc project you need to create public/private keys. That's covered by the next question, immediately below. You only have to do this once per project.
 
 After that's done, under "Project Control" in project settings (the wrench icon), you'll find a button labeled "SSH into your project." Click it, and then you will see the ssh command line that you can type (on any computer anywhere) to ssh to your project.
 
@@ -231,7 +231,7 @@ After that's done, under "Project Control" in project settings (the wrench icon)
 
 For **Microsoft Windows** users, a free SSH client with key generator is <a href="http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html">Putty</a>; see <a href="https://support.rackspace.com/how-to/generating-rsa-keys-with-ssh-puttygen/">instructions for generating key with Putty</a>.
 
-On **OS X**, open a Terminal, then type `cat .ssh/id_rsa.pub` to see if you already have a public key.  If not type `ssh-keygen` to create a public key.  Then type `cat .ssh/id_rsa.pub` to see your key; you may then copy and paste it into the file `.ssh/authorized_keys` inside your SageMathCloud project.
+On **OS X**, open a Terminal, then type `cat .ssh/id_rsa.pub` to see if you already have a public key.  If not type `ssh-keygen` to create a public key.  Then type `cat .ssh/id_rsa.pub` to see your key; you may then copy and paste it into the file `.ssh/authorized_keys` inside your CoCalc project.
 
 #### Next Steps:
 
@@ -241,7 +241,7 @@ Once you have your public key, convert it into the format below---which **must**
 
 Next, you **must** add an ssh public key to your project. After that's done, under "Project Control" in project settings (the wrench icon), you'll find a button labeled "SSH into your project." Click it, and you will see a link "add a public key to ~/.ssh/authorized_keys" right there. Now click on that, and paste an ssh public key into that file, then save it.
 
-This is what you will paste into the file  `.ssh/authorized_keys` in your project in SageMathCloud.
+This is what you will paste into the file  `.ssh/authorized_keys` in your project in CoCalc.
 
     ssh-rsa
     AAAAB3NzaC1yc2EAAAABJQAAAQEAkN6u3LIzcNgvWE3iNm4sySrR8X7UAc0ydWCKDZXaPM8XVhrCX3O5V+wyxufyZPDh3NmarDLoiLKTSVJap5tU05UKbO5lyINz76y+/LX74VOZf1lB+TiTgsXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXVNMFPYTG1mSaSLv8wDzFgF+CDfm9IOWZKZFERlGzUokEflQ89tQMPywKEfo/L1TJo3mJwWG3yg8gFmkKE4pfX1hF2Dyq5hHS/8L5YvCu141wITwkmtv+LYdui8WpWL5p8egBDjjMYRy0ChcNb3hmAo8xIRJ7YzGw+9uxsPUAebsQuUPCbx+19r3UQOJ8mgsP1tyjHLw==
@@ -276,9 +276,9 @@ Mosh is a replacement for SSH. It's more robust and responsive, especially over 
 
 ### <a name="hashtags"/> Question: "I would like to use hashtags to describe my projects" or "I want to categorize my projects"
 
-You can put `#foo` in the title or description of any project.  When you view your list of projects a button will appear for each hashtag, which you can click to show only projects with that tag.  There is also excellent support for hashtags in task lists (SageMathCloud's todo list functionality).
+You can put `#foo` in the title or description of any project.  When you view your list of projects a button will appear for each hashtag, which you can click to show only projects with that tag.  There is also excellent support for hashtags in task lists (CoCalc's todo list functionality).
 
-### <a name="limits"/> Question: I want to start long-running numerically intensive computations on SageMathCloud.  What are the current limitations?
+### <a name="limits"/> Question: I want to start long-running numerically intensive computations on CoCalc.  What are the current limitations?
 
 Open your project and click on Settings.  The default limitations are listed under "Quotas" in the lower left.  These can be raised, as mentioned there.  Notes:
 

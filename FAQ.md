@@ -9,13 +9,13 @@ This is a place for questions that do not fit on any of our topical FAQ/Help pag
 * [What tools are available for course management?](#course-manage)
 * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
 * [How can I download a whole directory?](#download-directory)
-* [How is SageMathCloud backed up?](#backup)
+* [How is CoCalc backed up?](#backup)
 * [Can I pay with Paypal?](#paypal)
 * [What if my question isn't answered above?](#no-answer)
 
 ### <a name="course-manage"/>Question: What tools are available for course management?
 
-[This blog post](http://sagemath.blogspot.com/2014/10/sagemathcloud-course-management.html) describes some new SageMathCloud features for course management - e.g. setting up student projects, adding assignments, etc. There is also a video tutorial at the end of the post.
+[This blog post](http://sagemath.blogspot.com/2014/10/sagemathcloud-course-management.html) describes some new CoCalc features for course management - e.g. setting up student projects, adding assignments, etc. There is also a video tutorial at the end of the post.
 
 ### <a name="ssh-key-copy"/> Question: I created an ssh key in my project; how do I easily copy it?
 
@@ -47,7 +47,7 @@ and any space characters need to be protected by quoting the entire name.
 
 If successful, a new file `download-homework.zip` should appear.
 
-### <a name="backup"/>Question: How is SageMathCloud backed up?
+### <a name="backup"/>Question: How is CoCalc backed up?
 
 Here's the current (as of May 2015) backup system:
 

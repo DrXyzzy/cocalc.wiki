@@ -1,8 +1,8 @@
-# How to Get Started with Sage Development on SageMathCloud
+# How to Get Started with Sage Development on CoCalc
 
-These are instructions on how to quickly (ie., in a few minutes) get started with Sage development on SageMathCloud.
+These are instructions on how to quickly (ie., in a few minutes) get started with Sage development on CoCalc.
 
-1. Open the SageMathCloud project that you intend to use for development, or create a new project. 
+1. Open the CoCalc project that you intend to use for development, or create a new project. 
 2. Send an email with THE LINK TO YOUR PROJECT (under Settings) to help@sagemath.com and say that you are using this project for legit Sage development. 
 3. Wait for the reply before continuing.  You **MUST DO THIS SINCE DEFAULT PROJECTS DO NOT HAVE SUFFICIENT DISK SPACE OR NETWORK ACCESS**.
 
@@ -62,4 +62,4 @@ These are instructions on how to quickly (ie., in a few minutes) get started wit
 - For more information about the general Sage development process, see the [Sage Developer's Guide](http://doc.sagemath.org/html/en/developer/)).
 - For more information about the `git trac` command, see [Collaborative Development with Git-Trac](http://doc.sagemath.org/html/en/developer/git_trac.html)
 
-[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/SageMath-Development-on-SageMathCloud)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/SageMath-Development-on-CoCalc)](https://github.com/igrigorik/ga-beacon)

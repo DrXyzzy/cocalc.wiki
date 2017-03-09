@@ -2,13 +2,13 @@
 
 - Kiran Kedlaya, UC San Diego
 
->  "TensorFlow is a fast moving target. But it is a really incredible library--amazing what all you can do with it.  Thanks for getting [it installed in SageMathCloud] so quickly.  SMC continues to be a fantastic means of engaging students without all the tech hassles and license nightmares.  Thanks again!"
+>  "TensorFlow is a fast moving target. But it is a really incredible library--amazing what all you can do with it.  Thanks for getting [it installed in CoCalc] so quickly.  SMC continues to be a fantastic means of engaging students without all the tech hassles and license nightmares.  Thanks again!"
 
 - Jeff Randall Knisley, Professor and Computational Applied Mathematics Advisor, East Tennessee State University
 
 ---
 
-> "SageMathCloud is the best programming tool I have ever had - better than Eclipse or LightTable or any other IDE. It, through both SageMath and the other languages available, replaces a truly mind-boggling amount of proprietary software: Mathematica/Maple/Magma (with SageMath), MATLAB (with octave), Microsoft Visual Studio (with support for C files, plus the fact that Python and Julia are way better than the non-C languages in Microsoft VS), and others. I am currently advertising this service to my friends and professors - it is useful to just about everyone who codes."
+> "CoCalc is the best programming tool I have ever had - better than Eclipse or LightTable or any other IDE. It, through both SageMath and the other languages available, replaces a truly mind-boggling amount of proprietary software: Mathematica/Maple/Magma (with SageMath), MATLAB (with octave), Microsoft Visual Studio (with support for C files, plus the fact that Python and Julia are way better than the non-C languages in Microsoft VS), and others. I am currently advertising this service to my friends and professors - it is useful to just about everyone who codes."
 
 - Konstantin Mckenna, Boston University undergraduate
 
@@ -25,25 +25,25 @@
 ----
 > This is a great environment and I really enjoy the setup. Amazing what you and your team have accomplished!
 
-- a student using SageMathCloud in a high performance computing course.
+- a student using CoCalc in a high performance computing course.
 
 ----
-> To my funded colleagues: if you use Sage as much as (or more than) I do, I propose that you do what I did: get a professional membership to SageMathCloud as a way to promote further Sage development.
+> To my funded colleagues: if you use Sage as much as (or more than) I do, I propose that you do what I did: get a professional membership to CoCalc as a way to promote further Sage development.
 
 - Kiran Kedlaya, UCSD, http://www.kskedlaya.org/
 
 ----
-> I just completed the course "Python for Data analysis" and found that SageMathCloud is much more capable as a front-end and back-end tool than Ipython/Jupyter, numpy, scipy, pandas and scikit together. 
+> I just completed the course "Python for Data analysis" and found that CoCalc is much more capable as a front-end and back-end tool than Ipython/Jupyter, numpy, scipy, pandas and scikit together. 
 
 - Arshpreet Singh, who runs http://sdpublic.org/ in India.
 
 ----
-> SageMathCloud is a great system; it's so much easier than having to maintain a local python! Keep up the good work!
+> CoCalc is a great system; it's so much easier than having to maintain a local python! Keep up the good work!
 
 - Chris Muktar
 
 ----
-> SageMathCloud is the future preferred math software for physicists everywhere!
+> CoCalc is the future preferred math software for physicists everywhere!
 
 - Todd Zimmerman
 
@@ -58,7 +58,7 @@
 -- Robert Talbert, April 2016
 
 ----
-> I am a big fan of SageMathCloud and preach its virtues to everyone I meet, including my professors at Montana State University in the Mechanical Engineering Department. So far there has been a lot of interest when I tell them of all the features, especially the fact that you can use Octave or R or whatever you need/ are used to. I bet they are probably pretty busy and haven't gotten on to really check it out, but are intrigued. *I can't believe this isn't the de facto cloud computing service. It's incredible!* If only it could be advertised or something. I had been specifically looking for something just like this service for a long time and only stumbled upon it by chance, I don't remember what pointed me here. The Latex editor is stunning, especially with the ability to run Sage code right in the document and reference the values. I understand that you are an advanced mathematician and my elementary uses of the service are probably not what you envisioned, but this service is really great just for homework and group collaboration at school.
+> I am a big fan of CoCalc and preach its virtues to everyone I meet, including my professors at Montana State University in the Mechanical Engineering Department. So far there has been a lot of interest when I tell them of all the features, especially the fact that you can use Octave or R or whatever you need/ are used to. I bet they are probably pretty busy and haven't gotten on to really check it out, but are intrigued. *I can't believe this isn't the de facto cloud computing service. It's incredible!* If only it could be advertised or something. I had been specifically looking for something just like this service for a long time and only stumbled upon it by chance, I don't remember what pointed me here. The Latex editor is stunning, especially with the ability to run Sage code right in the document and reference the values. I understand that you are an advanced mathematician and my elementary uses of the service are probably not what you envisioned, but this service is really great just for homework and group collaboration at school.
 
 -- Justin Alexander, April 2016
 
@@ -68,14 +68,14 @@
 -- a teacher at a small college.
 
 ----
-> From doing this lab in SageMathCloud, I learned just a few of the numerous helpful operations that can be performed in Sage. I'm familiar with Python from my classes, and have used it in the past to aid with math. However, from my experience while it was possible it was tedious and always very messy. With sage, solving math problems feels much more smooth and the syntax is much easier to follow.
+> From doing this lab in CoCalc, I learned just a few of the numerous helpful operations that can be performed in Sage. I'm familiar with Python from my classes, and have used it in the past to aid with math. However, from my experience while it was possible it was tedious and always very messy. With sage, solving math problems feels much more smooth and the syntax is much easier to follow.
 
--- A student whose course uses SageMathCloud.
+-- A student whose course uses CoCalc.
 
 ----
-> I am extremely grateful for the work you and your colleagues have done with SageMathCloud.  It is a vast improvement over using MATLAB or Mathematica because the students can work from wherever, and the expense is greatly reduced for the department.  And I don't have to deal with our !#$&!^ IT department to install anything.  Thank you!  SageMathCloud is a major step forward in teaching computing at any level.
+> I am extremely grateful for the work you and your colleagues have done with CoCalc.  It is a vast improvement over using MATLAB or Mathematica because the students can work from wherever, and the expense is greatly reduced for the department.  And I don't have to deal with our !#$&!^ IT department to install anything.  Thank you!  CoCalc is a major step forward in teaching computing at any level.
 
--- A professor who teaches using SageMathCloud.
+-- A professor who teaches using CoCalc.
 
 ----
 > And then as you know, I discovered SMC.  To be honest with you, it totally blew my mind.  The GUI is so clean and it already comes with all packages I want so that I dont need to do any terminal installation myself.  I can just start a notebook to script examples in the machine learning book.  **It is a heaven to me.**
@@ -83,7 +83,7 @@
 -- Chon Hou Wai - private email
 
 ----
-> It is astounding to me that you have put online such an amazing resource for all things math and programming related. I am an engineer trying to reinforce my programming and mathematics skills. Your SageMathCloud is a veritable playground. Plus, one does not need to get involved with the intricacies of having the right compilers/interpreters for the various programming languages and get right down to the fun part. Many many thanks!
+> It is astounding to me that you have put online such an amazing resource for all things math and programming related. I am an engineer trying to reinforce my programming and mathematics skills. Your CoCalc is a veritable playground. Plus, one does not need to get involved with the intricacies of having the right compilers/interpreters for the various programming languages and get right down to the fun part. Many many thanks!
 
 -- Kyriakos Moditis - private email
 
@@ -93,7 +93,7 @@
 -- Elbert Branscomb - Department of Physics, University of Illinois
 
 ----
-> My 150+ students are now actively using SMC. This time last year I was running around in a panicked state rebooting servers and various other things as our local Sage Mathematical Software System server kept crashing. This year it's been completely painless with all the students using SageMathCloud. Even had the opportunity to teach some markdown to some students and also heard of a group of 3 who were collaboratively writing revision notes using a shared +IPython notebook. Great tool. 
+> My 150+ students are now actively using SMC. This time last year I was running around in a panicked state rebooting servers and various other things as our local Sage Mathematical Software System server kept crashing. This year it's been completely painless with all the students using CoCalc. Even had the opportunity to teach some markdown to some students and also heard of a group of 3 who were collaboratively writing revision notes using a shared +IPython notebook. Great tool. 
 
 --  Vincent Knight - Computing for Mathematics - Cardiff University
 
@@ -105,7 +105,7 @@
 ----
 > SMC offers both the numerical capabilities of MatLab and the analytical tools of Mathematica that will meet the students' needs. It also will provide a great introduction to programming via Python that will expose students to this essential skill as the go through their coursework.
 
--- quote just now from a college teacher evaluating using SageMathCloud, 2014-09-15
+-- quote just now from a college teacher evaluating using CoCalc, 2014-09-15
 
 ----
 > I wanted to say thanks for installing those compilers I asked about a few weeks ago. I'm using Sage Cloud in my Programming Languages course, and I have one big project with all 34 students on it. I tested out a teaching idea this week where the entire class collectively writes some code to solve an exercise problem (after first working it out in small groups), and it worked really well. I could say things like "OK, what do we do next" and then I could have a student type something in while the whole class watches, and then another student could fix something from the first student's code, etc. The students thought it was pretty cool, and I did too. I'm really looking forward to using this the rest of the semester.

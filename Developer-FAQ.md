@@ -1,6 +1,6 @@
 # The Developer-Only FAQ
 
-This FAQ is for advanced questions, only of interest to those working on developing SageMathCloud.
+This FAQ is for advanced questions, only of interest to those working on developing CoCalc.
 
 ## Pull Requests
 

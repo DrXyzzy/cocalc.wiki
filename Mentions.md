@@ -1,4 +1,4 @@
-## Articles about SageMathCloud
+## Articles about CoCalc
 
 Blogs:
 

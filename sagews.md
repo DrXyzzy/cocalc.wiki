@@ -1,12 +1,12 @@
-# SageMathCloud Worksheet (and User Interface) Help
+# CoCalc Worksheet (and User Interface) Help
 
-This page is for help when using worksheets in [SageMathCloud](https://cloud.sagemath.com). There is a [highly related page](MathematicalSyntaxErrors) for the mathematical syntax, in SageMathCloud and in Sage generally.
+This page is for help when using worksheets in [CoCalc](https://cloud.sagemath.com). There is a [highly related page](MathematicalSyntaxErrors) for the mathematical syntax, in CoCalc and in Sage generally.
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you!  Please include a link (the address in your browser) to any relevant project or document.
 
 **Note:** A worksheet is a file ending in `.sagews` and is subdivided into cells. Each cell has an input region and an output region, which might be 0, 1, 2, or many lines long. The input can be mathematical, in the Sage syntax, or it could be in many other formats, including `markdown`, `html`, R, and so forth.
 
-* [How do I create a Sage worksheet in SageMathCloud?](#create-worksheet)
+* [How do I create a Sage worksheet in CoCalc?](#create-worksheet)
 * [I think I've made a major mistake! How do I revert/undo changes?](#revert-undo)
 * [I did xyz and now I have this huge error message! Why?](#huge-message)
 * [Hitting Shift+Enter does not evaluate the cell. Nothing happens!](#shift-enter)
@@ -14,7 +14,7 @@ This page is for help when using worksheets in [SageMathCloud](https://cloud.sag
 * [How can I get help for a command, if I've forgotten the name of that command?](#help-without-name)
 * [How can I get the source code for a command?](#source-for-command)
 * [How long are definitions saved in a .sagews file?](#defns-saved)
-* [Is there a way for me to search the entire Help/FAQ/Wiki System of SageMathCloud?](#search-wiki)
+* [Is there a way for me to search the entire Help/FAQ/Wiki System of CoCalc?](#search-wiki)
 * [Is there an online or printed book where I can find some nice examples of doing math in Sage?](#sell-my-book)
 * Working with Cells:
    * [All the input to one of the cells has suddenly vanished! How do I make it visible again?](#vanished-input)
@@ -33,11 +33,11 @@ This page is for help when using worksheets in [SageMathCloud](https://cloud.sag
    * [I want to annotate my worksheet with the `markdown` language. How do I make a `markdown` cell inside of a worksheet?](#annotate-markdown)
    * [I want to annotate my worksheet with the `LaTeX` language. How do I make a `LaTeX` cell inside of a worksheet?](#annotate-latex)
    * [How can I add additional definitions to the preamble of `LaTeX` cells?](#preamble-latex)
-   * [In the standard Sage notebook there is a checkbox to switch on the typesetting of  math. How do I turn on typesetting of math output in SageMathCloud?](#typeset-local)
+   * [In the standard Sage notebook there is a checkbox to switch on the typesetting of  math. How do I turn on typesetting of math output in CoCalc?](#typeset-local)
    * [How do I put the entire worksheet into "typeset" mode?](#typeset-worksheet)
    * [I would like nice typeset output from FriCAS mode in my Sage Worksheet. How do I do that?](#friCAS-typeset)
    * [I would like nice typeset output from non-Sage modes (other than FriCAS) in my Sage Worksheet. How do I do that?](#typeset-non-Sage-modes)
-   * [Is there a list of all currently supported % modes in SageMathCloud?](#show_all_modes)
+   * [Is there a list of all currently supported % modes in CoCalc?](#show_all_modes)
    * [How do I create my own modes in a Sage worksheet, and what are they good for?](#own_modes)
 * About hiding things:
    * [How do I un-hide the input of a cell?](#vanished-input)
@@ -52,13 +52,13 @@ This page is for help when using worksheets in [SageMathCloud](https://cloud.sag
 * [How do I use a Jupyter kernel from a Sage worksheet?](#Jupyter-and-Sage)
 * [What if my question isn't answered above?](#not-answered)
 
-### <a name="create-worksheet" /> Question: How do I create a Sage worksheet in SageMathCloud?
+### <a name="create-worksheet" /> Question: How do I create a Sage worksheet in CoCalc?
 
 You can one create by clicking the "+New" icon from any project, and then "Sage worksheet" (or by making a file whose name ends in `.sagews`).
 
 ### <a name="revert-undo" /> Question: I think I've made a major mistake! How do I revert/undo changes?
 
-One of the most amazing things about SageMathCloud is that it will keep all versions of all of your files. This means that you can revert back to previous versions easily, and this can be a life-safer in the event of a catastrophic mistake.
+One of the most amazing things about CoCalc is that it will keep all versions of all of your files. This means that you can revert back to previous versions easily, and this can be a life-safer in the event of a catastrophic mistake.
 
 From any worksheet, click on Timetravel. There is a sliding bar, but it can be very hard to see. Look under the orange button marked "Revert live version to this", and you'll see the slider.
 
@@ -99,7 +99,7 @@ A = matrix(3, 3, [1, 2, 3, 4, 5, 6, 7, 8, 9])
 help(A)
 ```
 
-The above code will display so much information about matrices in Sage that SageMathCloud will have trouble displaying it all. For this reason, most users prefer the `?` operator.
+The above code will display so much information about matrices in Sage that CoCalc will have trouble displaying it all. For this reason, most users prefer the `?` operator.
 
 In the next question, we'll explain what to do if you've forgotten the name of a command.
 
@@ -145,7 +145,7 @@ For more information, see [[What is an "idle timeout?|AllAboutProjects#idle-time
 
 Sage built-in functions `save`, `load`, `save_session` and `load_session` are quite useful for saving and restoring state. See [Loading and saving sessions and listing all variables](http://doc.sagemath.org/html/en/reference/misc/sage/misc/session.html).
 
-### <a name="search-wiki"/> Question: Is there a way for me to search the entire Help/FAQ/Wiki System of SageMathCloud?
+### <a name="search-wiki"/> Question: Is there a way for me to search the entire Help/FAQ/Wiki System of CoCalc?
 
 Certainly. [Click here](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis) to search the entire Help/FAQ/Wiki System.
 
@@ -190,7 +190,7 @@ Also, type `sage_server.[tab key]` to see information about other limitations.
 
 ### <a name="no_infinite_loop"/> Question: How do I adjust the output cut-offs, for example, to protect against infinite loops? 
 
-It is an extremely common programming mistake to write an infinite loop, particularly when first learning about loops. Because SageMathCloud assumes an experienced programmer, the "cutoff limits" are set rather high. Users new to programming might want to set that limit lower, so that their screen isn't overflowing with repeated lines in the event that they inadvertently code up an infinite loop. (By the way, this works *in all languages*, not just Sage, e.g. R, C, FORTRAN, whatever you'd like.)
+It is an extremely common programming mistake to write an infinite loop, particularly when first learning about loops. Because CoCalc assumes an experienced programmer, the "cutoff limits" are set rather high. Users new to programming might want to set that limit lower, so that their screen isn't overflowing with repeated lines in the event that they inadvertently code up an infinite loop. (By the way, this works *in all languages*, not just Sage, e.g. R, C, FORTRAN, whatever you'd like.)
 
 You can type 
 ```
@@ -250,7 +250,7 @@ Most of HTML, and even Javascript, should work. No graphical editor is available
 
 Just type `%md` as the first line of input for your cell.
 
-By the way, markdown comes in several flavors. SageMathCloud uses Github-flavored Markdown.
+By the way, markdown comes in several flavors. CoCalc uses Github-flavored Markdown.
 
 (See <https://guides.github.com/features/mastering-markdown/> )
 
@@ -308,7 +308,7 @@ Example:
 \newcommand{\truth}[2]{if \texttt{#1} is true $\rightarrow$ \texttt{#2} is also true.}
 ```
 
-### <a name="typeset-local" /> Question: In the standard Sage notebook there is a checkbox to switch on the typesetting of math. How do I turn on typesetting of math output in SageMathCloud?
+### <a name="typeset-local" /> Question: In the standard Sage notebook there is a checkbox to switch on the typesetting of math. How do I turn on typesetting of math output in CoCalc?
 
 Turn it on with
 
@@ -335,19 +335,19 @@ at the top of a worksheet. This will make typseting automatic.
 
 ### <a name="friCAS-typeset" /> Question: I would like nice typeset output from FriCAS mode in my Sage Worksheet. How do I do that?
 
-A mode xxx specified by %xxx in the first line of a cell in SageMathCloud is just a Python function xxx that takes the cell input as a string and does something visible with it. We've written [an entire FAQ page](sagews-custom-modes) about this capability to make your own modes. You can find a very functional implementation for FriCAS mode as [Example 7 of that FAQ page](sagews-custom-modes.md#fricas-example).
+A mode xxx specified by %xxx in the first line of a cell in CoCalc is just a Python function xxx that takes the cell input as a string and does something visible with it. We've written [an entire FAQ page](sagews-custom-modes) about this capability to make your own modes. You can find a very functional implementation for FriCAS mode as [Example 7 of that FAQ page](sagews-custom-modes.md#fricas-example).
 
 **Note:** The current version of Sage (6.6 and earlier) requires a [patch](https://github.com/billpage/sage/commit/237df92ef4e6b5117654f3a3ff71b4aa10b0aa36#diff-60c84efff9cc620d4d8bbd8110321ffd) to correct a bug in the fricas/axiom interface.
 
 ### <a name="typeset-non-Sage-modes" /> Question: I would like nice typeset output from non-Sage modes (other than FriCAS) in my Sage Worksheet. How do I do that?
 
-A mode "xxx" specified by `%xxx` in the first line of a cell in SageMathCloud is just a Python function `xxx` that takes the cell input as a string and does something visible with it.
+A mode "xxx" specified by `%xxx` in the first line of a cell in CoCalc is just a Python function `xxx` that takes the cell input as a string and does something visible with it.
 
 Therefore, you have to use the commands of "xxx" to do what you want, just like any other time you are using language "xxx."
 
 We've written [an entire FAQ page](sagews-custom-modes) about this capability to make your own modes, with seven detailed examples.
 
-### <a name="show_all_modes"/> Question: Is there a list of all currently supported % modes in SageMathCloud?
+### <a name="show_all_modes"/> Question: Is there a list of all currently supported % modes in CoCalc?
 
 There are many built-in modes (e.g. Cython, GAP, Pari, R, Python, Markdown, HTML, etc...)
 
