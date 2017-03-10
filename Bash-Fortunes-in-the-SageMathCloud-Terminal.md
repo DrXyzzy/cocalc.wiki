@@ -70,7 +70,7 @@ If all went well in the installation, you should now have a Sigma-symbol-spoken 
 
 ## Installing Packages on a Local Debian / Ubuntu Box
 
-CoCalc (SMC) has both the `fortune` command, `cowsay`, and the auxiliary math fortune packages installed for use in the SMC terminal applications. In order to get `fortune` and `cowsay` installed on your local Debian-based Linux box, we need to install a few packages with `apt`: 
+CoCalc has both the `fortune` command, `cowsay`, and the auxiliary math fortune packages installed for use in the SMC terminal applications. In order to get `fortune` and `cowsay` installed on your local Debian-based Linux box, we need to install a few packages with `apt`: 
      
      $ sudo apt-get install fortunes fortune-mod cowsay
      $ ls /usr/share/games/fortunes
