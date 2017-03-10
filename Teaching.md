@@ -20,7 +20,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 1. Math 3380: Algorithms for Applied Mathematics - Steve Graves - The University of Texas at tyler
 1. [ATMS 305 - Computing and Data Analysis](https://github.com/swnesbitt/ATMS-305) - Steve Nesbitt - University of Illinois at Urbana-Champaign
 1. [Course 18.783 Elliptic Curves - MIT](https://ocw.mit.edu/courses/mathematics/18-783-elliptic-curves-spring-2015/) 
-1. MECH 322 Computer Applications 2 for MET, - Brian Brady - Ferris State University
+1. MECH 322 Computer Applications 2 for MET - Brian Brady - Ferris State University
 
 ### Fall 2016
 
