@@ -21,6 +21,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 1. [ATMS 305 - Computing and Data Analysis](https://github.com/swnesbitt/ATMS-305) - Steve Nesbitt - University of Illinois at Urbana-Champaign
 1. [Course 18.783 Elliptic Curves - MIT](https://ocw.mit.edu/courses/mathematics/18-783-elliptic-curves-spring-2015/) 
 1. MECH 322 Computer Applications 2 for MET - Brian Brady - Ferris State University
+1. [CS 301](http://unco.smartcatalogiq.com/en/current/Undergraduate-Catalog/Course-Descriptions/CS-Computer-Science/300/CS-301) - Oscar Levin - University of Northern Colorado
 
 ### Fall 2016
 
