@@ -24,6 +24,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 1. [CS 301](http://unco.smartcatalogiq.com/en/current/Undergraduate-Catalog/Course-Descriptions/CS-Computer-Science/300/CS-301) - Oscar Levin - University of Northern Colorado
 1. Calculus - Eric Abell - St. Andrew’s Episcopal School
 1. MTH 203 Calculus and Analytic Geometry III - Taylor Short - Grand Valley State University
+1. MATH-212 Linear Algebra - [Keir Lockridge](http://www.gettysburg.edu/academics/math/faculty/employee_detail.dot?empId=08006334420013369&pageTitle=Keir+Lockridge) - Gettysburg College
 
 ### Fall 2016
 
