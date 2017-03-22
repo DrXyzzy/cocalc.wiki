@@ -25,6 +25,8 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 1. Calculus - Eric Abell - St. Andrew’s Episcopal School
 1. MTH 203 Calculus and Analytic Geometry III - Taylor Short - Grand Valley State University
 1. MATH-212 Linear Algebra - [Keir Lockridge](http://www.gettysburg.edu/academics/math/faculty/employee_detail.dot?empId=08006334420013369&pageTitle=Keir+Lockridge) - Gettysburg College
+1. MAT 255 Discrete Mathematics - Jeff Denny - Mercer University
+1. CSC 490-820: LaTeX - Elizabeth Wilcox - SUNY Oswego
 
 ### Fall 2016
 
