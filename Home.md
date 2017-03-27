@@ -1,6 +1,6 @@
 # The SageMathCloud Documentation
 
-**[Click there to search our help system](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis).**
+[Search our help system](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis)
 
 There are many links on this page; we also have [Talks and Videos about SageMathCloud](TalksAndVideos) about SageMathCloud.
 
