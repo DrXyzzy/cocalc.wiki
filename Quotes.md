@@ -1,8 +1,8 @@
-> I'm using the SMC video chat function to hold "virtual office hours" for my Arizona Winter School project group. I like the fact that the participants can come and go as they please, which might be possible with Google Hangouts but I haven't figured out how. Also, the quality of the audio/video is surprisingly good (I was on from work, where I have excellent bandwidth, but some of the others were on from home and it didn't seem to hurt)."
+> I'm using the CoCalc video chat function to hold "virtual office hours" for my Arizona Winter School project group. I like the fact that the participants can come and go as they please, which might be possible with Google Hangouts but I haven't figured out how. Also, the quality of the audio/video is surprisingly good (I was on from work, where I have excellent bandwidth, but some of the others were on from home and it didn't seem to hurt)."
 
 - Kiran Kedlaya, UC San Diego
 
->  "TensorFlow is a fast moving target. But it is a really incredible library--amazing what all you can do with it.  Thanks for getting [it installed in CoCalc] so quickly.  SMC continues to be a fantastic means of engaging students without all the tech hassles and license nightmares.  Thanks again!"
+>  "TensorFlow is a fast moving target. But it is a really incredible library--amazing what all you can do with it.  Thanks for getting [it installed in CoCalc] so quickly.  CoCalc continues to be a fantastic means of engaging students without all the tech hassles and license nightmares.  Thanks again!"
 
 - Jeff Randall Knisley, Professor and Computational Applied Mathematics Advisor, East Tennessee State University
 
@@ -48,12 +48,12 @@
 - Todd Zimmerman
 
 ----
-> SMC Support is f*cking awesome!!! I asked for a package to be installed and minutes later it was installed. 
+> CoCalc Support is f*cking awesome!!! I asked for a package to be installed and minutes later it was installed. 
 
 -- [Tim Clemans, April 2016](https://twitter.com/tandrewclemans/status/724061713662758912)
 
 ----
-> You guys at SMC are incredibly awesome. It’s 6:48am Eastern time and you took the time to actually look in my student’s code and find a LaTeX error. It’s things like this that keep my $7/month flowing in your direction. 
+> You guys at CoCalc are incredibly awesome. It’s 6:48am Eastern time and you took the time to actually look in my student’s code and find a LaTeX error. It’s things like this that keep my $7/month flowing in your direction. 
 
 -- Robert Talbert, April 2016
 
@@ -78,7 +78,7 @@
 -- A professor who teaches using CoCalc.
 
 ----
-> And then as you know, I discovered SMC.  To be honest with you, it totally blew my mind.  The GUI is so clean and it already comes with all packages I want so that I dont need to do any terminal installation myself.  I can just start a notebook to script examples in the machine learning book.  **It is a heaven to me.**
+> And then as you know, I discovered CoCalc.  To be honest with you, it totally blew my mind.  The GUI is so clean and it already comes with all packages I want so that I dont need to do any terminal installation myself.  I can just start a notebook to script examples in the machine learning book.  **It is a heaven to me.**
 
 -- Chon Hou Wai - private email
 
@@ -93,17 +93,17 @@
 -- Elbert Branscomb - Department of Physics, University of Illinois
 
 ----
-> My 150+ students are now actively using SMC. This time last year I was running around in a panicked state rebooting servers and various other things as our local Sage Mathematical Software System server kept crashing. This year it's been completely painless with all the students using CoCalc. Even had the opportunity to teach some markdown to some students and also heard of a group of 3 who were collaboratively writing revision notes using a shared +IPython notebook. Great tool. 
+> My 150+ students are now actively using CoCalc. This time last year I was running around in a panicked state rebooting servers and various other things as our local Sage Mathematical Software System server kept crashing. This year it's been completely painless with all the students using CoCalc. Even had the opportunity to teach some markdown to some students and also heard of a group of 3 who were collaboratively writing revision notes using a shared +IPython notebook. Great tool. 
 
 --  Vincent Knight - Computing for Mathematics - Cardiff University
 
 ----
-> SMC (sage math cloud) is a great way to get going quickly and efficiently...no setup problems. I used it almost exclusively last year, and my students did use it exclusively. SMC is a full-blown unix env. with dozens of tools if you or your students are interested in other areas of technical computing
+> CoCalc (sage math cloud) is a great way to get going quickly and efficiently...no setup problems. I used it almost exclusively last year, and my students did use it exclusively. CoCalc is a full-blown unix env. with dozens of tools if you or your students are interested in other areas of technical computing
 
 -- [Singlet on sage-edu](https://groups.google.com/d/msg/sage-edu/kTn6n2I88hw/hPg4SOSj0U4J)
 
 ----
-> SMC offers both the numerical capabilities of MatLab and the analytical tools of Mathematica that will meet the students' needs. It also will provide a great introduction to programming via Python that will expose students to this essential skill as the go through their coursework.
+> CoCalc offers both the numerical capabilities of MatLab and the analytical tools of Mathematica that will meet the students' needs. It also will provide a great introduction to programming via Python that will expose students to this essential skill as the go through their coursework.
 
 -- quote just now from a college teacher evaluating using CoCalc, 2014-09-15
 
@@ -120,7 +120,7 @@
 -- [join request sage-cloud@googlegroups](https://plus.google.com/u/0/115360165819500279592/posts/GdzHVm7UTzR)
 
 ----
-> *The LaTeX in SMC is phenomenal and I really love the ability to store all of my files together in a project.  **It's hard to say how awesome these features are!**  This is handy for any kind of work; from a teaching perspective, I think this will be particularly useful in sharing information and providing an unified workspace.*
+> *The LaTeX in CoCalc is phenomenal and I really love the ability to store all of my files together in a project.  **It's hard to say how awesome these features are!**  This is handy for any kind of work; from a teaching perspective, I think this will be particularly useful in sharing information and providing an unified workspace.*
 
 -- Jeff Denny, private e-mail, 2013-09-25
 

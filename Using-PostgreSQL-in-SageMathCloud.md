@@ -1,4 +1,4 @@
-You can use PostgreSQL inside an SMC project to manage data (or just learn about SQL and databases).   You must run your own copy of a PostgreSQL server, then connect to it.
+You can use PostgreSQL inside an CoCalc project to manage data (or just learn about SQL and databases).   You must run your own copy of a PostgreSQL server, then connect to it.
 
 ## Step 1: Setup
 
@@ -83,7 +83,7 @@ See https://wiki.postgresql.org/wiki/Psycopg2_Tutorial
 
 ## Step 4: shutting down
 
-After you have finished working with PostgreSQL, this prevents data loss and makes you a good citizen on SMC:
+After you have finished working with PostgreSQL, this prevents data loss and makes you a good citizen on CoCalc:
 
 ```
 pg_ctl -D data stop

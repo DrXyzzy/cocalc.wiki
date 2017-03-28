@@ -32,7 +32,7 @@ Then PUDB can be run on our sample test script from above by typing `sage-debug 
 
 ## On CoCalc
 
-CoCalc has PUDB pre-installed systemwide so it is possible to start up PUDB by typing the command `pudb myscript.py` (we notice that we can also call `import pudb` from within the Python source file itself). Note that the full sage command `sage -python -m pudb myscript.py` suggested in the previous install notes __does not__ work in the SMC terminal.
+CoCalc has PUDB pre-installed systemwide so it is possible to start up PUDB by typing the command `pudb myscript.py` (we notice that we can also call `import pudb` from within the Python source file itself). Note that the full sage command `sage -python -m pudb myscript.py` suggested in the previous install notes __does not__ work in the CoCalc terminal.
 
 # An Example Program
 **PhiPoly.py:**
@@ -188,7 +188,7 @@ Since we know the identity that `golden_ratio ** p = fibonacci(p) * golden_ratio
 To enter the PUDB debugger, we issue the following command at our terminal (or use the alias `sage-debug` defined above):
 
      $ sage -python -m pudb pudb-main-runner.py # Local Sage install
-     $ pudb pudb-main-runner.py                 # SMC Sage install
+     $ pudb pudb-main-runner.py                 # CoCalc Sage install
 
 # Core Features of PUDB
 

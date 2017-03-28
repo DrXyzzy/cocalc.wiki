@@ -67,7 +67,7 @@ Now when you open a Jupyter notebook, there will be two new buttons at the end o
 
 ### <a name="asymptote"> Question: How do I use [Asymptote](http://asymptote.sourceforge.net/) for vector graphics in a Jupyter notebook?
 
-You can copy the file at this link [Examples of drawing scientific diagrams with Asymptote in IPython notebook](http://nbviewer.jupyter.org/github/azjps/ipython-asymptote/blob/master/examples/asymptote_magic_examples.ipynb) into your SMC project and run it.
+You can copy the file at this link [Examples of drawing scientific diagrams with Asymptote in IPython notebook](http://nbviewer.jupyter.org/github/azjps/ipython-asymptote/blob/master/examples/asymptote_magic_examples.ipynb) into your CoCalc project and run it.
 
 Notes:
 
@@ -85,7 +85,7 @@ You can install it in your own project. For that, you need internet access enabl
      pip install --user --no-deps jupyter_nbextensions_configurator
      jupyter nbextensions_configurator enable --user
 
-and restart the Jupyter server in SMC
+and restart the Jupyter server in CoCalc
 
     smc-jupyter restart
 

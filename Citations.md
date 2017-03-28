@@ -1,4 +1,4 @@
-This is a list of articles citing CoCalc, or articles that were created with CoCalc.  There were far more that were created using SMC than are listed here.  Email help@sagemath.com if you cite CoCalc, or just add your paper here, and cite [CoCalc this way](LegalPermissions#citations).
+This is a list of articles citing CoCalc, or articles that were created with CoCalc.  There were far more that were created using CoCalc than are listed here.  Email help@sagemath.com if you cite CoCalc, or just add your paper here, and cite [CoCalc this way](LegalPermissions#citations).
 
 * Bharathwaj Palvannan, **Height one specializations of Selmer groups** http://arxiv.org/abs/1510.08386
 

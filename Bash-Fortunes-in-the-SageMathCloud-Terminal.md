@@ -61,7 +61,7 @@ The first and third of the previous commands should print output similar (though
 
 ##Configuring the .bashrc File
 
-If we desire to have a friendly bit of "mathy" wisdom printed out each time we open a bash terminal, either on the SMC or on our local box, we can append a `fortune` line to the end of the configuration file `~/.bashrc`: 
+If we desire to have a friendly bit of "mathy" wisdom printed out each time we open a bash terminal, either on the CoCalc or on our local box, we can append a `fortune` line to the end of the configuration file `~/.bashrc`: 
      
      $ echo -e "/usr/games/fortune math.fortunes | /usr/games/cowsay -f Sigma\n" >> ~/.bashrc
      $ source ~/.bashrc
@@ -70,7 +70,7 @@ If all went well in the installation, you should now have a Sigma-symbol-spoken 
 
 ## Installing Packages on a Local Debian / Ubuntu Box
 
-CoCalc has both the `fortune` command, `cowsay`, and the auxiliary math fortune packages installed for use in the SMC terminal applications. In order to get `fortune` and `cowsay` installed on your local Debian-based Linux box, we need to install a few packages with `apt`: 
+CoCalc has both the `fortune` command, `cowsay`, and the auxiliary math fortune packages installed for use in the CoCalc terminal applications. In order to get `fortune` and `cowsay` installed on your local Debian-based Linux box, we need to install a few packages with `apt`: 
      
      $ sudo apt-get install fortunes fortune-mod cowsay
      $ ls /usr/share/games/fortunes
@@ -83,7 +83,7 @@ More `fortune` and `cowsay`-related packages can be found by running the followi
 
 In particular, we didn't install the offensive `fortune` and `cowsay` sets by default. Heed the warnings before you install these for use on your system: some of these fortune messages and quotes are truly offensive. 
 
-Next, we need to install the `math.fortunes*` fortune cookie messages and the `Sigma.cow` speaking Sigma symbol on the local system (again, SMC has these, ~~or will soon have these~~, installed by default). We can install this extra data for use with `fortune` by running the next commands (if you do not have `git` installed, try running `sudo apt-get install git-all` first). 
+Next, we need to install the `math.fortunes*` fortune cookie messages and the `Sigma.cow` speaking Sigma symbol on the local system (again, CoCalc has these, ~~or will soon have these~~, installed by default). We can install this extra data for use with `fortune` by running the next commands (if you do not have `git` installed, try running `sudo apt-get install git-all` first). 
 
      $ cd ~
      $ git clone https://github.com/maxieds/math-fortune-mod.git

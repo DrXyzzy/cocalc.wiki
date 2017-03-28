@@ -56,7 +56,7 @@ These documents mostly focus on SageMath, the mathematical engine behind Sage wo
 * The web-based [SageMath Tutorial](http://doc.sagemath.org/html/en/tutorial/index.html) is great way to learn Sage. Some parts of it require upper-level undergraduate mathematics or computer science courses, but large parts of it should be understandable by a much broader audience. (It is available in several languages [here](http://doc.sagemath.org/).)
 
 * There are two large collections of handy tutorials for SageMath that deal with undergraduate math courses ([click here](http://doc.sagemath.org/html/en/prep/index.html)) as well as mathematical research areas or advanced math courses ([click here](http://doc.sagemath.org/html/en/thematic_tutorials/index.html)). 
-Another companion tutorial providing an introduction to programming with Sage and Python on the SMC is found in the Spring 2017 [Math 399 online course material](https://wxmlcompute.math.washington.edu/wiki/doku.php?id=tilings-howto) at the University of Washington.
+Another companion tutorial providing an introduction to programming with Sage and Python on the CoCalc is found in the Spring 2017 [Math 399 online course material](https://wxmlcompute.math.washington.edu/wiki/doku.php?id=tilings-howto) at the University of Washington.
 
 * The enormous technical [SageMath Reference Manual](http://doc.sagemath.org/html/en/reference/index.html) is also on the web. Hint: the best way to use this document is with the "Quick Search" window in the lower-left hand corner.
 
@@ -91,7 +91,7 @@ Another companion tutorial providing an introduction to programming with Sage an
 * [Citations](Citations) - articles citing CoCalc (or being written using it)
 
 ## Other Documents related to CoCalc
-* [The Purpose of CoCalc](Purpose-of-SMC)
+* [The Purpose of CoCalc](Purpose-of-CoCalc)
 * [Marketing](Marketing) - Brainstorming about how to explain what CoCalc is
 * [Tutoring](Tutoring) - Tips and suggestions on using Sage Math Cloud for one-on-one tutoring
 * [Realtime Synchronization in CoCalc](Realtime-Synchronization) Some information about how our real-time synchronization works.

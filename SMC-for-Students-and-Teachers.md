@@ -1,4 +1,4 @@
-## SMC Value for Students and Teachers
+## CoCalc Value for Students and Teachers
 
 ### Students
 
@@ -10,7 +10,7 @@ Switch computers without pausing to install software or move your work to anothe
 Time spent mastering the ecosystem is an investment for other courses, not a one-time throw-away effort.
 - __Interactive notebooks.__ Use Sage worksheets and Jupyter notebooks to create an executable record of each study session. Make the most of your time when reviewing your work later.
 - __Your personal study archive.__
-Your work remains accessible and usable in SMC long after the course is over. 
+Your work remains accessible and usable in CoCalc long after the course is over. 
 - __Extras:__
  - Time travel (detailed edit history)
  - Backups
@@ -20,12 +20,12 @@ Your work remains accessible and usable in SMC long after the course is over.
 ### Teachers
 
 - __Managed platform.__
-Why waste TA / grad student time setting up, maintaining, backing up and securing a flaky platform? Instead, sleep while SMC ensures everything runs smoothly 24/7. 
+Why waste TA / grad student time setting up, maintaining, backing up and securing a flaky platform? Instead, sleep while CoCalc ensures everything runs smoothly 24/7. 
 - __Focus on helping students.__
 Jump right into a student's file and assist via a chat on the side. 
 - __Proven track record.__
-SMC has been used for teaching since 2013 in over 200 courses by tens of thousands of students. 
-- __Open source.__ SMC itself and everything it runs is 100% open-source.
+CoCalc has been used for teaching since 2013 in over 200 courses by tens of thousands of students. 
+- __Open source.__ CoCalc itself and everything it runs is 100% open-source.
 Say good-bye to vendor lock-in, hidden licensing fees, and proprietary black boxes. 
 
 

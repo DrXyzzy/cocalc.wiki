@@ -243,7 +243,7 @@ Note that you must also upgrade your project to have network access (requires a 
 
 ### <a name="Rmd" /> Question: I would like to process an R Markdown (.Rmd) document.
 
-Suppose you have folder "RMD" under your home directory in SMC containing file "myproject.Rmd", and you would like to create a .pdf or .html file from the R markdown.
+Suppose you have folder "RMD" under your home directory in CoCalc containing file "myproject.Rmd", and you would like to create a .pdf or .html file from the R markdown.
 
 Then open a Sage worksheet, i.e. a .sagews file and do these two steps:
 
@@ -262,7 +262,7 @@ pandoc myproject.md -V geometry:margin=0.75in -o myproject.pdf
 ```
 
 For .html output, change the file extension at the end of the last line from `.pdf` to `.html`.
-View or download the generated .md and .pdf or .html files from the SMC file browser.
+View or download the generated .md and .pdf or .html files from the CoCalc file browser.
 
 ### <a name="useR" /> Question: I would like to use R in a Sage Worksheet.
 
