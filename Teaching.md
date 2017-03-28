@@ -4,7 +4,7 @@ Link should (if possible) point to the (public) course page and indicate, *what*
 
 (Either used directly for teaching or mentioned to be helpful/supplemental)
 
-Please add your own course if you are using CoCalc, or send us an email at help@sagemath.com and we'll do it for you.
+Please add your own course if you are using CoCalc, or send us an email at help@sagemath.com and we'll do it for you.  This list only has about 10-15% of the courses using CoCalc.
 
 ### Winter/Spring 2017
 
@@ -20,6 +20,13 @@ Please add your own course if you are using CoCalc, or send us an email at help@
 1. Math 3380: Algorithms for Applied Mathematics - Steve Graves - The University of Texas at tyler
 1. [ATMS 305 - Computing and Data Analysis](https://github.com/swnesbitt/ATMS-305) - Steve Nesbitt - University of Illinois at Urbana-Champaign
 1. [Course 18.783 Elliptic Curves - MIT](https://ocw.mit.edu/courses/mathematics/18-783-elliptic-curves-spring-2015/) 
+1. MECH 322 Computer Applications 2 for MET - Brian Brady - Ferris State University
+1. [CS 301](http://unco.smartcatalogiq.com/en/current/Undergraduate-Catalog/Course-Descriptions/CS-Computer-Science/300/CS-301) - Oscar Levin - University of Northern Colorado
+1. Calculus - Eric Abell - St. Andrew’s Episcopal School
+1. MTH 203 Calculus and Analytic Geometry III - Taylor Short - Grand Valley State University
+1. MATH-212 Linear Algebra - [Keir Lockridge](http://www.gettysburg.edu/academics/math/faculty/employee_detail.dot?empId=08006334420013369&pageTitle=Keir+Lockridge) - Gettysburg College
+1. MAT 255 Discrete Mathematics - Jeff Denny - Mercer University
+1. CSC 490-820: LaTeX - Elizabeth Wilcox - SUNY Oswego
 
 ### Fall 2016
 

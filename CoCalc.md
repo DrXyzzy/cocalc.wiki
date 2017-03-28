@@ -27,7 +27,7 @@ Unchanged:
 
 ## Planned changes
 
-* The "SageMath Worksheet" will stay as it is, but a more general "CoCalc Worksheet" will be developed.
+* The "SageMath Worksheet" will stay as it is, but we may develop a more general "CoCalc Worksheet".
 
 ## Trademark
 
