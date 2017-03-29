@@ -1,28 +1,32 @@
 # CoCalc
 
-Up until the beginning of 2017, *CoCalc* was called *SageMathCloud*.
-That name was based on the initial goal of running the open-source mathematics software [SageMath](http://www.sagemath.org) online in your web-browser.
-During the summer of 2016 it became clear that this name no longer captured the entire spectrum of offered features.
-In order to better communicate the broader scope of the platform a new name was needed.
-At the end of July 2017 William Stein proposed the name *CoCalc* for the first time.
-Despite several other ideas, this name stuck.
+Until April 2017, *CoCalc* was called *SageMathCloud*.
+That name was based on the initial goal of running
+the open-source mathematics software [SageMath](http://www.sagemath.org) online.
+After several years of rapid development,
+it became clear that the name SageMathCloud no longer captured the vast spectrum of features we offered, so we
+began the process of choosing a new name that  better communicates the broad scope of the platform.  The new name
+is **CoCalc**, which stands for "**Co**llaborative **Calc**ulation in
+the cloud"; it is easy to remember and spell, and emphasizes
+that the platform excels at realtime collaboration
+involving all types of open source calculation.
 
-## Differences to SageMathCloud
+## Changes
 
 First off, there are no deep changes to the previous SageMathCloud service.
 It is a smooth transition without any interruptions.
 All data and files are still there, just like before.
 
-Visible changes:
+**Visible changes:**
 
-* Domain name: the new domain name is `cocalc.com` -- other domain names will redirect here
-* Logo: there is a new CoCalc logo
-* Color scheme: there are some changes to the colors
-* Mailing list: there is a new [cocalc group](https://groups.google.com/forum/#!forum/cocalc)
+* **Domain name:** the new domain name is `cocalc.com` -- other domain names will redirect here
+* **Logo:** there is a new CoCalc logo
+* **Color scheme:** there are some changes to the colors
+* **Mailing list:** there is a new [cocalc group](https://groups.google.com/forum/#!forum/cocalc)
 
-Unchanged:
+**Unchanged:**
 
-* The company behind CoCalc is still Sagemath, Inc.
+* The company behind CoCalc is still called Sagemath, Inc.
 * The contact email for support stays to be help@sagemath.com
 
 ## Planned changes
