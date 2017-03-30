@@ -1,8 +1,6 @@
 ## SageMathCloud in Teaching
 
-(Either used directly for teaching or mentioned to be helpful/supplemental)
-
-Please add your own course if you are using SageMathCloud, or send us an email at help@sagemath.com and we'll do it for you.  This list only has about 10-15% of the courses using SageMathCloud.
+If you'd like your course listed, send us an email at help@sagemath.com.  This list only has about 10-15% of the courses using SageMathCloud.
 
 ### Winter/Spring 2017
 
