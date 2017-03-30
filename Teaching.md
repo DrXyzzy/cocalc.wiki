@@ -27,6 +27,9 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 1. MATH-212 Linear Algebra - [Keir Lockridge](http://www.gettysburg.edu/academics/math/faculty/employee_detail.dot?empId=08006334420013369&pageTitle=Keir+Lockridge) - Gettysburg College
 1. MAT 255 Discrete Mathematics - Jeff Denny - Mercer University
 1. CSC 490-820: LaTeX - Elizabeth Wilcox - SUNY Oswego
+1. [GCB 535 Intro to Bioinformatics](http://www.med.upenn.edu/bgs/gcb535fall07.shtml) - Benjamin Voight - University of Pennsylvania
+1. COMP 203 Programming and Computer Algebra - Laura Gross - Bridgewater State University
+1. [Math 314 - Cryptography](http://tigerweb.towson.edu/nmcnew/m314f16/) - [Nathan McNew](http://www.nathanmcnew.com/) - Towson University
 
 ### Fall 2016
 
