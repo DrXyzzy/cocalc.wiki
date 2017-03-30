@@ -1,5 +1,3 @@
-Link should (if possible) point to the (public) course page and indicate, *what*, *who* and *where* is taught.
-
 ## SageMathCloud in Teaching
 
 (Either used directly for teaching or mentioned to be helpful/supplemental)
@@ -31,6 +29,8 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 1. COMP 203 Programming and Computer Algebra - Laura Gross - Bridgewater State University
 1. [Math 314 - Cryptography](http://tigerweb.towson.edu/nmcnew/m314f16/) - [Nathan McNew](http://www.nathanmcnew.com/) - Towson University
 1. [Mathematical Computation](http://www.math.usm.edu/perry/mat305sp17) - John Perry - University of Southern Mississippi
+1. [Mathematical Computing (Math 255)](http://www.people.vcu.edu/~clarson/) -  Craig E Larson - Virginia Commonwealth University
+1. [Experimental Mathematics (Math 353)](http://www.people.vcu.edu/~clarson/) -  Craig E Larson - Virginia Commonwealth University
 
 ### Fall 2016
 
