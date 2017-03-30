@@ -30,7 +30,7 @@ Please add your own course if you are using SageMathCloud, or send us an email a
 1. [GCB 535 Intro to Bioinformatics](http://www.med.upenn.edu/bgs/gcb535fall07.shtml) - Benjamin Voight - University of Pennsylvania
 1. COMP 203 Programming and Computer Algebra - Laura Gross - Bridgewater State University
 1. [Math 314 - Cryptography](http://tigerweb.towson.edu/nmcnew/m314f16/) - [Nathan McNew](http://www.nathanmcnew.com/) - Towson University
-1. [Mathematical Computation](http://www.math.usm.edu/perry/mat305sp16) - John Perry - University of Southern Mississippi
+1. [Mathematical Computation](http://www.math.usm.edu/perry/mat305sp17) - John Perry - University of Southern Mississippi
 
 ### Fall 2016
 
