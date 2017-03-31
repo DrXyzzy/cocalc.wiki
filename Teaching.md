@@ -29,6 +29,7 @@ If you'd like your course listed, send us an email at help@sagemath.com.  This l
 1. [Mathematical Computation](http://www.math.usm.edu/perry/mat305sp17) - John Perry - University of Southern Mississippi
 1. [Mathematical Computing (Math 255)](http://www.people.vcu.edu/~clarson/) -  Craig E Larson - Virginia Commonwealth University
 1. [Experimental Mathematics (Math 353)](http://www.people.vcu.edu/~clarson/) -  Craig E Larson - Virginia Commonwealth University
+1. PHYS 310 – Electronics Applications – Alan DeWeerd – University of Redlands
 
 ### Fall 2016
 
