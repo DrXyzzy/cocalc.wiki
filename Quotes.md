@@ -1,3 +1,7 @@
+> I just found out that my SMC class got by far the best course evaluations for any course I've taught at UCSD to date (over 85% on the favorable/unfavorable scale), which makes it a sure thing that I'll be teaching this course again (in some form) next year! Many thanks for the backend work on SMC, for the course materials, for the guest lecture...
+
+- Kiran Kedlaya, UC San Diego, March 2017
+
 > I'm using the SMC video chat function to hold "virtual office hours" for my Arizona Winter School project group. I like the fact that the participants can come and go as they please, which might be possible with Google Hangouts but I haven't figured out how. Also, the quality of the audio/video is surprisingly good (I was on from work, where I have excellent bandwidth, but some of the others were on from home and it didn't seem to hurt)."
 
 - Kiran Kedlaya, UC San Diego
