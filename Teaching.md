@@ -30,6 +30,8 @@ If you'd like your course listed, send us an email at help@sagemath.com.  This l
 1. [Mathematical Computing (Math 255)](http://www.people.vcu.edu/~clarson/) -  Craig E Larson - Virginia Commonwealth University
 1. [Experimental Mathematics (Math 353)](http://www.people.vcu.edu/~clarson/) -  Craig E Larson - Virginia Commonwealth University
 1. PHYS 310 – Electronics Applications – Alan DeWeerd – University of Redlands
+1. [Math 387 Analysis I](http://turing.manhattan.edu/~andrew.greene/387/) - Andrew Koichi Greene - Manhattan College
+1. [Math 286 Differential Equations](http://turing.manhattan.edu/~andrew.greene/286/) - Andrew Koichi Greene - Manhattan College
 
 ### Fall 2016
 
