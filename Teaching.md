@@ -32,6 +32,7 @@ If you'd like your course listed, send us an email at help@sagemath.com.  This l
 1. PHYS 310 – Electronics Applications – Alan DeWeerd – University of Redlands
 1. [Math 387 Analysis I](http://turing.manhattan.edu/~andrew.greene/387/) - Andrew Koichi Greene - Manhattan College
 1. [Math 286 Differential Equations](http://turing.manhattan.edu/~andrew.greene/286/) - Andrew Koichi Greene - Manhattan College
+1. Explorations in Data Science - Sean Raleigh, Westminster College (Salt Lake City, UT)
 
 ### Fall 2016
 
