@@ -33,6 +33,7 @@ If you'd like your course listed, send us an email at help@sagemath.com.  This l
 1. [Math 387 Analysis I](http://turing.manhattan.edu/~andrew.greene/387/) - Andrew Koichi Greene - Manhattan College
 1. [Math 286 Differential Equations](http://turing.manhattan.edu/~andrew.greene/286/) - Andrew Koichi Greene - Manhattan College
 1. Explorations in Data Science - Sean Raleigh, Westminster College (Salt Lake City, UT)
+1. CS 591 - Applied cryptography - Mayank Varia - Boston University
 
 ### Fall 2016
 
