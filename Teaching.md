@@ -77,6 +77,8 @@ If you'd like your course listed, send us an email at help@sagemath.com.  This l
 1. MATH-261 - Calculus III - Jan Hlavacek - Saginaw Valley State University
 1. [6G6Z3012: Group Theory](https://www.youtube.com/playlist?list=PLKe0BrRP7v-K7DFgxd-NNRr7OtbusapLS), [Killian O'Brien](http://www2.mmu.ac.uk/scmdt/staff/profile/index.php?id=2402), [Manchester Metropolitan University](http://www2.mmu.ac.uk/scmdt/), UK
 1. CDS-101 - Introduction to Computational and Data Sciences - James Glasbrenner - George Mason University
+1. PHYS220/MATH220/CPSC220 Scientific Computing I - [Dr. Justin Dressel](http://www.justindressel.com/) - Chapman Univ
+1. [CS510 Computing for Scientists](http://slides.com/profdressel/cs-510-orientation#/) - [Dr. Justin Dressel](http://www.justindressel.com/) - Chapman Univ
 
 ### Summer 2016
 
