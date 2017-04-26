@@ -184,22 +184,31 @@ By default, Sage parses the input commands and replaces some elements with its o
 
 ### <a name="pip"/> Question: How can I install Python packages from [PyPi](https://pypi.python.org/pypi)  using pip?
 
-WARNING: Due to people launching attacks from SageMathCloud, using `pip install --user` will not work unless you [pay to enable](https://cloud.sagemath.com/policies/pricing.html) network access for your project.
+WARNING: Due to people launching attacks from SageMathCloud, access to the internet from within a free project is disabled and hence using `pip install --user` will not work. A small subscription (https://cloud.sagemath.com/policies/pricing.html) enables internet access for your project.
 
-Let's suppose the package is called `ggplot`.  Create a new Terminal in a project (+New-->Terminal) and type
+First, you need to know if it is Python 2 or 3. Let's suppose the package is called `ggplot`.  Create a new Terminal in a project (+New-->Terminal) and type
 
-    sage -sh
-    pip install --user ggplot
+    pip2 install --user ggplot
 
-Open the project's settings (the gear icon) and click "Restart Sage Worksheet Server" in the Restart section.  If you're using Juoyter Notebook you may also have to click "Restart Project Server".   Now ggplot should be available in any (restarted) worksheet (click the red restart icon in a worksheet to restart it).  The restart is necessary, since the worksheet server uses forking to reduce startup time of worksheets from 5 seconds to 0.1 seconds.
+or for Python 3
 
-To directly install your Python dependencies for your local user account,
-you can place your packages here: `$HOME/.local/lib/python2.7/site-packages/`.
+    pip3 install --user ...
+
+Now ggplot should be available in your project's worksheets. In case you run a Sage Worksheet, you need to restart the worksheet server (in project's settings) and then the worksheet itself via the "restart" button.
+
 The `$HOME/.local/` path is the "canonical" root for some overlay directories
-of linux's standard directory layout (For more information, type `$ man hier` in a terminal).
+of linux's standard directory layout.
+In case of Python 2, `$HOME/.local/lib/python2.7/site-packages/` will contain the package you've installed.
 
 To use binaries installed by pip add `export PATH=~/.local/bin:$PATH` to `~/.bashrc` and run `source ~/.bashrc`
 
+In case your Python environment can't find the package,
+you might have to add your `~/.local/...` directory dynamically during runtime like that:
+
+    import sys, os
+    sys.path.insert(0, os.path.expanduser('~/.local/lib/python2.7/site-packages'))
+
+Make sure, the path is correct. I.e. for Python 3 this could be `python3.[4, 5 or 6]`.
 
 ### <a name="webserver"/>Question: I would like to develop a webserver in Python
 
