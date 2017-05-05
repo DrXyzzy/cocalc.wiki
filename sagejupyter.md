@@ -28,23 +28,12 @@ Note: Running Jupyter kernels from a Sage Worksheet is also known as "the Sage w
 
 ### <a name="ipython-nb" /> Question: I want to use a Jupyter notebook (with Sage support)
 
-Click "+New", then enter a filename and click `Jupyter Notebook`.   This is the official Jupyter notebook, but enhanced with realtime synchronization that supports multiple simultaneous editors and a TimeTravel slider that lets you browse everything you have done in the notebook.
+Click "+New", then enter a filename and click `Jupyter Notebook`.   This is a complete rewrite from scratch of the classical Jupyter notebook for SageMathCloud, but enhanced with realtime synchronization that supports multiple simultaneous editors, a TimeTravel slider that lets you browse everything you have done in the notebook, and [much much more](http://blog.sagemath.com/).
 
-You can also just run a standard Jupyter notebook server (no sync, not integrated into cloud) by
-clicking the "About" button in any Jupyter notebook in your project, then clicking "open this notebook in a vanilla Jupyter Notebook server without sync"; alternatively, you can finding your project's id in project settings, then visiting
-
-    https://cloud.sagemath.com/YourProjectIDMustGoHere/port/jupyter/
-
-but you may have to refresh your browser if this takes too long the first time. Any collaborator on your project can securely use the Jupyter notebook server by visiting this link, but nobody else can.
+It is also possible to run a standard Jupyter notebook server (no sync, not integrated into the cloud) by going to project settings and clicking on the link labeled "Plain Jupyter Server".   Collaborators on your project can securely use the Jupyter notebook server by visiting this link, but nobody else can.
 
 If you want to make a Jupyter notebook that supports Sage, select the SageMath kernel (in the menu, select
-Kernel --> Change kernel).  This will import the Sage
-library, enable the preparser, make some
-graphics work, etc.
-
-**Note:** As of July 2016, Sage interacts
-and 3d plots do **not** work in Jupyter;
-however, this may change soon.
+Kernel --> Change kernel).  This will import the Sage library and enable the preparser.
 
 ### <a name="own-ipython"/> Question: I want to use my own copy of Jupyter, which is part of my own Python stack
 
@@ -57,6 +46,8 @@ In project settings, restart your project server (just to be sure), then make su
 
 ### <a name="cite2c" /> Question: I want to install the cite2c Jupyter extension, so I can use  Zotero
 
+**NO LONGER SUPPORTED: WILL NOT WORK (except maybe with "Plain Jupyter Server" -- see above)**
+
 **Note:** Due to some unfriendly users launching attacks from SageMathCloud, you must [pay to enable](https://cloud.sagemath.com/policies/pricing.html) internet access from within your project in order to access online resources like GitHub.
 
 Do the following in a terminal:
@@ -66,6 +57,8 @@ Do the following in a terminal:
 Now when you open a Jupyter notebook, there will be two new buttons at the end of the button bar, which will let you insert citations.
 
 ### <a name="asymptote"> Question: How do I use [Asymptote](http://asymptote.sourceforge.net/) for vector graphics in a Jupyter notebook?
+
+**NO LONGER SUPPORTED: WILL NOT WORK (except maybe with "Plain Jupyter Server" -- see above)**
 
 You can copy the file at this link [Examples of drawing scientific diagrams with Asymptote in IPython notebook](http://nbviewer.jupyter.org/github/azjps/ipython-asymptote/blob/master/examples/asymptote_magic_examples.ipynb) into your SMC project and run it.
 
@@ -79,6 +72,8 @@ offscreen=true;
 ```
 
 ### <a name="nbextensions" /> Question: How can I install Jupyter's nbextensions configurator?
+
+**NO LONGER SUPPORTED: WILL NOT WORK (except maybe with "Plain Jupyter Server" -- see above)**
 
 You can install it in your own project. For that, you need internet access enabled or somehow upload the code into your project. Then, install it like this in a terminal (create a new file `terminal.term`)
 
@@ -95,7 +90,9 @@ Then, in order to see the configurator, you have to open an ipynb file. Click on
 
 ### <a name="template" /> Question: How can I customize the default Jupyter kernel or template?
 
-I just realized we already have a supported mechanism for creating templates for files, which provides a way to make a default Jupyter kernel!  In short, just make a file `~/templates/linux/default.ipynb`.  For example, just do this in a terminal:
+Overall, your default kernel will be whatever kernel you last explicitly selected.
+
+You can also create templates for files in a given project to customize how your initial Jupyter notebooks all look (and what kernel they use) in a given project.  Just make a file `~/templates/linux/default.ipynb`.  For example, do this in a terminal:
 
 ```
 cd; mkdir -p templates/linux/; open templates/linux
@@ -106,7 +103,7 @@ Now any jupyter notebook you create will have that kernel.   Of course, you can 
 
 See https://github.com/sagemathinc/smc/issues/424
 
-### <a name="starting-kernel" /> Question: How do I start a Jupyter kernel?
+### <a name="starting-kernel" /> Question: How do I start a Jupyter kernel in a Sage Worksheet
 
 For a quick reminder, sample code is available for opening an Anaconda3 session. In the Sage worksheet toolbar, select **Modes > Jupyter bridge**.
 
@@ -145,7 +142,7 @@ p1('print(a)')   # prints 5
 p2('print(a)')   # prints 10
 ```
 
-### <a name="features"/> Question: What features are supported?
+### <a name="features"/> Question: What kernel features are supported in Sage worksheets?
 
 The features listed below are demonstrated in sample worksheets at [https://github.com/sagemath/cloud-examples/tree/master/sagews-jupyter](https://github.com/sagemath/cloud-examples/tree/master/sagews-jupyter).
 
@@ -231,7 +228,7 @@ Once that file is there, click the reload button (top right of the Jupyter noteb
 For more information, read [Jupyter Kernel Specs](https://jupyter-client.readthedocs.io/en/latest/kernels.html#kernel-specs)
 
 
-### <a name="fundamental-theorem"/> Question: I want to XXX, but I don't see XXX above.
+### <a name="fundamental-theorem"/> Question: I want XXX, but I don't see XXX above.
 
 Do not hesitate to email THE LINK TO YOUR PROJECT to help@sagemath.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud>
 
