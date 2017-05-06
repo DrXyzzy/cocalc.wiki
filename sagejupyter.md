@@ -28,7 +28,7 @@ Note: Running Jupyter kernels from a Sage Worksheet is also known as "the Sage w
 
 ### <a name="ipython-nb" /> Question: I want to use a Jupyter notebook (with Sage support)
 
-Click "+New", then enter a filename and click `Jupyter Notebook`.   This is a complete rewrite from scratch of the classical Jupyter notebook for SageMathCloud, but enhanced with realtime synchronization that supports multiple simultaneous editors, a TimeTravel slider that lets you browse everything you have done in the notebook, and [much much more](http://blog.sagemath.com/).
+Click "+New", then enter a filename and click `Jupyter Notebook`.   This is a complete rewrite from scratch of the classical Jupyter notebook for SageMathCloud, but enhanced with realtime synchronization that supports multiple simultaneous editors, a TimeTravel slider that lets you browse everything you have done in the notebook, and [much much more](http://blog.sagemath.com/jupyter/2017/05/05/jupyter-rewrite-for-smc.html).
 
 It is also possible to run a standard Jupyter notebook server (no sync, not integrated into the cloud) by going to project settings and clicking on the link labeled "Plain Jupyter Server".   Collaborators on your project can securely use the Jupyter notebook server by visiting this link, but nobody else can.
 
