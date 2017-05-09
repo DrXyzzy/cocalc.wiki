@@ -48,7 +48,7 @@ In project settings, restart your project server (just to be sure), then make su
 
 ### <a name="cite2c" /> Question: I want to install the cite2c Jupyter extension, so I can use  Zotero
 
-**NO LONGER SUPPORTED: WILL NOT WORK (except maybe with "Plain Jupyter Server" -- see above)**
+**NO LONGER SUPPORTED: WILL NOT WORK**
 
 **Note:** Due to some unfriendly users launching attacks from SageMathCloud, you must [pay to enable](https://cloud.sagemath.com/policies/pricing.html) internet access from within your project in order to access online resources like GitHub.
 
@@ -60,7 +60,7 @@ Now when you open a Jupyter notebook, there will be two new buttons at the end o
 
 ### <a name="asymptote"> Question: How do I use [Asymptote](http://asymptote.sourceforge.net/) for vector graphics in a Jupyter notebook?
 
-**NO LONGER SUPPORTED: WILL NOT WORK (except maybe with "Plain Jupyter Server" -- see above)**
+**NO LONGER SUPPORTED: WILL NOT WORK**
 
 You can copy the file at this link [Examples of drawing scientific diagrams with Asymptote in IPython notebook](http://nbviewer.jupyter.org/github/azjps/ipython-asymptote/blob/master/examples/asymptote_magic_examples.ipynb) into your SMC project and run it.
 
@@ -75,7 +75,7 @@ offscreen=true;
 
 ### <a name="nbextensions" /> Question: How can I install Jupyter's nbextensions configurator?
 
-**NO LONGER SUPPORTED: WILL NOT WORK (except maybe with "Plain Jupyter Server" -- see above)**
+**NO LONGER SUPPORTED: WILL NOT WORK**
 
 You can install it in your own project. For that, you need internet access enabled or somehow upload the code into your project. Then, install it like this in a terminal (create a new file `terminal.term`)
 
