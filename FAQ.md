@@ -7,6 +7,7 @@ This is a place for questions that do not fit on any of our topical FAQ/Help pag
 **List of Questions:**
 
 * [What tools are available for course management?](#course-manage)
+* [How can I use Python3 by default in Sage worksheets?](#python3)
 * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
 * [How can I download a whole directory?](#download-directory)
 * [How is CoCalc backed up?](#backup)
@@ -16,6 +17,23 @@ This is a place for questions that do not fit on any of our topical FAQ/Help pag
 ### <a name="course-manage"/>Question: What tools are available for course management?
 
 See the [tutorial for anyone wanting to use CoCalc for teaching](https://mikecroucher.github.io/SMC_tutorial/).
+
+### <a name="python3"/>Question: How can I use Python3 by default in Sage worksheets?
+
+First, try putting this in a cell of a Sage worksheet:
+```
+%auto
+%default_mode python3
+```
+Then the rest of that worksheet will use Python3.
+
+If you make a sage worksheet called
+```
+templates/linux/default.sagews
+```
+with the above content, it'll be used by default whenever you open a new worksheet in that project.
+You can create the above file quickly by navigating to your home directory in the file browser,
+then pasting the above in filename search in the upper left.
 
 ### <a name="ssh-key-copy"/> Question: I created an ssh key in my project; how do I easily copy it?
 

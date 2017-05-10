@@ -1,10 +1,6 @@
-Link should (if possible) point to the (public) course page and indicate, *what*, *who* and *where* is taught.
-
 ## CoCalc in Teaching
 
-(Either used directly for teaching or mentioned to be helpful/supplemental)
-
-Please add your own course if you are using CoCalc, or send us an email at help@sagemath.com and we'll do it for you.  This list only has about 10-15% of the courses using CoCalc.
+If you'd like your course listed, send us an email at help@sagemath.com.  This list only has about 10-15% of the courses using SageMathCloud.
 
 ### Winter/Spring 2017
 
@@ -27,6 +23,17 @@ Please add your own course if you are using CoCalc, or send us an email at help@
 1. MATH-212 Linear Algebra - [Keir Lockridge](http://www.gettysburg.edu/academics/math/faculty/employee_detail.dot?empId=08006334420013369&pageTitle=Keir+Lockridge) - Gettysburg College
 1. MAT 255 Discrete Mathematics - Jeff Denny - Mercer University
 1. CSC 490-820: LaTeX - Elizabeth Wilcox - SUNY Oswego
+1. [GCB 535 Intro to Bioinformatics](http://www.med.upenn.edu/bgs/gcb535fall07.shtml) - Benjamin Voight - University of Pennsylvania
+1. COMP 203 Programming and Computer Algebra - Laura Gross - Bridgewater State University
+1. [Math 314 - Cryptography](http://tigerweb.towson.edu/nmcnew/m314f16/) - [Nathan McNew](http://www.nathanmcnew.com/) - Towson University
+1. [Mathematical Computation](http://www.math.usm.edu/perry/mat305sp17) - John Perry - University of Southern Mississippi
+1. [Mathematical Computing (Math 255)](http://www.people.vcu.edu/~clarson/) -  Craig E Larson - Virginia Commonwealth University
+1. [Experimental Mathematics (Math 353)](http://www.people.vcu.edu/~clarson/) -  Craig E Larson - Virginia Commonwealth University
+1. PHYS 310 – Electronics Applications – Alan DeWeerd – University of Redlands
+1. [Math 387 Analysis I](http://turing.manhattan.edu/~andrew.greene/387/) - Andrew Koichi Greene - Manhattan College
+1. [Math 286 Differential Equations](http://turing.manhattan.edu/~andrew.greene/286/) - Andrew Koichi Greene - Manhattan College
+1. Explorations in Data Science - Sean Raleigh, Westminster College (Salt Lake City, UT)
+1. CS 591 - Applied cryptography - Mayank Varia - Boston University
 
 ### Fall 2016
 
@@ -70,6 +77,8 @@ Please add your own course if you are using CoCalc, or send us an email at help@
 1. MATH-261 - Calculus III - Jan Hlavacek - Saginaw Valley State University
 1. [6G6Z3012: Group Theory](https://www.youtube.com/playlist?list=PLKe0BrRP7v-K7DFgxd-NNRr7OtbusapLS), [Killian O'Brien](http://www2.mmu.ac.uk/scmdt/staff/profile/index.php?id=2402), [Manchester Metropolitan University](http://www2.mmu.ac.uk/scmdt/), UK
 1. CDS-101 - Introduction to Computational and Data Sciences - James Glasbrenner - George Mason University
+1. PHYS220/MATH220/CPSC220 Scientific Computing I - [Dr. Justin Dressel](http://www.justindressel.com/) - Chapman Univ
+1. [CS510 Computing for Scientists](http://slides.com/profdressel/cs-510-orientation#/) - [Dr. Justin Dressel](http://www.justindressel.com/) - Chapman Univ
 
 ### Summer 2016
 
