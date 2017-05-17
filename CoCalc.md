@@ -1,15 +1,16 @@
 # CoCalc
 
-Until April 2017, *CoCalc* was called *SageMathCloud*.
+Until Mai 2017, *CoCalc* was called *SageMathCloud*.
 That name was based on the initial goal of running
 the open-source mathematics software [SageMath](http://www.sagemath.org) online.
 After several years of rapid development,
-it became clear that the name SageMathCloud no longer captured the broad range of features we offered, so we
-began the process of choosing a new name that  better communicates the broad scope of the platform.  The new name
-is **CoCalc**, which stands for "**Co**llaborative **Calc**ulation in
-the cloud"; it is easy to remember and spell, and emphasizes
-that the platform excels at realtime collaboration
+it became clear that the name SageMathCloud no longer captured the broad range of features it offered.
+So we began the process of choosing a new name that  better communicates the broad scope of the platform.
+The new name is **CoCalc**, which stands for "**Co**llaborative **Calc**ulation in the cloud";
+it is easy to remember and spell, and emphasizes that the platform excels at realtime collaboration
 involving all types of open source calculation.
+
+**Read me about this [in our CoCalc blogpost](http://blog.sagemath.com/cocalc/2017/05/13/smc-is-now-cocalc.html).**
 
 ## Changes
 
