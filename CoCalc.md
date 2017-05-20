@@ -10,7 +10,7 @@ The new name is **CoCalc**, which stands for "**Co**llaborative **Calc**ulation 
 it is easy to remember and spell, and emphasizes that the platform excels at realtime collaboration
 involving all types of open source calculation.
 
-**Read me about this [in our CoCalc blogpost](http://blog.sagemath.com/cocalc/2017/05/13/smc-is-now-cocalc.html).**
+**Read me about this [in our CoCalc blogpost](http://blog.sagemath.com/cocalc/2017/05/20/smc-is-now-cocalc.html).**
 
 ## Changes
 
