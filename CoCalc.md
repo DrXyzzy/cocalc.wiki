@@ -32,7 +32,7 @@ All data and files are still there, just like before.
 
 ## Planned changes
 
-* The "SageMath Worksheet" will stay as it is, but we may develop a more general "CoCalc Worksheet".
+* The "SageMath Worksheet" stays as is, but we plan to develop a more general CoCalc Jupyter kernel.
 
 ## Trademark
 
