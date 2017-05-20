@@ -1,6 +1,6 @@
 # CoCalc
 
-Until Mai 2017, *CoCalc* was called *SageMathCloud*.
+Until May 2017, *CoCalc* was called *SageMathCloud*.
 That name was based on the initial goal of running
 the open-source mathematics software [SageMath](http://www.sagemath.org) online.
 After several years of rapid development,
