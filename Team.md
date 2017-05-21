@@ -16,4 +16,4 @@ This page lists people who have significantly contributed to CoCalc.
 - Jonathan Lee
 - Nicholas Ruhland
 
-See also the [Github contributor graph](https://github.com/sagemathinc/smc/graphs/contributors), which can be incomplete.
+See also the [Github contributor graph](https://github.com/sagemathinc/cocalc/graphs/contributors), which can be incomplete.

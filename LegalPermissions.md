@@ -16,7 +16,7 @@
 
 ### <a name="massive"/>Question: I would like to use CoCalc with my 300+ Calculus Students. Can you handle that kind of load?
 
-Go for it!  We have substantial excess capacity.   For example, [UCLA used CoCalc in their 400+  Calculus class](http://www.math.ucla.edu/~dupuy/calc2fall2013/calc2.html), and dozens of other 100+ courses are using CoCalc.  See https://github.com/sagemathinc/smc/wiki/Teaching
+Go for it!  We have substantial excess capacity.   For example, [UCLA used CoCalc in their 400+  Calculus class](http://www.math.ucla.edu/~dupuy/calc2fall2013/calc2.html), and dozens of other 100+ courses are using CoCalc.  See https://github.com/sagemathinc/cocalc/wiki/Teaching
 
 ### <a name="com"/>Question: May I use CoCalc for commercial purposes?
 

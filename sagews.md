@@ -147,7 +147,7 @@ Sage built-in functions `save`, `load`, `save_session` and `load_session` are qu
 
 ### <a name="search-wiki"/> Question: Is there a way for me to search the entire Help/FAQ/Wiki System of CoCalc?
 
-Certainly. [Click here](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis) to search the entire Help/FAQ/Wiki System.
+Certainly. [Click here](https://github.com/sagemathinc/cocalc/search?utf8=%E2%9C%93&q=&type=Wikis) to search the entire Help/FAQ/Wiki System.
 
 Alternatively, the [Index Page](Home) is like a table of contents.
 

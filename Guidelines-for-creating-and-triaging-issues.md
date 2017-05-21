@@ -1,4 +1,4 @@
-Issues need to be individual doable tasks that are very specific about exactly what is to be changed to CoCalc. Don't make issues which are a bunch of tasks. Instead create projects https://github.com/sagemathinc/smc/projects/new and then issues for each task.
+Issues need to be individual doable tasks that are very specific about exactly what is to be changed to CoCalc. Don't make issues which are a bunch of tasks. Instead create projects https://github.com/sagemathinc/cocalc/projects/new and then issues for each task.
 
 ## Issue Triage
 For the most part, we mimic [Rust's triage system](https://github.com/rust-lang/rust/blob/master/CONTRIBUTING.md#issue-triage).
@@ -26,8 +26,8 @@ labels to triage issues:
 
 If you're looking for somewhere to start, check out the [E-easy][eeasy] tag.
 
-[inom]:https://github.com/sagemathinc/smc/labels/I-nominated
-[eeasy]:https://github.com/sagemathinc/smc/labels/E-easy
+[inom]:https://github.com/sagemathinc/cocalc/labels/I-nominated
+[eeasy]:https://github.com/sagemathinc/cocalc/labels/E-easy
 
 ### List of labels and their descriptions
 Most tags should be self explanitory but some can be unclear. If you're unsure what a label means how it's different from another just ask (Where??). We'll probably add it to the description here.

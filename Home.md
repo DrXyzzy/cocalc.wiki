@@ -1,6 +1,6 @@
 # The CoCalc Documentation
 
-[Search our help system](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis)
+[Search our help system](https://github.com/sagemathinc/cocalc/search?utf8=%E2%9C%93&q=&type=Wikis)
 
 There are many links on this page; we also have [Talks and Videos about CoCalc](TalksAndVideos) about CoCalc.
 
@@ -15,7 +15,7 @@ Get CoCalc stickers at [the SageMath sticker store](https://www.stickermule.com/
    * [Programming Software (C, R, Fortran, Java, Octave, etc...) from CoCalc](Programming)
    * [Utilizing External Tools from CoCalc](UtilizingExternalTools)
    * [Creating Custom "Mode Commands" in Sage Worksheets](sagews-custom-modes)
-   * [Bash Fortunes in CoCalc's Terminal](https://github.com/sagemathinc/smc/wiki/Bash-Fortunes-in-the-CoCalc-Terminal)
+   * [Bash Fortunes in CoCalc's Terminal](https://github.com/sagemathinc/cocalc/wiki/Bash-Fortunes-in-the-CoCalc-Terminal)
    * [Tips for Using more than one Account on CoCalc](TipsForMoreThanOneAccount)
    * [Sage and Jupyter](sagejupyter)
    * [General and Miscelleanous](FAQ)
@@ -39,7 +39,7 @@ Get CoCalc stickers at [the SageMath sticker store](https://www.stickermule.com/
    * [How to Get Started with Sage Development on CoCalc](SageMath-Development-on-CoCalc), if they want to add new features to Sage itself or CoCalc.
    * There is also the [SageMath Developer's Guide](http://doc.sagemath.org/html/en/developer/index.html)
    * The [CoCalc Developer FAQ](Developer-FAQ)
-   * [Using the GUI debugger PUDB with Sage](https://github.com/sagemathinc/smc/wiki/Using-a-GUI-Python-Debugger-with-Sage-(PUDB)) 
+   * [Using the GUI debugger PUDB with Sage](https://github.com/sagemathinc/cocalc/wiki/Using-a-GUI-Python-Debugger-with-Sage-(PUDB)) 
    * A work-flow style [Flow Chart for SageMath Development](http://doc.sagemath.org/pdf/en/developer/flowchart.pdf)
    * Two Google Groups:
       * One [Google Group for CoCalc](https://groups.google.com/forum/?fromgroups#!forum/sage-cloud) in general.
@@ -99,7 +99,7 @@ Another companion tutorial providing an introduction to programming with Sage an
 * [Software](Software) - What software is used "under the hood" by CoCalc?
 * [Sage in the Calculus Classroom](SageInCalculus) - a document about using Sage in calculus classes.
 * [Features](Features) - A list of features found in CoCalc
-* Because CoCalc is 100% open-source, you can get [all of the source code](https://github.com/sagemathinc/smc).
+* Because CoCalc is 100% open-source, you can get [all of the source code](https://github.com/sagemathinc/cocalc).
 * There is also the **textbook** *Sage for Undergraduates*, written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price.)
 
 

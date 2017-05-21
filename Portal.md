@@ -1,6 +1,6 @@
 # The CoCalc Portal
 
-Welcome to the CoCalc frequent questions page. The following pages contain answers to about 8-24 questions each. However, many users might find it easier to [search the entire help system](https://github.com/sagemathinc/smc/search?utf8=%E2%9C%93&q=&type=Wikis).
+Welcome to the CoCalc frequent questions page. The following pages contain answers to about 8-24 questions each. However, many users might find it easier to [search the entire help system](https://github.com/sagemathinc/cocalc/search?utf8=%E2%9C%93&q=&type=Wikis).
 
 * [Talks and Videos about CoCalc](TalksAndVideos)
 
@@ -20,7 +20,7 @@ Welcome to the CoCalc frequent questions page. The following pages contain answe
 
 * [Tips for Using more than one Account on CoCalc](TipsForMoreThanOneAccount)
 
-* [Run CoCalc on your own computer!](https://github.com/sagemathinc/smc/blob/master/src/dev/docker/README.md)
+* [Run CoCalc on your own computer!](https://github.com/sagemathinc/cocalc/blob/master/src/dev/docker/README.md)
 
 * [Sage and Jupyter](sagejupyter)
 

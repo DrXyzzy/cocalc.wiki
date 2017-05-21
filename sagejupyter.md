@@ -103,7 +103,7 @@ cd; mkdir -p templates/linux/; open templates/linux
 then create a file `default.ipynb`.     Set the kernel to anything you want, and save the file.  
 Now any jupyter notebook you create will have that kernel.   Of course, you can further customize this file however you want.  The same templates work for any file type, by the way.
 
-See https://github.com/sagemathinc/smc/issues/424
+See https://github.com/sagemathinc/cocalc/issues/424
 
 ### <a name="starting-kernel" /> Question: How do I start a Jupyter kernel in a Sage Worksheet
 

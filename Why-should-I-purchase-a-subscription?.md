@@ -16,7 +16,7 @@ Subscription revenue currently is enough to pay for server infrastructure but no
 
 1. **Upgrades can be shared:** You can share your upgrades with friends, co-workers and family.
 
-1. **Fund improvement of CoCalc and SageMath:** Improvements are made daily! For example, the development focus for Summer 2016 is making CoCalc more reliable and adding features for use in teaching. You can see contribution graphs at https://github.com/sagemathinc/smc/graphs/contributors
+1. **Fund improvement of CoCalc and SageMath:** Improvements are made daily! For example, the development focus for Summer 2016 is making CoCalc more reliable and adding features for use in teaching. You can see contribution graphs at https://github.com/sagemathinc/cocalc/graphs/contributors
 
 1. **Support those who cannot afford to pay**: When you get a paid subscription, or donate, you help fund the free-tier offering for those who can't afford a subscription. We all know of some countries (and plenty of individuals in every country) that are going through extremely difficult financial times.
 
