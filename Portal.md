@@ -6,9 +6,9 @@ Welcome to the CoCalc frequent questions page. The following pages contain answe
 
 * [Troubleshooting Connectivity issues in CoCalc](Troubleshooting)
 
-* [CoCalc Worksheet (and User Interface) Help](sagews)
+* [SageMath Worksheet (and User Interface) Help](sagews)
 
-* [CoCalc Mathematical Syntax Help](MathematicalSyntaxErrors)
+* [SageMath Mathematical Syntax Help](MathematicalSyntaxErrors)
 
 * [All about Projects!](AllAboutProjects)
 
@@ -33,6 +33,10 @@ Welcome to the CoCalc frequent questions page. The following pages contain answe
 * [Subscription and Pricing Information](https://cloud.sagemath.com/policies/pricing.html)
    
 * [Why Should I purchase a subscription?](Why-should-I-purchase-a-subscription)
+
+
+* Mike Croucher has posted an [excellent tutorial about CoCalc's course management system](https://github.com/mikecroucher/SMC_tutorial/blob/master/README.md).
+
    
 
 These documents mostly focus on SageMath, the mathematical engine behind Sage worksheets.
@@ -42,8 +46,6 @@ These documents mostly focus on SageMath, the mathematical engine behind Sage wo
 * The web-based [SageMath Tutorial](http://doc.sagemath.org/html/en/tutorial/index.html) is great way to learn Sage. Some parts of it require upper-level undergraduate mathematics or computer science courses, but large parts of it should be understandable by a much broader audience. (It is available in several languages [here](http://doc.sagemath.org/).)
 
 * There are two large collections of handy tutorials for SageMath that [deal with undergraduate math courses](http://doc.sagemath.org/html/en/prep/index.html) as well as [mathematical research areas for advanced math courses](http://doc.sagemath.org/html/en/thematic_tutorials/index.html).
-
-* Mike Croucher has posted an [excellent tutorial about CoCalc's course management system](https://github.com/mikecroucher/SMC_tutorial/blob/master/README.md).
 
 * The enormous technical [SageMath Reference Manual](http://doc.sagemath.org/html/en/reference/index.html) is also on the web. Hint: the best way to use this document is with the "Quick Search" window in the lower-left hand corner.
 
