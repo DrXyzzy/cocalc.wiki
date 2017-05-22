@@ -22,7 +22,7 @@ Welcome to the CoCalc frequent questions page. The following pages contain answe
 
 * [Run CoCalc on your own computer!](https://github.com/sagemathinc/cocalc/blob/master/src/dev/docker/README.md)
 
-* [Sage and Jupyter](sagejupyter)
+* [Jupyter Notebooks on CoCalc](sagejupyter)
 
 * [General and Miscelleanous](FAQ)
 
