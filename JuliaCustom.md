@@ -38,7 +38,7 @@ The following are steps how to setup a custom installation of Julia on Cocalc
   ],
   "language": "julia",
   "env": {
-      "JULIA_PKGDIR": "/projects/94169f5c-20cd-43f0-9bfd-8c62c9c56e6c/.julia"
+      "JULIA_PKGDIR": "/projects/<YOUR-PROJECT-UUID>/.julia"
   }
 }
 ```
