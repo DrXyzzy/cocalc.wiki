@@ -23,7 +23,7 @@ The following are steps how to setup a custom installation of Julia on Cocalc
     > Pkg.init()
     > Pkg.add("IJulia")
     ```
-   Then add this file into `~/.local/share/jupyter/kernels/julia-my/kernel.json`:
+7. Then add this file to `~/.local/share/jupyter/kernels/julia-my/kernel.json`:
 
 ```
 {
@@ -38,3 +38,5 @@ The following are steps how to setup a custom installation of Julia on Cocalc
   "language": "julia"
 }
 ```
+
+Then, after maybe refreshing the kernel list, an entry "Julia (local)" should show up.
