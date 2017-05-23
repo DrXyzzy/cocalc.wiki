@@ -23,15 +23,16 @@ The following are steps how to setup a custom installation of Julia on Cocalc
     > Pkg.init()
     > Pkg.add("IJulia")
     ```
-7. Then add this file to `~/.local/share/jupyter/kernels/julia-local/kernel.json`:
+7. This should automatically add a kernel file at `~/.local/share/jupyter/kernels/julia-XXX/kernel.json` containing information like this:
 
 ```
 {
-  "display_name": "Julia (local)",
+  "display_name": "Julia (XXX)",
   "argv": [
     "/projects/<YOUR-PROJECT-UUID>/bin/julia",
     "-i",
     "--startup-file=yes",
+    "--color=yes",
     "/projects/<YOUR-PROJECT-UUID>/.julia/v0.5/IJulia/src/kernel.jl",
     "{connection_file}"
   ],
@@ -39,4 +40,4 @@ The following are steps how to setup a custom installation of Julia on Cocalc
 }
 ```
 
-Then, after maybe refreshing the kernel list, an entry "Julia (local)" should show up.
+Hence, after maybe refreshing the kernel list, an entry "Julia (XXX)" should show up.
