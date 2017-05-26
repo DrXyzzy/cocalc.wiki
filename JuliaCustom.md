@@ -1,13 +1,31 @@
 The following are steps how to setup a custom installation of Julia on Cocalc
 
-1. Get a 64 bit linux tarball: https://julialang.org/downloads/
+1. Get a 64 bit linux tarball: https://julialang.org/downloads/ From a Terminal file in your project:
+
+   ```
+   $ cd ~
+   $ wget "https://julialang-s3.julialang.org/bin/linux/x64/0.5/julia-0.5.2-linux-x86_64.tar.gz"
+   ```
+   adjusting the link if necessary.
+
 2. Extract it, and symlink from your `~/bin/julia` to it's `bin/julia`:
    ```
-   cd; mkdir bin; cd bin
-   ln -s ~/<extracted-tarball-dir>/bin/julia julia
+   $ tar -xzvf julia-0.5.2-linux-x86_64.tar.gz
+   $ cd; mkdir bin; cd bin
+   $ ln -s ~/<extracted-tarball-dir>/bin/julia julia
    ```
 3. Make sure `~/bin` is in your `PATH`, e.g. by appending `export PATH=$HOME/bin:$HOME/.local/bin:$PATH` to your `~/.bashrc` file.
+
+    ```
+    $ echo export PATH=$HOME/bin:$HOME/.local/bin:$PATH >> ~/.bashrc
+    ```
+
 4. Tell Julia to use a package directory inside your project, add this line to your `~/.bashrc`: `export JULIA_PKGDIR=$HOME/.julia`
+
+    ```
+    $ echo export JULIA_PKGDIR=$HOME/.julia >> ~/.bashrc
+    ```
+
 5. Restart the terminal and test you got the correct julia:
     ```
     ~$ which julia
