@@ -1,6 +1,6 @@
 ## CoCalc in Teaching
 
-If you'd like your course listed, send us an email at help@sagemath.com.  This list only has about 10-15% of the courses using SageMathCloud.
+If you'd like your course listed, send us an email at help@sagemath.com.  This list only has about 10-15% of the courses using CoCalc.
 
 ### Winter/Spring 2017
 
@@ -128,7 +128,7 @@ If you'd like your course listed, send us an email at help@sagemath.com.  This l
 1. [GCB 535 Intro to Bioinformatics](http://www.med.upenn.edu/bgs/gcb535fall07.shtml) - Hannenhalli/Master - UPenn
 1. Accelerated Precalculus - Mr. James - [Potomacschool](http://www.potomacschool.org/academics/us/us-curriculum/Math/index.aspx)
 1. [MAT 305 Mathematical Computation](http://www.math.usm.edu/perry/mat305sp16) - John Perry - University of Southern Mississippi
-1. [Math 582: Computational Number Theory](https://cloud.sagemath.com/projects/b85dd1b3-3f5f-4c2d-b503-242612561b9e/files/) - William Stein - University of Washington
+1. [Math 582: Computational Number Theory](https://cocalc.com/projects/b85dd1b3-3f5f-4c2d-b503-242612561b9e/files/) - William Stein - University of Washington
 1. ENSP 437 Passive Solar Design - [Daniel Soto](http://danielrsoto.com/teaching.html) - Sonoma State University
 1. Mathématiques assistées par ordinateur, option Calcul formel (Computer assisted mathematics, specialty Computer algebra, 4th year course) - Stéphane Fischler & Samuel Lelièvre - Université Paris-Sud, Orsay, France
 1. MATH-223 Matrix Algebra - Jan Hlavacek - Saginaw Valley State University
@@ -253,7 +253,7 @@ Ruth Vanderpool](http://faculty.washington.edu/rvanderp/index.html) - UW Tacoma,
 
 ### Fall 2014
 
-1. [Fizikte Bilgisayar Uygulamaları (FİZ225)](https://cloud.sagemath.com/projects/64e4d665-3ef2-4240-9945-6337de991099/files/BENIOKU/BENIYAYINLA.sagews) - Mesut Karakoç - Akdeniz Üniversitesi
+1. [Fizikte Bilgisayar Uygulamaları (FİZ225)](https://cocalc.com/projects/64e4d665-3ef2-4240-9945-6337de991099/files/BENIOKU/BENIYAYINLA.sagews) - Mesut Karakoç - Akdeniz Üniversitesi
 1. [Calculus Math 31B - Taylor Dupuy - UCLA](http://www.math.ucla.edu/~dupuy/calc2fall2013/calc2.html)
 1. Mathematical Programming - [Henning Ulfarsson](http://staff.ru.is/henningu/) - [Reykjavik University](http://www.ru.is/)
 1. [Àlgebra Abstracta II (Abstract Algebra II) - Gabriel Cardona - Universitat de les Illes Balears](http://estudis.uib.cat/grau/matematiques/GMAT-P/20324)

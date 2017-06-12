@@ -1,6 +1,6 @@
 # Debugging connectivity issues in CoCalc
 
-There are numerous reasons why you could experience a problematic connection when accessing [CoCalc](https://cloud.sagemath.com).
+There are numerous reasons why you could experience a problematic connection when accessing [CoCalc](https://cocalc.com).
 
 This FAQ/Help page consists of
 * The 8-Step Process for Debugging Connectivity
@@ -71,7 +71,7 @@ This is extremely unlikely. One of the advantages of cloud computing is that if 
 
 This webpage will show you a bit of technical information about the running servers, but it is not very human-readable.
 
-https://cloud.sagemath.com/stats
+https://cocalc.com/stats
 
 However, if that link were to time out, or if there is nothing to see, then there is a problem with either your internet connectivity or the CoCalc website. If your browser tells you about any issues while loading that link, then the problem is likely to be on your end.
 

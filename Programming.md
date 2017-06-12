@@ -115,7 +115,7 @@ public class HelloWorld {
 
 I've put an example IPython octave notebook and a Sage octave worksheet here:
 
-https://cloud.sagemath.com/projects/4a5f0542-5873-4eed-a85c-a18c706e8bcd/files/cloud-examples/octave/
+https://cocalc.com/projects/4a5f0542-5873-4eed-a85c-a18c706e8bcd/files/cloud-examples/octave/
 
 Unfortunately, neither IPython nor Sage worksheets in Octave mode are "rock solid".  For something that is rock solid, type "+New", click terminal, and type "octave" on the command line, and this should work well.  You can type "+New", enter a filename that ends with .m, and edit it, then load it into the command line (by typing the filename without the extension).
 
@@ -184,7 +184,7 @@ By default, Sage parses the input commands and replaces some elements with its o
 
 ### <a name="pip"/> Question: How can I install Python packages from [PyPi](https://pypi.python.org/pypi)  using pip?
 
-WARNING: Due to people launching attacks from CoCalc, access to the internet from within a free project is disabled and hence using `pip install --user` will not work. A small subscription (https://cloud.sagemath.com/policies/pricing.html) enables internet access for your project.
+WARNING: Due to people launching attacks from CoCalc, access to the internet from within a free project is disabled and hence using `pip install --user` will not work. A small subscription (https://cocalc.com/policies/pricing.html) enables internet access for your project.
 
 First, you need to know if it is Python 2 or 3. Let's suppose the package is called `ggplot`.  Create a new Terminal in a project (+New-->Terminal) and type
 
@@ -225,13 +225,13 @@ Then in a terminal type
 
 You'll see a URL in a box that looks something like this
 
-     https://cloud.sagemath.com/4a5f0542-5873-4eed-a85c-a18c706e8bcd/port/22273/
+     https://cocalc.com/4a5f0542-5873-4eed-a85c-a18c706e8bcd/port/22273/
 
 Just paste it into your browser.
 
 **IMPORTANT:** This web server is visible exactly to collaborators on your project and nobody else, and all communication is SSL encrypted.   Thus you can't use this method to create a general purpose webserver available to the world.  On the other hand, this is a good way to collaborate with a controlled group of people on development, without having to worry about security.
 
-If you just want an http view of your files, use the raw servers, which is already available by default at `https://cloud.sagemath.com/project_id/raw/`.  The point of the above script is that you could modify it to provide all sorts of interesting functionality.
+If you just want an http view of your files, use the raw servers, which is already available by default at `https://cocalc.com/project_id/raw/`.  The point of the above script is that you could modify it to provide all sorts of interesting functionality.
 
 ### <a name="Rpack" /> Question: I would like to install new R packages.
 
@@ -482,7 +482,7 @@ Open your project and click on Settings.  The default limitations are listed und
 
 1. Projects on free non-members only Virtual Machines will get restarted regularly (these are hosted on Google preemtible instances).  You can check if a VM rebooted by typing "uptime".   crontab files are persistent.
 
-3. If a project isn't used (via the web-based UI) for the idle timeout (as listed in quotas), then all processes in that project are terminated and the user is removed (so ssh into the project also is not possible).  You can [pay to raise](https://cloud.sagemath.com/policies/pricing.html) the idle timeout.
+3. If a project isn't used (via the web-based UI) for the idle timeout (as listed in quotas), then all processes in that project are terminated and the user is removed (so ssh into the project also is not possible).  You can [pay to raise](https://cocalc.com/policies/pricing.html) the idle timeout.
 See also, [What is an "idle timeout?"](#idle-timeout).
 
 ### <a name="scratch"/>Question: I want some scratch space
@@ -508,7 +508,7 @@ will *never* timeout.
 However, free projects have another limitation. A free project can be "killed" (stopped)
 at any time, whatsoever. This will happen at least once per day. You have to keep this
 in mind when designing your project. (For example, use checkpointing.) In contrast, all
-paid projects are immune to this issue. See also [Subscription and Pricing Information](https://cloud.sagemath.com/policies/pricing.html).
+paid projects are immune to this issue. See also [Subscription and Pricing Information](https://cocalc.com/policies/pricing.html).
 
 The next question will discuss the output of your processes.
 
@@ -543,7 +543,7 @@ The last `RSS` column is probably the most interesting one, for more consult `ma
     import sage_server
     sage_server.MAX_OUTPUT_MESSAGES=100000
 
-See [this published worksheet](https://cloud.sagemath.com/projects/4a5f0542-5873-4eed-a85c-a18c706e8bcd/files/support/2014-11-01-155354-too-many-messages.sagews) for more details.
+See [this published worksheet](https://cocalc.com/projects/4a5f0542-5873-4eed-a85c-a18c706e8bcd/files/support/2014-11-01-155354-too-many-messages.sagews) for more details.
 
 Also, type `sage_server.[tab key]` to see information about other limitations.
 

@@ -85,7 +85,7 @@ There are many reasons that you might want to have an upgraded project, and paid
 
 You can share upgrades with any project that you are a collaborator on. You must be a collaborator (or owner) to update a project.
 
-For details on paid subscriptions, see [Subscription and Pricing Information](https://cloud.sagemath.com/policies/pricing.html).
+For details on paid subscriptions, see [Subscription and Pricing Information](https://cocalc.com/policies/pricing.html).
 
 **You will not be charged** until you select a specific subscription then click "Add Subscription". 
 
@@ -180,7 +180,7 @@ We have a short help page, [Tips for using more than one CoCalc account](TipsFor
 
 ### <a name="storage-space"/> Question: What can I store in a project?
 
-The available webspace is a courtesy to be able to run your computational projects online. It's not for downloading arbitrary stuff from the internet. For more details about our policies, please read https://cloud.sagemath.com/policies/terms.html
+The available webspace is a courtesy to be able to run your computational projects online. It's not for downloading arbitrary stuff from the internet. For more details about our policies, please read https://cocalc.com/policies/terms.html
 
 ### <a name="hide-delete-difference"/> Question: What is the difference between Hiding and Deleting a project?
 
@@ -284,7 +284,7 @@ Open your project and click on Settings.  The default limitations are listed und
 
 1. Projects on free non-members only Virtual Machines will get restarted regularly (these are hosted on Google preemtible instances).  You can check if a VM rebooted by typing "uptime".   crontab files are persistent.
 
-3. If a project isn't used (via the web-based UI) for the idle timeout (as listed in quotas), then all processes in that project are terminated and the user is removed (so ssh into the project also is not possible).  You can [pay to raise](https://cloud.sagemath.com/policies/pricing.html) the idle timeout.
+3. If a project isn't used (via the web-based UI) for the idle timeout (as listed in quotas), then all processes in that project are terminated and the user is removed (so ssh into the project also is not possible).  You can [pay to raise](https://cocalc.com/policies/pricing.html) the idle timeout.
 See also, [What is an "idle timeout?"](#idle-timeout).
 
 ### <a name="scratch"/> Question: I want some scratch space
@@ -311,7 +311,7 @@ will *never* timeout.
 However, free projects have another limitation. A free project can be "killed" (stopped)
 at any time, whatsoever. This will happen at least once per day. You have to keep this
 in mind when designing your project. (For example, use checkpointing.) In contrast, all
-paid projects are immune to this issue. See also [Subscription and Pricing Information](https://cloud.sagemath.com/policies/pricing.html).
+paid projects are immune to this issue. See also [Subscription and Pricing Information](https://cocalc.com/policies/pricing.html).
 
 The next question will discuss the output of your processes.
 
@@ -347,7 +347,7 @@ The last `RSS` column is probably the most interesting one, for more consult `ma
     import sage_server
     sage_server.MAX_OUTPUT_MESSAGES=100000
 
-See [this published worksheet](https://cloud.sagemath.com/projects/4a5f0542-5873-4eed-a85c-a18c706e8bcd/files/support/2014-11-01-155354-too-many-messages.sagews) for more details.
+See [this published worksheet](https://cocalc.com/projects/4a5f0542-5873-4eed-a85c-a18c706e8bcd/files/support/2014-11-01-155354-too-many-messages.sagews) for more details.
 
 Also, type `sage_server.[tab key]` to see information about other limitations.
 

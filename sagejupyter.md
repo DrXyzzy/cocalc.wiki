@@ -28,7 +28,7 @@ Note: Running Jupyter kernels from a Sage Worksheet is also known as "the Sage w
 
 ### <a name="ipython-nb" /> Question: I want to use a Jupyter notebook (with Sage support)
 
-Click "+New", then enter a filename and click `Jupyter Notebook`.   This is a complete rewrite from scratch of the classical Jupyter notebook for SageMathCloud, but enhanced with realtime synchronization that supports multiple simultaneous editors, a TimeTravel slider that lets you browse everything you have done in the notebook, and [much much more](http://blog.sagemath.com/jupyter/2017/05/05/jupyter-rewrite-for-smc.html).
+Click "+New", then enter a filename and click `Jupyter Notebook`.   This is a complete rewrite from scratch of the classical Jupyter notebook for CoCalc, but enhanced with realtime synchronization that supports multiple simultaneous editors, a TimeTravel slider that lets you browse everything you have done in the notebook, and [much much more](http://blog.sagemath.com/jupyter/2017/05/05/jupyter-rewrite-for-smc.html).
 
 It is possible to switch to the classic Jupyter client any time you have a notebook open. Click the button labeled "Classic Notebook..." just to the right of "TimeTravel" in the notebook. The notebook will be displayed using the classic Jupyter client. Similarly, in the classic Jupyter client, there is a button "Modern Notebook..." at the right end of the toolbar allowing you to switch to the new client. The Modern/Classic Notebook setting will apply to other notebooks in your project as well.
 
@@ -50,7 +50,7 @@ In project settings, restart your project server (just to be sure), then make su
 
 **Cite2C IS NO LONGER SUPPORTED: WILL NOT WORK**
 
-**Note:** Due to some unfriendly users launching attacks from CoCalc, you must [pay to enable](https://cloud.sagemath.com/policies/pricing.html) internet access from within your project in order to access online resources like GitHub.
+**Note:** Due to some unfriendly users launching attacks from CoCalc, you must [pay to enable](https://cocalc.com/policies/pricing.html) internet access from within your project in order to access online resources like GitHub.
 
 Do the following in a terminal:
 
@@ -88,7 +88,7 @@ and restart the Jupyter server in CoCalc
 
 Then, in order to see the configurator, you have to open an ipynb file. Click on the the "About" button in the top right click on the link there to open the version of jupyter without the synchronization. There, either go to the main page or the one dedicated for the nbextensions. The URL looks like this:
 
-    https://cloud.sagemath.com/<your_project_id>/port/jupyter/nbextensions
+    https://cocalc.com/<your_project_id>/port/jupyter/nbextensions
 
 ### <a name="template" /> Question: How can I customize the default Jupyter kernel or template?
 

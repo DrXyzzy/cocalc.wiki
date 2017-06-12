@@ -26,11 +26,11 @@ Welcome to the CoCalc frequent questions page. The following pages contain answe
 
 * [General and Miscelleanous](FAQ)
 
-* [Our four key policies: Terms of Service, Privacy, Copyright, and Pricing](https://cloud.sagemath.com/policies/index.html)
+* [Our four key policies: Terms of Service, Privacy, Copyright, and Pricing](https://cocalc.com/policies/index.html)
 
 * [Other Permissions, Legalities, Authorizations, and Related Matters](LegalPermissions)
 
-* [Subscription and Pricing Information](https://cloud.sagemath.com/policies/pricing.html)
+* [Subscription and Pricing Information](https://cocalc.com/policies/pricing.html)
    
 * [Why Should I purchase a subscription?](Why-should-I-purchase-a-subscription)
 

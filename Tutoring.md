@@ -10,7 +10,7 @@ Here is one way to get started:
 
 1. The teacher makes a project for tutoring and invites the student to that project under Projects > Settings > Collaborators. Invitation is easier if the teacher knows the email address that the student used to login to CoCalc.
 
-1. If the teacher has a paid subscription or a course plan, both users benefit if the project is upgraded to member hosting. The student does not need a paid subscription for this to work. See [Pricing](https://cloud.sagemath.com/policies/pricing.html) for details on member hosting.
+1. If the teacher has a paid subscription or a course plan, both users benefit if the project is upgraded to member hosting. The student does not need a paid subscription for this to work. See [Pricing](https://cocalc.com/policies/pricing.html) for details on member hosting.
 
 1. The student and the teacher can then view and update any document in the project, including CoCalc worksheets, Jupyter notebooks, data and program files, and terminal sessions. Work can proceed in any file either separately or concurrently.
 

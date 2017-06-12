@@ -1,6 +1,6 @@
 # Data Privacy and Third Parties
 
-* [CoCalc's policies](https://cloud.sagemath.com/policies/index.html)
+* [CoCalc's policies](https://cocalc.com/policies/index.html)
 
 ## Third Parties
 

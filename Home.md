@@ -19,9 +19,9 @@ Get CoCalc stickers at [the SageMath sticker store](https://www.stickermule.com/
    * [Tips for Using more than one Account on CoCalc](TipsForMoreThanOneAccount)
    * [Sage and Jupyter](sagejupyter)
    * [General and Miscelleanous](FAQ)
-   * [Our four key policies: Terms of Service, Privacy, Copyright, and Pricing](https://cloud.sagemath.com/policies/index.html)
+   * [Our four key policies: Terms of Service, Privacy, Copyright, and Pricing](https://cocalc.com/policies/index.html)
    * [Other Permissions, Legalities, Authorizations, and Related Matters](LegalPermissions)
-   * [Subscription and Pricing Information](https://cloud.sagemath.com/policies/pricing.html)
+   * [Subscription and Pricing Information](https://cocalc.com/policies/pricing.html)
    * [Why Should I purchase a subscription?](Why-should-I-purchase-a-subscription)
    * [Help! The CoCalc Website isn't Working Well (Debugging connectivity issues in CoCalc)](Troubleshooting)
 

@@ -32,7 +32,7 @@ It is currently **not** possible to sync files in a CoCalc project with either D
 
 ### <a name="ssh-github" /> Question: I would like to push and pull from github using ssh.
 
-First, despite the fact that you are accessing CoCalc through the internet, you are actually working in a highly restricted environment. Processes running inside a free project are not allowed to directly access the internet. (We do not allow such access for free users, since when we did, malicious users launched attacks on other computers from CoCalc.) Enable internet access by adding the "internet access" quota.  See  https://cloud.sagemath.com/policies/pricing.html
+First, despite the fact that you are accessing CoCalc through the internet, you are actually working in a highly restricted environment. Processes running inside a free project are not allowed to directly access the internet. (We do not allow such access for free users, since when we did, malicious users launched attacks on other computers from CoCalc.) Enable internet access by adding the "internet access" quota.  See  https://cocalc.com/policies/pricing.html
 
 Once you have enabled network access for your project, to use ssh from CoCalc to connect to github you need to create an ssh key and explicitly allow that account/key access to github.
 
@@ -44,7 +44,7 @@ Once you have enabled network access for your project, to use ssh from CoCalc to
 
 ### <a name="sshfs"/>Question: I would like to edit files (with sync) or manipulate data files that are on some remote server that I have ssh access to
 
-**WARNING:** The following will only work if your project has outgoing network access, i.e., it says "Network access: true" under project settings.  (Outgoing network access is blocked by default due to people using CoCalc as a platform to attack other computers.  Please [sign up for a membership](https://cloud.sagemath.com/policies/pricing.html) in order to get network access.)
+**WARNING:** The following will only work if your project has outgoing network access, i.e., it says "Network access: true" under project settings.  (Outgoing network access is blocked by default due to people using CoCalc as a platform to attack other computers.  Please [sign up for a membership](https://cocalc.com/policies/pricing.html) in order to get network access.)
 
 Suppose you have an account on some computer that you can ssh to, e.g, so this works for you:
 
@@ -72,9 +72,9 @@ makes Emacs-in-a-terminal painful on some operating systems (esp. Linux/Windows)
 to the next line!   (It is possible to eventually get around this by creating a Chrome extension,
 but I haven't done this yet.)   In the meantime, you can [install the CoCalc
 chrome app](https://chrome.google.com/webstore/detail/the-sagemath-cloud/eocdndagganmilahaiclppjigemcinmb) from the app store or on Linux, type
-`google-chrome --app=https://cloud.sagemath.com`
+`google-chrome --app=https://cocalc.com/app`
 to local the website as an app (if you use chromium instead, type
-`chromium-browser --app=https://cloud.sagemath.com`).
+`chromium-browser --app=https://cocalc.com/app`).
 
 This is not a completely solution since in some cases,
 control-shift-minus and control-shift-plus still zoom in and out (on ChromeOS they
@@ -204,7 +204,7 @@ The [Pentadactyl plugin](https://addons.mozilla.org/en-us/firefox/addon/pentadac
 
 ### <a name="vimium"/> Question: My vim key bindings aren't working in CoCalc.
 
-If you have a browser extension that uses the vim keys it may intercept the 'Esc' character, preventing you from switching to command mode in SageMath Cloud.  Either remap 'Esc' to a different key for the browser extension or disable the extension on cloud.sagemath.com.
+If you have a browser extension that uses the vim keys it may intercept the 'Esc' character, preventing you from switching to command mode in SageMath Cloud.  Either remap 'Esc' to a different key for the browser extension or disable the extension on cocalc.com.
 
 ### <a name="fundamental-theorem"/> Question: I want to XXX, but I don't see XXX above.
 

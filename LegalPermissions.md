@@ -24,7 +24,7 @@ Go for it!  We have substantial excess capacity.   For example, [UCLA used CoCal
 
 **YES**. You may use all CoCalc projects for commercial purposes (e.g., "for personal or company gain"). CoCalc runs entirely on Google Compute Engine Virtual Machines that are paid for by a private company (SageMath, Inc.). Also, all data is stored and offsite backups are done on hardware owned by SageMath, Inc. 
 
-Please see our [privacy policy](https://cloud.sagemath.com/policies/privacy.html).
+Please see our [privacy policy](https://cocalc.com/policies/privacy.html).
 
 ### <a name="sagedev"/>Question: May I use CoCalc for Sage development?
 
@@ -39,8 +39,8 @@ When writing a research paper, a conference talk, or a book, it is very helpful 
 @manual{sage,
   Key          = {CoCalc},
   Author       = {SageMath, Inc.},
-  Title        = {CoCalc Online Computational Mathematics},
-  note         = {{\tt https://cloud.sagemath.com/}},
+  Title        = {CoCalc Collaborative Computation Online},
+  note         = {{\tt https://cocalc.com/}},
   Year         = {2016},
 }
 ```
@@ -49,16 +49,16 @@ Of course, you should change 2016 to whatever year (or years) during which you u
 
 In ordinary text, one would write
 
-SageMath, Inc., *CoCalc Online Computational Mathematics*, 2016. https://cloud.sagemath.com/.
+SageMath, Inc., *CoCalc Online Computational Mathematics*, 2016. https://cocalc.com/.
 
 ### <a name="storage-space"/>Question: What can I store in a project?
 
-The available webspace is a courtesy to be able to run your computational projects online. It's not for downloading arbitrary stuff from the internet. For more details about our policies, please read https://cloud.sagemath.com/policies/terms.html
+The available webspace is a courtesy to be able to run your computational projects online. It's not for downloading arbitrary stuff from the internet. For more details about our policies, please read https://cocalc.com/policies/terms.html
 
 ### <a name="root" /> Question: What's my sudo/root password?
 
 1. You cannot have sudo/root access, because you are on a shared machine and such a global privilege only for administrators. To install a python package locally, do `pip install --user` ...
-1. To get internet access, please subscribe to one of the memberships. This page tells you more about this. https://cloud.sagemath.com/policies/pricing.html
+1. To get internet access, please subscribe to one of the memberships. This page tells you more about this. https://cocalc.com/policies/pricing.html
 1. If you tell us which package you need, we might be able to install it system wide for you.
 
 ### <a name="public"/>Question: How can I create public projects on CoCalc?

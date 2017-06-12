@@ -1,6 +1,6 @@
 # CoCalc Worksheet (and User Interface) Help
 
-This page is for help when using worksheets in [CoCalc](https://cloud.sagemath.com). There is a [highly related page](MathematicalSyntaxErrors) for the mathematical syntax, in CoCalc and in Sage generally.
+This page is for help when using worksheets in [CoCalc](https://cocalc.com). There is a [highly related page](MathematicalSyntaxErrors) for the mathematical syntax, in CoCalc and in Sage generally.
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you!  Please include a link (the address in your browser) to any relevant project or document.
 
@@ -184,7 +184,7 @@ Just highlight those cells, then click run or hit "control+enter".
     sage_server.MAX_OUTPUT_MESSAGES=100000
 ```
 
-See [this published worksheet](https://cloud.sagemath.com/projects/4a5f0542-5873-4eed-a85c-a18c706e8bcd/files/support/2014-11-01-155354-too-many-messages.sagews) for more details.
+See [this published worksheet](https://cocalc.com/projects/4a5f0542-5873-4eed-a85c-a18c706e8bcd/files/support/2014-11-01-155354-too-many-messages.sagews) for more details.
 
 Also, type `sage_server.[tab key]` to see information about other limitations. 
 
