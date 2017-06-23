@@ -298,7 +298,7 @@ You can change it by typing it again.
 
 ### <a name="latex-spelling" /> Question: I need to spell check my LaTeX documents
 
-Whenever you save the LaTeX document, it will run a spell checker and underling the words that are not spelled correctly.  By default, it uses the language you've set in your web browser.
+Whenever you save the LaTeX document, it will run a spell checker and underline the words that are not spelled correctly.  By default, it uses the language you've set in your web browser.
 
 You can change the autosave interval to be very short in account settings (under editor) if you need the spell checking to update frequently.
 
