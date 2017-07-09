@@ -1,6 +1,6 @@
 # Talks and Videos about CoCalc
 
-Before we begin, there is an entire YouTube channel [dedicated to CoCalc](https://www.youtube.com/user/CoCalc).
+Before we begin, there is an entire YouTube channel [dedicated to CoCalc](https://www.youtube.com/user/SageMathCloud).
 
 This page contains videos and talks organized into the following categories:
 * [General Introductions to CoCalc](#general)
