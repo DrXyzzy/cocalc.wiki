@@ -4,6 +4,13 @@ If you'd like your course listed, send us an email at help@sagemath.com.  This l
 
 ### Winter/Spring 2017
 
+1. PHY113 - Pro Skills in Physics - Dr Mark Quinn - University of Sheffield, UK
+1. PHY213 - Stellar structure & evolution - Dr Katherine Inskip - University of Sheffield, UK
+1. PHY235 - Programming using Python - Dr Mark Quinn - University of Sheffield, UK
+1. PHY236 - Computational physics - Dr Mark Quinn - University of Sheffield, UK
+1. PHY241 - Observational Astronomy - Dr Stuart Littlefair - University of Sheffield, UK
+1. PHY242 - Astronomical Spectroscopy - Dr Katherine Inskip - University of Sheffield, UK
+1. PHY328 - Advanced Programming in Python - Prof Lee Thomson - University of Sheffield, UK
 1. Optica Fisica II (Physicial Optics): Oscar G Calderon - Complutense University of Madrid
 1. Abstract Algebra - Tom Edgar - Pacific Lutheran University
 1. MATH 202: Calculus II: [Kyle Calderhead](http://www.malone.edu/faculty/kyle-calderhead.php) - Malone University
