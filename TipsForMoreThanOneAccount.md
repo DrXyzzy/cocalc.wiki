@@ -30,8 +30,8 @@ If you have both Firefox and Google Chrome on the same machine, you can use four
 
 Google Chrome refers to having multiple identities as "multiple people." Here is a link to some [Google Chrome Support Pages](https://support.google.com/chrome/answer/2364824?hl=en) that discuss this.
 
-Some Firefox users manage their multiple identities via the plug-in "Multifox."
-Here is a [link to multifox](https://addons.mozilla.org/en-US/firefox/addon/multifox/).
+Firefox users can manage multiple identities via Contextual Identity Containers.
+Here is a [link to the Mozilla Wiki page about Containers](https://wiki.mozilla.org/Security/Contextual_Identity_Project/Containers).
 
 
 [![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/TipsForMoreThanOneAccount)](https://github.com/igrigorik/ga-beacon)
