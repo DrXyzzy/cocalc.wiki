@@ -8,7 +8,7 @@ This page is for announcements about major updates and enhancements to the CoCal
 
 ## In Early Development
 
-- We will post planned major enhancements here.
+- We will post planned future major updates here.
 
 ## Previous Updates
 
