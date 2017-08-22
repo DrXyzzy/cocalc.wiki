@@ -25,6 +25,7 @@ Get CoCalc stickers at [the SageMath sticker store](https://www.stickermule.com/
    * [Why Should I purchase a subscription?](Why-should-I-purchase-a-subscription)
    * [Help! The CoCalc Website isn't Working Well (Debugging connectivity issues in CoCalc)](Troubleshooting)
 
+* [System Updates](SystemUpdates)
 
 * Some users might prefer [Talks and Videos about CoCalc](TalksAndVideos)
 
