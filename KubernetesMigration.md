@@ -18,6 +18,7 @@ Upgrading CoCalc infrastructure to Kubernetes will allow us to offer our users:
 - The upgrade is scheduled for **middle of the day Pacific time (UTC-7), August 25, 2017**.
 - Additional details will be posted here.
 
+
 ### system changes
 
 - Ubuntu version
@@ -27,23 +28,21 @@ Upgrading CoCalc infrastructure to Kubernetes will allow us to offer our users:
 - memory and CPU project upgrades
   - you will need to restart your project when changing these options
 
-- new cocalc ssh host key(s)
-
 ### new features
 
 - preserving CoCalc sessions when browser is refreshed; named sessions
-
-- simplified ssh public key management; single ssh key can be used to access to all your sessions
 
 - Julia updated
 
 - Sage 8.0 now the default
 
+- simplified ssh public key management; single ssh key can be used to access to all your sessions
+
 ### what has not changed
 
-- pricing model
+- overall look and feel of CoCalc
 
-- general look and feel of CoCalc
+- pricing model
 
 - ongoing commitment of CoCalc team to improving the experience of our customers
 
