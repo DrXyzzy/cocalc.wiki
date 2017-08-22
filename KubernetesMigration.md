@@ -4,7 +4,7 @@
 
 ## 1. Purpose for the Upgrade
 
-The CoCalc team sees upgrading Kubernetes as essential to keeping CoCalc secure, scalable, resilient, and cost-effective.
+The CoCalc team sees upgrading our infrastructure to Kubernetes as essential to keeping CoCalc secure, scalable, resilient, and cost-effective.
 This upgrade will allow us to add features, manage CoCalc capacity, and introduce products that were simply not feasible under the old infrastructure.
 
 ## 2. What to Expect
