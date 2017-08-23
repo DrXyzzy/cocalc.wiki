@@ -32,9 +32,11 @@ Upgrading CoCalc infrastructure to Kubernetes will allow us to offer our users:
 
 - preserving CoCalc sessions when browser is refreshed; named sessions
 
+- Sage 8.0 now the default
+
 - Julia updated
 
-- Sage 8.0 now the default
+- GNU Octave updated
 
 - simplified ssh public key management; single ssh key can be used to access to all your sessions
 
