@@ -9,7 +9,7 @@ Upgrading CoCalc infrastructure to Kubernetes will allow us to offer our users:
 - improved platform robustness
 - rapid and seamless scaling of computing capacity
 - fault isolation
-- shorter time to market for future platform enhancements
+- shorter time to market for future enhancements
 
 ## 2. What to Expect
 
