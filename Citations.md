@@ -18,4 +18,6 @@ This is a list of articles citing CoCalc, or articles that were created with CoC
 
 * K.-D. Crisman, M. Orrison, **Representation Theory of the Symmetric Group in Voting Theory and Game Theory**, preprint 2015, http://arxiv.org/abs/1508.05891
 
+* Carl Eberhart, **Revisiting the quadrisection problem of Jacob Bernoulli**, Nov. 2016, 
+https://arxiv.org/abs/1611.06658
 [![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Citations)](https://github.com/igrigorik/ga-beacon)
