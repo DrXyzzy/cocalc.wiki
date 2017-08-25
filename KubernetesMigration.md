@@ -22,9 +22,11 @@ Upgrading CoCalc infrastructure to Kubernetes will allow us to offer our users:
 - Software version upgrades
   - linux 15.10 (Wily Werewolf) → 16.04.3 LTS (Xenial Xerus)
   - Sage 7.6 → 8.0
+  - R 3.3.2 → 3.4.1
   - Julia 0.5.0 → 0.6.0
   - GNU Octave 4.0.0 → 4.2.1
   - Scala 2.11.8 → 2.11.11
+  - Go 1.5.1 → 1.8.3
 
 - Linux user name and home directory
 
