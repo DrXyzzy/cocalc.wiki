@@ -15,13 +15,16 @@ Upgrading CoCalc infrastructure to Kubernetes will allow us to offer our users:
 
 ### when
 
-- The upgrade is scheduled for **early afternoon Pacific time (UTC-7), August 25, 2017**.
-- Additional details will be posted here.
-
+- **The upgrade will start today, August 25, at about noon Pacific Time (UTC-7). This may entail up to an hour of downtime.**
 
 ### system changes
 
-- Ubuntu version
+- Software version upgrades
+  - linux 15.10 (Wily Werewolf) → 16.04.3 LTS (Xenial Xerus)
+  - Sage 7.6 → 8.0
+  - Julia 0.5.0 → 0.6.0
+  - GNU Octave 4.0.0 → 4.2.1
+  - Scala 2.11.8 → 2.11.11
 
 - Linux user name and home directory
 
@@ -33,10 +36,6 @@ Upgrading CoCalc infrastructure to Kubernetes will allow us to offer our users:
 - preserving CoCalc sessions when browser is refreshed; named sessions
 
 - Sage 8.0 now the default
-
-- Julia updated
-
-- GNU Octave updated
 
 - simplified ssh public key management; single ssh key can be used to access to all your sessions
 
