@@ -8,6 +8,7 @@ Upgrading CoCalc infrastructure to Kubernetes will allow us to offer our users:
 - greater security
 - improved platform robustness
 - rapid and seamless scaling of computing capacity
+- more efficient use of resources
 - fault isolation
 - shorter time to market for future enhancements
 
@@ -20,7 +21,7 @@ Upgrading CoCalc infrastructure to Kubernetes will allow us to offer our users:
 ### system changes
 
 - Software version upgrades
-  - linux 15.10 (Wily Werewolf) → 16.04.3 LTS (Xenial Xerus)
+  - Linux 15.10 (Wily Werewolf) → 16.04.3 LTS (Xenial Xerus)
   - Sage 7.6 → 8.0
   - R 3.3.2 → 3.4.1
   - Julia 0.5.0 → 0.6.0
@@ -28,7 +29,7 @@ Upgrading CoCalc infrastructure to Kubernetes will allow us to offer our users:
   - Scala 2.11.8 → 2.11.11
   - Go 1.5.1 → 1.8.3
 
-- Linux user name and home directory
+- Linux user name and home directory: `user (2001)` and `/home/user`
 
 - memory and CPU project upgrades
   - you will need to restart your project when changing these options
@@ -39,7 +40,9 @@ Upgrading CoCalc infrastructure to Kubernetes will allow us to offer our users:
 
 - Sage 8.0 now the default
 
-- simplified ssh public key management; single ssh key can be used to access to all your sessions
+- simplified ssh public key management:
+  - account settings/ssh: single ssh key can be used to access to all your sessions
+  - project settings: see who has access, accessed when, ...
 
 ### what has not changed
 
