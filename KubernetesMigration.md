@@ -15,7 +15,7 @@ Upgrading CoCalc infrastructure to Kubernetes will allow us to offer our users:
 
 ### when
 
-- The upgrade is scheduled for **middle of the day Pacific time (UTC-7), August 25, 2017**.
+- The upgrade is scheduled for **early afternoon Pacific time (UTC-7), August 25, 2017**.
 - Additional details will be posted here.
 
 
