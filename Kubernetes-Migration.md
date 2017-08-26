@@ -1,5 +1,7 @@
 # Migration of CoCalc Infrastructure to Kubernetes
 
+_This upgrade has been completed._
+
 [Kubernetes](https://kubernetes.io/) is open source software for deploying, managing, and scaling containerized applications.
 
 ## 1. Purpose for the Upgrade
@@ -16,7 +18,7 @@ Upgrading CoCalc infrastructure to Kubernetes will allow us to offer our users:
 
 ### when
 
-- **The upgrade will start today, August 25, at about noon Pacific Time (UTC-7). This may entail up to an hour of downtime.**
+- **The upgrade was completed on Friday, August 25.**
 
 ### system changes
 
