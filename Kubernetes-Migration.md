@@ -44,7 +44,7 @@ Upgrading CoCalc infrastructure to Kubernetes will allow us to offer our users:
 
 - Sage 8.0 now the default
 
-- simplified ssh public key management:
+- simplified [ssh public key management](AllAboutProjects#ssh-connect):
   - account settings/ssh: single ssh key can be used to access to all your sessions
   - project settings: see who has access, accessed when, ...
 
