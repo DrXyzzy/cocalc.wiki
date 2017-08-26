@@ -2,15 +2,17 @@
 
 This page is for announcements about major updates and enhancements to the CoCalc platform.
 
-## Scheduled for Friday 2017/08/25
+## Scheduled
 
-- [Kubernetes infrastructure for CoCalc](KubernetesMigration)
+- No scheduled updates.
 
 ## In Early Development
 
 - We will post planned future major updates here.
 
 ## Previous Updates
+
+- [Kubernetes infrastructure for CoCalc](Kubernetes-Migration) August 2017
 
 - [CoCalc API](https://cocalc.com/doc/api.html) July 2017
 
