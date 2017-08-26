@@ -28,7 +28,8 @@
 * To SSH into your projects:
    * [How do I connect via SSH into one of my CoCalc projects?](#ssh-connect)
    * [How do I create public/private keys, so that I can SSH into my project?](#create-ssh-key)
-   * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
+   * [How do I set a pair of ssh keys to access one of my projects?](#ssh-key-project)
+   * [How do I set one pair of ssh keys for all my projects?](#ssh-key-account)
    * [How do I use mosh?](#mosh)
 * [I would like to use hashtags to describe my projects](#hashtags)
 * Large-Scale Scientific Computations:
@@ -87,7 +88,7 @@ You can share upgrades with any project that you are a collaborator on. You must
 
 For details on paid subscriptions, see [Subscription and Pricing Information](https://cocalc.com/policies/pricing.html).
 
-**You will not be charged** until you select a specific subscription then click "Add Subscription". 
+**You will not be charged** until you select a specific subscription then click "Add Subscription".
 
 If you have any questions at all, email help@sagemath.com immediately.
 
@@ -144,7 +145,7 @@ You can also publish Jupyter notebooks via a Publish button -- see [this video](
 
 When you click "Share Publicly" in the info dialog for a file or directory, then yes, it does become public to everyone (as the name "publicly" suggests).
 
-It is *NOT* searchable (via Google, say) right now, but may become searchable later, when we implement something to encourage that.  The only way to get it today is via a link, after you share it publicly.  But that is temporary. 
+It is *NOT* searchable (via Google, say) right now, but may become searchable later, when we implement something to encourage that.  The only way to get it today is via a link, after you share it publicly.  But that is temporary.
 
 The person getting the link does *not* need a SageMath account -- try opening the link in private browsing mode to see.
 
@@ -220,49 +221,110 @@ Actually, if you have one or more hidden projects, then in your projects listing
 
 ### <a name="ssh-connect"/> Question: How do I connect via SSH into one of my CoCalc projects?
 
-This is about the Secure SHell (SSH), a tool for connecting securely between two computers. If you're unfamiliar with SSH, then you probably don't want to attempt this.
+The next few questions are about the Secure SHell (SSH), a tool for connecting securely between two computers.
+If you're unfamiliar with SSH, then you probably don't want to attempt this.
 
-To SSH into your CoCalc project you need to create public/private keys. That's covered by the next question, immediately below. You only have to do this once per project.
-
-After that's done, under "Project Control" in project settings (the wrench icon), you'll find a button labeled "SSH into your project." Click it, and then you will see the ssh command line that you can type (on any computer anywhere) to ssh to your project.
-
+To SSH into your CoCalc project you need to create public and private keys. That's covered by the next question.
+A key pair can be configured for use with a single project or for all projects which you can normally log into.
 
 ### <a name="create-ssh-key"/> Question: How do I create public/private keys, so that I can SSH into my project?
 
-For **Microsoft Windows** users, a free SSH client with key generator is <a href="http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html">Putty</a>; see <a href="https://support.rackspace.com/how-to/generating-rsa-keys-with-ssh-puttygen/">instructions for generating key with Putty</a>.
+SSH authentication uses a pair of keys, a private key and a public key.
+Each key is stored in a separate file.
+For example, a private key might be in the file `id_ed25519` and the matching public key in `id_ed25519.pub`.
+In general, private keys are not distributed, while public keys are uploaded to remote systems.
 
-On **OS X**, open a Terminal, then type `cat .ssh/id_rsa.pub` to see if you already have a public key.  If not type `ssh-keygen` to create a public key.  Then type `cat .ssh/id_rsa.pub` to see your key; you may then copy and paste it into the file `.ssh/authorized_keys` inside your CoCalc project.
+You must have owner or collaborator status on a project for SSH access to be permitted.
 
-#### Next Steps:
+When logging into a project with ssh, make sure the project is running. If the project is stopped,
+or has been restarted within the last 20 seconds or so, you may get a message of 'Permission denied'.
 
-Once you have your public key, convert it into the format below---which **must** all be on one long line!   I'll say that again, since people constantly mess this up:
+For **Microsoft Windows** users, a free SSH client with key generator is <a href="http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html">Putty</a>; see <a href="https://support.rackspace.com/how-to/generating-rsa-keys-with-ssh-puttygen/">instructions for generating keys using Putty here</a>.
 
-**THE ENTIRE SSH KEY MUST ALL BE ON ONE LONG LINE.  IF THERE ARE LINE BREAKS, IT WILL NOT WORK.**
+On **OS X**, and **Linux**, key pairs are stored in `~/.ssh`, where `~` indicates your user's home directory.
+Use the `ssh-keygen` command to generate a key pair. (You can do `man ssh-keygen` for details on the command.)
 
-Next, you **must** add an ssh public key to your project. After that's done, under "Project Control" in project settings (the wrench icon), you'll find a button labeled "SSH into your project." Click it, and you will see a link "add a public key to ~/.ssh/authorized_keys" right there. Now click on that, and paste an ssh public key into that file, then save it.
+__Example (OS X or Linux).__ On your local computer, do
+```
+ssh-keygen -t ed_25519
+```
+You may optionally provide a nontrivial passphrase when prompted, which would make it so that even if somebody has a copy of your private key, then they can't use it without knowing that passphrase.
+After the command completes, you should have these two files in your
+`~/.ssh` folder:
+```
+id_ed25519
+id_ed25519.pub
+```
 
-This is what you will paste into the file  `.ssh/authorized_keys` in your project in CoCalc.
+_NOTE: CoCalc no longer supports manual editing of the_ authorized_keys _file on the remote server for SSH authentication. Instead, use one of the procedures below to install a public key into CoCalc._
 
-    ssh-rsa
-    AAAAB3NzaC1yc2EAAAABJQAAAQEAkN6u3LIzcNgvWE3iNm4sySrR8X7UAc0ydWCKDZXaPM8XVhrCX3O5V+wyxufyZPDh3NmarDLoiLKTSVJap5tU05UKbO5lyINz76y+/LX74VOZf1lB+TiTgsXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXVNMFPYTG1mSaSLv8wDzFgF+CDfm9IOWZKZFERlGzUokEflQ89tQMPywKEfo/L1TJo3mJwWG3yg8gFmkKE4pfX1hF2Dyq5hHS/8L5YvCu141wITwkmtv+LYdui8WpWL5p8egBDjjMYRy0ChcNb3hmAo8xIRJ7YzGw+9uxsPUAebsQuUPCbx+19r3UQOJ8mgsP1tyjHLw==
+### <a name="ssh-key-project"/> Question: How do I configure a pair of ssh keys to access a single project?
 
-Now you can ssh to your project. Right there, under "Project Control", you will see the ssh command line that you can type (on any computer anywhere) to ssh to your project.
+This section assumes you have created an SSH key pair as described above.
 
-### <a name="ssh-key-copy"/> Question: I created an ssh key in my project; how do I easily copy it?
+1. Open the project Settings tab (wrench icon) for the project you want to access.
+1. Look for the section `SSH Keys` at lower left.
+1. Click `Add an SSH Key`.
+1. Enter a title for the key in the Title field. Specify a title that is meaningful to you for the key pair you are using, for example `Jane's CoCalc Key`.
+1. Copy the public key into the Key field. To do this, open the file for your public key on your local computer.
+For example, if you are using macOS or Ubuntu, you could open a terminal
+and type something like the following, depending on the name of your
+public key file.
+```
+cat ~/.ssh/id_ed25519.pub
+```
+Use your mouse to highlight the contents of the key file, then copy and
+paste it into the Key area.
+1. Click __Add SSH Key__. Your key is now saved for that project.
+1. The user for the SSH connection is the project id __without the hyphens__ (why? because the project id is not a valid Linux username). The hostname is ssh.cocalc.com.
+Look for __Use the following username@host:__ in the 'SSH Keys' section of project
+status for a string you can copy and paste. For example, if the Project id is
+```
+2507078b-6e5b-43da-809a-0073f1196181
+```
+then the SSH username@host will be
+```
+2507078b6e5b43da809a0073f1196181@ssh.cocalc.com
+```
+1. To login from your local computer, use a command equivalent to the following:
+```
+ssh 2507078b6e5b43da809a0073f1196181@ssh.cocalc.com
+```
+1. On macOS or Linux, you can specify a host alias in ~/.ssh/config
+to avoid having to explicitly pass the project id as above.
+For example, the following lines in ~/.ssh/config
+```
+Host CCPROJ
+    Hostname ssh.cocalc.com
+    User 2507078b6e5b43da809a0073f1196181
+    IdentityFile ~/.ssh/id_ed25519
+```
+will allow you to log into the your project from your local computer with the command
+```
+ssh CCPROJ
+```
 
-If you type `ssh-keygen` in a terminal, then you'll generate an ssh key, which you might use with github (say) or sage's trac to easily push and pull to repositories.  To copy this ssh key, you could type `cat .ssh/id_rsa.pub` and copy in the terminal, but you'll have to manually delete a bunch of newlines.  Alternatively, do the following:
+### <a name="ssh-key-project"/> Question: How do I use a single pair of ssh keys for all my projects?
 
-  1. In the project file list, click on the icon that looks like an eye in the middle on the right side of the screen to reveal hidden files (those that start with a dot).
+This section assumes you have created an SSH key pair as described above.
 
-  2. Click on the `.ssh` directory -- you can easily find it by typing "ssh" in the search box labeled "choose files..." on the left.
-
-  3. Click on `id_rsa.pub`, then highlight everything and copy as usual.
-
-  4. Click the eye again to turn off viewing hidden files.
-
-Alternatively, type this into the small "terminal command" box in "files": `cat ~/.ssh/*.pub`. Below the box, you can conveniently copy/paste it!
-
-You can also type the following into a full terminal: `open ~/.ssh/id_rsa.pub`
+1. Click the gear icon next to your name at upper right to open Account Settings.
+1. Choose the tab "SSH Keys" and note the form for adding a key
+at right.
+1. Enter a title for the key in the Title field. Specify a title that is meaningful to you for the key pair you are using, for example `John's CoCalc Key`.
+1. Copy the public key into the Key field. To do this, open the file for your public key on your local computer.
+For example, if you are using macOS or Ubuntu, you could open a terminal
+and type something like the following, depending on the name of your
+public key file.
+```
+cat ~/.ssh/id_ed25519.pub
+```
+Use your mouse to highlight the contents of the key file, then copy and
+paste it into the Key area.
+saving the entry.
+1. Click __Add SSH Key__. Your key is now saved for that account and will work for all projects for which that account has owner or collaborator status.
+1. As with the previous section, the user@hostname string needed for the ssh command consists of the project id with hyphens removed for the user, and 'ssh.cocalc.com' for the hostname, and can be found just below the caption __Use the following username@host:__ in the 'SSH Keys' section of project
+status tab.
 
 ### <a name="mosh"/> Question: How do I use mosh?
 
@@ -298,15 +360,15 @@ You definitely do not need to have your computer awake, or a window open, for yo
 
 ### <a name="idle-timeout"/> Question: What is an "idle timeout?"
 
-Under project settings (that's the wrench icon) there is an entry under "Project Usage and 
+Under project settings (that's the wrench icon) there is an entry under "Project Usage and
 Quotas" (left-hand side), which
 will tell you how long the process will run "in the background." There is an idle timeout
-for each project, and it will be completely stopped (the technical term in UNIX is 
+for each project, and it will be completely stopped (the technical term in UNIX is
 "killed") if you don't actively edit a file for that amount of time.
 
 The default for free projects is 1 hour. You can increase this to 24 hours for only
 $7 per month. This means that if you use your project a little bit once per day, then it
-will *never* timeout. 
+will *never* timeout.
 
 However, free projects have another limitation. A free project can be "killed" (stopped)
 at any time, whatsoever. This will happen at least once per day. You have to keep this
@@ -320,7 +382,7 @@ The next question will discuss the output of your processes.
 If you are using a Jupyter notebook, then all output that is printed will be lost if no
 browser is viewing it. This is a major design flaw in Jupyter.
 
-In contrast, Sage worksheets will capture output even if no browser is observing them. 
+In contrast, Sage worksheets will capture output even if no browser is observing them.
 
 You can also (of course) write to a file on disk, which might be preferable in some cases.
 
@@ -354,6 +416,5 @@ Also, type `sage_server.[tab key]` to see information about other limitations.
 ### <a name="fundamental-theorem"/> Question: I want to XXX, but I don't see XXX above.
 
 Do not hesitate to email THE LINK TO YOUR PROJECT TO help@sagemath.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud> and ask a question.
-
 
 [![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/AllAboutProjects)](https://github.com/igrigorik/ga-beacon)
