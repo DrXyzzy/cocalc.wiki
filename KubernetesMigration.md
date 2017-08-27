@@ -2,7 +2,7 @@
 
 _This upgrade has been completed._
 
-*Note:* some files that were changed right near the migration time (Friday, August 25) may not have been copied over.  If you suspect some of your files are missing, email help@sagemath.com, and include a link to your project (the URL in your browser).  We of course have all files, nothing is lost, and it is very easy for us to copy over those files.
+**Missing files?:** some files that were changed right near the migration time (Friday, August 25) may not have been copied over.  If you suspect some of your files are missing, email help@sagemath.com, and include a link to your project (the URL in your browser).  We of course have all files, nothing is lost, and it is very easy for us to copy over those files.
 
 [Kubernetes](https://kubernetes.io/) is open source software for deploying, managing, and scaling containerized applications.
 
