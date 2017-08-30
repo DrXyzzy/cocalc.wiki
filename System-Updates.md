@@ -12,7 +12,7 @@ This page is for announcements about major updates and enhancements to the CoCal
 
 ## Previous Updates
 
-- [Kubernetes infrastructure for CoCalc](Kubernetes-Migration) August 2017
+- [Kubernetes infrastructure for CoCalc](KubernetesMigration) August 2017
 
 - [CoCalc API](https://cocalc.com/doc/api.html) July 2017
 
