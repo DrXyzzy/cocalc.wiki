@@ -12,6 +12,7 @@ This is a place for questions that do not fit on any of our topical FAQ/Help pag
 * [How can I download a whole directory?](#download-directory)
 * [How is CoCalc backed up?](#backup)
 * [Can I pay with Paypal?](#paypal)
+* [If I have a license for proprietary software, can I run it in a CoCalc project?](#proprietary)
 * [What if my question isn't answered above?](#no-answer)
 
 ### <a name="course-manage"/>Question: What tools are available for course management?
@@ -96,6 +97,11 @@ encrypted USB drive that is kept in a locked office elsewhere.
 **YES** The only restriction is that because it is a manual process, at this time, we can accept only paypal for course subscriptions and 1-year subscriptions.
 
 E-mail [wstein@sagemath.com](mailto://wstein@sagemath.com) to set this up.
+
+### <a name="proprietary"/>Question: If I have a license for proprietary software, can I run it in a CoCalc project?
+
+CoCalc runs on virtual computers in Google Compute Engine (Google’s cloud), on Ubuntu Linux.
+If you have a valid license to run software, it may be possible to install and run it on CoCalc.
 
 ### <a name="no-answer"/>Question: What if my question isn't answered above?
 
