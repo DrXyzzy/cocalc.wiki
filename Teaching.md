@@ -97,6 +97,7 @@ If you'd like your course listed, send us an email at help@sagemath.com.  This l
 
 ### Winter/Spring 2016
 
+1. Álgebra Computacional - António Malheiro - NOVA University Lisbon, Portugal
 1. Math 726: [The Mathematics of Data and Networks ](https://www.math.ksu.edu/~pietro/M725/resources.html) - [Pietro Poggi-Corradini](https://www.math.ksu.edu/~pietro/) - Kansas State University
 1. Math 4370 Applied Algebra - [Luis David Garcia Puente](http://www.shsu.edu/ldg005/) - Sam Houston State University
 1. DCS S20 - Intro to Computer Programming - [Adriana Salerno](http://abacus.bates.edu/~asalerno/Adriana_Salerno/Welcome.html) - Bates, ME, US
