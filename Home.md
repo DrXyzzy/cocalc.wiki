@@ -2,7 +2,7 @@
 
 [Search our help system](https://github.com/sagemathinc/cocalc/search?utf8=%E2%9C%93&q=&type=Wikis)
 
-There are many links on this page; we also have [Talks and Videos about CoCalc](TalksAndVideos) about CoCalc.
+There are many links on this page; we also have [Talks and Videos about CoCalc](TalksAndVideos).
 
 Get CoCalc stickers at [the SageMath sticker store](https://www.stickermule.com/user/1070701063/stickers).
 
@@ -43,12 +43,12 @@ Get CoCalc stickers at [the SageMath sticker store](https://www.stickermule.com/
    * [Using the GUI debugger PUDB with Sage](https://github.com/sagemathinc/cocalc/wiki/Using-a-GUI-Python-Debugger-with-Sage-(PUDB)) 
    * A work-flow style [Flow Chart for SageMath Development](http://doc.sagemath.org/pdf/en/developer/flowchart.pdf)
    * Two Google Groups:
-      * One [Google Group for CoCalc](https://groups.google.com/forum/?fromgroups#!forum/sage-cloud) in general.
-      * Another [Google Group for CoCalc developers](https://groups.google.com/forum/?fromgroups#!forum/sage-cloud-devel).
+      * For users: [Google Group for CoCalc](https://groups.google.com/forum/#!forum/cocalc).
+      * For developers: [Google Group for CoCalc developers](https://groups.google.com/forum/#!forum/sage-cloud-devel).
 
 **Remember:** if you can't find the help that you need, then please email [help@sagemath.com](mailto://help@sagemath.com) because we'd love to hear from you. In your email, please include a link to any relevant projects and/or files.
 
-## Resources for Sage Math
+## Resources for SageMath
 
 These documents mostly focus on SageMath, the mathematical engine behind Sage worksheets.
 
@@ -75,7 +75,6 @@ Another companion tutorial providing an introduction to programming with Sage an
    * [CoCalc Page](https://plus.google.com/117696122667171964473/posts)
    * [William Stein's Page](https://plus.google.com/115360165819500279592/posts)
 
-
 * William Stein's [Twitter Feed](https://twitter.com/wstein389) is mostly about CoCalc.
 
 * SageMath's [Facebook Page](https://www.facebook.com/sagemathorg/)
@@ -94,14 +93,14 @@ Another companion tutorial providing an introduction to programming with Sage an
 ## Other Documents related to CoCalc
 * [The Purpose of CoCalc](Purpose-of-CoCalc)
 * [Marketing](Marketing) - Brainstorming about how to explain what CoCalc is
-* [Tutoring](Tutoring) - Tips and suggestions on using Sage Math Cloud for one-on-one tutoring
+* [Tutoring](Tutoring) - Tips and suggestions on using CoCalc for one-on-one tutoring
 * [Realtime Synchronization in CoCalc](Realtime-Synchronization) Some information about how our real-time synchronization works.
 * [Mentions in the Media](Mentions) - Blogs, newspapers and magazines mentioning CoCalc
 * [Software](Software) - What software is used "under the hood" by CoCalc?
 * [Sage in the Calculus Classroom](SageInCalculus) - a document about using Sage in calculus classes.
 * [Features](Features) - A list of features found in CoCalc
 * Because CoCalc is 100% open-source, you can get [all of the source code](https://github.com/sagemathinc/cocalc).
-* There is also the **textbook** *Sage for Undergraduates*, written by Gregory V. Bard and published by The American Mathematical Society in 2015. (The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price.)
+* There is also the **textbook** *Sage for Undergraduates*, written by Gregory V. Bard and published by the American Mathematical Society in 2015. (The pdf-file of that book is [available for free](http://www.gregorybard.com/books.html), and the print version has an extremely low price.)
 
 
 [![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Home)](https://github.com/igrigorik/ga-beacon)
