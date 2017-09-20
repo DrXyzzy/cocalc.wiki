@@ -4,7 +4,7 @@ If you'd like your course listed, send us an email at help@sagemath.com.  This l
 
 ## Fall 2017
 
-1. 
+1. [MATH 444: Abstract Algebra](http://web.csulb.edu/~wmurray/abstract.html) - Will Murray - California State University, Long Beach
 
 ### Winter/Spring 2017
 
@@ -111,7 +111,7 @@ If you'd like your course listed, send us an email at help@sagemath.com.  This l
 1. [Matemáticas Discretas y Algoritmos](https://sites.google.com/site/algsem22015/) - Marcos Villagra - Universidad Nacional de Asunción, Paraguay
 1. [Matematički softver (Mathematical software)](https://web.math.pmf.unizg.hr/nastava/matsoft/) - Ivica Nakić - Univrsity of Zagreb, Croatia
 1. MTH 121 - Introduction to Linear Algebra - [Charles C. Johnson](http://ccjohnson.org/) - [Wake Forest Univ](http://math.wfu.edu/)
-1. [Sujet spécial: Computer algebra](http://www5.unine.ch/descriptifs/plans20152016/plan_362_2015-2016_fr_3MT2067.pdf) - Giulia Bianco - Université de Neuchâtel, Switzerland
+1. [Sujet spécial: Computer algebra](http://www5.unine.ch/descriptifs/plans20152016/plan_362_2015-2016_fr_3MT2067.pdf) - Giulia Bianco - Université de Neuchâtel, Switzerland
 1. [Error-Correcting Codes](http://www.kurser.dtu.dk/01405.aspx) - Johan S. R. Nielsen - [Technical University of Denmark](http://www.compute.dtu.dk/)
 1. [Mathematical Laboratory for Engineers](http://www.geof.unizg.hr/enrol/index.php?id=300) - Zeljka Tutek - Faculty of Geodesy, University of Zagreb, Croatia
 1. [Math 185 Calculus I](http://home.manhattan.edu/~andrew.greene/185/) - Andrew Koichi Greene - Manhattan College
