@@ -6,6 +6,7 @@ If you'd like your course listed, send us an email at help@sagemath.com.  This l
 
 1. [MTH 440: Computational Number Theory (3)](http://catalog.oregonstate.edu/CourseDetail.aspx?subjectcode=MTH&coursenumber=440) - Clayton Petsche - Oregon State Univ
 1. [MATH 444: Abstract Algebra](http://web.csulb.edu/~wmurray/abstract.html) - Will Murray - California State University, Long Beach
+1. [M351: Ordinary Differential Equations](http://faculty.luther.edu/~bernatzr/Public%20Home/index.htm) - Richard Bernatz - Luther College
 
 ### Winter/Spring 2017
 
