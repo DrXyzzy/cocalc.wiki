@@ -15,19 +15,23 @@ There is also a separate page for [Sage and Jupyter](sagejupyter).
 * [How do I trim output, to protect against infinite loops?](#no_infinite_loop)
 * [How do I use the PostgreSQL database?](Using-PostgreSQL-in-CoCalc)
 
-* Stuff about Python
+* Python
      * [I want to install Python3 and use it as my default.](#python3)
      * [How to fix an exception related to Sage's Integer(...) vs. Python ints?](#integer)
      * [How can I install Python packages from PyPi using pip?](#pip)
      * [I would like to develop a webserver in Python](#webserver)
 
-* Stuff about R
+* R
      * [I would like to install new R packages.](#Rpack)
      * [I would like to process an R Markdown (.Rmd) document](#Rmd)
      * [I would like to use R in a Sage Worksheet](#useR)
      * [I would like to override the default width and height for R svg figures in a Sage Worksheet](#setRwh)
 
-* Stuff about LaTeX
+* Anaconda
+     * [How do I install some software into my own Anaconda environment in CoCalc?](#anaconda-sage)
+     * [How do I configure a jupyter kernel for my custom Anaconda environment?](#anaconda-jupyter)
+
+* LaTeX
      * [I need to spell check my LaTeX documents](#latex-spelling)
      * [How can I properly work with multi-document LaTeX projects?](#latex-multidocument)
 
@@ -48,7 +52,6 @@ There is also a separate page for [Sage and Jupyter](sagejupyter).
 
 * [I want to use my own custom built-from-source copy of Sage. (Warning: this takes hours.)](#own-sage)
 
-* [How do I install some software into my own **"Anaconda"** environment in CoCalc?](#anaconda-sage)
 
 * Large-Scale Scientific Computations:
   * [I want to start long-running numerically intensive computations on CoCalc.  What are the current limitations?](#limits)
@@ -434,7 +437,7 @@ If you want to do Sage development see <http://mathandhats.blogspot.com/2014/06/
 
 and fix whatever error you see.      Also look at log files in `~/.smc/sage_server/`
 
-### <a name="anaconda-sage"/> Question: How do I install some software into my own **"Anaconda"** environment in CoCalc?
+### <a name="anaconda-sage"/> Question: How do I install some software into my own Anaconda environment in CoCalc?
 
 The task below is to create a custom Anaconda overlay environment called `myconda` and, just for the sake of explanation,
 
@@ -454,7 +457,7 @@ To get it installed as an average user in Anaconda, do this:
 Now that we have it installed, we can get out of this "root" environment via source deactivate or restart the session. In any case, you are back in the the normal Linux terminal environment.
 
 4. Now run this: `source ~/.conda/envs/myconda/bin/activate myconda` Note, that myconda is the name specified above, and the prompt's indicated switches to (myconda) $.
-which R shows: `/projects/xxx-xxx-xxx/.conda/envs/myconda/bin/R` and of course, just running R gives:
+Typing `which R` shows: `/projects/xxx-xxx-xxx/.conda/envs/myconda/bin/R` and of course, just running `R` gives:
 ```
 R version 3.2.3 (2015-12-10) -- "Wooden Christmas-Tree"
 Copyright (C) 2015 The R Foundation for Statistical Computing
@@ -476,6 +479,30 @@ Successfully installed plotly requests six pytz
 
 Note, that since I'm still in my own "myconda" overlay environment, the `--user` switch in `pip install` wasn't necessary. (Otherwise, it would be necessary.)
 
+### <a name="anaconda-jupyter"/> Question: How do I configure a jupyter kernel for my custom Anaconda environment?
+
+With Anaconda's `conda` command, you can [create custom environments](https://conda.io/docs/user-guide/tasks/manage-environments.html) with specific versions of Python, R, and their packages. This is similar to capabilities provided by Python's environment manager, [virtualenv](https://virtualenv.pypa.io/en/stable/userguide/).
+
+Suppose you want to create a custom Anaconda environment with the `mdtraj` package and be able to use this environment in a jupyter notebook. Here's how.
+
+1. Follow these steps in a .term file in CoCalc. In the last step, the display name of the new kernel is changed so that it does not duplicate the name of kernel installed by CoCalc.
+
+        ~$ mkdir -p ~/.local/share/jupyter/kernels
+        ~$ anaconda3
+        (root) ~$ conda create --name mymdtraj mdtraj
+        (root) ~$ source activate mymdtraj
+        (mymdtraj) ~$ conda install ipykernel
+        (mymdtraj) ~$ source deactivate
+        ~$ mv ~/.conda/envs/mymdtraj/share/jupyter/kernels/python3 ~/.local/share/jupyter/kernels/mymdtraj
+        ~$ open ~/.local/share/jupyter/kernels/mymdtraj/kernel.json
+        ## change display_name from "Python 3" to "My mdtraj" and save the file
+
+1. Open a new ipython notebook in CoCalc.
+
+1. Click on the `Kernel` button and look for your new kernel, "My mdtraj", or whatever you used for _display_name_ in `kernel.json`. If you don't see your new kernel, scroll to the bottom of the Kernel menu and click `Refresh Kernel List`, and your new kernel should appear.
+
+1. Select the new kernel. You will now be running the environment you created with the `conda create` command.
+     
 ### <a name="limits"/>Question: I want to start long-running numerically intensive computations on CoCalc.  What are the current limitations?
 
 Open your project and click on Settings.  The default limitations are listed under "Quotas" in the lower left.  These can be raised, as mentioned there.  Notes:
