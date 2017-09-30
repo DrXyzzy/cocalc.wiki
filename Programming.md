@@ -29,7 +29,7 @@ There is also a separate page for [Sage and Jupyter](sagejupyter).
 
 * Anaconda
      * [How do I install some software into my own Anaconda environment in CoCalc?](#anaconda-sage)
-     * [How do I configure a jupyter kernel for my custom Anaconda environment?](#anaconda-jupyter)
+     * [How do I configure a Jupyter kernel for my custom Anaconda environment?](#anaconda-jupyter)
 
 * LaTeX
      * [I need to spell check my LaTeX documents](#latex-spelling)
@@ -479,11 +479,11 @@ Successfully installed plotly requests six pytz
 
 Note, that since I'm still in my own "myconda" overlay environment, the `--user` switch in `pip install` wasn't necessary. (Otherwise, it would be necessary.)
 
-### <a name="anaconda-jupyter"/> Question: How do I configure a jupyter kernel for my custom Anaconda environment?
+### <a name="anaconda-jupyter"/> Question: How do I configure a Jupyter kernel for my custom Anaconda environment?
 
 With Anaconda's `conda` command, you can [create custom environments](https://conda.io/docs/user-guide/tasks/manage-environments.html) with specific versions of Python, R, and their packages. This is similar to capabilities provided by Python's environment manager, [virtualenv](https://virtualenv.pypa.io/en/stable/userguide/).
 
-Suppose you want to create a custom Anaconda environment with the `mdtraj` package and be able to use this environment in a jupyter notebook. Here's how.
+Suppose you want to create a custom Anaconda environment with the `mdtraj` package and be able to use this environment in a Jupyter notebook. Here's how.
 
 1. Follow these steps in a .term file in CoCalc. In the last step, the display name of the new kernel is changed so that it does not duplicate the name of kernel installed by CoCalc.
 
