@@ -2,8 +2,6 @@
 
 [Search our help system](https://github.com/sagemathinc/cocalc/search?utf8=%E2%9C%93&q=&type=Wikis)
 
-There are many links on this page; we also have [Talks and Videos about CoCalc](TalksAndVideos).
-
 Get CoCalc stickers at [the SageMath sticker store](https://www.stickermule.com/user/1070701063/stickers).
 
 ## General Help/FAQ
@@ -27,15 +25,17 @@ Get CoCalc stickers at [the SageMath sticker store](https://www.stickermule.com/
 
 * [System Updates](System-Updates)
 
-* Some users might prefer [Talks and Videos about CoCalc](TalksAndVideos)
+* [What people are saying about CoCalc](quotes)
 
-* Users sometimes want to know [how to Install Sage on your personal computer](http://doc.sagemath.org/html/en/installation/index.html)
+* [Talks and Videos about CoCalc](TalksAndVideos)
 
-* Mike Croucher has posted an [excellent tutorial about CoCalc's course management system](https://github.com/mikecroucher/SMC_tutorial/blob/master/README.md).
+* [How to Install Sage on your personal computer](http://doc.sagemath.org/html/en/installation/index.html)
 
-* Need help **in a language other than English**? You can go to <http://doc.sagemath.org/> where there are links to many documents in HTML and PDF formats, written in ten (!) different languages (eleven if you count English). These documents mostly focus on SageMath, the mathematical engine behind Sage worksheets.
+* [An excellent tutorial about CoCalc's course management system](https://tutorial.cocalc.com/).
 
-* Advanced users might be interested in
+* SageMath help **in a language other than English**: You can go to <http://doc.sagemath.org/> where there are links to many documents in HTML and PDF formats, written in ten (!) different languages (eleven if you count English).
+
+* Advanced:
    * [Who Works on CoCalc](Team)
    * [How to Get Started with Sage Development on CoCalc](SageMath-Development-on-CoCalc), if they want to add new features to Sage itself or CoCalc.
    * There is also the [SageMath Developer's Guide](http://doc.sagemath.org/html/en/developer/index.html)
@@ -46,7 +46,7 @@ Get CoCalc stickers at [the SageMath sticker store](https://www.stickermule.com/
       * For users: [Google Group for CoCalc](https://groups.google.com/forum/#!forum/cocalc).
       * For developers: [Google Group for CoCalc developers](https://groups.google.com/forum/#!forum/sage-cloud-devel).
 
-**Remember:** if you can't find the help that you need, then please email [help@sagemath.com](mailto://help@sagemath.com) because we'd love to hear from you. In your email, please include a link to any relevant projects and/or files.
+**Remember:** if you can't find the help that you need, then please email [help@sagemath.com](mailto://help@sagemath.com). In your email, please include a link to any relevant projects and/or files.
 
 ## Resources for SageMath
 
