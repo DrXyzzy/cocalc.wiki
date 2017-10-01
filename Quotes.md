@@ -1,4 +1,9 @@
 
+> Once again, I appreciate the time you have spent helping to sort this out. I will use this case with my own startup's tech team as an example of gold standard service. 
+
+- [Marc Gerstein](https://uk.linkedin.com/in/marc-gerstein-a2528)
+
+
 > The new [Jupyter] notebook looks and feels great! Thank you very much for this. I cannot overstate how convenient collaborating on ipython notebooks on [cocalc] is, and I'm glad you took this to an entire different level.
 
 - Mani Chandra, May 2017
