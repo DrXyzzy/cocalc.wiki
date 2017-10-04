@@ -1,3 +1,6 @@
+> Wonderful! Thanks for replying so quickly. I love and appreciate the site and use it for most of my class material.
+
+- Evan Otto - St. Andrew's, Austin, TX - October 2017
 
 > Once again, I appreciate the time you have spent helping to sort this out. I will use this case with my own startup's tech team as an example of gold standard service. 
 
