@@ -44,6 +44,13 @@ Once you have enabled network access for your project, to use ssh from CoCalc to
 
 ### <a name="sshfs"/>Question: I would like to edit files (with sync) or manipulate data files that are on some remote server that I have ssh access to
 
+**Unfortunately, SSHFS is no longer supported in CoCalc due to security issues.**
+
+If you really, really need sshfs support, feel free to write to us (help@sagemath.com), and we may consider
+implementing a workaround if their is sufficient interest.
+
+**Again, the following instructions will not work no matter what.**
+
 **WARNING:** The following will only work if your project has outgoing network access, i.e., it says "Network access: true" under project settings.  (Outgoing network access is blocked by default due to people using CoCalc as a platform to attack other computers.  Please [sign up for a membership](https://cocalc.com/policies/pricing.html) in order to get network access.)
 
 Suppose you have an account on some computer that you can ssh to, e.g, so this works for you:
