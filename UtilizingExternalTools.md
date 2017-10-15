@@ -28,7 +28,12 @@ This is explained on the page "All about Projects."
 
 ### <a name="dropbox"/>Question: How can I sync my files with Dropbox or Google Drive?
 
-It is currently **not** possible to sync files in a CoCalc project with either Dropbox or Google Drive.
+We do not support Google Drive at present.
+
+The Dropbox Linux command line client **is** preinstalled in CoCalc, and you can use
+it to sync your files with Dropbox.  Follow the instructions at https://www.dropbox.com/install-linux
+(again, noting that dropbox is already installed).
+
 
 ### <a name="ssh-github" /> Question: I would like to push and pull from github using ssh.
 
