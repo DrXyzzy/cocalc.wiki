@@ -68,8 +68,6 @@ and type your password to login to user@my.uni.edu.   You'll find that you can n
 
 to unmount foo.   Whenever the project server is restarted, foo/ will also be unmounted.  So you'll have to type `sshfs user@my.uni.edu: foo/` to mount foo every once in a while.
 
-(Alternatively, you can type `crontab -e` in a terminal, and add a line like this `*/2 * * * * sshfs user@my.uni.edu: foo/`, but that would require setting up ssh keys for passwordless connections to `user@my.uni.edu`, which you may or may not want to do.)
-
 **NOTE:** The files in foo/ will *not* be included in snapshots, because they are part of another filesystem, and the snapshot system is configured to not cross filesystem boundaries.
 
 ### <a name="emacs-on-chrome"/> Question: I would like to use Emacs in a Terminal on Chrome.  Help!
