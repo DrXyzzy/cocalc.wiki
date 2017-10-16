@@ -1,6 +1,6 @@
 # Oh no, I think I deleted my project!  What do I do?
 
-First, relax -- there is currently (as of Oct 2017) no way for you to actually **permanently** delete a project in CoCalc (we do [plan to implement this](https://github.com/sagemathinc/cocalc/issues/262)).   
+First, relax -- there is currently (as of Oct 2017) no way for you to actually **permanently** delete a project in CoCalc (we do [plan to implement this](https://github.com/sagemathinc/cocalc/issues/262)), and it is also almost impossible to actual delete any data out of a project either. 
 
 ## I clicked the x next to my project at the top, and now it is gone
 
