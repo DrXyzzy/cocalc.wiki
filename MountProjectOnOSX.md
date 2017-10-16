@@ -18,6 +18,11 @@ dev.sagews		jeng.term		npm-debug.log		smc-clone		term			traceback-pre.png
 dev.tasks		jupyter2.tasks		psage			smc-k8s			term.term		vpthon.ipynb
 dev.time		jupyter2.time		sagews-test-report.json	smc-master		term2.term		wstein.term
 ```
+5. When done, unmount:
+```
+WilliamsMacBook:~ wstein$ umount project
+WilliamsMacBook:~ wstein$ ls project
+```
 
 You may want to type `man sshfs` to see some of the options.
 
