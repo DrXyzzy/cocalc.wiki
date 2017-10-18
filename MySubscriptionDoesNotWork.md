@@ -1,4 +1,4 @@
-# I bought a CoCalc subscription, but it does not help at all!
+# I bought a CoCalc subscription, but it does not work
 
 After you buy a subscription the first thing you need to do is go to settings in your project and click "Adjust your quotas..", and then use the form to apply the quotas to your project.  Do this for each project that you would like to be upgraded.
 
