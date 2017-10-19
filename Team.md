@@ -4,7 +4,6 @@ This page lists people who have significantly contributed to CoCalc.
 
 ## Current Active Developers
 
-- Tim Clemans
 - John Jeng
 - Harald Schilly
 - Hal Snyder
@@ -12,6 +11,7 @@ This page lists people who have significantly contributed to CoCalc.
 
 ## Past Contributors
 
+- Tim Clemans
 - Andy Huchala
 - Jonathan Lee
 - Nicholas Ruhland
