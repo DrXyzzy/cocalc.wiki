@@ -13,6 +13,7 @@ This is a place for questions that do not fit on any of our topical FAQ/Help pag
 * [How is CoCalc backed up?](#backup)
 * [Can I pay with Paypal?](#paypal)
 * [If I have a license for proprietary software, can I run it in a CoCalc project?](#proprietary)
+* [How can I clear the scrollback buffer in a terminal without deleting the terminal?](#clearterminal)
 * [What if my question isn't answered above?](#no-answer)
 
 ### <a name="course-manage"/>Question: What tools are available for course management?
@@ -98,12 +99,20 @@ encrypted USB drive that is kept in a locked office elsewhere.
 
 E-mail [wstein@sagemath.com](mailto://wstein@sagemath.com) to set this up.
 
-### <a name="proprietary"/>Question: If I have a license for proprietary software, can I run it in a CoCalc project?
+### <a name="proprietary"/> If I have a license for proprietary software, can I run it in a CoCalc project?
 
 CoCalc runs on virtual computers in Google Compute Engine (Google’s cloud), on Ubuntu Linux.
 If you have a valid license to run software, it may be possible to install and run it on CoCalc.
 
-### <a name="no-answer"/>Question: What if my question isn't answered above?
+### <a name="clearterminal"/> How can I clear the scrollback buffer in a terminal without deleting the terminal?
+
+In a "plain" terminal, type in "reset". That's command tells the terminal to reinitialize itself. This should clear the buffer, too.
+
+If you use tmux or another multiplexer, it sits on top of that terminal interface. There, you run "reset" and then close and reopen the terminal tab.
+
+In both cases, the terminal file, the session and chat is still there and you didn't lose any history.
+
+### <a name="no-answer"/> What if my question isn't answered above?
 
 Email [help@sagemath.com](mailto://help@sagemath.com) with lots of details about your question. Do not hesitate to immediately email us, because we are eager to hear from you!
 
