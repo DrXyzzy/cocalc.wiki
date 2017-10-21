@@ -6,7 +6,7 @@ ANSWER: There is no inherent problem.  You can try several things.
 
 ## 0. **Pay:** Use member hosting or dedicated compute
 
-If you are not a paying customer, become one.  Make sure to buy a subscription (it is really affordable!) and upgrade your project so it runs on members-only hosts, increase your project RAM, etc..  You can also pay for dedicated CPU (a bit more expensive), to guarantee that your project runs quickly.
+If you are not a paying customer, [become one](https://cocalc.com/settings/billing).  Make sure to buy a subscription (it is really affordable!) and upgrade your project so it runs on members-only hosts, increase your project RAM, etc..  You can also pay for dedicated CPU (a bit more expensive), to guarantee that your project runs quickly.
 
 ## 1. **Restart:** in project settings, restart your project.
 
