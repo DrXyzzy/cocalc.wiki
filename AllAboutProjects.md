@@ -379,10 +379,10 @@ The next question will discuss the output of your processes.
 
 ### <a name="kill-and-output" /> Question: If I have code that has been running for a  while, and it times out or is otherwise "killed" (see previous question), what happens to the output?
 
-If you are using a Jupyter notebook, then all output that is printed will be lost if no
+If you are using the "classical" Jupyter notebook, then all output that is printed will be lost if no
 browser is viewing it. This is a major design flaw in Jupyter.
 
-In contrast, Sage worksheets will capture output even if no browser is observing them.
+In contrast, CoCalc's Jupyter Notebook and Sage worksheets will capture output even if no browser is observing them.
 
 You can also (of course) write to a file on disk, which might be preferable in some cases.
 
