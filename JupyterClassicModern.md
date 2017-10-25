@@ -1,0 +1,25 @@
+# Jupyter Classic Versus Modern
+
+If you are having trouble with the [modern CoCalc Jupyter Notebook](http://blog.sagemath.com/jupyter/2017/05/05/jupyter-rewrite-for-smc.html), you can switch to the Classical Jupyter Notebook.   You can always switch back to modern easily later (and please let us know what is missing so we can add it!).  
+
+To switch:
+
+ - Click the button "Classical Notebook" or "Modern Notebook" from within an existing Jupyter notebook, or
+ - Click the checkbox labeled "Jupyter classic" in your [Editor settings](https://cocalc.com/settings?session=).
+
+As of October 2017, the main reasons to use the classical notebook are:
+  - interactive widget support
+  - reading interactive input at least 3 times
+  - need certain extensions.
+
+See our [list of Jupyter related issues](https://github.com/sagemathinc/cocalc/issues?q=is%3Aissue+is%3Aopen+label%3AA-jupyter) for more details.
+
+## Big WARNING
+
+Multiple people simultaneously editing a notebook, with some using classical and some using the new mode, will NOT work!  Switching back and forth **will** cause problems (you made to use TimeTravel to recover).  *Please avoid using classical notebook mode if you possibly can!*
+
+## Alternatives
+
+You can also just easily run the full classical Jupyter notebook server from a project.  In your project's settings, click the link labeled "Plain Jupyter Server".  As it says there, you **will** have to refresh your browser once or twice until Jupyter starts running.
+
+
