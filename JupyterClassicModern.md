@@ -1,4 +1,4 @@
-# Jupyter Classic Versus Modern
+# Jupyter Notebook: Classic Versus Modern
 
 If you are having trouble with the [modern CoCalc Jupyter Notebook](http://blog.sagemath.com/jupyter/2017/05/05/jupyter-rewrite-for-smc.html), you can switch to the Classical Jupyter Notebook.   You can always switch back to modern easily later (and please let us know what is missing so we can add it!).  
 
