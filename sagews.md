@@ -157,9 +157,7 @@ Yes! There is *Sage for Undergraduates*, a book written by Gregory V. Bard and p
 
 ### <a name="vanished-input"/> Question: All the input to one of the cells has suddenly vanished! How do I make it visible again?
 
-You can hide and show input by hitting control+\, for both Macs and non-Mac, by clicking the triangle to the left of the input divider, or by clicking the "In" button at the top.
-
-NOTE: Double click in the output used to toggle visibility of the input, but this is no longer the case.
+You can hide and show input by clicking the triangle to the left of the input divider, or by clicking the "In" button at the top while selecting the input.
 
 ### <a name="simple-insert" /> Question: How do I insert a new cell between two existing cells in a Sage worksheet?
 
