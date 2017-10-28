@@ -1,3 +1,7 @@
+> I accidentally deleted my midterm file. [...] Amazing! I could fine the file. 
+
+- A student in a panic - October 2017.
+
 > Wonderful! Thanks for replying so quickly. I love and appreciate the site and use it for most of my class material.
 
 - Evan Otto - St. Andrew's, Austin, TX - October 2017
