@@ -23,7 +23,7 @@ If your project is empty, then again you must have signed in using the wrong acc
 
 ## My files are really gone. Help!
 
-Try checking the log, by clicking on the "Log" button in your project.  It will list every project opened in your project, and if you click on a link, then click TimeTravel, you can go back and view any version of that file, even if it was deleted.
+Try checking the log, by clicking on the "Log" button in your project.  It will list every project opened in your project, and if you click on a link, then click TimeTravel, you can go back and view any version of that file, even if it was deleted.  You can then restore the past version.
 
 It's possible that somehow your files really did get deleted, and it really is entirely the fault of CoCalc. 
  In this case, create a support ticket or email help@sagemath.com, and we'll figure out what is wrong, and restore everything from a recent backup.  Make sure to tell us as much as you remember about your files (e.g., their names, when you last worked with them).  
