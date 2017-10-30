@@ -19,7 +19,7 @@ Get CoCalc stickers at [the SageMath sticker store](https://www.stickermule.com/
    * [General and Miscelleanous](FAQ)
    * [Our four key policies: Terms of Service, Privacy, Copyright, and Pricing](https://cocalc.com/policies/index.html)
    * [Other Permissions, Legalities, Authorizations, and Related Matters](LegalPermissions)
-   * [Subscription and Pricing Information](https://cocalc.com/policies/pricing.html)
+   * [Subscription, Payments and Pricing Information](Subscriptions)
    * [Why Should I purchase a subscription?](Why-should-I-purchase-a-subscription)
    * [Help! The CoCalc Website isn't Working Well (Debugging connectivity issues in CoCalc)](Troubleshooting)
 
