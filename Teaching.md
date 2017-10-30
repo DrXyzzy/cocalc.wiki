@@ -1,6 +1,8 @@
 ## CoCalc in Teaching
 
-If you'd like your course listed, send us an email at help@sagemath.com.  This list only has about 10-15% of the courses using CoCalc.
+If you'd like your course listed, send us an email at help@sagemath.com.  
+
+NOTE: It has been too hard to maintain this page, so it is very incomplete at present.  We have something better in the the works using CoCalc itself.
 
 ## Fall 2017
 
