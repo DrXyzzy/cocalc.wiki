@@ -6,7 +6,7 @@ Get CoCalc stickers at [the SageMath sticker store](https://www.stickermule.com/
 
 ## General Help/FAQ
 * [The FAQ/Help Portal](Portal) - This is the main portal for FAQ/Help pages. From it, you can reach these pages:
-   * [Troubleshooting Connectivity issues in CoCalc](Troubleshooting)
+   * [Troubleshooting Connectivity issues in CoCalc](Troubleshooting) -- the CoCalc website isn't working well
    * **[CoCalc Worksheet (and User Interface) Help](sagews)**
    * **[CoCalc Mathematical Syntax Help](MathematicalSyntaxErrors)**
    * **[All about Projects!](AllAboutProjects)**
@@ -20,8 +20,6 @@ Get CoCalc stickers at [the SageMath sticker store](https://www.stickermule.com/
    * [Our four key policies: Terms of Service, Privacy, Copyright, and Pricing](https://cocalc.com/policies/index.html)
    * [Other Permissions, Legalities, Authorizations, and Related Matters](LegalPermissions)
    * **[Subscription, Payments and Pricing Information](Subscriptions)**
-   * [Why Should I purchase a subscription?](Why-should-I-purchase-a-subscription)
-   * [Help! The CoCalc Website isn't Working Well (Debugging connectivity issues in CoCalc)](Troubleshooting)
 
 * [System Updates](System-Updates)
 
