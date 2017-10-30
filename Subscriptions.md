@@ -1,5 +1,7 @@
 # Subscriptions, Payments and Pricing
 
+---
+
 **[Subscription and Pricing Information](https://cocalc.com/policies/pricing.html)** - this is the main page to learn about the subscription models, current pricing, and associated FAQ about it.
 
 ---
