@@ -2,7 +2,7 @@
 
 If you'd like your course listed, send us an email at help@sagemath.com.  
 
-NOTE: It has been too hard to maintain this page, so it is very incomplete at present.  We have something better in the the works using CoCalc itself.
+**NOTE (Nov 2017):** It has been too hard to maintain this page, so it is very incomplete at present.  We have something better in the the works using CoCalc itself.
 
 ## Fall 2017
 
