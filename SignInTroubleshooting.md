@@ -17,3 +17,4 @@ Please include the following information:
 * The federated method to sign in (Google, Facebook, Twitter, ...)
 * The first and last name you gave yourself in CoCalc
 * When you last successfully accessed CoCalc
+* In case you have more than one account, it is also helpful to know about one or more projects you try to access. This helps us to distinguish between your accounts.
