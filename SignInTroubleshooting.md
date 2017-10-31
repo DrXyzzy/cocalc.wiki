@@ -8,6 +8,11 @@ Here are a couple of pointers why signing in to CoCalc does not work.
 * You made a typo with your email address upon signing up. Maybe a small change is all it needs to let you in? If so, please fix your address in your account settings!
 * Maybe you used a different email address.
 
+### Ok, this worked! But all projects are gone?
+
+If that happens, you probably created a new account or ended up with the wrong one.
+Please consult the [missing projects](https://github.com/sagemathinc/cocalc/wiki/DeleteProject#i-logged-in-and-my-projects-are-gone-or-empty) troubleshooting question.
+
 ## Report an issue
 
 In case any of the above didn't work for you, email us at help@sagemath.com to start an account recovery process.
