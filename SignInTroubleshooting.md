@@ -10,7 +10,7 @@ Here are a couple of pointers why signing in to CoCalc does not work.
 
 ## Report an issue
 
-In case any of the above didn't work for you, please email us at help@sagemath.com.
+In case any of the above didn't work for you, email us at help@sagemath.com to start an account recovery process.
 Please include the following information:
 
 * The email address you used to sign up (if used)
