@@ -224,7 +224,7 @@ Actually, if you have one or more hidden projects, then in your projects listing
 The next few questions are about the Secure SHell (SSH), a tool for connecting securely between two computers.
 If you're unfamiliar with SSH, then you probably don't want to attempt this.
 
-Here is a screenshot showing you how this looks like.
+Here is a screenshot showing you what this looks like.
 The terminal application from your local desktop is then able to directly access your project.
 This can be useful in various ways and also facilitates bulk up and download of files (via `scp` or `rsync`).
 
