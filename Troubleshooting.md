@@ -9,7 +9,7 @@ This FAQ/Help page consists of
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
 
-## The 8-Step Process for Debugging Connectivity
+## The 9-Step Process for Debugging Connectivity
 
 Below are some ideas on what to check to diagnose the problem on your side, and most likely fix it:
 
