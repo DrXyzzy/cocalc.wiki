@@ -3,7 +3,7 @@
 There are numerous reasons why you could experience a problematic connection when accessing [CoCalc](https://cocalc.com).
 
 This FAQ/Help page consists of
-* The 8-Step Process for Debugging Connectivity
+* The 9-Step Process for Debugging Connectivity
 * Question: [I don't see any icons, but everything else works.](#no-icons)
 * Question: [I can access some of my files/projects in my CoCalc account but not others in that same account. What's wrong?](#some-files-not-others)
 
@@ -19,23 +19,33 @@ Look in the upper-right hand corner of any CoCalc web page. You will see there t
 
 Many times, it can happen that your internet connection is cut off. For example, in a cafe or coffee shop, the internet access may be shutdown during peak hours. Alternatively, in a residence, a roommate might have inadverently unplugged the wireless router. When this happens, the wifi symbol and the latency indicator will be replaced by a red rectangle with the word "disconnected." If you restore your wireless connection, then you'll see a yellow rectangle with the word "connecting..." 
 
-Once a broken connection is re-established, your files will be saved and everything returns to normal. During the period of disconnection, the green "Save" button will be replaced by a red warning that says "NOT saved!" As you can see, you will always know whether or not your changes have reached the server.
+Once a broken connection is reestablished, your files will be saved and everything returns to normal. During the period of disconnection, the green "Save" button will be replaced by a red warning that says "NOT saved!" As you can see, you will always know whether or not your changes have reached the server.
 
-### Step 2: Do you have tons of tabs open?
+### Step 2: Network congestion?
 
-Some power users will have several tabs of CoCalc open
-simultaneously, which is fine. However, having too many open tabs of
-CoCalc causes high memory usage by your web browser, which might
-make your browser stall. After closing a few tabs, reloading the tab that
+The internet connects billions of machines worldwide via a sophisticated network.
+All the data sent around is chopped into small pieces (packages)
+and labeled with source and destination addresses.
+While you are working on CoCalc, a constant stream of such packages is sent back and forth
+between your computer and the servers in the cloud.
+
+There are situations where your computer or your router cannot handle all the ongoing traffic.
+For example, you are simultaneously watching a video or participate in a video chat.
+Or, in the case of a router sharing internet access, another device like a smart TV
+is streaming a new episode of your favourite series.
+
+Then, these packages sent back and forth with CoCalc
+are slowed down or even dropped entirely.
+Besides a poor experience of using CoCalc,
+you could also see erratically high ping times or sporadic "disconnect" warnings.
+
+### Step 3: Do you have tons of tabs open?
+
+Some power users will have several browser tabs open simultaneously, which is fine.
+However, having too many open causes high memory usage by your web browser,
+which might make your browser stall. After closing a few tabs, reloading the tab that
 you are currently working on (just like you might reload any other web page)
 will clean that process and possibly free up some memory.
-
-Alternatively, you might have other tabs that are completely unrelated to
-CoCalc. It is possible that these tabs might be using up a great deal
-of memory in your web browser, particularly if they contain advertisements.
-This can ruin the performance of your web browser, including the tab or tabs
-with CoCalc. Using Firefox with the plugin AdBlockerPlus can mitigate
-this problem.
 
 If you are using Google Chrome, you can see cpu and memory usage for each
 and every tab in the [Google Task Manager](
@@ -43,7 +53,7 @@ https://www.google.com/search?q=chrome+task+manager&rlz=1C5CHFA_enUS691US691&oq=
 ). This way, you can see which tabs are memory hogs (whether they are CoCalc
 or something else) and decide for yourself if you wish to close them.
 
-### Step 3: Is your browser (or an intermediate server) attempting to cache too much?
+### Step 4: Is your browser (or an intermediate server) attempting to cache too much?
 
 The symptom for this malady is if you can load the page but it keeps timing out, or if it doesn't load up properly. If you are experiencing those symptoms, then either old copies of the page that you are working on are cached on some server, between yourself and the CoCalc server, or perhaps your browser is caching them locally.
 
@@ -51,13 +61,13 @@ In this situation, the fix is easy. Just **reload the website with the Shift-key
 
 Browser caches are an important way of speeding up your internet connection. However, the methods and strategies that work for static web content and relatively straightforward websites do not always work well for sophisticated and complex systems like CoCalc. For example, hotels often have aggressive cache servers, because a large portion of their guests will access the same handful of websites (e.g. to check the weather, get navigation, or print boarding passes.)
 
-### Step 4: Does the problem relate to stale cookies?
+### Step 5: Does the problem relate to stale cookies?
 
 This situation can happen to users who are attempting to use two different CoCalc accounts, even if they are not attempting to do so simultaneously. We have an [entire page](RevisedVersionTipsForMoreThanOneAccount) devoted to strategies to make it easy to painlessly operate with multiple CoCalc accounts.
 
 For a quick fix, try to connect to CoCalc by opening up a "new private browsing window" or "new incognito window." While inside those special windows, your old cookies will not be active and any new cookies you are given will not affect the main browser.
 
-### Step 5: Have you installed some browser extensions (sometimes called "add on"s)?
+### Step 6: Have you installed some browser extensions (sometimes called "add on"s)?
 
 Another source of problems are **installed browser extensions**. Extensions might inject JavaScript code into the website. In such a situation, it is likely that the injected code does not play along well with the JavaScript code of CoCalc. 
 
@@ -65,7 +75,7 @@ With Google Chrome, you can go to the Settings and disable some. Alternatively, 
 
 In Firefox, it is very easy to [disable add-ons](https://support.mozilla.org/en-US/kb/disable-or-remove-add-ons) by clicking on that link.
 
-### Step 6: Are the CoCalc servers down?
+### Step 7: Are the CoCalc servers down?
 
 This is extremely unlikely. One of the advantages of cloud computing is that if a server goes down, then you can automatically be reconnected to some other server. Since CoCalc always has extra capacity, it is difficult to imagine something going wrong, though there were isolated cases in the early days of CoCalc.
 
@@ -75,7 +85,7 @@ https://cocalc.com/stats
 
 However, if that link were to time out, or if there is nothing to see, then there is a problem with either your internet connectivity or the CoCalc website. If your browser tells you about any issues while loading that link, then the problem is likely to be on your end.
 
-### Step 7: Is your computer infected with malware?
+### Step 8: Is your computer infected with malware?
 
 If you experience issues like frequent reloads, see strange advertising banners across the page, or additional odd banners around the page, then you might be a victim of some tool or virus injecting additional html code into webpages in your browser. Such malicious software can serve several purposes (e.g. tracking you, showing you ads, just disrupting your connectivity), and is almost always considered highly undesirable.
 
@@ -84,7 +94,7 @@ For Google Chrome there is the [Chrome Cleanup Tool](https://www.google.com/chro
 For Firefox, you might want to check
 the [disable add-ons](https://support.mozilla.org/en-US/kb/disable-or-remove-add-ons) screen, which might display for you an undesired add-on that might have been installed on your browser without your knowledge.
 
-### Step 8: Is the problem with your DNS (Domain Name Service) settings?
+### Step 9: Is the problem with your DNS (Domain Name Service) settings?
 
 It is possible that you might be a victim of some malicious software changing your DNS server and re-routing you through a bad proxy server. This is not always the result of hacking. It can be a bad configuration on your computer, the result of an over-zealous employer, or hotel.
 
