@@ -1,6 +1,6 @@
 ## Setting mode one cell at a time
 
-Suppose you are using a Sage worksheet (.sagews file) and want to run commands in another interpreter or language such as `gap` or `r`.
+Suppose you are using a Sage worksheet (.sagews file) in [CoCalc](https://cocalc.com) and want to run commands in another interpreter or language such as `gap` or `r`.
 
 You can run gap commands in a single cell by doing the following:
 ```
