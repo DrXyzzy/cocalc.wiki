@@ -18,7 +18,7 @@ str(iris)
 
 ## Using %default_mode
 
-If most of the cells in your worksheet use something other than Sage, you set a **default_mode** for the worksheet. Note:
+If most of the cells in your worksheet use something other than Sage, you can set a **default_mode** for the worksheet. Note:
 - The cell with the %default_mode command must be executed before the mode is in effect.
 - Start using the new mode in subsequent cells. Do not put calculation statements in the new mode in the cell that sets `%default_mode`.
 
