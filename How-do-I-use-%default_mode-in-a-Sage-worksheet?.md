@@ -55,4 +55,4 @@ Note that you will have to execute this cell manually if you have just typed it 
 
 ## Find out more
 
-For more information on .sagews modes, including how to create your own custom modes, see [sagews custom modes](sagews-custom-modes).
+For more information on .sagews modes, including how to create your own custom modes (which is surprisingly easy!), see [sagews custom modes](sagews-custom-modes).
