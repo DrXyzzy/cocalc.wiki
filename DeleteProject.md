@@ -15,7 +15,7 @@ In this case, click "Deleted" at the top of the Projects page to show all delete
 If your projects are all gone, then really you have somehow signed in using a **different account**.   You can sign into CoCalc in many ways:
   - using an email address and password that you setup specifically for CoCalc
   - by clicking on one of the Google, Twitter, Github or Facebook buttons.
-If you sign in, and your projects are all gone, then what really happened is that you've created a new account using a different sign in method.   Try signing in other ways.  If you really, really can't figure out what is going on, email help@sagemath.com, tell us as much as you can about yourself and how you first made an account, and we'll sort things out.
+If you sign in, and your projects are all gone, then what really happened is that you've created a new account using a different sign in method.   Try signing in other ways.  If you really, really can't figure out what is going on, email help@sagemath.com, tell us as much as you can about yourself and how you first made an account, and we'll sort things out.  *For example, every few days somebody emails help@sagemath.com because they make a typo in their email address when creating their account, and we hunt it down for them.*
 
 If your project is empty, then again you must have signed in using the wrong account and probably are looking at 
  different project (maybe you made another one with the same name).  See above.
