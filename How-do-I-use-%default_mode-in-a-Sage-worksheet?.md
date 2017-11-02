@@ -42,7 +42,7 @@ a:= (9 - 7) * (5 + 6);
 factor(2018)
 ```
 
-## Setting default mode automatically
+## Setting default mode automatically with %auto
 
 If you make `%auto` the first line of a cell in a .sagews, that cell is executed whenever the worksheet is opened. A common situation when using a default mode is to set that mode automatically, as follows:
 
