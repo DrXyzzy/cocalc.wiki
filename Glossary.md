@@ -26,6 +26,11 @@ A modern and interactive computational document. <a href="http://jupyter.org">Ju
 
 tbc
 
+## <a name="member" /> Member
+
+This refers to anyone who [upgraded](#upgrade) their [projects](#project) on CoCalc,
+or for "member project" it means the upgraded project itself.
+
 ## <a name="mode" /> Mode ([SageWS](#sagews))
 
 tbc
@@ -41,3 +46,8 @@ tbc
 ## <a name="session"/> Session
 
 tbc
+
+## <a name="upgrade"/> Upgrade
+
+A subscription gives you upgrades on CoCalc.
+E.g. Applying [member](#member) upgrades to your [projects](#project) moves them to another section in the cluster where each machine is less crowded and runs more stable.
