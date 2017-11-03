@@ -9,7 +9,7 @@ tbc
 ## <a name="cell" /> Cell
 
 A cell is the smallest unit in a [Notebook](#notebook).
-You work by entering code or text into the "input" cell and then #[execute](#eval) it.
+You work by entering code or text into the "input" cell and then [execute](#eval) it.
 
 ## <a name="eval" /> Evaluation/Execution
 
