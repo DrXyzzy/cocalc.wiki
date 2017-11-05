@@ -85,7 +85,7 @@ and saved in a Google cloud storage nearline bucket.
 
 5. At least once per week (and usually once per day), I rsync the new
 bup archives to an encrypted USB drive, which is usually not
-connected to the internet (and with my personally in most cases).
+connected to the internet (and with me personally in most cases).
 
 6. I periodically rsync that usb drive to another encrypted USB
 drive.
