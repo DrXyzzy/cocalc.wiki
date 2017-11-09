@@ -6,7 +6,7 @@ Here are a couple of pointers why signing in to CoCalc does not work.
   * If this worked, make sure your account settings have an email address.
 * Did you try to recover your password using the recover password dialog? This only works if you have set an email address at CoCalc.
 * You made a typo with your email address upon signing up. Maybe a small change is all it needs to let you in? If so, please fix your address in your account settings!
-* Maybe you used a different email address.
+* Maybe you are using a completely different email address altogether...
 
 ### Ok, this worked! But all projects are gone?
 
