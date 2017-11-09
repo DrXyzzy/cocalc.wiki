@@ -4,7 +4,8 @@ If you are having trouble with the [modern CoCalc Jupyter Notebook](http://blog.
 
 To switch:
 
- - Click the button "Classical Notebook" or "Modern Notebook" from within an existing Jupyter notebook, or
+ - Click the button "Modern Notebook" from within an existing classical Jupyter notebook, or
+ - Select File -> "Switch to Classical Notebook" from within a modern Jupyter notebook, or
  - Click the checkbox labeled "Jupyter classic" in your [Editor settings](https://cocalc.com/settings?session=).
 
 As of October 2017, the main reasons to use the classical notebook are:
