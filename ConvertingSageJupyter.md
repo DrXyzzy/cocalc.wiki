@@ -6,7 +6,7 @@
 
 1. Open the Sage worksheet
 2. Click the hard-to-see tiny "ipynb" icon near the top right, right by the printer icon.
-3. WARNING: If your file is in a subdirectory, then a **blank** jupyter notebook will pop up, due to a bug.  Close that, then navigate back to the directory with your sagews file, and open the corresponding new ipynb file.  See https://github.com/sagemathinc/cocalc/issues/2491
+
 
 ### By using the command line terminal
 
