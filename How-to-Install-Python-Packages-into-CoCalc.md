@@ -4,7 +4,7 @@ You may need to install a Python package in a CoCalc project.
 
 CoCalc already includes [hundreds of packages for several Python development environments](https://cocalc.com/doc/software-python.html).
 
-If a package may have general use but is not already installed in CoCalc, you can open a support request to install it. Uncomplicated install requests are typically handled within 1 business day. Install will happen faster if you include as much as possible of the following information:
+If a package may have general use but is not already installed in CoCalc, you can open a support request to install it. Uncomplicated install requests are typically handled within 1 business day for paying customers. Install will happen faster if you include as much as possible of the following information:
 * python 2 or python 3 language version
 * link to package website
 * special requirements and dependencies to build & install
