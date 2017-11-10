@@ -18,11 +18,16 @@ Note: use `pip3`, or `python3` below for installing into Python 3 environments.
 
 ### pip
 
-If your package can be installed with `pip`, then use `pip install --user ...`.
+If your package can be installed with `pip`, then use `pip install --user [package-name]`.
+
+Your project **must** have the "Internet access" upgrade in order to download software from the pip repository to your project.  The Python pip command will not work unless you [upgrade your project](https://cocalc.com/policies/pricing.html) to have internet access.
+
 
 ### setup.py
 
-If your package is in a folder with a `setup.py` folder, you can do either `python setup.py install --user` or `pip install --user --upgrade ./`
+If your package is in a folder inside your project (e.g., you uploaded it) with a `setup.py` folder, you can do either `python setup.py install --user` or `pip install --user --upgrade ./`
+
+If pip requires that any external dependencies be downloaded, then your project must have internet access.
 
 ### virtualenv
 
