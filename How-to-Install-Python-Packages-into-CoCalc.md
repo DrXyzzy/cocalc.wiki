@@ -8,8 +8,9 @@ If a package may have general use but is not already installed in CoCalc, you ca
 * python 2 or python 3 language version
 * link to package website
 * special requirements and dependencies to build & install
+* include a complete example that we can easily use to verify that we properly installed the software.
 
-You can install additional packages, but only at user permission level. CoCalc accounts do not have superuser privileges. Software must be installed into user-writeable parts of the filesystem.
+You can install additional packages yourself, but only at user-permission level. CoCalc accounts do not have superuser (root) privileges. Software must be installed into user-writeable parts of the filesystem.
 
 ## How to install Python packages as a CoCalc user
 
