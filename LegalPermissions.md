@@ -57,7 +57,7 @@ The available webspace is a courtesy to be able to run your computational projec
 
 ### <a name="root" /> Question: What's my sudo/root password?
 
-1. You cannot have sudo/root access, because you are on a shared machine and such a global privilege only for administrators. To install a python package locally, do `pip install --user` ...
+1. You cannot have sudo/root access, because you are on a shared machine and such a global privilege only for administrators. To install a python package locally, see [How to Install Python Packages into CoCalc](How-to-Install-Python-Packages-into-CoCalc)
 1. To get internet access, please subscribe to one of the memberships. This page tells you more about this. https://cocalc.com/policies/pricing.html
 1. If you tell us which package you need, we might be able to install it system wide for you.
 
