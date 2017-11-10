@@ -5,7 +5,7 @@
 ### By clicking a button...
 
 1. Open the Sage worksheet
-2. Click the hard-to-see tiny "ipynb" icon near the top right, right by the printer icon.
+2. Click the button labeled Jupyter near the top right, right by the printer icon.
 
 
 ### By using the command line terminal
