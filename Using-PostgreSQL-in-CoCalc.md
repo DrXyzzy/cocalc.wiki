@@ -1,10 +1,10 @@
-You can use PostgreSQL inside an CoCalc project to manage data (or just learn about SQL and databases).   You must run your own copy of a PostgreSQL server, then connect to it.
+You can easily run your own PostgreSQL server inside any CoCalc project to manage data (or just learn about SQL and databases).  
 
 ## Step 1: Setup
 
 (only needed once)
 
-In a terminal type something like
+In a terminal (+New --> Terminal), paste this:
 
 ```
 cd
@@ -13,12 +13,12 @@ echo "unix_socket_directories = '$HOME/postgres_data'" >> postgres_data/postgres
 echo "unix_socket_permissions = 0700" >> postgres_data/postgresql.conf
 ```
 
-The `postgres_data` subdirectory where the data files and the communication socket will be stored.
+The `postgres_data` subdirectory is where the data files and the communication socket are stored.
 
 The `unix_socket_*` settings make sure that local communication with the database runs through the files
 in your own project.
 
-The `*_permissions` setting disables reading and writing for anyone else. This isn't technically necessary because cocalc now has a docker container per project, so there are no other users to worry about.
+The `*_permissions` setting disables reading and writing for anyone else. This isn't necessary because CoCalc uses a Docker container for each project, so there are no other users to worry about.
 
 ## Step 2: Start
 
@@ -32,7 +32,7 @@ To check the status, either run `cat logfile` to see the logfile's content or ru
 pg_ctl -D postgres_data status
 ```
 
-**Tip**: you can add the 'pg_ctl...start' line at the bottom of your `.bash_aliases` file.
+**Tip**: you can add the 'pg_ctl...start' line at the bottom of your `.bashrc` file.
 
 ## Step 3: Connect to the database
 
@@ -67,7 +67,7 @@ test=# \q
 ~$
 ```
 
-You can also use PostgreSQL from Python (e.g., a sage worksheet, Jupyter notebook, script, etc.) like so:
+You can also use PostgreSQL from Python (e.g., a Sage worksheet, Jupyter notebook, script, etc.) like so:
 ```
 import psycopg2
 conn = psycopg2.connect("dbname='test' host=/home/user/postgres_data")
@@ -84,7 +84,7 @@ NOTE: With this setup, you will not have the usual worries about passwords and u
 
 ## Step 4: shutting down
 
-After you have finished working with PostgreSQL, the following step prevents data loss and makes you a good citizen on CoCalc:
+After you have finished working with PostgreSQL, the following step prevents data loss:
 
 ```
 pg_ctl -D postgres_data stop
