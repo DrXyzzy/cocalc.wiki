@@ -32,7 +32,7 @@ To check the status, either run `cat logfile` to see the logfile's content or ru
 pg_ctl -D postgres_data status
 ```
 
-**Tip**: you can add the 'pg_ctl...start' line at the bottom of your `.bashrc` file.
+**Tip**: you can add the 'pg_ctl...start' line at the bottom of your `.bash_aliases` file.
 
 ## Step 3: Connect to the database
 
