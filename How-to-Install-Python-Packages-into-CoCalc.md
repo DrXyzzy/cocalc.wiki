@@ -14,10 +14,12 @@ You can install additional packages yourself, but only at user-permission level.
 
 ## How to install Python packages as a CoCalc user
 
-Note regarding Python 2 vs. Python 3:
+Regarding Python 2 vs. Python 3:
 
 * Python 2: use `pip2` or `python2` -- `pip` and `python` should default to these variants.
 * Python 3: use `pip3` or `python3` below.
+
+Note: `pip` and `python` commands below should be entered in a CoCalc .term file.
 
 ### pip
 
