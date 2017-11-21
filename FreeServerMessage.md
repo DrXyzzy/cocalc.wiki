@@ -18,4 +18,4 @@ Add one of your collaborators or friends to the project (in project settings) an
 
 ## 4. You and none of your collaborators can afford to upgrade your project
 
-You may continue using it for free, despite the warning message.  However, please keep in mind that (1) you can't pull in external data from the internet to the project, (2) the project will get randomly restarted and runs on a heavily loaded server, and (3) CoCalc itself **needs your support**.
+**You may continue using it for free, despite the warning message.** However, please keep in mind that (1) you can't pull in external data from the internet to the project, (2) the project will get randomly restarted and runs on a heavily loaded server, and (3) CoCalc itself **needs your support**.
