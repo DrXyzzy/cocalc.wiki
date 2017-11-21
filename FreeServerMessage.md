@@ -1,0 +1,13 @@
+# You see the message "Your project is running on a free server..."
+
+CoCalc costs us **a lot of money** to run and you are using a project for free.  To remove this warning message, at least one collaborator on the project must upgrade it to run on members only hosting and have internet access.
+
+## 1. If you have already purchased upgrades...
+
+Apply your upgrades to the project by going to the project settings page and clicking "Adjust your quotas...", then click the two checkboxes to apply your upgrades.
+
+## 2. If you have not purchased upgrades yet...
+
+Go to [Account --> Subscriptions](https://cocalc.com/settings/billing?session=) and enter your credit card, then purchase a subscription.  A good start is the standard subscription, which is \$7/month.   
+
+If you're a student in a course, ask your instructor to enable the "Students pay" option in course settings; this makes available a special one-time \$9 fee for a four month subscription.
