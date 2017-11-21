@@ -12,6 +12,10 @@ Go to [Account --> Subscriptions](https://cocalc.com/settings/billing?session=) 
 
 If you're a student in a course, ask your instructor to enable the "Students pay" option in course settings; this makes available a special one-time \$9 fee for a four month subscription.
 
-## 3. You cannot afford to upgrade your project...
+## 3. If you have a collaborator who can purchase upgrades...
+
+Add one of your collaborators or friends to the project (in project settings) and ask them to upgrade the   project using their upgrades.  Only one collaborator on a project needs to upgrade it for all users of the project to fully benefit.
+
+## 4. You and none of your collaborators can afford to upgrade your project...
 
 You may continue using it for free, despite the warning message.  However, please keep in mind that (1) you can't pull in external data from the internet to the project, (2) the project will get randomly restarted and runs on a heavily loaded server, and (3) CoCalc itself **needs your support**.
