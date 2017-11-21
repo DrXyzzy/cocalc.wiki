@@ -2,8 +2,6 @@
 
 [Search our help system](https://github.com/sagemathinc/cocalc/search?utf8=%E2%9C%93&q=&type=Wikis)
 
-Get CoCalc stickers at [the SageMath sticker store](https://www.stickermule.com/user/1070701063/stickers).
-
 ## General Help/FAQ
 * [The FAQ/Help Portal](Portal) - This is the main portal for FAQ/Help pages. From it, you can reach these pages:
    * [Troubleshooting Connectivity issues in CoCalc](Troubleshooting) -- the CoCalc website isn't working well
