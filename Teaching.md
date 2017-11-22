@@ -6,6 +6,7 @@ If you'd like your course listed, send us an email at help@sagemath.com.
 
 ## Fall 2017
 
+1. [Cryptography - Gabriel Chênevert - ISEN Lille, FR](http://isen-lille.ovh/gch/crypto/)
 1. [MATH 120: Elementary Statistics](http://legacy.earlham.edu/~pardhan/courses/statistics/section1/homework/hw_calendar.html) - Anand L. Pardhanani - Earlham College
 1. [MTH 440: Computational Number Theory (3)](http://catalog.oregonstate.edu/CourseDetail.aspx?subjectcode=MTH&coursenumber=440) - Clayton Petsche - Oregon State Univ
 1. [MATH 444: Abstract Algebra](http://web.csulb.edu/~wmurray/abstract.html) - Will Murray - California State University, Long Beach
