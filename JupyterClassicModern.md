@@ -17,7 +17,7 @@ See our [list of Jupyter related issues](https://github.com/sagemathinc/cocalc/i
 
 ## Big WARNING
 
-Multiple people simultaneously editing a notebook, with some using classical and some using the new mode, will NOT work!  Switching back and forth **will** cause problems (you made to use TimeTravel to recover).  *Please avoid using classical notebook mode if you possibly can!*
+Multiple people simultaneously editing a notebook, with some using classical and some using the new mode, will NOT work!  Switching back and forth **will** cause problems (you may need to use TimeTravel to recover).  *Please avoid using classical notebook mode if you possibly can!*
 
 ## Alternatives
 
