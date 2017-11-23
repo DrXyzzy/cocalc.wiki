@@ -216,8 +216,9 @@ Make sure, the path is correct. I.e. for Python 3 this could be `python3.[4, 5 o
 ### <a name="webserver"/>Question: I would like to develop a webserver in Python
 
 Here's a simple example of an HTTP server written using the Python SimpleHTTPServer class.  Open a project and click "+New" then paste in this link, then click the "From Web" button (or use wget or copy/paste into a file):
-
-    https://gist.github.com/williamstein/c69001187923c2a62f1b42126a4a77e8
+    
+  
+  https://gist.githubusercontent.com/williamstein/c69001187923c2a62f1b42126a4a77e8/raw/b50f9410a6d1a55144931ad419affa9466094386/server.py
 
 Then in a terminal type
 
