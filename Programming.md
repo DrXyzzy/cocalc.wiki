@@ -215,20 +215,18 @@ Make sure, the path is correct. I.e. for Python 3 this could be `python3.[4, 5 o
 
 ### <a name="webserver"/>Question: I would like to develop a webserver in Python
 
-Here's a simple example of an HTTP server written using the Python SimpleHTTPServer class.  Open a project and click "+New" then paste in this link, then click the "From Web" button:
+Here's a simple example of an HTTP server written using the Python SimpleHTTPServer class.  Open a project and click "+New" then paste in this link, then click the "From Web" button (or use wget or copy/paste into a file):
 
-    https://gist.github.com/certik/7031075/raw/fe9eb600946e8b3a94b752a50f0ace9d5641354f/browser
+    https://gist.github.com/williamstein/c69001187923c2a62f1b42126a4a77e8
 
 Then in a terminal type
 
-    chmod +x browser
-    ./browser
-
-[Here's a simple example of the above with Flask](https://gist.githubusercontent.com/timothyclemansinsea/a65b0682cc3b0a3b6da4/raw/fa6fa33821e6e472f7e5051a3fffb9a2ccc44c66/smc_flask_simple_example.py)
+    chmod +x server.py
+    ./server.py
 
 You'll see a URL in a box that looks something like this
 
-     https://cocalc.com/4a5f0542-5873-4eed-a85c-a18c706e8bcd/port/22273/
+     https://cocalc.com/4a5f0542-5873-4eed-a85c-a18c706e8bcd/port/10000/
 
 Just paste it into your browser.
 
