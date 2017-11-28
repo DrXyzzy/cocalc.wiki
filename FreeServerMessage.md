@@ -1,7 +1,8 @@
 # You see the message "Your project is running on a free server without internet access..."
 
 CoCalc costs us significant money to run and you are using this project for free.
-([more information](Why-should-I-purchase-a-subscription%3F))
+**We need your support to continue being able to provide this service!** ([more information](Why-should-I-purchase-a-subscription%3F))
+
 To remove this warning message, at least one collaborator on the project must upgrade it to run on members only hosting and have internet access.
 
 ## 1. If you have already purchased upgrades
