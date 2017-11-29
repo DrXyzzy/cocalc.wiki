@@ -77,9 +77,12 @@ In Firefox, it is very easy to [disable add-ons](https://support.mozilla.org/en-
 
 ### Step 7: Are the CoCalc servers down?
 
-This is extremely unlikely. One of the advantages of cloud computing is that if a server goes down, then you can automatically be reconnected to some other server. Since CoCalc always has extra capacity, it is difficult to imagine something going wrong, though there were isolated cases in the early days of CoCalc.
+This is extremely unlikely. One of the advantages of cloud computing is that if a server goes down, then you can automatically be reconnected to some other server. You can also explicitly request to be connected to a different front-end server:
 
-This webpage will show you a bit of technical information about the running servers, but it is not very human-readable.
+1. Click on the connection information in the top right corner, a dialog should pop up.
+2. In it, click the "Reconnect" button.
+
+The following webpage will show you a bit of technical information about the running servers:
 
 https://cocalc.com/stats
 
