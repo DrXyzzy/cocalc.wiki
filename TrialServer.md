@@ -1,4 +1,4 @@
-# You see the message "Your project is running on a free server without internet access..."
+# You see the message "Support CoCalc by upgrading this project. It is on a trial server without network access. "
 
 CoCalc costs us significant money to run and you are using this project for free.
 **We need your support to continue being able to provide this service!** ([more information](Why-should-I-purchase-a-subscription%3F))
