@@ -1,4 +1,4 @@
-** CoCalc receives no funding from the NSF or any foundation.  It entirely depends on your financial support to continue operating. **
+**CoCalc receives no funding from the NSF or any charitable foundation.  It depends entirely on your financial support to continue operating.**
 
 ## Purpose of CoCalc
 
