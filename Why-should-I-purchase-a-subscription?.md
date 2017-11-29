@@ -1,10 +1,13 @@
+** CoCalc receives no funding from the NSF or any foundation.  It entirely depends on your financial support to continue operating. **
+
 ## Purpose of CoCalc
 
 The purpose of CoCalc is to make it easy to use SageMath (and other open-source software like R, Octave and LaTeX), collaboratively and to generate a stable revenue source to hire full-time developers to develop CoCalc and ultimately SageMath.
 
-Subscription revenue currently is enough to pay for server infrastructure but not to cover employee costs. See http://wstein.org/talks/2016-06-sage-bp/bp.pdf for more info about the challenges of funding SageMath development.
+Subscription revenue currently just enough to pay for server infrastructure but not to cover employee costs. See http://wstein.org/talks/2016-06-sage-bp/bp.pdf for more info about the challenges of funding SageMath development.
 
 ## Reasons you should purchase a subscription
+
 
 1. **Better support:** Subscribers get higher priority on feature-requests and much more involved support responses.
 
