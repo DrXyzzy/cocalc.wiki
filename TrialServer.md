@@ -1,19 +1,19 @@
-# You see the message "Support CoCalc by upgrading this project. It is on a trial server without network access. "
+# You see "Upgrade this project, since it is on a trial server and has no network access."
 
-CoCalc costs us significant money to run and you are using this project without paying.
-**We need your support to continue being able to provide this service!** ([more information](Why-should-I-purchase-a-subscription%3F))
+CoCalc costs significant money to run
+([more information](Why-should-I-purchase-a-subscription%3F)).
 
-To remove this warning message, at least one collaborator on the project must upgrade it to run on premium members only hosting and have network access.
+To remove this warning message, at least one person must upgrade the project to run on members-only hosting and have network access. A \$7/month standard subscription can be used to upgrade two projects, and also provides a 24-hour idle timeout upgrade, and more RAM and disk space.
 
 ## 1. If you have already purchased upgrades
 
-Thank you!  Apply your upgrades to the project by going to the project settings page and clicking "Adjust your quotas...", then click the two checkboxes to apply your upgrades.  You can easily change which projects you have upgraded at any time.
+Thank you!  Apply your upgrades to the project by going to the project settings page and clicking "Adjust your quotas...", then click the two checkboxes to apply your upgrades.  You can easily change which projects you have upgraded at any time.   ([more information](https://github.com/sagemathinc/cocalc/wiki/MySubscriptionDoesNotWork))
 
 ## 2. If you have not purchased upgrades yet
 
 Go to [Account --> Subscriptions](https://cocalc.com/settings/billing?session=) and enter your credit card, then purchase a subscription.  A good start is the standard subscription, which is \$7/month. 
 
-If you're a student in a course, ask your instructor to enable the "Students pay" option in course settings; this makes available a special one-time \$9 fee for a four month subscription.
+If you're a student in a course, ask your instructor to enable the "Students pay" option in course settings, which makes available a special one-time \$9 fee for a four month subscription.
 
 ## 3. If you have a collaborator who can purchase upgrades
 
