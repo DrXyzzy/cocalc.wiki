@@ -20,7 +20,7 @@ TensorBoard 0.4.0rc3 at http://project-4a5f0542-5873-4eed-a85c-a18c706e8bcd:6006
 
 3. Once TensorBoard starts, you can view your beautiful TensorBoard server running at
 ```
-https://cocalc.com/4a5f0542-5873-4eed-a85c-a18c706e8bcd/server/6006/#scalars
+https://cocalc.com/4a5f0542-5873-4eed-a85c-a18c706e8bcd/server/6006/
 ```
 where you have to replace `4a5f0542-5873-4eed-a85c-a18c706e8bcd` by your project_id, which can see in your browser URL or in project settings.  
 
