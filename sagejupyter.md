@@ -198,37 +198,7 @@ print(jupyter.available_kernels())
 
 ### <a name="jupyterownkernel" /> Question: How can I add my own Jupyter kernel?
 
-Jupyter Kernels are small JSON files, telling the Jupyter notebook what program to start, in order to communicate with the actual kernel that holds your working session and executes your code.
-To install your own, they need to go into the directory:
-
-    $HOME/.local/share/jupyter/kernels/[name_of_your_kernel]/kernel.json
-
-For example, this is the content of `kernel.json` file is running Anaconda Python 3:
-
-```javascript
-{
- "display_name": "My Anaconda (Python 3)",
- "argv": [
-  "/projects/anaconda3/bin/python3",
-  "-E",
-  "-m",
-  "ipykernel",
-  "--matplotlib=inline",
-  "-f",
-  "{connection_file}"
- ],
- "language": "python",
- "env":{
-    "LD_LIBRARY_PATH" : "/projects/anaconda3/lib",
-    "PYTHONPATH" : "/projects/anaconda3/lib/python3.5:/projects/anaconda3/lib/python3.5/site-packages",
-    "PYTHONHOME" : "/projects/anaconda3/lib/python3.5"
- }
-}
-```
-
-Once that file is there, click the reload button (top right of the Jupyter notebook) to let it search for kernels and find your configuration.
-For more information, read [Jupyter Kernel Specs](https://jupyter-client.readthedocs.io/en/latest/kernels.html#kernel-specs)
-
+See https://github.com/sagemathinc/cocalc/wiki/CustomerJupyterKernel for instructions.
 
 ### <a name="fundamental-theorem"/> Question: I want XXX, but I don't see XXX above.
 
