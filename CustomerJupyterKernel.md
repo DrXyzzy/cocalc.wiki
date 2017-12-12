@@ -40,7 +40,13 @@ cd /home/user/.local/share/jupyter/kernels/sage_custom
 open kernel.json
 ```
 
-Make sure to change the name of the kernel, etc.
+Make sure to change the name of the kernel, etc.  E.g., you might change kernel.json to:
+```
+{
+ "display_name": "sage_custom",
+ "argv": ["/home/user/sage/sage", "--python", "-m", "sage.repl.ipython_kernel", "--matplotlib=inline", "-f", "{connection_file}"]
+}
+```
 
 4. Test your kernel in the terminal first to more easily see what is wrong (if anything):
 ```
