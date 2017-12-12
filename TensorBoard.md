@@ -1,5 +1,7 @@
 # How do I use TensorBoard in CoCalc?
 
+Here's a step-by-step tutorial.
+
 1. Use TensorFlow as usual to train a model and put the output in a log directory.
 
 Create a new Terminal by clicking "+New", then Terminal.   There are many ways to train a tensorflow model and tons of tutorials.  One way is to do:
