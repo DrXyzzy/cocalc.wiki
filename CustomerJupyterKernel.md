@@ -1,5 +1,7 @@
 # I would like to create my own custom Jupyter kernel
 
+In the example 
+
 Create a Terminal via +New -> Terminal.
 
 1. Get a list of the currently installed kernels as follows:
@@ -52,3 +54,7 @@ Make sure to change the name of the kernel, etc.  E.g., you might change kernel.
 ```
 ~/.local/share/jupyter/kernels/sage_custom$ jupyter console --kernel=sage_custom
 ```
+
+5. Once you have your kernel working in a terminal, test your kernel from a Jupyter notebook. 
+
+You should probably restart your project to ensure that everything is configured properly, then just try to select your new kernel from the menu.
