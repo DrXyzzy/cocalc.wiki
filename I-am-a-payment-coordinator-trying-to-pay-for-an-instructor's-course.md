@@ -1,4 +1,4 @@
-We accept credit cards, checks, and wire transfers. Directions for each are described below.
+We accept credit cards, checks, and wire transfers. Directions for each are described below. If necessary, the process may be accompanied by whatever your process requires such as, but not limited to, a quote, purchase order, invoice, security questions, and etc.
 
 ### Credit Card
 1. Create an account at Cocalc.com
