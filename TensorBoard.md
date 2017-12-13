@@ -7,7 +7,6 @@ Here's a step-by-step tutorial.
 Create a new Terminal by clicking "+New", then Terminal.   There are many ways to train a tensorflow model and tons of tutorials.  One way is to do:
 ```
 ~$ wget  https://raw.githubusercontent.com/tensorflow/tensorflow/r1.4/tensorflow/examples/tutorials/mnist/mnist_with_summaries.py 
-~$ anaconda3
 ~$ python3 mnist_with_summaries.py 
 ```
 (NOTE: You must have the project network access upgrade, or the wget above will hang.)
