@@ -6,7 +6,7 @@ Here's a step-by-step tutorial.
    Create a new Terminal by clicking "+New", then Terminal.
    There are many ways to train a [TensorBoard model](https://www.tensorflow.org/) and tons of tutorials.
 
-   In order to get a quick standard example running, do this:
+   In order to get a quick canonical example running, do this:
 ```
 ~$ wget  https://raw.githubusercontent.com/tensorflow/tensorflow/r1.4/tensorflow/examples/tutorials/mnist/mnist_with_summaries.py 
 ~$ python3 mnist_with_summaries.py 
