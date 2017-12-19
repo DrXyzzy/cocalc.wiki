@@ -1,4 +1,4 @@
-# You see "Upgrade this project, since it is on a trial server and has no network access."
+# You see "Upgrade this project, since it is on an unpaid trial server and has no network access."
 
 [CoCalc costs us significant money to run](Why-should-I-purchase-a-subscription%3F).
 
