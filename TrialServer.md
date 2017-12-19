@@ -1,7 +1,6 @@
 # You see "Upgrade this project, since it is on a trial server and has no network access."
 
-CoCalc costs us significant money to run
-([more information](Why-should-I-purchase-a-subscription%3F)).
+[CoCalc costs us significant money to run](Why-should-I-purchase-a-subscription%3F).
 
 **HOWEVER, WE WILL NEVER CHARGE YOU, EXCEPT AFTER YOU EXPLICITLY PURCHASE A SUBSCRIPTION OR COURSE PACKAGE!** 
 
