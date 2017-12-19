@@ -2,7 +2,7 @@
 
 [CoCalc costs us significant money to run](Why-should-I-purchase-a-subscription%3F).
 
-**HOWEVER, WE WILL NEVER CHARGE YOU, EXCEPT AFTER YOU EXPLICITLY PURCHASE A SUBSCRIPTION OR COURSE PACKAGE!** 
+**HOWEVER, WE WILL NEVER CHARGE YOU, EXCEPT AFTER YOU EXPLICITLY PURCHASE A SUBSCRIPTION OR COURSE PACKAGE.** 
 
 To remove the warning message from the top of your project, at least one person must upgrade the project to run on members-only hosting and have network access. A \$7/month standard subscription can be used to upgrade two projects, and also provides a 24-hour idle timeout upgrade, and more RAM and disk space.
 
