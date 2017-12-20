@@ -6,6 +6,7 @@ If you'd like your course listed, send us an email at help@sagemath.com.
 
 ## Fall 2017
 
+1. Python: Introduction to Python Programing - Slimane Ben Miled - Univ of Tunis el Manar, Tunisia
 1. [Cryptography](http://isen-lille.ovh/gch/crypto/) - Gabriel Chênevert - ISEN Lille, FR
 1. [MATH 120: Elementary Statistics](http://legacy.earlham.edu/~pardhan/courses/statistics/section1/homework/hw_calendar.html) - Anand L. Pardhanani - Earlham College
 1. [MTH 440: Computational Number Theory (3)](http://catalog.oregonstate.edu/CourseDetail.aspx?subjectcode=MTH&coursenumber=440) - Clayton Petsche - Oregon State Univ
