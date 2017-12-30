@@ -6,8 +6,6 @@ If you make your CoCalc account using your Google, Facebook, Twitter or GitHub a
 
 ## 1. Setting a password
 
-**BUG/WARNING:** If you do NOT have an email address listed in account preferences, then it is currently totally impossible to associate an email or password to your account.  See https://github.com/sagemathinc/cocalc/issues/2606.
-
 To set a password, click Account in the upper right, click on the Preferences tab, then click "Change password...".   Where it says "Current password (leave blank if you have not set a password)" in the first blank, indeed do that: **leave blank** (unless, of course, you have already set one!).  Enter the password you want for login to CoCalc in the second box, leaving the first blank, and click "Change password".  Now you have a password.
 
 ## 2. Setting an email address
