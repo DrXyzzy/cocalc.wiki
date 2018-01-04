@@ -18,7 +18,7 @@ This is a place for questions that do not fit on any of our topical FAQ/Help pag
 
 ### <a name="course-manage"/>Question: What tools are available for course management?
 
-See the [tutorial for anyone wanting to use CoCalc for teaching](https://mikecroucher.github.io/SMC_tutorial/).
+See the [tutorial for anyone wanting to use CoCalc for teaching](https://tutorial.cocalc.com/).
 
 ### <a name="python3"/>Question: How can I use Python3 by default in Sage worksheets?
 
