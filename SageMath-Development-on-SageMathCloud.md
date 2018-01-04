@@ -3,8 +3,10 @@
 These are instructions on how to quickly (ie., in a few minutes) get started with Sage development on CoCalc.
 
 1. Open the CoCalc project that you intend to use for development, or create a new project. 
+
 2. Send an email with THE LINK TO YOUR PROJECT (under Settings) to help@sagemath.com and say that you are using this project for legit Sage development. 
-3. Wait for the reply before continuing.  You **MUST DO THIS SINCE DEFAULT PROJECTS DO NOT HAVE SUFFICIENT DISK SPACE OR NETWORK ACCESS**.
+
+3. Wait for the reply before continuing.  You **MUST DO THIS SINCE DEFAULT PROJECTS DO NOT HAVE SUFFICIENT DISK SPACE OR NETWORK ACCESS**.  Building Sage from source takes up just under 4GB of disk space in CoCalc (it's so "small" because our disk is compressed and dedup'd).
 
 4. Create an ssh key and upload the ssh key to the Sage trac server:
 
