@@ -10,7 +10,7 @@ If you are not a paying customer, [become one](https://cocalc.com/settings/billi
 
 ## 1. **Check Memory Use:** your project may be low on memory.
 
-See [Is My Project Running Out of Memory](Is-My-Project-Running-Out-of-Memory) for more information on how to detect and deal with low-memory situations.
+See [My Project Is Running Out of Memory](My-Project-Is-Running-Out-of-Memory) for more information on how to detect and deal with low-memory situations.
 
 ## 2. **Restart:** in project settings, restart your project.
 
