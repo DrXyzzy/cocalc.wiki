@@ -12,3 +12,20 @@ You may be able to work around a low-memory situation temporarily by killing sel
 
 But if you're hitting memory issues and just want more space, [upgrade your project](https://cocalc.com/settings/billing?session=default). 
 The subscription are [listed here](https://cocalc.com/policies/pricing.html).  For example, for $7/month, you can upgrade from 1GB to 4GB, and have a **lot** more elbow room!  If you're confused or have questions about upgrading, just ask at help@sagemath.com.
+
+---
+
+## Software specific
+
+### RSTAN
+
+In case you're using rstan in R, you can try to switch the C++ compiler to clang++. Run the following in a cell to create appropriate config files in your project:
+
+```
+dir.create("~/.R", showWarnings = FALSE)
+cat("CXX = clang++", "CXXFLAGS = -g0 -Os -march=native -mtune=native", file = "~/.R/Makevars", sep = "\n")
+Sys.setenv(R_MAKEVARS_USER = normalizePath("~/.R/Makevars"))
+```
+
+Credits: https://github.com/sagemathinc/cocalc/issues/2337#issuecomment-355637033 by @bgoodri
+
