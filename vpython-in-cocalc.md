@@ -1,4 +1,5 @@
-vpython introduces specific html elements, which are designed to only work with the classical jupyter notebook. On CoCalc, we use our own implementation which leverages features of the platform, but utilities like vpython are not aware of this and CoCalc isn't compatible.
+# I would like to use VPython in CoCalc
 
-You either have to switch to "classical jupyter notebooks" (that's in the "file" menu of that worksheet, at the very bottom) or start the standalone jupyter notebook server: for that, goto project's settings ( wrench icon ) and at the bottom is a link to it.
+VPython introduces specific HTML elements, which are only currently designed to only work with the classical Jupyter notebook. On CoCalc, we use our own implementation of Jupyter, which leverages features of CoCalc (realtime sync, history, etc.), but utilities like VPython are not aware of this and CoCalc isn't compatible with them.
 
+To use VPython, you must use [the classical Jupyter notebook](https://github.com/sagemathinc/cocalc/wiki/JupyterClassicModern), which you can also use in CoCalc.
