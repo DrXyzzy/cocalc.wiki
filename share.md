@@ -21,7 +21,7 @@ You have another choice after making a file public as in the first section above
 - Open the Files list for the shared project, i.e. in the tab for the shared file, click the `Files` button at upper left.
 - Click Copy, then under `In the project`, select the destination project and under `Destination` select the destination folder for the copy of the shared file.
 
-Note that, unlike URLs for the share server, the project containing the original file must be running for project URLs to work.
+Note that, unlike URLs for the share server, the project containing the shared file must be running for project URL's to work.  Since it can take several seconds for a project to start running, this can introduce an additional delay when viewing such files.
 
 ## File-sharing Tips
 
