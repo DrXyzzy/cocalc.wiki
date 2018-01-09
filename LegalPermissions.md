@@ -10,8 +10,6 @@
 * [How Do I Cite CoCalc?](#citations)
 * [What can I store in a project?](#storage-space)
 * [What's my sudo/root password?](#root)
-* [How can I create public projects on CoCalc?](#public)
-* [If I "share" a file, does it become public to everyone and/or searchable?  Or is the only way to get to it via a link and a SageMath account?](#share-file)
 * [What if my question isn't answered above?](#no-answer)
 
 ### <a name="massive"/>Question: I would like to use CoCalc with my 300+ Calculus Students. Can you handle that kind of load?
@@ -61,17 +59,7 @@ The available webspace is a courtesy to be able to run your computational projec
 1. To get internet access, please subscribe to one of the memberships. This page tells you more about this. https://cocalc.com/policies/pricing.html
 1. If you tell us which package you need, we might be able to install it system wide for you.
 
-### <a name="public"/>Question: How can I create public projects on CoCalc?
-
-You can make individual files and folders public.  Pull up information for a file (click the info icon), and click on "Share Publicly".  Once you do this, simply share the URL that is displayed in the top of your browser when you look at the file (or directory).  Anybody else who views that link will see the file, and can create an account and copy it to their own project.
-
-You can also publish Jupyter notebooks via a Publish button -- see [this video](http://youtu.be/QcOK-LRCW38).
-
-### <a name="share-file" /> Question: If I "share" a file, does it become public to everyone and/or searchable?  Or is the only way to get to it via a link and a SageMath account?
-
-When you click "Share Publicly" in the info dialog for a file or directory, then yes, it does become public to everyone (as the name "publicly" suggests).   It is *NOT* searchable (via Google, say) right now, but may become searchable later, when I implement something to encourage that.  The only way to get it today is via a link, after you share it publicly.  But that is temporary. The person getting the link does *not* need a SageMath account -- try opening the link in private browsing mode to see.
-
-### <a name-"no-answer"/>Question: What if my question isn't answered above?
+### <a name="no-answer"/>Question: What if my question isn't answered above?
 
 Email [help@sagemath.com](mailto://help@sagemath.com) with lots of details about your question. Do not hesitate to immediately email us, because we are eager to hear from you!
 
