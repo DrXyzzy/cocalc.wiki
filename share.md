@@ -12,7 +12,7 @@ After either of these steps, you may enter a description for the file being shar
 
 ## Using the Share Server
 
-After clicking `Make item public` as above, a URL will be displayed under `Shared publicly`. With that link, your file is available read-only on the CoCalc lightweight [share server](https://cocalc.com/share/). A CoCalc login is not needed to access files on the share server. Files on the share server are indexed by google search.
+After clicking `Make item public` as above, a URL will be displayed under `Shared publicly`. With that link, your file is available read-only on the CoCalc lightweight [share server](https://cocalc.com/share/). A CoCalc login is not needed to access files on the share server. Files on the share server are [indexed by Google](https://www.google.com/search?q=site%3Acocalc.com%2Fshare).
 
 ## Directly sharing files from your project
 
