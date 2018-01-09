@@ -15,7 +15,6 @@
    * [How can I copy a file from one project to another?](#copy-between-projects)
    * [How can I move a file from one project to another?](#move-between-projects)
    * [How can I create public projects on CoCalc?](#public)
-   * [If I "share" a file, does it become public to everyone and/or searchable?  Or is the only way to get to it via a link and a SageMath account?](#share-file)
    * [If I remove myself as a collaborator on a project that I've upgraded, what happens to the upgrade?](#remove-after-upgrade)
 * [How do I restart a project?](#"how-to-restart")
 * [I can access some of my files/projects in my CoCalc account but not others in that same account. What's wrong?](#some-files-not-others)
@@ -53,7 +52,7 @@ For example, all of your files will live in a project (though it is easy to copy
 
 Each project has a set of collaborators, who have the ability to read, write, delete, or modify anything in the project (except backups). (See also, [What is a collaborator and what can they do?](#what-is-collaborator).)
 
-Sometimes, you might rather give someone read-only access. In CoCalc, this is called "sharing" with non-collaborators. [Click here](#share-file) for details on how to share a file.
+Sometimes, you might rather give someone read-only access. In CoCalc, this is called "sharing" with non-collaborators. [[Click here|share]] for details on how to share a file.
 
 Your resource limits (RAM, Disk Storage, CPUs, and the "[idle timeout](#idle-timeout)") will be set project-by-project, and can be elevated with upgrades by any collaborator. (See [Why upgrade a project?](#why-upgrade-a-project) for details.)
 
@@ -96,7 +95,7 @@ If you have any questions at all, email help@sagemath.com immediately.
 
 Collaborators can read, write, delete, and modify anything in the project, except backups. They can add and remove other collaborators, but cannot remove owners.
 
-Sometimes, you'd rather give someone read-only access. In CoCalc, this is called "sharing" with non-collaborators. [Click here](#share-file) for details on how to share a file.
+Sometimes, you'd rather give someone read-only access. In CoCalc, this is called "sharing" with non-collaborators. [[Click here|share]] for details on how to share a file.
 
 ### <a name="add-new-collaborator"/> Question: How do I add collaborators?
 
@@ -137,17 +136,7 @@ They are sorted by time. In other words, how long it has been since any collabor
 
 ### <a name="public"/>Question: How can I create public projects on CoCalc?
 
-You can make individual files and folders public.  Pull up information for a file (click the info icon), and click on "Share Publicly".  Once you do this, simply share the URL that is displayed in the top of your browser when you look at the file (or directory).  Anybody else who views that link will see the file, and can create an account and copy it to their own project.
-
-You can also publish Jupyter notebooks via a Publish button -- see [this video](http://youtu.be/QcOK-LRCW38).
-
-### <a name="share-file" /> Question: If I "share" a file, does it become public to everyone and/or searchable?  Or is the only way to get to it via a link and a SageMath account?
-
-When you click "Share Publicly" in the info dialog for a file or directory, then yes, it does become public to everyone (as the name "publicly" suggests).
-
-It is *NOT* searchable (via Google, say) right now, but may become searchable later, when we implement something to encourage that.  The only way to get it today is via a link, after you share it publicly.  But that is temporary.
-
-The person getting the link does *not* need a SageMath account -- try opening the link in private browsing mode to see.
+You can make individual files and folders public. For more information, see [[Sharing Files|share]].
 
 ### <a name="remove-after-upgrade"/> Question: If I remove myself as a collaborator on a project that I've upgraded, what happens to the upgrade?
 
