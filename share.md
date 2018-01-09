@@ -1,15 +1,32 @@
 # Sharing Files
 
-Use sharing to make a file or directory visible to the world.  
+Use sharing to make a file or directory visible to the world.
+
+## Publishing Files
+
+You can make individual files and folders public.  First, do either of the following:
+- With the file open, click the info icon <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/16/info-circle.png">, then in the menu that drops down, click <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/16/share-square-o.png"> Share. 
+- In the Files listing for your project, check the box in the leftmost column for your file, and click <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/16/share-square-o.png"> Share.
+
+After either of these steps, you may enter a description for the file being shared, then click `Make item public` and your file is shared. 
+
+## Using the Share Server
+
+After clicking `Make item public` as above, a URL will be displayed under `Shared publicly`. With that link, your file is available read-only on the CoCalc lightweight [share server](https://cocalc.com/share/). A CoCalc login is not needed to access files on the share server. Files on the share server are indexed by google search.
+
+## Directly sharing files from your project
+
+You have another choice after making a file public as in the first section above. For instances when you simply want to copy files between projects, use the exact URL of the file in your project as shown at the top of your browser.  This link is slower to load, but other users can easily copy files to their own CoCalc projects by doing the following:
+- Log into CoCalc and open the project link to a shared file.
+- Open the Files list for the shared project, i.e. in the tab for the shared file, click the `Files` button at upper left.
+- Click Copy, then under `In the project`, select the destination project and under `Destination` select the destination folder for the copy of the shared file.
+
+Note that, unlike URLs for the share server, the project containing the original file must be running for project URLs to work.
+
+## File-sharing Tips
+
+- If your document depends on auxiliary files (e.g., images embedded in a markdown file) make sure these auxiliary files are also published. A convenient way to do this is to have auxiliary files in a common folder and share that folder.
+
+- Serving raw files - you can host arbitrary html, etc. through the share server. Files can be viewed in "raw" form, i.e. without CoCalc controls, by opening in the share server and clicking "Raw" at upper right, or by removing the parameter setting `?viewer=share` from the share server URL for the file.
 
 **NOTE:** If you would like to collaborate and chat with other people on documents in your project, go the project Settings tab and "Add people to project".
-
-This page is under construction.  It will cover:
-
-- The lightweight share server -- https://cocalc.com/share, which renders pages efficiently on the backend.
-
-- Directly sharing files from your project -- just use the exact url of the file in your project.  Slower for people to load, but they can then easily copy files to their own projects.  However, project must be running for this to work.
-
-- Scope: make sure to share a directory of files if your document depends on auxiliary files (e.g., images embedded in a markdown file).
-
-- Serving raw files - you can host arbitrary html, etc...
