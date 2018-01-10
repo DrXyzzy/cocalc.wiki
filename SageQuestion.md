@@ -1,6 +1,6 @@
-# I have a question about how SageMath
+# I have a question about SageMath
 
-If you have a question about how Sage works, notice a bug in Sage, or need help with solving
+If you have a question about how Sage works, notice a **bug in Sage**, or need help with solving
 a problem using Sage, there are some resources available:
 
 - [The ask.sagemath.org Question/Answer site](https://ask.sagemath.org/questions/)
