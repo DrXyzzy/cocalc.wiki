@@ -1,6 +1,6 @@
-# CoCalc Tasks -- track what you need to to do
+# CoCalc Tasks -- track what you need to do
 
-Use task lists to help organize your work on a CoCalc project.
+Use task lists to help organize your work on a CoCalc project.  Like everything in CoCalc, multiple people can simultaneously edit task lists.
 
 ## Editing the Description (Markdown)
 
