@@ -10,6 +10,8 @@ To remove the warning message from the top of your project, at least one person 
 
 Thank you!  Apply your upgrades to the project by going to the project settings page and clicking "Adjust your quotas...", then click the two checkboxes to apply your upgrades.  You can easily change which projects you have upgraded at any time.   ([more information](https://github.com/sagemathinc/cocalc/wiki/MySubscriptionDoesNotWork))
 
+If you have purchased upgrades but have not applied network access to a project for security concerns, rest assured. Network access only makes it so CoCalc does not drop _outgoing_ connections from the project. Incoming connections are always blocked, since projects run as docker containers in an internal network.
+
 ## 2. If you have not purchased upgrades yet
 
 Go to [Account --> Subscriptions](https://cocalc.com/settings/billing?session=) and enter your credit card, then purchase a subscription.  A good start is the standard subscription, which is \$7/month. 
