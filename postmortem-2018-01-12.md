@@ -2,7 +2,7 @@
 
 - by William Stein
 
-At 11am on 2018-01-12, CoCalc mysteriously stopped working.  
+At about 11am on 2018-01-12, CoCalc mysteriously stopped working, as was down for 30 minutes.
 
 I immediately noticed, and investigated.  All backend monitoring systems looked OK, but sign in was not working, and most internal communication had stopped.
 
