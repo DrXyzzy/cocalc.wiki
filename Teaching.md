@@ -5,12 +5,12 @@ If you'd like your course listed, send us an email at help@sagemath.com.
 **NOTE (Nov 2017):** It has been too hard to maintain this page, so it is very incomplete at present.  We have something better in the the works using CoCalc itself.
 
 ## Spring 2018
-
 1. [Math 3012L: Applied Combinatorics](http://scottsha.com/teach/3012spring18/math3012.html) - Shane Scott - Georgia Institute of Technology
 1. [Math 157: Intro to Mathematical Software](http://math.ucsd.edu/~kedlaya/math157) - Kiran Kedlaya - UCSD 
 
 ## Fall 2017
 
+1. [Matematički softver](https://web.math.pmf.unizg.hr/nastava/matsoft/index.html) - Sveučilišta u Zagrebu, Croatia
 1. Python: Introduction to Python Programing - Slimane Ben Miled - Univ of Tunis el Manar, Tunisia
 1. [Cryptography](http://isen-lille.ovh/gch/crypto/) - Gabriel Chênevert - ISEN Lille, FR
 1. [MATH 120: Elementary Statistics](http://legacy.earlham.edu/~pardhan/courses/statistics/section1/homework/hw_calendar.html) - Anand L. Pardhanani - Earlham College
