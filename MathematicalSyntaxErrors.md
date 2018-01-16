@@ -104,15 +104,7 @@ implicit_plot3d( x^2 + y^2 + z^2 == r^2, (x,-r,r), (y,-r,r), (z,-r,r) )
 For stylistic reasons, some users like to declare $x$ anyway. They would
 therefore type `var("x y z")` in place of `var("y z")` because there is no impact in Sage to the redundant declaration of $x$. Of course, visually there is a difference---it treats $x$ in a more egalitarian way among $x$, $y$, and $z$. 
 
-Similar to the previous section, for users who find declaring variables to be 
-frustrating, there is a way out of the requirement. At the start of a CoCalc 
-session or a Sage Cell Server window, typing 
-
-` automatic_names(True) `
-
-will result in variables no longer needing to be declared. I do not recommend this, because it is a very bad programming habit, and will disadvantage the student when learning other programming languages.
-
-Also, functions (e.g. $f(x)$ or $g(x)$) do not have to be declared---they are also defined implicitly. Just to summarize, consider the following code:
+Finally, functions (e.g. $f(x)$ or $g(x)$) do not have to be declared---they are defined via a special Sage-specific syntax. Just to summarize, consider the following code:
 
 ```
 var("t")
@@ -126,6 +118,20 @@ plot( [ f1(t), f2(t), f3(t) ], (t, 0, 2), gridlines="minor" )
 ```
 
 We have to declare $t$, because it is a variable, and we're not putting a value into it. The $f_1(t)$, $f_2(t)$, and $f_3(t)$ need not be declared, because they are functions. Lastly, we do not have to declare $g$, because when we assign 9.82 to $g$, we are declaring it implicitly.
+
+The reason for this is the preparser.
+The transformation for declaring a function to the underlying Python code looks like that:
+
+```
+sage: preparse("f1(t) = 3 - 5*t")
+```
+
+actually defines `t` as a variable, then creates the right hand side expression in `t` and finally calls the method `.function(t)` to declare this intermediate symbolic expression to be a function in t.
+
+```
+__tmp__=var("t")
+f1 = symbolic_expression(Integer(3) - Integer(5)*t).function(t)
+```
 
 ## <a name="huge-error-message" />3. Huge error messages appear
 
