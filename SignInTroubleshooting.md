@@ -8,6 +8,10 @@ Here are a couple of pointers why signing in to CoCalc does not work.
 * You made a typo with your email address upon signing up. Maybe a small change is all it needs to let you in? If so, please fix your address in your account settings!
 * Maybe you are using a completely different email address altogether...
 
+### What else can I try?
+
+[Clear all private browser data](https://www.google.com/search?q=clear+all+private+data) associated to cocalc.com and try again.
+
 ### Ok, this worked! But all projects are gone?
 
 If that happens, you probably created a new account or ended up with the wrong one.
