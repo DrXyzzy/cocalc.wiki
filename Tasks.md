@@ -8,7 +8,7 @@ Click or use the cursor keys (and press enter) to edit a task, or create a new t
 
 ## Moving tasks
 
-In custom order (the default) click and drag <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/16/bars.png"> to change the order of the tasks. You can also click <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/16/hand-o-up.png"> and <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/16/hand-o-down.png"> to move the currently selected task to the top or bottom of the currently visible task.
+In custom order (the default) click and drag <img src="https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/16/bars.png"> to change the order of the tasks. 
 
 ## Due date
 
