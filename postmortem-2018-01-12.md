@@ -15,3 +15,5 @@ Further testing revealed that the database was working fine, but data from the d
 So, I destroyed the VM on which the database was running, made a new VM, and started the database there.  Then everything immediately started working fine. 
 
 The best way to prevent this class of problems is probably to make CoCalc run in multiple Google availability zones.  This would cost far more than we can afford with our current customer base, so we can't do it until we have far more paying customers.
+
+[Followup](postmortem-2018-01-18)
