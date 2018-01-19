@@ -1,6 +1,6 @@
 # Question: I am an instructor and want to pay for a course
 
-Hello, I assume you are an instructor and want to setup everything for the class?  Here are the rough steps. And yes, the course purchase gives you upgrades for your account, but you then distribute these upgrades to all student projects, which are automatically created for the course.
+Assuming you are an instructor and want to setup everything for a course, here are the rough steps. The course purchase option provides you with upgrades for *your account*, but you then distribute these upgrades to all student projects in your course (these projects are automatically created for the course).  The students then fully benefit from using these upgraded projects.
 
 Next to the "upgrades" page, there is a tab ["Subscriptions/Course packages"](https://cocalc.com/settings/billing?session=).   In that tab, and enter your payment information and purchase one or more course packages. We can help you if you are not sure which one to buy (it depends on the size of the class, your needs, etc).  
 
