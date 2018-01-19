@@ -1,0 +1,13 @@
+# Question: I am an instructor and want to pay for a course
+
+Hello, I assume you are an instructor and want to setup everything for the class?  Here are the rough steps. And yes, the course purchase gives you upgrades for your account, but you then distribute these upgrades to all student projects, which are automatically created for the course.
+
+Next to the "upgrades" page, there is a tab ["Subscriptions/Course packages"](https://cocalc.com/settings/billing?session=).   In that tab, and enter your payment information and purchase one or more course packages. We can help you if you are not sure which one to buy (it depends on the size of the class, your needs, etc).  
+
+When you got the course upgrades, go to the project where you created the course and open the .course file.
+In that interface, where you can add the students, etc. there is also a tab called "Settings" (don't confuse it with the Settings of the project itself!) In these course settings, there is a panel for "Upgrade all student projects (you pay)". Here you then distribute these upgrades you purchased for your account among all student projects. 
+
+There is a a bit more information in [the tutorial](https://tutorial.cocalc.com/); see, especially ["Section 2 - Creating a Course"](https://tutorial.cocalc.com/creating_a_course/creating_course.html).
+
+Don't hesitate to [ask us](mailto:help@sagemath.com) if something isn't clear.
+
