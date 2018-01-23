@@ -17,6 +17,15 @@ The subscription are [listed here](https://cocalc.com/policies/pricing.html).  F
 
 ## Software specific
 
+### Matplotlib
+
+When you produce many graphics in a row and use the usual pyplot API, the intermediate graphics are not cleaned up. Run the following to clear up the memory:
+
+```
+import matplotlib.pyplot as plt
+plt.close('all')
+```
+
 ### RSTAN
 
 In case you're using rstan in R, you can try to switch the C++ compiler to clang++. Run the following in a cell to create appropriate config files in your project:
