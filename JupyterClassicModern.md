@@ -21,4 +21,8 @@ Multiple people simultaneously editing a notebook, with some using classical and
 
 ## Alternatives
 
-You can also just easily run the full classical Jupyter notebook server from a project.  In your project's settings, click the link labeled "Plain Jupyter Server". Using this option has an advantage: it does not affect your `Jupyter classic` Editor setting, allowing you to keep modern notebook as the default for opening .ipynb files in the CoCalc main interface.
+You can also just easily run the full classical Jupyter notebook server from a project.  In your project's settings, click the link labeled "Plain Jupyter Server".
+
+<img src="https://user-images.githubusercontent.com/528072/35364630-cde5ded4-0135-11e8-8bdb-aba6675325f4.png" width="60%">
+
+Using this option has an advantage: it does not affect your `Jupyter classic` Editor setting, allowing you to keep modern notebook as the default for opening .ipynb files in the CoCalc main interface.
