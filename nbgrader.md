@@ -4,7 +4,7 @@
 
 Website and documentation: [nbgrader](http://nbgrader.readthedocs.io)
 
-## How to setup `nbgrader` for CoCalc
+## How to setup `nbgrader` for CoCalc to work with `R`
 
 Under construction!
 
@@ -38,7 +38,7 @@ jupyter --paths
 ```
 
 
-## How to prepare an assignment in CoCalc
+## How to prepare an assignment in CoCalc for `R`
 
 When you create an assignment for `nbgrader`, you create the instructor version that includes the solution and a code cell that tests the solution. When you create this version, you use the `View/Cell Toolbar/Create Assignment` pull down menu to add the metadata to the solution code cell and the test code cell. The Create Assignment view is an extension added by `nbgrader`. (If you look at any Python example you will see similar cells.) The test code cell assigns the number of points for the problem.
 
