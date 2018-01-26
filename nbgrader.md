@@ -31,6 +31,12 @@ c.ClearSolutions.code_stub = {
 
 The line that starts with `"R"` enables using `R` in creating the student release version. `nfail()` is an `R` function from the `testthat` `R` package that raises an error if the student does not provide an answer. It's the equivalent to the `raise NotImplementedError` call in the line for `Python`. This config file has to placed somewhere `Jupyter` can see it. On my own computer it is in `/etc/jupyter`. We are still trying to figure out where it should go on CoCalc.
 
+Note that you can see the paths for `Jupyter` by typing at the command line:
+
+```
+jupyter --paths
+```
+
 
 ## How to prepare an assignment in CoCalc
 
