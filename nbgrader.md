@@ -24,7 +24,7 @@ c = get_config()
 c.ClearSolutions.begin_solution_delimeter = "BEGIN MY SOLUTION"
 c.ClearSolutions.end_solution_delimeter = "END MY SOLUTION"
 c.ClearSolutions.code_stub = {
-    "R": "# your code here\nfail() # No Answer - remove if you provide an answer",
+    "r": "# your code here\nfail() # No Answer - remove if you provide an answer",
     "python": "# your code here\nraise NotImplementedError",
     "javascript": "// your code here\nthrow new Error();"
 }
