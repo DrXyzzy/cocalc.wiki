@@ -12,7 +12,8 @@ There are plenty of examples of creating assignments for `Python`. For other lan
 
 ```
 from nbgrader.utils import get_username
- 
+import os
+
 c = get_config()
  
 c.NbGrader.course_id = "demo"
@@ -27,6 +28,10 @@ c.ClearSolutions.code_stub = {
     "python": "# your code here\nraise NotImplementedError",
     "javascript": "// your code here\nthrow new Error();"
 }
+
+# Exchange.root is by default in a global read-only /srv/... directory.
+# This defines it to be in your project's home directory (that's what `~/` is)
+c.Exchange.root = os.path.expanduser('~/nbgrader_exchange')
 ```
 
 The line that starts with `"R"` enables using `R` in creating the student release version. `nfail()` is an `R` function from the `testthat` `R` package that raises an error if the student does not provide an answer. It's the equivalent to the `raise NotImplementedError` call in the line for `Python`. This config file has to placed somewhere `Jupyter` can see it. On my own computer it is in `/etc/jupyter`. We are still trying to figure out where it should go on CoCalc.
