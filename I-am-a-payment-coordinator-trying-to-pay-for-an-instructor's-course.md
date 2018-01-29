@@ -1,4 +1,6 @@
-We accept credit cards, checks, and wire transfers. Directions for each are described below. If necessary, we may fulfill auxiliary items your process requires such as an official quote, purchase order, invoice, security questions, etc.
+For institutions, central purchasing offices, or department IT coordinators, below are the payment instructions for another person's subscriptions. 
+
+We accept credit cards, checks, and wire transfers. If necessary, we may fulfill auxiliary items your process requires such as an official quote, purchase order, security questions, etc.
 
 ### Credit Card
 1. Create an account at Cocalc.com
@@ -6,7 +8,7 @@ We accept credit cards, checks, and wire transfers. Directions for each are desc
 1. Click on the `Subscriptions` tab.
 1. Add the credit card information
 1. Click on the Help button in the upper right hand corner of the screen.
-1. Tell us which invoice number you'd like to pay with the card and hit send.
+1. Tell us which invoice number you'd like to pay for and hit send.
 
 ### Checks
 Write the check to Sagemath, Inc. and print the invoice number clearly on the front.
