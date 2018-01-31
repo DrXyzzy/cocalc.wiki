@@ -17,6 +17,10 @@ The subscription are [listed here](https://cocalc.com/policies/pricing.html).  F
 
 ## Software specific
 
+### Grading Jupyter Notebooks?
+
+In case you're grading a bunch of Jupyter Notebooks, use the "Close and Halt" button to not only hide the worksheet, but also terminate the associated R session. Also, avoid opening many of them at once in the same project!
+
 ### Matplotlib
 
 When you produce many graphics in a row and use the usual pyplot API, the intermediate graphics are not cleaned up. Run the following to clear up the memory:
