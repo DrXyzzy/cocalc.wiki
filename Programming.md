@@ -1,9 +1,9 @@
 # Programming Software from CoCalc
 
-This FAQ is all about programming your own software (C, R, Fortran, Java, Octave, etc...) from CoCalc. A highly related page is the FAQ for [Utilizing External Tools from CoCalc](UtilizingExternalTools).
+This FAQ is all about programming your own software (C, Fortran, Java, Julia, Octave, R, etc.) from CoCalc. A highly related page is the FAQ for [Utilizing External Tools from CoCalc](UtilizingExternalTools).
 There is also a separate page for [Sage and Jupyter](sagejupyter).
 
-**Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
+**Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link to any relevant project or document (copy and paste the URL address in your browser) as part of your email.
 
 **List of Questions:**
 
@@ -11,7 +11,7 @@ There is also a separate page for [Sage and Jupyter](sagejupyter).
 * [I would like to create, compile and run a Fortran F90 program.](#fortran-prog)
 * [I would like to create, compile and run a Java program.](#java-prog)
 * [I would like to use Octave](#octave)
-* [I would like to use Julia in a Sage Worksheet](#useJulia)
+* [I would like to use Julia in a CoCalc worksheet](#useJulia)
 * [How do I trim output, to protect against infinite loops?](#no_infinite_loop)
 * [How do I use the PostgreSQL database?](Using-PostgreSQL-in-CoCalc)
 
@@ -24,8 +24,8 @@ There is also a separate page for [Sage and Jupyter](sagejupyter).
 * R
      * [I would like to install new R packages.](#Rpack)
      * [I would like to process an R Markdown (.Rmd) document](#Rmd)
-     * [I would like to use R in a Sage Worksheet](#useR)
-     * [I would like to override the default width and height for R svg figures in a Sage Worksheet](#setRwh)
+     * [I would like to use R in a CoCalc worksheet](#useR)
+     * [I would like to override the default width and height for R svg figures in a CoCalc worksheet](#setRwh)
 
 * Anaconda
      * [How do I install some software into my own Anaconda environment in CoCalc?](#anaconda-sage)
@@ -42,16 +42,15 @@ There is also a separate page for [Sage and Jupyter](sagejupyter).
 
 * [I would like that all of my worksheets know where to find a given module that I write or install](#own-module)
 
-* [How can I tell if my code is running in a CoCalc Worksheet (a sagews file)?](#sagews-var)
+* [How can I tell if my code is running in a CoCalc worksheet (a sagews file)?](#sagews-var)
 
-* [How do I access functionality specific to CoCalc Worksheets (sagews files)?](#sagews-functions)
+* [How do I access functionality specific to CoCalc worksheets (sagews files)?](#sagews-functions)
 
 * [I want to run Sage locally, on my own machine. How do I do that?](#local-sage)
 
 * [I want to use my own custom built Sage binaries on CoCalc.](#own-sage-binary)
 
 * [I want to use my own custom built-from-source copy of Sage. (Warning: this takes hours.)](#own-sage)
-
 
 * Large-Scale Scientific Computations:
   * [I want to start long-running numerically intensive computations on CoCalc.  What are the current limitations?](#limits)
@@ -62,13 +61,13 @@ There is also a separate page for [Sage and Jupyter](sagejupyter).
   * [I want to see all processes running in my project](#top)
   * [I want to know how much memory I am using](#smem)
   * [How do I adjust the output size cut-off in a cell?](#no_infinite_loop)
-  * [How do I raise the limit on the number of output messages per cell in a Sage worksheet?](#mesglimit)
+  * [How do I raise the limit on the number of output messages per cell in a CoCalc worksheet?](#mesglimit)
 
 * [I want to XXX, but I don't see XXX above](#fundamental-theorem)
 
 ### <a name="cprog" /> Question: I would like to create, compile and run a C program.
 
-[Click here to View a Video about this Question.](http://youtu.be/F5S5oUIuhhI)
+[Click here to view a video about this question.](http://youtu.be/F5S5oUIuhhI)
 
 1. Click +New, type a filename ending in ".c", e.g., `foo.c`, and click "Create File" (or just press return).
 
@@ -86,7 +85,7 @@ int main(void) {
 
 ### <a name="fortran-prog" /> Question: I would like to create, compile and run a Fortran F90 program.
 
-[Click here to View a Video about this Question.](http://youtu.be/RyFe7XT8JCs)
+[Click here to view a video about this question.](http://youtu.be/RyFe7XT8JCs)
 
 1. Create a file `sum.f90` by clicking +New, which I copy and paste from <http://en.wikibooks.org/wiki/Fortran/Fortran_examples#Area_Of_a_Triangle_program>
 
@@ -94,10 +93,9 @@ int main(void) {
 
 3. Run the program by typing `./a.out`
 
-
 ### <a name="java-prog" /> Question: I would like to create, compile and run a Java program.
 
-[Click here to View a Video about this Question.](http://youtu.be/3fv0fL7hWME)
+[Click here to view a video about this question.](http://youtu.be/3fv0fL7hWME)
 
 1. Create a file `HelloWorld.java` containing
 
@@ -116,16 +114,15 @@ public class HelloWorld {
 
 ### <a name="octave"/>Question: I would like to use Octave
 
-I've put an example IPython octave notebook and a Sage octave worksheet here:
+I've put an example Octave Jupyter notebook and an Octave CoCalc worksheet here:
 
 https://cocalc.com/projects/4a5f0542-5873-4eed-a85c-a18c706e8bcd/files/cloud-examples/octave/
 
-Unfortunately, neither IPython nor Sage worksheets in Octave mode are "rock solid".  For something that is rock solid, type "+New", click terminal, and type "octave" on the command line, and this should work well.  You can type "+New", enter a filename that ends with .m, and edit it, then load it into the command line (by typing the filename without the extension).
+Unfortunately, neither Jupyter nor CoCalc worksheets in Octave mode are "rock solid".  For something that is rock solid, type "+New", click terminal, and type "octave" on the command line, and this should work well.  You can type "+New", enter a filename that ends with .m, and edit it, then load it into the command line (by typing the filename without the extension).
 
 You might also find this useful: https://github.com/sagemath/cloud/issues/97
 
-
-### <a name="useJulia" /> Question: I would like to use Julia in a Sage Worksheet.
+### <a name="useJulia" /> Question: I would like to use Julia in a CoCalc worksheet.
 
 1. Click +New, type a filename, then click the "Sage Worksheet" button.
 
@@ -183,13 +180,13 @@ ln -s ~/bin/python3 ~/bin/python
 
 ### <a name="integer" /> Question: How to fix an exception related to Sage's Integer(...) vs. Python ints?
 
-By default, Sage parses the input commands and replaces some elements with its own parts and also adds some syntactic sugar. For example, an integer like `234` is translated to `Integer(234)` in order to be more powerful and live as a part of Sage. To avoid this behaviour, either append an `r` to the number, like `234r` or change the mode of the cell to Python by adding `%python` at the top. You can also switch to pure Python mode by default via `%default_mode python`.   Alternatively, you can type `Integer=int` and possibly also `RealNumber=float`.
+By default, Sage parses the input commands and replaces some elements with its own parts and also adds some syntactic sugar. For example, an integer like `234` is translated to `Integer(234)` in order to be more powerful and live as a part of Sage. To avoid this behaviour, either append an `r` to the number, like `234r` (the extra `r` tells Sage to consider this as "raw" input) or change the mode of the cell to Python by adding `%python` at the top. You can also switch to pure Python mode by default via `%default_mode python`.   Alternatively, you can type `Integer=int` and possibly also `RealNumber=float`.
 
-### <a name="pip"/> Question: How can I install Python packages from [PyPi](https://pypi.python.org/pypi)  using pip?
+### <a name="pip"/> Question: How can I install Python packages from [PyPI](https://pypi.python.org/pypi) using pip?
 
-WARNING: Due to people launching attacks from CoCalc, access to the internet from within a free project is disabled and hence using `pip install --user` will not work. A small subscription (https://cocalc.com/policies/pricing.html) enables internet access for your project.
+WARNING: Due to people launching attacks from CoCalc, access to the internet from within a free project is disabled and hence using `pip install --user` will not work. A small [subscription](https://cocalc.com/policies/pricing.html) enables internet access for your project.
 
-First, you need to know if it is Python 2 or 3. Let's suppose the package is called `ggplot`.  Create a new Terminal in a project (+New-->Terminal) and type
+First, you need to know if it is Python 2 or 3. Let's suppose the package is called `ggplot`.  Create a new terminal in a project (+New-->Terminal) and type
 
     pip2 install --user ggplot
 
@@ -197,11 +194,11 @@ or for Python 3
 
     pip3 install --user ...
 
-Now ggplot should be available in your project's worksheets. In case you run a Sage Worksheet, you need to restart the worksheet server (in project's settings) and then the worksheet itself via the "restart" button.
+Now ggplot should be available in your project's worksheets. In case you run a CoCalc worksheet, you need to restart the worksheet server (in the project's settings) and then the worksheet itself via the "restart" button.
 
 The `$HOME/.local/` path is the "canonical" root for some overlay directories
-of linux's standard directory layout.
-In case of Python 2, `$HOME/.local/lib/python2.7/site-packages/` will contain the package you've installed.
+of Linux's standard directory layout.
+In the case of Python 2, `$HOME/.local/lib/python2.7/site-packages/` will contain the package you've installed.
 
 To use binaries installed by pip add `export PATH=~/.local/bin:$PATH` to `~/.bashrc` and run `source ~/.bashrc`
 
@@ -211,13 +208,11 @@ you might have to add your `~/.local/...` directory dynamically during runtime l
     import sys, os
     sys.path.insert(0, os.path.expanduser('~/.local/lib/python2.7/site-packages'))
 
-Make sure, the path is correct. I.e. for Python 3 this could be `python3.[4, 5 or 6]`.
+Make sure, the path is correct. I.e. for Python 3 this could be one of `python3.4`, `python3.5`, `python3.6`...
 
 ### <a name="webserver"/>Question: I would like to develop a webserver in Python
 
 Here's a simple example of an HTTP server written using the Python SimpleHTTPServer class.  Open a project and click "+New" then paste in this link, then click the "From Web" button (or use wget or copy/paste into a file):
-    
-  
   https://gist.githubusercontent.com/williamstein/c69001187923c2a62f1b42126a4a77e8/raw/b50f9410a6d1a55144931ad419affa9466094386/server.py
 
 Then in a terminal type
@@ -248,7 +243,7 @@ Then you can install packages as usual
 install.packages('packagename')
 ```
 
-The above will install R packages for use with Sage worksheets (`%r` mode) and Jupyter notebooks using default R. The Sage binary may be built with a different release of R. Use `R-sage` instead of `R` to install packages for it.
+The above will install R packages for use with CoCalc worksheets (`%r` mode) and Jupyter notebooks using default R. The Sage binary may be built with a different release of R. Use `R-sage` instead of `R` to install packages for it.
 
 Note that you must also upgrade your project to have network access (requires a subscription).
 
@@ -256,7 +251,7 @@ Note that you must also upgrade your project to have network access (requires a 
 
 Suppose you have folder "RMD" under your home directory in CoCalc containing file "myproject.Rmd", and you would like to create a .pdf or .html file from the R markdown.
 
-Then open a Sage worksheet, i.e. a .sagews file and do these two steps:
+Then open a CoCalc worksheet, i.e. a .sagews file and do these two steps:
 
 #### 1. Use `knitr` in an R cell to create a plain markdown file.
 ```
@@ -275,7 +270,7 @@ pandoc myproject.md -V geometry:margin=0.75in -o myproject.pdf
 For .html output, change the file extension at the end of the last line from `.pdf` to `.html`.
 View or download the generated .md and .pdf or .html files from the CoCalc file browser.
 
-### <a name="useR" /> Question: I would like to use R in a Sage Worksheet.
+### <a name="useR" /> Question: I would like to use R in a CoCalc worksheet.
 
 [Video](http://youtu.be/2LaCUrXkb-0)
 
@@ -285,8 +280,7 @@ View or download the generated .md and .pdf or .html files from the CoCalc file 
 
 3. Type `%default_mode r` in a cell and press shift+enter; now all cells will be evaluated using R by default.  If you need to switch back, use `%default_mode sage`.
 
-
-### <a name="setRwh" /> Question: I would like to override the default width and height for R svg figures in a Sage Worksheet.
+### <a name="setRwh" /> Question: I would like to override the default width and height for R svg figures in a CoCalc worksheet.
 
 To set width to 10 inches and height to 4 inches, use the sage command:
 ```
@@ -311,7 +305,7 @@ Seeing a list of alternative words (correct spellings) isn't supported directly 
 
 ### <a name="latex-multidocument"/> Question: How can I properly work with multi-document LaTeX projects?
 
-Suppose, your LaTeX project is composed of one `master.tex` file and several `chapter-1.tex`, `chapter-2.tex`, etc. CoCalc's LaTeX editor only knows about the currently opened file, and using `\import{}` doesn't work, because the `chapter-*.tex` parts are not proper documents.
+Suppose your LaTeX project is composed of one `master.tex` file and several `chapter-1.tex`, `chapter-2.tex`, etc. CoCalc's LaTeX editor only knows about the currently opened file, and using `\import{}` doesn't work, because the `chapter-*.tex` parts are not proper documents.
 
 To solve this, **use the [subfiles](http://www.ctan.org/tex-archive/macros/latex/contrib/subfiles) package** instead. It does not only collect the partial documents into one, but also extracts the preamble of the `master.tex` file for each `chapter-*.tex` in order to create valid subdocuments.
 
@@ -340,7 +334,7 @@ Now you can explore the complete filesystem.  Note that there many files that yo
 
 `~/.bashrc` **is** run on startup and `~/.bash_profile` is **not**!
 Hence, use `~/.bashrc` to customize your setup,
-and you can also use `~/.bash_aliases` for your aliases (see `~/.bashrc`).a
+and you can also use `~/.bash_aliases` for your aliases (see `~/.bashrc`).
 
 Make sure you have at least 6GB disk space (look at quotas in project settings -- if you don't, don't want to upgrade, and are just playing around, cd to `/tmp` instead), then type
 
@@ -356,7 +350,6 @@ See the discussion about worksheet servers in the next FAQ question below.  Also
 launch a Terminal and run the command
 
      defaults write -g ApplePressAndHoldEnabled -bool false
-
 
 ### <a name="own-module"/> Question: I would like that all of my worksheets know where to find a given module that I write or install.
 
@@ -384,17 +377,17 @@ Obviously, I plan to add a simple way to do something equivalent to the above, b
 
 (From Nathan Dunfield) Another approach, which also works now and doesn't require the custom "$HOME/bin/sage", is to use <http://docs.python.org/2/install/#alternate-installation-the-user-scheme>
 
-That is, one installs a module with "sage -python setup.py install --user" and it's dumped into
+That is, one installs a module with `sage -python setup.py install --user` and it's dumped into
 
-       $HOME/.local/lib/python2.7/site-packages
+    $HOME/.local/lib/python2.7/site-packages
 
-This is location is searched automatically by Sage's Python without any intervention on the part of the user.  (However, I did have to restart the worksheet server to access newly installed modules from a worksheet.)  One can also put modules into the user's site-packages by hand and Sage will find them.
+This location is searched automatically by Sage's Python without any intervention on the part of the user.  (However, I did have to restart the worksheet server to access newly installed modules from a worksheet.)  One can also put modules into the user's site-packages by hand and Sage will find them.
 
-### <a name="sagews-var"/> Question: How can I tell if my code is running in a CoCalc Worksheet (a sagews file)?
+### <a name="sagews-var"/> Question: How can I tell if my code is running in a CoCalc worksheet (a .sagews file)?
 
 If your code is running in a CoCalc worksheet, then the global variable `__SAGEWS__` will be defined.
 
-### <a name="sagews-functions"/> Question: How do I access functionality specific to CoCalc worksheets (sagews files)?
+### <a name="sagews-functions"/> Question: How do I access functionality specific to CoCalc worksheets (.sagews files)?
 
 Type `salvus.[tab key]`.
 
@@ -406,11 +399,11 @@ There is a lovely tutorial on the web to help you do exactly that:
 
 ### <a name="own-sage-binary"/> Question: I want to use my own custom built Sage binaries on CoCalc
 
-See the instructions, immediately below, on using a custom built-from-scratch copy of Sage. Just substitute your own tar.gz file for the official build of Sage.
+See the instructions, immediately below, on using a custom built-from-scratch copy of Sage. Just substitute your own .tar.gz file for the official build of Sage.
 
 ### <a name="own-sage"/> Question: I want to use my own custom built-from-source copy of Sage (**Warning:** this takes *hours*.)
 
-Open a Terminal.  Grab the source tarball (requires network access).  You can browse <http://sage.math.washington.edu/home/release/> to find recent releases and testing versions.
+Open a terminal.  Grab the source tarball (requires network access).  You can browse <http://sage.math.washington.edu/home/release/> to find recent releases and testing versions.
 
 To build, do the following in your terminal (no need to worry about screen or tmux, of course, since sessions are persistent even if your browser leaves), and check back in a **few hours**:
 
@@ -434,28 +427,27 @@ If you want to do Sage development see <http://mathandhats.blogspot.com/2014/06/
     ~/.smc$ sage sage_server.py
     you should see an error here, e.g.,
 
-and fix whatever error you see.      Also look at log files in `~/.smc/sage_server/`
+and fix whatever error you see.  Also look at log files in `~/.smc/sage_server/`
 
 ### <a name="anaconda-sage"/> Question: How do I install some software into my own Anaconda environment in CoCalc?
 
 The task below is to create a custom Anaconda overlay environment called `myconda` and, just for the sake of explanation,
 
 1. install "Microsoft's Open R" (which is an enhanced version of R by microsoft).
-2. Install the plotly library from PiPy
+2. Install the plotly library from PyPI
 
-
-To get it installed as an average user in Anaconda, do this:
+To get it installed in Anaconda as a user, do this:
 
 1. Open a terminal.
 
 2. Type `anaconda3`
 
-3. Type `conda create -n myconda -c mro r` This creates a new local environment called "myconda" (name it as you wish) with the package "r" as it's source coming from the channel "mro" (Microsoft's Open R). Instead of that, you can add any other anaconda package in that spot. The example from the documentation is biopython, see http://conda.pydata.org/docs/using/envs.html#create-an-environment.
+3. Type `conda create -n myconda -c mro r` This creates a new local environment called "myconda" (name it as you wish) with the package "r" as its source coming from the channel "mro" (Microsoft's Open R). Instead of that, you can add any other anaconda package in that spot. The example from the documentation is biopython, see http://conda.pydata.org/docs/using/envs.html#create-an-environment.
 
 4. When installing, it briefly shows you that it ends up in `~/.conda/envs/myconda/....` in your local files.
 Now that we have it installed, we can get out of this "root" environment via source deactivate or restart the session. In any case, you are back in the the normal Linux terminal environment.
 
-4. Now run this: `source ~/.conda/envs/myconda/bin/activate myconda` Note, that myconda is the name specified above, and the prompt's indicated switches to (myconda) $.
+4. Now run this: `source ~/.conda/envs/myconda/bin/activate myconda` Note that myconda is the name specified above, and the prompt switches to (myconda) $.
 Typing `which R` shows: `/projects/xxx-xxx-xxx/.conda/envs/myconda/bin/R` and of course, just running `R` gives:
 ```
 R version 3.2.3 (2015-12-10) -- "Wooden Christmas-Tree"
@@ -476,7 +468,7 @@ Successfully installed plotly requests six pytz
 <module 'plotly' from '/projects/20e4a191-73ea-4921-80e9-0a5d792fc511/.local/lib/python2.7/site-packages/plotly/__init__.pyc'>
 ```
 
-Note, that since I'm still in my own "myconda" overlay environment, the `--user` switch in `pip install` wasn't necessary. (Otherwise, it would be necessary.)
+Note that since I'm still in my own "myconda" overlay environment, the `--user` switch in `pip install` wasn't necessary. (Otherwise, it would be necessary.)
 
 ### <a name="anaconda-jupyter"/> Question: How do I configure a Jupyter kernel for my custom Anaconda environment?
 
@@ -496,7 +488,7 @@ Suppose you want to create a custom Anaconda environment with the `mdtraj` packa
         ~$ open ~/.local/share/jupyter/kernels/mymdtraj/kernel.json
         ## change display_name from "Python 3" to "My mdtraj" and save the file
 
-1. Open a new ipython notebook in CoCalc.
+1. Open a new Jupyter notebook in CoCalc.
 
 1. Click on the `Kernel` button and look for your new kernel, "My mdtraj", or whatever you used for _display_name_ in `kernel.json`. If you don't see your new kernel, scroll to the bottom of the Kernel menu and click `Refresh Kernel List`, and your new kernel should appear.
 
@@ -506,7 +498,7 @@ Suppose you want to create a custom Anaconda environment with the `mdtraj` packa
 
 Open your project and click on Settings.  The default limitations are listed under "Quotas" in the lower left.  These can be raised, as mentioned there.  Notes:
 
-1. Projects on free non-members only Virtual Machines will get restarted regularly (these are hosted on Google preemtible instances).  You can check if a VM rebooted by typing "uptime".   crontab files are persistent.
+1. Projects without "member hosting" upgrade can get restarted regularly (these are hosted on Google preemptible instances).  You can check if a VM rebooted by typing "uptime".   crontab files are persistent.
 
 3. If a project isn't used (via the web-based UI) for the idle timeout (as listed in quotas), then all processes in that project are terminated and the user is removed (so ssh into the project also is not possible).  You can [pay to raise](https://cocalc.com/policies/pricing.html) the idle timeout.
 See also, [What is an "idle timeout?"](#idle-timeout).
@@ -543,13 +535,13 @@ The next question will discuss the output of your processes.
 If you are using a Jupyter notebook, then all output that is printed will be lost if no
 browser is viewing it. This is a major design flaw in Jupyter.
 
-In contrast, Sage worksheets will capture output even if no browser is observing them.
+In contrast, CoCalc worksheets will capture output even if no browser is observing them.
 
 You can also (of course) write to a file on disk, which might be preferable in some cases.
 
 ### <a name="top"/>Question: I want to see all processes running in my project
 
-Type exactly the following in a full terminal (+New--> Terminal) to see all processing running in a project:
+Type exactly the following in a full terminal (+New--> Terminal) to see all processes running in a project:
 
     htop
 
@@ -564,7 +556,7 @@ Type exactly the following in a full terminal (+New--> Terminal):
 It lists all processes and the bottom line shows the total sum.
 The last `RSS` column is probably the most interesting one, for more consult `man smem`.   The total used memory is also listed under 'Project usage and quotas" in project settings.
 
-### <a name="mesglimit"/>Question: How do I raise the limit on the number of output messages per cell in a Sage worksheet?
+### <a name="mesglimit"/>Question: How do I raise the limit on the number of output messages per cell in a CoCalc worksheet?
 
     import sage_server
     sage_server.MAX_OUTPUT_MESSAGES=100000
@@ -575,7 +567,6 @@ Also, type `sage_server.[tab key]` to see information about other limitations.
 
 ### <a name="fundamental-theorem"/> Question: I want to XXX, but I don't see XXX above.
 
-Do not hesitate to email THE LINK TO YOUR PROJECT to help@sagemath.com or <https://groups.google.com/forum/?fromgroups#!forum/sage-cloud>
-
+Do not hesitate to request support, either by using the "Help" button at the top right of any CoCalc window, or by sending an email (be sure to include a LINK TO THE CoCalc PROJECT where you need help) to help@sagemath.com. You can also ask questions on the [CoCalc mailing list](https://groups.google.com/forum/#!forum/cocalc).
 
 [![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Programming)](https://github.com/igrigorik/ga-beacon)
