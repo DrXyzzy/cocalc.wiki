@@ -8,7 +8,7 @@ First, due to this happening, we added session support to CoCalc. This means tha
 
 Second, for some reason if you use CoCalc via Google Chrome on iPad instead of Safari, then it never crashes.
 
-## I want to use CoCalc via native application, not a web browser
+## I want to use CoCalc via a native application, not a web browser
 
-You're in luck -- since there is a new native Jupyter client for iPad called [Juno](https://juno.sh/).
+You're in luck! There is a new native Jupyter client for iPad called [Juno](https://juno.sh/).
 
