@@ -24,6 +24,8 @@ Welcome to the CoCalc documentation.   You can [search the entire help system](h
 
 * [Jupyter Notebooks on CoCalc](sagejupyter)
 
+* [CoCalc on iPads](ipad)
+
 * [General and Miscelleanous](FAQ)
 
 * [Our four key policies: Terms of Service, Privacy, Copyright, and Pricing](https://cocalc.com/policies/index.html)
