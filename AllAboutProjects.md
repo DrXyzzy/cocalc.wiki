@@ -323,13 +323,7 @@ status tab.
 
 ### <a name="mosh"/> Question: How do I use mosh?
 
-Instead of ssh'ing to your project, you might want to use [Mosh](https://mosh.org/), which is a "remote terminal application that allows roaming, supports intermittent connectivity, and provides intelligent local echo and line editing of user keystrokes."
-
-Mosh is a replacement for SSH. It's more robust and responsive, especially over Wi-Fi, cellular, and long-distance links.
-
-0. Setup ssh access to your project as described above.
-1. Install [mosh](https://mosh.org/) on your own computer, e.g., `apt-get install mosh` or some other method.
-2. Replace 'ssh' with 'mosh' in the command to connect to your project.
+**YOU CAN'T: Mosh is NOT supported with CoCalc.**
 
 ### <a name="hashtags"/> Question: "I would like to use hashtags to describe my projects" or "I want to categorize my projects"
 
