@@ -14,14 +14,20 @@ If you have purchased upgrades but have not applied network access to a project 
 
 ## 2. If you have not purchased upgrades yet
 
-Go to [Account --> Subscriptions](https://cocalc.com/settings/billing?session=) and enter your credit card, then purchase a subscription.  A good start is the standard subscription, which is \$7/month. 
+Go to [Account --> Subscriptions](https://cocalc.com/settings/billing?session=) and enter your credit card, then purchase a subscription.  A good start is the standard subscription, which is \$7/month.  Need more?  You can subscribe twice to the same (standard) subscription to get twice the quota upgrades.
 
-If you're a student in a course, ask your instructor to enable the "Students pay" option in course settings, which makes available a special one-time \$9 fee for a four month subscription.
+## 3. If you're a student in a course
 
-## 3. If you have a collaborator who can purchase upgrades
+Ask your teacher/instructor to buy a course package and distribute the upgrades to the student projects (which should include yours). If it is just for a short project or a small course, they might as well want to get a "personal" subscription, which can also be used to upgrade your student project! (See §4, about collaborators)
+
+Alternatively, if you're a student in a course, ask your instructor to enable the "Students pay" option in course settings, which makes available a special one-time \$9 fee for a four month subscription to you.
+
+In both cases, we are available to talk to the teacher/instructor directly and explain CoCalcs course functionality. Contact us at help@sagemath.com in order to establish the contact.
+
+## 4. If you have a collaborator who can purchase upgrades
 
 Add one of your collaborators or friends to the project (in project settings) and ask them to upgrade the   project using their upgrades.  Only one collaborator on a project needs to upgrade it for all users of the project to fully benefit.
 
-## 4. You and none of your collaborators can afford to upgrade your project
+## 5. You and none of your collaborators can afford to upgrade your project
 
 **You may continue using your project for free, despite the warning message.** However, please keep in mind that (1) you can't pull in external data from the internet to the project, (2) the project will get randomly restarted and runs on a very heavily loaded server, and (3) CoCalc itself **really needs your support in order to survive**.
