@@ -6,6 +6,11 @@
 
 To remove the warning message from the top of your project, at least one person must upgrade the project to run on members-only hosting and have network access. A \$7/month standard subscription can be used to upgrade two projects, and also provides a 24-hour idle timeout upgrade, and more RAM and disk space.
 
+Alternatively,  once you are a paying customer, you'll find a new checkbox in Account preferences that's lets you hide the warning banner for yourself when using a free trial project.
+```
+[x] Hide free warnings: do not show a warning banner when using a free trial project (thanks for being a customer)
+```
+
 ## 1. If you have already purchased upgrades
 
 Thank you!  Apply your upgrades to the project by going to the project settings page and clicking "Adjust your quotas...", then click the two checkboxes to apply your upgrades.  You can easily change which projects you have upgraded at any time.   ([more information](https://github.com/sagemathinc/cocalc/wiki/MySubscriptionDoesNotWork))
