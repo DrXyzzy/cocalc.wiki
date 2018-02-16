@@ -4,7 +4,7 @@ Use task lists to help organize your work on a CoCalc project.  Like everything 
 
 ## Editing the Description (Markdown)
 
-Click or use the cursor keys (and press enter) to edit a task, or create a new task. Use [Github style markdown](https://help.github.com/articles/getting-started-with-writing-and-formatting-on-github/) to describe your task, use LaTeX to typeset mathematics (use \$ for a dollar sign), use [ ] and [x] to create checklists, and press shift+enter to save your changes. The editor respects the themes you select in account settings, and external links open in another browser tab. You can toggle showing the full description or only everything up to the first blank line (use mod + space to do from keyboard). Of course simultaneous synchronized editing of tasks by multiple clients is fully supported.
+Double click or use the cursor keys (and press enter) to edit a task, or create a new task. Use [Github style markdown](https://help.github.com/articles/getting-started-with-writing-and-formatting-on-github/) to describe your task, use LaTeX to typeset mathematics (use \$ for a dollar sign), use [ ] and [x] to create checklists, and press shift+enter to save your changes. The editor respects the themes you select in account settings, and external links open in another browser tab. You can toggle showing the full description or only everything up to the first blank line (use mod + space to do from keyboard). Of course simultaneous synchronized editing of tasks by multiple clients is fully supported.
 
 ## Moving tasks
 
