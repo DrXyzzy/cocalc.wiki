@@ -24,7 +24,8 @@ This page is for help when using worksheets in [CoCalc](https://cocalc.com). The
    * [How do I execute all the code cells in the entire worksheet?](#execute-all)
    * [How do I execute code from a set of consecutive cells?](#execute-consecutive)   
    * [The output of one of my cells is getting cut off because there is too much output. How do I raise the limit on the number of output messages per cell in a Sage worksheet?](#output-cutoff)
-   * [How do I adjust the output size cut-off in a cell?](#no_infinite_loop)   
+   * [How do I adjust the output size cut-off in a cell?](#no_infinite_loop)
+   * [How do I delete a cell?](#delete-cell)
    * [How do I split a cell into two cells?](#split-cell)
 * [How do I jump to a specific line?](#jump-to-line)
 * Annotation, Typesetting, and other "Modes":<a name="mode-help"/>
@@ -211,6 +212,10 @@ for i in range(0,1000):
 then it will be cut off somewhere in the middle of printing 152, because you need to count each digit, as well as the invisible "end of line" symbol. At the 501st character, the computation is stopped, and there is no more output.
 
 By the way, it isn't just the case that the output is truncated at this point. The computation is halted as well. (The technical term for this is that "the process is killed.")
+
+### <a name="delete-cell" /> Question: How do I delete a cell?
+
+It's like a text document. You can delete delimiters and lines using any editor delete commands, for example "ctrl+d" or backspace/delete if you're using Standard keyboard bindings, or "dd" or "x" in command mode if you're using Vim keyboard bindings. You can also highlight a range of several cells and delete them all at once, just as with a text file.
 
 ### <a name="split-cell" /> Question: How do I split a cell into two cells?
 
