@@ -1,6 +1,6 @@
-# What If Your Credit Card Payment for CoCalc Fails and You Get a New Card
+# What If Your Credit Card Payment for CoCalc Fails
 
-What should you do if your payment for a CoCalc subscription failed because of a problem with your credit card, and then you got a new credit card?
+What should you do if your payment for a CoCalc subscription failed because of a problem with your credit card, and then the issue was resolved or you got a new credit card?
 
 1. Enter the new credit card in your CoCalc Account settings under the tab for Subscriptions/Course Packages in the "Payment methods" section.
 
