@@ -2,6 +2,4 @@
 
 ## CSV
 
-## Python
-
 ## JSON
