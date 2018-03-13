@@ -4,7 +4,7 @@
 
 ## JSON
 
-```json
+```
 {
   "students": {
     "c0c95acf-c8b6-4079-b88e-f467adfe8ceb": {
