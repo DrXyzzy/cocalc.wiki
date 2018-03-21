@@ -6,7 +6,7 @@
 
 * **Is there a way to see the exact time a revision corresponds to? I see revision number and just "a day ago".** In Account preferences, click the checkbox next to "Display timestamps as absolute points in time". If unchecked, timestamps are displayed relative to the current time.
 
-* **What files are supported by TimeTravel?** Editing any file with a CoCalc editor will provide a TimeTravel history. That includes most files you work with in CoCalc: Sage worksheets, modern Jupyter notebooks, markdown, LaTeX, stopwatches (.time files) and any text file opened in a CoCalc editor window. If there is a `TimeTravel` button showing above the edit area, TimeTravel is available.
+* **What files are supported by TimeTravel?** Editing any file with a CoCalc editor will provide a TimeTravel history. That includes most files you work with in CoCalc: Sage worksheets, modern Jupyter notebooks, markdown, LaTeX, courses, task lists, stopwatches (.time files) and any text file opened in a CoCalc editor window. If there is a `TimeTravel` button showing above the edit area, TimeTravel is available.
 
 * **What changes are not recorded by TimeTravel?** Updates to a Jupyter notebook file (.ipynb) using the Classical notebook are not in TimeTravel. Any changes you make to a file outside of the CoCalc editor will not be in TimeTravel (unless you happen to open the file in a CoCalc editor with those changes).
 
