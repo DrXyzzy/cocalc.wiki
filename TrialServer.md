@@ -4,7 +4,7 @@
 
 **HOWEVER, WE WILL NEVER CHARGE YOU, EXCEPT AFTER YOU EXPLICITLY PURCHASE A SUBSCRIPTION OR COURSE PACKAGE.** 
 
-To remove the warning message from the top of your project, at least one person must upgrade the project to run on members-only hosting and have network access. A \$7/month standard subscription can be used to upgrade two projects, and also provides a 24-hour idle timeout upgrade, and more RAM and disk space.
+To remove the warning message from the top of your project, at least one person must upgrade the project to run on members-only hosting and have network access. A \$14/month standard subscription can be used to upgrade two projects, and also provides a 24-hour idle timeout upgrade, and more RAM and disk space.
 
 Alternatively,  once you are a paying customer, you'll find a new checkbox in Account preferences that's lets you hide the warning banner for yourself when using a free trial project.
 ```
@@ -19,7 +19,7 @@ If you have purchased upgrades but have not applied network access to a project 
 
 ## 2. If you have not purchased upgrades yet
 
-Go to [Account --> Subscriptions](https://cocalc.com/settings/billing?session=) and enter your credit card, then purchase a subscription.  A good start is the standard subscription, which is \$7/month.  Need more?  You can subscribe twice to the same (standard) subscription to get twice the quota upgrades.
+Go to [Account --> Subscriptions](https://cocalc.com/settings/billing?session=) and enter your credit card, then purchase a subscription.  A good start is the standard subscription, which is \$14/month.  Need more?  You can subscribe twice to the same (standard) subscription to get twice the quota upgrades.
 
 ## 3. If you're a student in a course
 
