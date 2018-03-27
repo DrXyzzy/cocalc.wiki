@@ -25,7 +25,7 @@ Go to [Account --> Subscriptions](https://cocalc.com/settings/billing?session=) 
 
 Ask your teacher/instructor to buy a course package and distribute the upgrades to the student projects (which should include yours). If it is just for a short project or a small course, they might as well want to get a "personal" subscription, which can also be used to upgrade your student project! (See §4, about collaborators)
 
-Alternatively, if you're a student in a course, ask your instructor to enable the "Students pay" option in course settings, which makes available a special one-time \$9 fee for a four month subscription to you.
+Alternatively, if you're a student in a course, ask your instructor to enable the "Students pay" option in course settings, which makes available a special one-time \$14 fee for a four month subscription to you.
 
 In both cases, we are available to talk to the teacher/instructor directly and explain CoCalcs course functionality. Contact us at help@sagemath.com in order to establish the contact.
 
