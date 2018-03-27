@@ -11,7 +11,7 @@ How can you tell if your project is running out of memory?
 You may be able to work around a low-memory situation temporarily by killing selected processes or restarting your project.
 
 But if you're hitting memory issues and just want more space, [upgrade your project](https://cocalc.com/settings/billing?session=default). 
-The subscription are [listed here](https://cocalc.com/policies/pricing.html).  For example, for $7/month, you can upgrade from 1GB to 4GB, and have a **lot** more elbow room!  If you're confused or have questions about upgrading, just ask at help@sagemath.com.
+The subscription are [listed here](https://cocalc.com/policies/pricing.html).  For example, for $14/month, you can upgrade from 1GB to 4GB, and have a **lot** more elbow room!  If you're confused or have questions about upgrading, just ask at help@sagemath.com.
 
 ---
 
