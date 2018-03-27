@@ -1,4 +1,4 @@
-**CoCalc receives no funding from charitable foundations; the site depends entirely on your financial support to continue operating.  We will never charge you, except after you explicitly purchase a subscription or course package.**
+**Unfortunately, CoCalc receives no funding from charitable foundations; the site depends entirely on your financial support to continue operating.  We will never charge you, except after you explicitly purchase a subscription or course package.**
 
 ## Purpose of CoCalc
 
@@ -23,7 +23,7 @@ Subscription revenue currently just enough to pay for server infrastructure but 
 
 1. **Support those who cannot afford to pay**: When you get a paid subscription, or donate, you help fund the free-tier offering for those who can't afford a subscription. We all know of some countries (and plenty of individuals in every country) that are going through extremely difficult financial times.
 
-**Footnote about internet resources from free projects:** At one time, there was a "white list" of sites (e.g. GitHub) that could be connected to from free projects. Unfortunately, the "white list" was removed after some abuse by a free user that caused Google to temporarily shut down CoCalc. The $7/month minimum fee has been enough to prevent abuse.
+**Footnote about internet resources from free projects:** At one time, there was a "white list" of sites (e.g. GitHub) that could be connected to from free projects. Unfortunately, the "white list" was removed after some abuse by a free user that caused Google to temporarily shut down CoCalc. The $14/month minimum fee has been enough to prevent abuse.
 
 ## Making tax-deductible donations, to fund SageMath development
 
