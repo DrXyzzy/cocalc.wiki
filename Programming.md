@@ -520,7 +520,7 @@ for each project, and it will be completely stopped (the technical term in UNIX 
 "killed") if you don't actively edit a file for that amount of time.
 
 The default for free projects is 1 hour. You can increase this to 24 hours for only
-$7 per month. This means that if you use your project a little bit once per day, then it
+$14 per month. This means that if you use your project a little bit once per day, then it
 will *never* timeout.
 
 However, free projects have another limitation. A free project can be "killed" (stopped)
