@@ -20,7 +20,7 @@ Don't worry, you will not delete anything when you restart your project.   The O
 
 ## 3. **Reconnect:** Click on the network connection info at the top right.
 
-You can see if there are connection issues (outstanding messages being sent back and forth, etc.). If you click on reconnect you'll be randomly assigned to a different backend web server, which may be less loaded.  You can also click refresh in your browse to just reload everything (without loosing your place) from the same web server.
+You can see if there are connection issues (outstanding messages being sent back and forth, etc.). If you click on reconnect you'll be randomly assigned to a different backend web server, which may be less loaded.  You can also click refresh in your browse to just reload everything (without losing your place) from the same web server.
 
 ## 4. **Move:** Stop your project, then Start it again.
 
