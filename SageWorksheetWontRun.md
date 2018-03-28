@@ -24,7 +24,7 @@ You can see if there are connection issues (outstanding messages being sent back
 
 ## 4. **Move:** Stop your project, then Start it again.
 
-Several projects run on the same computer.  It's possible that your project is running on a computer that is very heavily loaded.  If you click the stop button in project settings, wait a minute until it completely stops, then start using your project again, it will be rescheduled to run on the least loaded node is in the cluster.
+Several projects run on the same computer.  It's possible that your project is running on a computer that is very heavily loaded.  If you click the stop button in project settings, wait a minute until it completely stops, then start using your project again, it will be rescheduled to run on the least loaded node in the cluster.
 
 ## 5. **Kill:** Try to identify what is slowing your notebook or worksheet down and kill it.
 
