@@ -1,11 +1,11 @@
-# Jupyter Notebook: Classical Versus Modern
+# Jupyter Notebook: Classical Versus CoCalc
 
-If you are having trouble with the [modern CoCalc Jupyter Notebook](http://blog.sagemath.com/jupyter/2017/05/05/jupyter-rewrite-for-smc.html), you can switch to the Classical Jupyter Notebook.   You can always switch back to modern easily later (and please let us know what is missing so we can add it!).  
+If you are having trouble with the [CoCalc Jupyter Notebook](http://blog.sagemath.com/jupyter/2017/05/05/jupyter-rewrite-for-smc.html), you can switch to the Classical Jupyter Notebook.   You can always switch back to CoCalc Jupyter easily later (and please let us know what is missing so we can add it!).  
 
 To switch:
 
- - Click the button "Modern Notebook" from within an existing classical Jupyter notebook, or
- - Select File -> "Switch to Classical Notebook" from within a modern Jupyter notebook, or
+ - Click the button "CoCalc Jupyter Notebook" from within an existing classical Jupyter notebook, or
+ - Select File -> "Switch to Classical Notebook" from within a CoCalc Jupyter notebook, or
  - Click the checkbox labeled "Jupyter classic" in your [Editor settings](https://cocalc.com/settings?session=).
 
 As of October 2017, the main reasons to use the classical notebook are:
@@ -25,4 +25,4 @@ You can also just easily run the full classical Jupyter notebook server from a p
 
 <img src="https://user-images.githubusercontent.com/528072/35364630-cde5ded4-0135-11e8-8bdb-aba6675325f4.png" width="60%">
 
-Using this option has an advantage: it does not affect your `Jupyter classic` Editor setting, allowing you to keep modern notebook as the default for opening .ipynb files in the CoCalc main interface.
+Using this option has an advantage: it does not affect your `Jupyter classic` Editor setting, allowing you to keep CoCalc Jupyter notebook as the default for opening .ipynb files in the CoCalc main interface.
