@@ -3,14 +3,14 @@
 There are numerous reasons why you could experience a problematic connection when accessing [CoCalc](https://cocalc.com).
 
 This FAQ/Help page consists of
-* The 9-Step Process for Debugging Connectivity
+* The 10-Step Process for Debugging Connectivity
 * Question: [I don't see any icons, but everything else works.](#no-icons)
 * Question: [I can access some of my files/projects in my CoCalc account but not others in that same account. What's wrong?](#some-files-not-others)
 * Question: [I see the error message "Something bad must have happened" instead of the CoCalc landing page.](#load-timeout)
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
 
-## The 9-Step Process for Debugging Connectivity
+## The 10-Step Process for Debugging Connectivity
 
 Below are some ideas on what to check to diagnose the problem on your side, and most likely fix it:
 
@@ -68,9 +68,11 @@ This situation can happen to users who are attempting to use two different CoCal
 
 For a quick fix, try to connect to CoCalc by opening up a "new private browsing window" or "new incognito window." While inside those special windows, your old cookies will not be active and any new cookies you are given will not affect the main browser.
 
-### Step 6: Have you installed some browser extensions (sometimes called "add on"s)?
+### Step 6: Have you installed browser extensions (sometimes called "add on"s) or enabled other site-blocking software on your computer?
 
-Another source of problems are **installed browser extensions**. Extensions might inject JavaScript code into the website. In such a situation, it is likely that the injected code does not play along well with the JavaScript code of CoCalc. 
+Another source of problems is **installed browser extensions**. Extensions might inject JavaScript code into the website. In such a situation, it is likely that the injected code does not play along well with the JavaScript code of CoCalc.
+
+Some extensions, for example ad blockers, block certain external websites. It may be necessary to whitelist cocalc.com if you are running one of these. In addition, some libraries used by CoCalc are loaded via CDN (content delivery network) instead of Cocalc's own servers. Blocking their access (or more general, blocking any 3rd party scripts from a website) could cause problems. The same can happen with other firewall or anti-virus software on your computer.
 
 With Google Chrome, you can go to the Settings and disable some. Alternatively, you can run Google Chrome with the command-line switch `--disable-extensions`. Incidentally, extensions are disabled in "incognito mode", so "Step 3" above should have taken care of this.
 
@@ -104,6 +106,9 @@ It is possible that you might be a victim of some malicious software changing yo
 
 Check your DNS settings and try setting [`8.8.8.8`](https://developers.google.com/speed/public-dns/docs/using) as your only DNS server to see if this helps. That's a free DNS service provided by Google.
 
+### Step 10: Is your browser out of date or otherwise incompatible with CoCalc?
+
+The problem may be solved by using another browser, in particular Google Chrome, or by updating your browser to a recent version if it is outdated.
 
 ### <a name="no-icons"/>Question: I don't see any icons, but everything else works. 
 
@@ -119,9 +124,7 @@ We have a short help page, [Tips for using more than one CoCalc account](TipsFor
 
 ### <a name="load-timeout"/>Question: I see the error message "Something bad must have happened" instead of the CoCalc landing page.
 
-If the above message appears, there has been a timeout loading CoCalc. The steps described above can help find the problem. Sometimes the cause is a browser extension blocking certain external websites, or some anti-virus or firewall tool.
-
-The problem may be solved by using another browser, in particular Google Chrome.
+If the above message appears, there has been a timeout loading CoCalc. Following the steps described above can help find the problem.
 
 -------
 
