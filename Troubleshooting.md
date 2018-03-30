@@ -6,6 +6,7 @@ This FAQ/Help page consists of
 * The 9-Step Process for Debugging Connectivity
 * Question: [I don't see any icons, but everything else works.](#no-icons)
 * Question: [I can access some of my files/projects in my CoCalc account but not others in that same account. What's wrong?](#some-files-not-others)
+* Question: [I see the error message "Something bad must have happened" instead of the CoCalc landing page.](#load-timeout)
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
 
@@ -115,6 +116,12 @@ The best solution is to disable the extension, in your browser.
 Sometimes this can happen if you are using multiple CoCalc accounts in the same browser. This can happen even if you are not using two different accounts simultaneously.
 
 We have a short help page, [Tips for using more than one CoCalc account](TipsForMoreThanOneAccount) which discusses this. The suggestions there will make it work very smoothly for you.
+
+### <a name="load-timeout"/>Question: I see the error message "Something bad must have happened" instead of the CoCalc landing page.
+
+If the above message appears, there has been a timeout loading CoCalc. The steps described above can help find the problem. Sometimes the cause is a browser extension blocking certain external websites, or some anti-virus or firewall tool.
+
+The problem may be solved by using another browser, in particular Google Chrome.
 
 -------
 
