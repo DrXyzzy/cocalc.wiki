@@ -126,6 +126,8 @@ We have a short help page, [Tips for using more than one CoCalc account](TipsFor
 
 If the above message appears, there has been a timeout loading CoCalc. Following the steps described above can help find the problem.
 
+Note: If your network is slow and it takes more than 60 seconds to load the page, then it may display this error, and still load correctly sometime after displaying the error.
+
 -------
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
