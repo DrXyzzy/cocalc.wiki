@@ -6,7 +6,7 @@ This FAQ/Help page consists of
 * The 10-Step Process for Debugging Connectivity
 * Question: [I don't see any icons, but everything else works.](#no-icons)
 * Question: [I can access some of my files/projects in my CoCalc account but not others in that same account. What's wrong?](#some-files-not-others)
-* Question: [I see the error message "Something bad must have happened" instead of the CoCalc landing page.](#load-timeout)
+* Question: [I see the error message "Timeout while loading CoCalc" instead of the CoCalc landing page.](#load-timeout)
 
 **Remember:** if you don't find what you need, or if you'd like to ask a question, then please email [help@sagemath.com](mailto://help@sagemath.com) at any time. We'd love to hear from you! Please include a link (the URL address in your browser) to any relevant project or document, as part of your email.
 
@@ -122,11 +122,9 @@ Sometimes this can happen if you are using multiple CoCalc accounts in the same 
 
 We have a short help page, [Tips for using more than one CoCalc account](TipsForMoreThanOneAccount) which discusses this. The suggestions there will make it work very smoothly for you.
 
-### <a name="load-timeout"/>Question: I see the error message "Something bad must have happened" instead of the CoCalc landing page.
+### <a name="load-timeout"/>Question: I see the error message "Timeout while loading CoCalc" instead of the CoCalc landing page.
 
-If the above message appears, there has been a timeout loading CoCalc. Following the steps described above can help find the problem.
-
-Note: If your network is slow and it takes more than 60 seconds to load the page, then it may display this error, and still load correctly sometime after displaying the error.
+See [Connection Timeout](Connection-Timeout).
 
 -------
 
