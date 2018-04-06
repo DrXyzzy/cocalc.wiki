@@ -78,7 +78,7 @@ Therefore, depending if you compile via PDFLaTeX or XeLaTeX, the following encod
   \usepackage[utf8]{inputenc}
   \usepackage{lmodern}
   ```
-* XeLaTeX:
+* XeLaTeX or LuaTeX:
   ```
   \usepackage{fontspec}
   ```
