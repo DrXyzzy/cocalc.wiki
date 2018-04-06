@@ -13,7 +13,7 @@ At the top of the preview pane there are several tabs:
   * The last button is for downloading the PDF.
 * **Issues** lists all compilation warnings and errors.
   Click on the buttons to jump to the corresponding line in the input code on the left.
-  _**LaTeX may fail to compile** (or only partially or in a wrong way) **if there are errors**_
+  _**LaTeX may fail to compile** (or only partially or in a wrong way) **if there are errors**._
 * **PDF** shows you an embedded view of the compiled PDF file.
   This might be broken if your browser has problems rendering the file inline –
   use the "Preview" tab instead.
@@ -64,6 +64,7 @@ the preview renders. You should then see your text rendered in LaTeX.
 
 * **latexmk** + **PDFlatex**: the default configuration, works in most cases
 * **latexmk** + **XeLaTeX**: this is useful for foreign languages with many special characters.
+* **latexmk** + **LuaTex**: uses the [LuaLaTeX](http://www.luatex.org/) engine.
 
 ## Encoding
 
