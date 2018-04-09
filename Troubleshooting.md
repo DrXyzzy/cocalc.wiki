@@ -110,6 +110,18 @@ Check your DNS settings and try setting [`8.8.8.8`](https://developers.google.co
 
 The problem may be solved by using another browser, in particular Google Chrome, or by updating your browser to a recent version if it is outdated.
 
+### Step 11: Do WebSocket connections work?
+
+The following test page checks if WebSockets do work for you.
+They're necessary to "Connect" with CoCalc.
+
+1. open this page: https://www.websocket.org/echo.html
+2. Enable "secure websocket TLS"
+3. Then click "Connect" and finally,
+4. Send yourself a test message.
+
+On the right hand side in the output box, the same message should come back and hence confirm that encrypted websocket connections work for you.
+
 ### <a name="no-icons"/>Question: I don't see any icons, but everything else works. 
 
 You are most likely using a customized font or an extension to customize fonts via CSS (Cascading Style Sheets), in your web browser. This interferes with the font displaying the images for the icons.
