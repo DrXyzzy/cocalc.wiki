@@ -1,3 +1,15 @@
+> It seems my students have been thus far delighted with the
+collaborative functionality of the CoCalc Jupyter environment.  They
+work simultaneously on their code / graphs and it's very remarkable to
+see how much they can do now that they are all engaged with the coding
+environment simultaneously.  **Kind of a game changer.**
+>
+> I will ask them to use the LaTeX functionality to type up their
+project report, and maybe to do some documenting in Markdown.  It's
+nice to see all of the different functionality available.
+
+  -- An instructor at Duke University, April 2018.
+
 > I accidentally deleted my midterm file. [...] Amazing! I could fine the file. 
 
 - A student in a panic - October 2017.
