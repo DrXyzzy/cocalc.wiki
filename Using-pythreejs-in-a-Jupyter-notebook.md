@@ -1,4 +1,8 @@
-# How Can I Use [pythreejs](http://pythreejs.readthedocs.io/en/latest/) in a Jupyter notebook?
+## What is pythreejs?
+
+[pythreejs](http://pythreejs.readthedocs.io/en/latest/) is a Jupyter-widgets-based notebook extension bridging Python with the [threejs library](https://threejs.org/) for 3D animation in the web browser.
+
+## Using pythreejs in a Jupyter notebook with CoCalc
 
 Here's what you can do e.g. to run these [pythreejs examples](https://github.com/jovyan/pythreejs/blob/master/examples/Examples.ipynb):
 
