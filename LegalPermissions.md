@@ -20,8 +20,7 @@ Go for it!  We have substantial excess capacity.   For example, [UCLA used CoCal
 
 (Updated May 13, 2015).
 
-**YES**. You may use all CoCalc projects for commercial purposes (e.g., "for personal or company gain"). CoCalc runs entirely on Google Compute Engine Virtual Machines that are paid for by a private company (SageMath, Inc.). Also, all data is stored and offsite backups are done on hardware owned by SageMath, Inc. 
-
+**YES**. You may use all CoCalc projects for commercial purposes (e.g., "for personal or company gain"). CoCalc runs entirely on Google Compute Engine Virtual Machines that are paid for by a private company (SageMath, Inc.). 
 Please see our [privacy policy](https://cocalc.com/policies/privacy.html).
 
 ### <a name="sagedev"/>Question: May I use CoCalc for Sage development?
