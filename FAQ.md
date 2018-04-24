@@ -10,7 +10,6 @@ This is a place for questions that do not fit on any of our topical FAQ/Help pag
 * [How can I use Python3 by default in Sage worksheets?](#python3)
 * [I created an ssh key in my project; how do I easily copy it?](#ssh-key-copy)
 * [How can I download a whole directory?](#download-directory)
-* [How is CoCalc backed up?](#backup)
 * [Can I pay with Paypal?](#paypal)
 * [If I have a license for proprietary software, can I run it in a CoCalc project?](#proprietary)
 * [How can I clear the scrollback buffer in a terminal without deleting the terminal?](#clearterminal)
@@ -66,32 +65,6 @@ The directory name needs to be exactly the same, including upper and lowercase l
 and any space characters need to be protected by quoting the entire name.
 
 If successful, a new file `download-homework.zip` should appear.
-
-### <a name="backup"/>Question: How is CoCalc backed up?
-
-Here's the current (as of May 2015) backup system:
-
-1. The files in your project sit on a VM at google, whose filesystem
-is snapshotted twice per day, with snapshots saved for about 10 days.
-
-2. The files are rsync'd to another server whenever your project is
-saved (so every 5 minutes when actively used).
-
-3. The files and the second server are snapshotted using ZFS with
-snapshots saved for several months (but trimmed over time).
-
-4. Every few hours a bup (=git) archive is made of modified projects
-and saved in a Google cloud storage nearline bucket.
-
-5. At least once per week (and usually once per day), I rsync the new
-bup archives to an encrypted USB drive, which is usually not
-connected to the internet (and with me personally in most cases).
-
-6. I periodically rsync that usb drive to another encrypted USB
-drive.
-
-7. I periodically swap that usb drive from above out with another
-encrypted USB drive that is kept in a locked office elsewhere.
 
 ### <a name="paypal"/>Question: Can I pay with Paypal?
 
