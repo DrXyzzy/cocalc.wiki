@@ -281,7 +281,9 @@ For example you can use this new mode in a cell with the following input:
 ```
 Output: This will evaluate 'sqrt(2)/2+1' and display the result in LaTeX format.
 
-![sqrt(2)/2+1](images/fracas-mode.png){:height="50%" width="50%"}
+![sqrt(2)/2+1](images/fracas-mode.png)
+
+<img src="https://github.com/sagemathinc/cocalc.wiki/images/fracas-mode.png" width="168">
 
 **Note:** The current version of Sage (6.6 and earlier) requires a [patch](https://github.com/billpage/sage/commit/237df92ef4e6b5117654f3a3ff71b4aa10b0aa36#diff-60c84efff9cc620d4d8bbd8110321ffd) to correct a bug in the fricas/axiom interface.
 
