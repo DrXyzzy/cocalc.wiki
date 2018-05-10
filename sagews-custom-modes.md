@@ -283,8 +283,6 @@ Output:
 
 ![sqrt(2)/2+1](images/fracas-mode.png)
 
-**Note:** The current version of Sage (6.6 and earlier) requires a [patch](https://github.com/billpage/sage/commit/237df92ef4e6b5117654f3a3ff71b4aa10b0aa36#diff-60c84efff9cc620d4d8bbd8110321ffd) to correct a bug in the fricas/axiom interface.
-
 -----
 
 # Remember:
