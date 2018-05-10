@@ -275,11 +275,15 @@ For example you can use this new mode in a cell with the following input:
 ```
     %fricas_tex
     )set output algebra off
-    )set output mathml on
+    )set output mathml off
     )set output tex on
     sqrt(2)/2+1
 ```
-Output: This will evaluate 'sqrt(2)/2+1' and display the result in both LaTeX format and MathML formats (in a MathML capable browser).
+Output:
+
+![sqrt(2)/2+1](images/fracas-mode.png)
+
+<img src="https://github.com/sagemathinc/cocalc.wiki/blob/master/images/fracas-mode.png" width="168">
 
 **Note:** The current version of Sage (6.6 and earlier) requires a [patch](https://github.com/billpage/sage/commit/237df92ef4e6b5117654f3a3ff71b4aa10b0aa36#diff-60c84efff9cc620d4d8bbd8110321ffd) to correct a bug in the fricas/axiom interface.
 
