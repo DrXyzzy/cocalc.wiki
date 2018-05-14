@@ -1,3 +1,10 @@
+> ...I am very grateful for your prompt and accurate help.
+I am recommending all my fellow mathppl to use CoCalc and pay!!
+HOWEVER: (Attention William) Wouldn't it make more sense to go decentralized?
+ICO, token incentivized ipfs private computation??
+
+- Carlos Rodriguez, May 2018.
+
 > It seems my students have been thus far delighted with the
 collaborative functionality of the CoCalc Jupyter environment.  They
 work simultaneously on their code / graphs and it's very remarkable to
@@ -8,7 +15,7 @@ environment simultaneously.  **Kind of a game changer.**
 project report, and maybe to do some documenting in Markdown.  It's
 nice to see all of the different functionality available.
 
-  -- An instructor at Duke University, April 2018.
+- An instructor at Duke University, April 2018.
 
 > I accidentally deleted my midterm file. [...] Amazing! I could fine the file. 
 
