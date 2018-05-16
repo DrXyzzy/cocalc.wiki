@@ -12,6 +12,8 @@ If a package may have general use but is not already installed in CoCalc, you ca
 
 You can install additional packages yourself, but only at user-permission level. CoCalc accounts do not have superuser (root) privileges. Software must be installed into user-writeable parts of the filesystem.
 
+In a nutshell: a CoCalc project is a Linux user account under the username "user". Therefore, installing software and libraries can be done in `~/.local` (i.e. `/home/user/.local`), which is the canonical location for user installs. Furthermore, in case the documentation mentions to specify a custom "prefix" path, set this to `~/.local`.
+
 ## How to install Python packages as a CoCalc user
 
 Regarding Python 2 vs. Python 3:
@@ -30,6 +32,8 @@ Your project **must** have the "Internet access" upgrade in order to download so
 ### setup.py
 
 If your package is in a folder inside your project (e.g., you uploaded it) with a `setup.py` folder, you can do either `python setup.py install --user` or `pip install --user --upgrade ./`
+
+(Some setup instructions alternatively mention `python setup.py install --home`)
 
 If pip requires that any external dependencies be downloaded, then your project must have internet access.
 
