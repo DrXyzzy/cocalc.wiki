@@ -1,5 +1,7 @@
 # Uploading Files to CoCalc
 
+_with notes on large files and uploading from Google Drive_
+
 ## Three ways to upload
 
 Here are the most common ways to upload a file from an external source to a CoCalc project.
@@ -61,3 +63,13 @@ Here 'large' can mean anything from a few tens of megabytes to several gigabytes
 
 * Avoid transferring large files if you can.
 Compress files before uploading, or divide into chunks.
+
+## Uploading from Google Drive
+
+Extra steps may be needed if you're uploading a file from Google Drive.
+
+1. Like the other "fetch" methods above, internet access must be enabled for your project.
+
+1. [Share the file on Google Drive](https://support.google.com/docs/answer/2494822?co=GENIE.Platform%3DDesktop&hl=en) so CoCalc can access it.
+
+1. This [stackoverflow posting](https://stackoverflow.com/a/39225039), explains that two GET requests are needed, and includes a working Python script to make the requests. 
