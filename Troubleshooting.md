@@ -1,5 +1,11 @@
 # Debugging connectivity issues in CoCalc
 
+---
+
+## NOTE: as of May 2018, Firefox version 59 and 60 are known to have troubles connecting to CoCalc. Please use Chrome/Chromium instead! [Ticket #2875](https://github.com/sagemathinc/cocalc/issues/2875)
+
+---
+
 There are numerous reasons why you could experience a problematic connection when accessing [CoCalc](https://cocalc.com).
 
 This FAQ/Help page consists of
