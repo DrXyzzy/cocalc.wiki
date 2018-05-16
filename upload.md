@@ -72,4 +72,4 @@ Extra steps may be needed if you're uploading a file from Google Drive.
 
 1. [Share the file on Google Drive](https://support.google.com/docs/answer/2494822?co=GENIE.Platform%3DDesktop&hl=en) so CoCalc can access it.
 
-1. This [stackoverflow posting](https://stackoverflow.com/a/39225039), explains that two GET requests are needed, and includes a working Python script to make the requests. 
+1. This [stackoverflow posting](https://stackoverflow.com/a/39225039) explains that two GET requests are needed, and includes a Python script to make the requests. 
