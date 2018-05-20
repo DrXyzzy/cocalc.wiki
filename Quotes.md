@@ -1,3 +1,10 @@
+> I'm interested in number theory and other topics (my mathematical
+interests are really broad); I needed to use Python and LaTeX...
+so https://CoCalc.com is perfect.  I actually can't thank you enough! (It's such a
+wonderful creation.).
+
+- May 2018.
+
 > ...I am very grateful for your prompt and accurate help.
 I am recommending all my fellow mathppl to use CoCalc and pay!!
 HOWEVER: (Attention William) Wouldn't it make more sense to go decentralized?
