@@ -11,18 +11,26 @@ CoCalc uses a number of third party services.
   consisting of
   * Google Compute Engine: running the online service ([data processing and security terms](https://cloud.google.com/terms/data-processing-terms))
   * Google Cloud Storage: saving various files and backup
+  * part of [us/eu privacy shield](https://www.privacyshield.gov/participant?id=a2zt000000001L5AAI)
 
 * Google Analytics by Google Inc. ([opt-out plugin](https://support.google.com/analytics/answer/181881?hl=en))
+  * basically sets a cookie to help understand usage
 
-* Zendesk support tickets ([privacy policy](https://www.zendesk.com/company/customers-partners/privacy-policy/))
+* Zendesk support tickets ([privacy policy](https://www.zendesk.com/company/customers-partners/privacy-policy/) and [eu data protection](https://www.zendesk.com/company/customers-partners/eu-data-protection/))
+   * shared: name, email address, account id
 
 * Stripe payment processor ([privacy policy](https://stripe.com/us/privacy))
+   * shared: name, email address, subscription data, account id
+   * credit card information and associated data is only stored by Stripe
 
 * Appear.in video conferencing ([privacy policy](https://appear.in/information/tos/privacy-policy/))
+   * shared: no personal data is shared
 
 * Gravatar by Automattic for avatar images ([privacy policy](https://automattic.com/privacy/))
+   * shared: email address
 
 * Google GSuite for emails ([GSuite security](https://gsuite.google.com/intl/en/security/))
+   * name, email address for emails sent or received by SageMath, Inc.
 
 * Offsite-backup
 
