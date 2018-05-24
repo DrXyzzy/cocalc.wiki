@@ -32,7 +32,7 @@ CoCalc uses a number of third party services.
 * Google GSuite for emails ([GSuite security](https://gsuite.google.com/intl/en/security/))
    * name, email address for emails sent or received by SageMath, Inc.
 
-* Offsite-backup
+* Offsite-backup, by SageMath, Inc.
 
 # FERPA Compliance
 
