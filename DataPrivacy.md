@@ -4,24 +4,24 @@
 
 ## Third Parties
 
-CoCalc uses a number of third party services. This a maybe incomplete or outdated list summarizing which tools and utilities are used.
+CoCalc uses a number of third party services.
 
-* Google Cloud Platform
+* Google Cloud Platform by Google Inc.
   consisting of
-  * Google Compute Engine: running the online service
+  * Google Compute Engine: running the online service ([data processing and security terms](https://cloud.google.com/terms/data-processing-terms))
   * Google Cloud Storage: saving various files and backup
 
-* Google Analytics
+* Google Analytics by Google Inc. ([opt-out plugin](https://support.google.com/analytics/answer/181881?hl=en))
 
-* Zendesk
+* Zendesk support tickets ([privacy policy](https://www.zendesk.com/company/customers-partners/privacy-policy/))
 
-* Stripe
+* Stripe payment processor ([privacy policy](https://stripe.com/us/privacy))
 
-* Appear.in
+* Appear.in video conferencing ([privacy policy](https://appear.in/information/tos/privacy-policy/))
 
-* Gravatar
+* Gravatar by Automattic for avatar images ([privacy policy](https://automattic.com/privacy/))
 
-* Google Apps
+* Google GSuite for emails ([GSuite security](https://gsuite.google.com/intl/en/security/))
 
 * Offsite-backup
 
