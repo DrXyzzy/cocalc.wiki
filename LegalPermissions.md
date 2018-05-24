@@ -4,6 +4,7 @@
 
 **List of Questions:**
 
+* [GDPR Compliance](https://github.com/sagemathinc/cocalc/wiki/GDPR)
 * [I would like to use CoCalc with my 300+ Calculus Students. Can you handle that kind of load?](#massive)
 * [May I use CoCalc for commercial purposes?](#com)
 * [May I use CoCalc for SageMath development?](#sagedev)
