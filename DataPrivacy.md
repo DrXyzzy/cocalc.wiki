@@ -1,6 +1,7 @@
 # Data Privacy and Third Parties
 
 * [CoCalc's policies](https://cocalc.com/policies/index.html)
+* [GDPR compliance statement](GDPR)
 
 ## Third Parties
 
