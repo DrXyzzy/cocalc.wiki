@@ -19,7 +19,7 @@ CoCalc uses a number of third party services.
 * Zendesk support tickets ([privacy policy](https://www.zendesk.com/company/customers-partners/privacy-policy/) and [eu data protection](https://www.zendesk.com/company/customers-partners/eu-data-protection/))
    * shared: name, email address, account id
 
-* Stripe payment processor ([privacy policy](https://stripe.com/us/privacy))
+* Stripe payment processor ([privacy policy](https://stripe.com/us/privacy) and [privacy shield information](https://stripe.com/privacy-shield-policy))
    * shared: name, email address, subscription data, account id
    * credit card information and associated data is only stored by Stripe
 
