@@ -5,7 +5,7 @@ For a general introduction, read this [LaTeX wiki book](https://en.wikibooks.org
 
 To use the LaTeX editor, open or create a file whose name ends in `.tex`. In general, you edit source code and compile it to a PDF document. Click the "Build" button (or hit shift+enter or alt+t) to build the tex file and produce a PDF.  You can also check "Build on save: build LaTex file whenever it is saved to disk" in account preferences, and a build will be triggered whenever your file is saved to disk.
 
-In the initial screen layout, the source is on the left and a preview of the compiled PDF is on the right.  Also, there are frames showing issues, warnings, errors, and the build log.  You can close any of these panels by clicking the x in the upper right of the panel.  You can also split them as much as you want, and change what is displayed in any panel.
+In the initial screen layout, the source is on the left and a preview of the compiled PDF is on the right.  Also, there are frames showing issues, warnings, errors, and the build log.  You can close any of these panels by clicking the x in the upper right of the panel.  You can also split them as much as you want, and change what is displayed in any panel.  If you close all the panels, the default layout is restored.
 
 * The **PDF Preview** shows the PDF document.
   * You can easily position the preview by using the mouse to drag the preview around.s
