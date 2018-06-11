@@ -80,6 +80,8 @@ Another source of problems is **installed browser extensions**. Extensions might
 
 Some extensions, for example ad blockers, block certain external websites. It may be necessary to whitelist cocalc.com if you are running one of these. In addition, some libraries used by CoCalc are loaded via CDN (content delivery network) instead of Cocalc's own servers. Blocking their access (or more general, blocking any 3rd party scripts from a website) could cause problems. The same can happen with other firewall or anti-virus software on your computer.
 
+The site-blocking extension [ScriptSafe](https://github.com/andryou/scriptsafe) used with Chrome-based browsers, including [Iridium](https://iridiumbrowser.de/), has been reported to cause connection problems with CoCalc.
+
 With Google Chrome, you can go to the Settings and disable some. Alternatively, you can run Google Chrome with the command-line switch `--disable-extensions`. Incidentally, extensions are disabled in "incognito mode", so "Step 3" above should have taken care of this.
 
 In Firefox, it is very easy to [disable add-ons](https://support.mozilla.org/en-US/kb/disable-or-remove-add-ons) by clicking on that link.
