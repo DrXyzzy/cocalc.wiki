@@ -8,7 +8,7 @@ CoCalc aims to be completely compliant with the [new European GDPR regulations](
 
 # GDPR FAQ
 
-## <a name="guarantee_secure"/>How do you guarantee that your application stays secure?
+## How do you guarantee that your application stays secure?
 
 We designed and implemented CoCalc from the ground up with multiple
 levels of security
@@ -29,7 +29,7 @@ of issues. In over 5 years of operation, we have never had a
 William Stein, the lead architect of CoCalc, has a background
 in security due to his academic research in cryptography and rigorous thinking (as a mathematician).
 
-## <a name="data_requests"/> Requests for Data
+## Requests for Data
 
 *Under GDPR, individuals
 have the right to see
@@ -51,7 +51,7 @@ permissions
 (except in
 case of FERPA, which is a US law for people under 18).
 
-## <a name="response_format"/> In what format can we expect the response?
+## In what format can we expect the response?
 
 A URL will be provided where you can download an archive of the data.
 
@@ -62,6 +62,6 @@ are a collaborator
 1. A log of *when* they edited or opened each file or project.
 1. A log of their interactive editing of the file (e.g., what they actually did with the file and when).
 
-## <a name="response_time"/> How long would it take for you to deliver a result to us?
+## How long would it take for you to deliver a result to us?
 
 At most 30 days (as required by GDPR), though we will attempt to deliver the data much more quickly.
