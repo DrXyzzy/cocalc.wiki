@@ -7,7 +7,7 @@ https://cocalc.com/share/4a5f0542-5873-4eed-a85c-a18c706e8bcd/support/2018-06-12
 
 (1) Put code in a new file with extension ".sage", e.g., code.sage
 
-(2) In a Sage worksheet or the terminal, run this: "%attach code.sage" or attach("code.sage")
+(2) In a Sage worksheet or the terminal, run this: `%attach code.sage` or `attach("code.sage")`
 
 (3) Now all code in code.sage is available in your worksheet, *and* whenever it changes, it will get reloaded automatically.
 
