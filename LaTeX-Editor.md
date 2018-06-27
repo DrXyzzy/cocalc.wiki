@@ -115,6 +115,6 @@ There is an extended example demonstrating how this works in the CoCalc Library.
 
 ### How to use PSTricks macros?
 
-[PSTricks](http://tug.org/PSTricks/main.cgi) is a set of macros for including PostScript drawings in a TeX or LaTeX document. The website has an extensive [gallery of examples](http://tug.org/PSTricks/main.cgi?file=examples). The main thing to remember when using PSTricks is to set `Engine` in the CoCalc Build panel to `XeLaTeX` as in this tiny demo [.tex file](https://cocalc.com/share/db982efa-e439-4e2d-933b-7c7011c6b21a/Public/pstricks-demo.tex?viewer=share) and [resulting .pdf](https://cocalc.com/share/db982efa-e439-4e2d-933b-7c7011c6b21a/Public/pstricks-demo.pdf?viewer=share).
+[PSTricks](http://tug.org/PSTricks/main.cgi) is a set of macros for including PostScript drawings in a TeX document. The website has an extensive [gallery of examples](http://tug.org/PSTricks/main.cgi?file=examples). The main thing to remember when using PSTricks is to set `Engine` in the CoCalc Build panel to `XeLaTeX` as in this small demo [.tex file](https://cocalc.com/share/db982efa-e439-4e2d-933b-7c7011c6b21a/Public/pstricks-demo.tex?viewer=share) and [resulting .pdf](https://cocalc.com/share/db982efa-e439-4e2d-933b-7c7011c6b21a/Public/pstricks-demo.pdf?viewer=share).
 
 <img src="images/pstricks-demo3.png" height="173"> <img src="images/pstricks-demo4.png" height="173">
