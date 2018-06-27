@@ -112,3 +112,9 @@ Possible reasons:
 
 The best way is to use the [subfiles](https://www.ctan.org/pkg/subfiles?lang=en) package as [described here](https://en.wikibooks.org/wiki/LaTeX/Modular_Documents#Subfiles).
 There is an extended example demonstrating how this works in the CoCalc Library. Click (+)New and look for Library in the middle of the page, then under `LaTeX templates` select `Multiple source files in CoCalc`. The same example is also available at [cloud-examples/latex/multiple-files](https://github.com/sagemath/cloud-examples/tree/master/latex/multiple-files).
+
+### How to use PSTricks macros?
+
+[PSTricks](http://tug.org/PSTricks/main.cgi) is a set of macros for including PostScript drawings in a TeX or LaTeX document. The website has an extensive [gallery of examples](http://tug.org/PSTricks/main.cgi?file=examples). The main thing to remember when using PSTricks is to set `Engine` in the CoCalc Build panel to `XeLaTeX` as in this tiny demo [.tex file](https://cocalc.com/share/db982efa-e439-4e2d-933b-7c7011c6b21a/Public/pstricks-demo.tex?viewer=share) and [resulting .pdf](https://cocalc.com/share/db982efa-e439-4e2d-933b-7c7011c6b21a/Public/pstricks-demo.pdf?viewer=share).
+
+![](images/pstricks-demo4.png) ![](images/pstricks-demo3.png)
