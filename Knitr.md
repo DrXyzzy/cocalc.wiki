@@ -2,6 +2,12 @@ Besides Jupyter Notebooks and running R in a Linux Terminal, CoCalc offers suppo
 
 ## LaTeX via Knitr
 
+Getting started
+
+* Create a file with the ending `.Rnw`, preferably in a [subdirectory](create_directory).
+
+Features
+
 * forward/inverse search
 * detection of Knitr issues and post-processing of errors
 * persistent caching across sessions and project restarts
