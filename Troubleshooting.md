@@ -2,7 +2,7 @@
 
 ---
 
-## NOTE: as of May 2018, Firefox version 59 and 60 are known to have troubles connecting to CoCalc. Please use Chrome/Chromium instead! [Ticket #2875](https://github.com/sagemathinc/cocalc/issues/2875)
+## NOTE: as of May 2018, Firefox version 59 to 62 are known to have troubles connecting to CoCalc. Please use Chrome/Chromium or Edge instead! [Ticket #2875](https://github.com/sagemathinc/cocalc/issues/2875)
 
 ---
 
