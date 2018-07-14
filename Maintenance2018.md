@@ -1,4 +1,4 @@
-tl;dr: Scheduled CoCalc maintenance on **July 21st, 2018**, at around **14:00 UTC** for 2 hours
+tl;dr: Scheduled CoCalc maintenance on **July 21st, 2018**, at around **14:00 UTC** for 2+ hours.
 
 ---
 
