@@ -2,7 +2,7 @@ CoCalc will have scheduled downtime on **July 21st, 2018**, at **14:00 UTC** (7:
 
 We apologize for any inconvenience this causes.
 
-QUESTIONS: Email help@sagemath.com with any questions or concerns.
+**QUESTIONS:** Email help@sagemath.com with any questions or concerns.
 
 ## Background
 
