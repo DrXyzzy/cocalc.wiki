@@ -2,6 +2,8 @@ CoCalc will have scheduled downtime on **July 21st, 2018**, at **14:00 UTC** (7:
 
 We apologize for any inconvenience this causes.
 
+QUESTIONS: Email help@sagemath.com with any questions or concerns.
+
 ## Background
 
 Last summer [CoCalc migrated its infrastructure](https://github.com/sagemathinc/cocalc/wiki/KubernetesMigration) for scalability and security.
