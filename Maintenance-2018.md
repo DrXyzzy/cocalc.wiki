@@ -27,3 +27,7 @@ User-visible upgrades will include:
 These upgrades will make CoCalc more robust, performant, and secure.
 
 Thank you for your patience.
+
+---
+
+[![Analytics](https://ga-beacon.appspot.com/UA-34321400-3/wiki/Maintenance-2018)](https://github.com/igrigorik/ga-beacon)
