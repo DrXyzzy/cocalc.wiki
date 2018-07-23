@@ -11,4 +11,4 @@ a problem using Sage, there are some resources available:
 
 If you're in a class you may also want to ask your instructor questions about Sage.
 
-**Note that CoCalc support is for reporting bugs and requesting that software be installed.**
+**Note that CoCalc support is for reporting bugs in the CoCalc platform and requesting that software be installed.**
