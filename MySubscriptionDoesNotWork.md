@@ -8,4 +8,6 @@ The free servers really are massively overloaded, so it is well worth it to upgr
 
 If you used up your upgrades, e.g., you are often using 3 or 4 projects, then you can always buy multiple subscription and you'll get more upgrades as a result.
 
+**In case you're teaching a course and bought a course package**: please read [Professor pays](prof-pay)
+
 If this doesn't completely answer your question, please don't hesitate to create a support request or email help@sagemath.com.
