@@ -39,7 +39,8 @@ The cursor in the text editor will jump to the paragraph in the source-code.
 ### Spellcheck
 
 Spell checking during LaTeX editing is available for several languages. You can enable/disable Spellcheck and change the language by opening the `Settings` frame as shown:
-<img src="images/latexspellcheck123.jpg" height="300">. (Note that the Spellcheck feature is also available in markdown and HTML editors.)
+
+<img src="images/latexspellcheck.png" height="300">. (Note that the Spellcheck feature is also available in markdown and HTML editors.)
 
 ## Quickstart
 
