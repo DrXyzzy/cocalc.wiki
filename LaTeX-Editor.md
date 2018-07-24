@@ -42,7 +42,7 @@ Spell checking during LaTeX editing is available for several languages. You can 
 
 <img src="images/latexspellcheck123.jpg" height="400">.
 
-(Note that the Spellcheck feature is also available in markdown and HTML editors.)
+Note that the Spellcheck feature is also available in Markdown and HTML editors.
 
 ## Quickstart
 
