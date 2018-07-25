@@ -1,6 +1,6 @@
 # I would like to import files from ShareLaTeX into a CoCalc project.
 
-1. Open your ShareLaTeX project and choose `Menu` / `Download` and Source`. Download your project to your local computer as a .zip file.
+1. Open your ShareLaTeX project and choose `Menu`, `Download`, and `Source`. Download your project to your local computer as a .zip file.
 
 1. Open the CoCalc File browser where you would like the imported LaTeX files to be stored. Select `Upload` at upper right and use the file picker to upload the zip file from the previous step.
 
