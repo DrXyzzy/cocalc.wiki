@@ -9,7 +9,7 @@ a problem using Sage, there are some resources available:
 
 * [The Sage documentation](http://doc.sagemath.org/)
 
-* Additional resources if you believe you have found a bug in Sage are at [SageBug](https://github.com/sagemathinc/cocalc/wiki/SageBug).
+* If you believe you have found a bug in Sage, tips on filing a bug report are at [SageBug](https://github.com/sagemathinc/cocalc/wiki/SageBug).
 
 * If you're in a class you may also want to ask your instructor questions about Sage.
 
