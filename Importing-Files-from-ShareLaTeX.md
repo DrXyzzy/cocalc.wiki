@@ -18,4 +18,4 @@
 Congratulations, now you are ready to edit your LaTeX files in CoCalc!
 Click on the `*.tex` file and the integrated [LaTeX editor](LaTeX-Editor) opens up for you.
 
-If you have any problem compiling your files (maybe CoCalc is missing something that is installed in ShareLatex), please [let us know](email:help@sagemath.com)!
+If you have any problem compiling your files (maybe CoCalc is missing something that is installed in ShareLatex), please don't hesitate to click the Help button with your tex file open, and create a support request.
