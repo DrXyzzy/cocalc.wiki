@@ -36,6 +36,14 @@ location in the PDF preview.
 **Inverse**: Double-click on an area of interest in the **PDF Preview** area.
 The cursor in the text editor will jump to the paragraph in the source-code.
 
+### Spellcheck
+
+Spell checking during LaTeX editing is available for several languages. You can enable/disable Spellcheck and change the language *for a particular file* by opening the `Settings` frame as shown:
+
+<img src="images/latexspellcheck123.jpg" height="400">.
+
+Note that the Spellcheck feature is also available in Markdown and HTML editors.
+
 ## Quickstart
 
 It is very easy to start with LaTeX.
