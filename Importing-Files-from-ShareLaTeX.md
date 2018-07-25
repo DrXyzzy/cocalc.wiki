@@ -10,5 +10,7 @@
 
 <img src="images/latex-unzip.png" height="200">.
 
-Now you are ready to edit your LaTeX files in CoCalc!
-Simply click on the `*.tex` file and the [LaTeX editor](LaTeX-Editor) opens up.
+---
+
+Congratulations, now you are ready to edit your LaTeX files in CoCalc!
+Click on the `*.tex` file and the integrated [LaTeX editor](LaTeX-Editor) opens up for you.
