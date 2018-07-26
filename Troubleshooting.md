@@ -2,7 +2,9 @@
 
 ---
 
-## NOTE: as of May 2018, Firefox version 59 to 62 are known to have troubles connecting to CoCalc. Please use Chrome/Chromium or Edge instead! [Ticket #2875](https://github.com/sagemathinc/cocalc/issues/2875)
+## NOTE: as of May 2018, Firefox version 59 to 61 are known to have troubles connecting to CoCalc. Please use Chrome/Chromium or Edge instead! [Ticket #2875](https://github.com/sagemathinc/cocalc/issues/2875).
+
+UPDATE: The problem with Firefox appears fixed in recent beta `62.0b11 (64-bit)` and nightly `63.0a1 (2018-07-26) (64-bit)`, so you could also try one of those [pre-release versions of Firefox](https://www.mozilla.org/en-US/firefox/channel/desktop/).
 
 ---
 
