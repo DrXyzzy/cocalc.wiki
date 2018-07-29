@@ -10,7 +10,7 @@ CoCalc uses a number of third party services.
 * Google Cloud Platform by Google Inc.
   consisting of
   * Google Compute Engine: running the online service ([data processing and security terms](https://cloud.google.com/terms/data-processing-terms))
-  * Google Cloud Storage: saving various files and backup
+  * Google Cloud Storage: saving various files, project archives, and backup
   * part of [us/eu privacy shield](https://www.privacyshield.gov/participant?id=a2zt000000001L5AAI)
 
 * Google Analytics by Google Inc. ([opt-out plugin](https://support.google.com/analytics/answer/181881?hl=en))
