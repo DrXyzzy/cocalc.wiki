@@ -19,6 +19,8 @@
 * [How do I restart a project?](#"how-to-restart")
 * [I can access some of my files/projects in my CoCalc account but not others in that same account. What's wrong?](#some-files-not-others)
 * [What can I store in a project?](#storage-space)
+* [In my project list I see some projects archived.
+Is it done automatically, or can I archive a project myself?](#archived-project)
 * Hiding and Deleting Projects
    * [What is the difference between Hiding and Deleting a project?](#hide-delete-difference)
    * [How do I Hide or Delete a Project?](#hide-project)
@@ -171,6 +173,32 @@ We have a short help page, [Tips for using more than one CoCalc account](TipsFor
 ### <a name="storage-space"/> Question: What can I store in a project?
 
 The available webspace is a courtesy to be able to run your computational projects online. It's not for downloading arbitrary stuff from the internet. For more details about our policies, please read https://cocalc.com/policies/terms.html
+
+### <a name="archived-project"/> Question: In my project list I see some projects archived. Is it done automatically, or can I archive a project myself?
+
+Projects are archived automatically to save disk space.  Normally projects get
+archived if they aren't used for a few weeks. We recently
+significantly revamped and upgraded our backend infrastructure, and
+then we ended up archiving everything, then restoring it as people
+open projects.
+
+CoCalc projects have actually been archived automatically for a long
+time (years), but until recently (summer, 2018) the UI didn't explicitly
+*tell* you that they were archived, even though they were.  It was
+just that they would take longer to start.  We have changed the
+UI so that it's clearer when a project is archived, so you can
+anticipate that it will take longer to start.
+
+We also revamped things so that starting projects that are archived
+should be much faster (and more robust).  However, this only applies
+to projects that were recently archived.
+
+This tiered storage for projects (archived, closed, opened, etc.)
+makes it so we can store a lot more projects a lot longer now.
+Archived projects themselves sit on nearline Google Cloud Storage,
+with a copy both of the ZFS streams that define the project, and also
+a bup archive with a bunch of snapshots, in case there is any issue
+with the ZFS streams.
 
 ### <a name="hide-delete-difference"/> Question: What is the difference between Hiding and Deleting a project?
 
