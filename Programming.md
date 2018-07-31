@@ -355,6 +355,8 @@ launch a Terminal and run the command
 
 Put an executable file with this content in $HOME/bin/sage:
 
+First, check where the global Sage install is by running `which sage`. Most likely, it is at `/ext/bin/sage`. Then create the file with the content:
+
     #!/usr/bin/env bash
     SAGE_PATH=$HOME/NEW_MODULE /ext/bin/sage "$@"
 
