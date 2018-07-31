@@ -356,7 +356,7 @@ launch a Terminal and run the command
 Put an executable file with this content in $HOME/bin/sage:
 
     #!/usr/bin/env bash
-    SAGE_PATH=$HOME/NEW_MODULE `which sage` "$@"
+    SAGE_PATH=$HOME/NEW_MODULE /ext/bin/sage "$@"
 
 You could do this by making a new directory called bin, then a new
 file in there called "sage".  Then in the terminal type the following
