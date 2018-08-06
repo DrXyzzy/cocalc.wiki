@@ -20,7 +20,7 @@
 
 Yes, but the amount depends very much on exactly what you are doing... One thing you get with the Standard plan is a lot more RAM memory.
 
-### If I get the paid plan can I run on a sage worksheet, leave it running in the background, and on return it'll be done?
+### If I get the paid plan, can I start a sage worksheet, leave it running in the background, and on return it'll be done?
 
 YES.
 
