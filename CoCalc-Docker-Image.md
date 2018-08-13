@@ -27,7 +27,7 @@ Be sure to make your account an admin and set an "account creation token" so tha
 
 **What support is available for the CoCalc Docker image?**
 
-If you want professional level support for running the server from us, send email to <a target="_blank" href="help@sagemath.com?subject=CoCalc Docker professional support">help@sagemath.com</a>. There's also a mailing list for general community discussion at [groups.google.com/forum/#!forum/cocalc](https://groups.google.com/forum/#!forum/cocalc).
+If you want professional level support for running the server from us, send email to <a target="_blank" href="mailto:help@sagemath.com?subject=CoCalc Docker professional support">help@sagemath.com</a>. There's also a mailing list for general community discussion at [groups.google.com/forum/#!forum/cocalc](https://groups.google.com/forum/#!forum/cocalc).
 And feel free to share your experiences.
 
 **Is Anaconda available in the CoCalc Docker image?**
