@@ -22,12 +22,12 @@ Note that files edited with the Docker image are fully compatible with online Co
 
 Yes, you definitely can! The CoCalc team does exactly this in some special cases (e.g., for Sage Days workshops).
 Follow the directions here:
-https://github.com/sagemathinc/cocalc-docker
+[sagemathinc/cocalc-docker](https://github.com/sagemathinc/cocalc-docker).
 Be sure to make your account an admin and set an "account creation token" so that only you and your collab can make accounts on the server.
 
 **What support is available for the CoCalc Docker image?**
 
-If you want professional level support for running the server from us, send email to [help@sagemath.com](mailto:help@sagemath.com?subject=CoCalc Docker professional support). There's also a mailing list for general community discussion here: https://groups.google.com/forum/#!forum/cocalc
+If you want professional level support for running the server from us, send email to <a target="_blank" href="help@sagemath.com?subject=CoCalc Docker professional support">help@sagemath.com</a>. There's also a mailing list for general community discussion at [groups.google.com/forum/#!forum/cocalc](https://groups.google.com/forum/#!forum/cocalc).
 And feel free to share your experiences.
 
 **Is Anaconda available in the CoCalc Docker image?**
