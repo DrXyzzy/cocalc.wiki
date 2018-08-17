@@ -22,12 +22,14 @@ This FAQ/Help page consists of
 
 Below are some ideas on what to check to diagnose the problem on your side, and most likely fix it:
 
-### Step 0: Make sure you are running a recent version of Google Chrome, Safari, Firefox, or Edge.
+### Step 0: Make sure you are running a very recent version of Google Chrome, Safari, Firefox, or Edge.
 
 **We do NOT support old versions of web browsers!!**  For example, there's zero chance CoCalc will work at all
 with a web browser from 2016 (say). 
 
 You should be able to determine whether the web browser you are using is recent using Google.  For example, check the version you have installed and Google that version (e.g., "Chrome 54") and see when it was released.
+
+Overall, CoCalc works best with Google Chrome.
 
 ### Step 1: Double check if are you connected at all.
 
