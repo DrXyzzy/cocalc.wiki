@@ -2,7 +2,7 @@
 
 Not only does CoCalc let you use all open source math software in your browser, [CoCalc itself is open source](https://github.com/sagemathinc/cocalc)!  This means you can run CoCalc on your own laptop or server.
 
-To make this much easier for you, a [Docker image of the CoCalc server](sagemathinc/cocalc-docker) is freely available. The CoCalc Docker image lets you:
+To make this much easier for you, a [Docker image of the CoCalc server](https://github.com/sagemathinc/cocalc-docker) is freely available. The CoCalc Docker image lets you:
 - run Sage worksheets and Python 2 Jupyter notebooks locally
 - edit LaTeX documents and markdown locally
 - learn about how CoCalc works
