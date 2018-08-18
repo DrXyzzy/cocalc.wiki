@@ -4,7 +4,8 @@ Up until Summer 2018, that release was from 2016 (16.04, "xenial") with many sma
 
 Overall, you can expect these updates of our more frequently used software packages:
 
-* Sage: 8.3
+* Python 3 in Ubuntu is currently at version 3.6
+* Sage: pushed to 8.3
 * R: 3.4.4 and we'll soon upgrade to 3.5
 
 ---
