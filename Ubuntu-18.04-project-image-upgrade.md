@@ -1,6 +1,6 @@
 The CoCalc  service provides and extensive collection of [software packages](https://cocalc.com/doc/software.html). The underlying "image" for each project is based on Linux ([Ubuntu](https://www.ubuntu.com)).
 
-Up until Summer 2018, that release was from 2016 – 16.04, named "xenial" – which we enhanced and maintained via many small incremental updates. All that became quite "dusty" and we decided to switched to 18.04, nickname "bionic", which is a more recent release from 2018. That offered us to start fresh from a clean sheet. This is a major update and despite our best efforts to offer the same overall set of solutions for everyone, there are a couple of subtle differences.
+Up until Summer 2018, we used a release from 2016 – 16.04, named "xenial" – which we enhanced and maintained via many small incremental updates. All that became quite "dusty" and we decided to switched to 18.04, nickname "bionic", which is a more recent release from 2018. That offered us to start fresh from a clean sheet. This is a major update and despite our best efforts to offer the same overall set of solutions for everyone, there are a couple of subtle differences.
 
 Overall, you can expect these updates of our more frequently used software packages:
 
@@ -29,6 +29,11 @@ There are some software packages which we're no longer supporting any more. We'l
 * RethinkDB:  as a mitigation, anyone can upload the binary release.
 * Scala Jupyter Kernel: we were not able to get it to run in the newer environment. If someone is able to help us or knows a viable solution, please drop us a note at `help@cocalc.com`.
 * Anaconda 3: we'll no longer offer updates and it will be removed
+
+## Upcoming
+
+* Julia 0.7/1.0: we're aware of that major release. Once we know how to setup the global repository with a set of libraries, we'll roll it out as the default.
+* R 3.5 with a larger set of available libraries
 
 ## Testing
 
