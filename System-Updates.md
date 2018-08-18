@@ -4,13 +4,15 @@ This page is for announcements about major updates and enhancements to the CoCal
 
 ## Scheduled
 
-- No scheduled updates.
+- [Ubuntu 18.04 project image upgrade](Ubuntu-18.04-project-image-upgrade)
 
 ## In Early Development
 
 - We will post planned future major updates here.
 
 ## Previous Updates
+
+- [Maintenance update with downtime](Maintenance-2018) Summer 2018
 
 - [Kubernetes infrastructure for CoCalc](KubernetesMigration) August 2017
 
