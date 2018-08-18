@@ -7,9 +7,25 @@ Overall, you can expect these updates of our more frequently used software packa
 * Python 3 in Ubuntu is currently at version 3.6
 * Sage: pushed to 8.3
 * R: 3.4.4 and we'll soon upgrade to 3.5
+* PostgresQL: version 10 is installed, and we'll switch to it being the default soon
 
 ---
 
 ## Switch project image
 
 Most importantly, we do offer a way to dial back this upgrade via the project settings. At the bottom of the project control box, you can select the "old" image to work in the previous environment. This setting is just for that particular project. Keep in mind that we're only continue upgrading the newer "default" image. You can also opt in to follow us on our most recent "experimental" image bringing you our newest updates a bit earlier.
+
+--- 
+
+## Known Issues
+
+* GAP Jupyter Kernel. There are robustness issues with the newer version of GAP and it's native kernel. As an alternative, you can use it in the Terminal via `jupyter console --kernel=gap`, by using the classical jupyter notebook (in project settings), or just use it directly on the command line. There is also a "GAP mode" in Sage Worksheets via `%gap`.
+
+## Discontinued
+
+There are some software packages which we're no longer supporting any more. We'll try to include them again if there is significant demand or technical hurdles preventing us from offering them are resolved.
+
+## Discontinued Support
+
+* RethinkDB:  As a mitigation, anyone can upload the binary release.
+* Scala Jupyter Kernel: We were not able to get it to run in the newer environment. If someone is able to help us or knows a viable solution, please drop us a note at `help@cocalc.com`.
