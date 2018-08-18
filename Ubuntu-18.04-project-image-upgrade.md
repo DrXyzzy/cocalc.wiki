@@ -21,6 +21,7 @@ Most importantly, we do offer a way to dial back this upgrade via the project se
 ## Known Issues
 
 * GAP Jupyter Kernel. There are robustness issues with the newer version of GAP and it's native kernel. As an alternative, you can use it in the Terminal via `jupyter console --kernel=gap`, by using the classical jupyter notebook (in project settings), or just use it directly on the command line. There is also a "GAP mode" in Sage Worksheets via `%gap`.
+* Axiom: there seems to be an overall packaging issue in Ubuntu/Debian
 
 ## Discontinued
 
@@ -29,6 +30,7 @@ There are some software packages which we're no longer supporting any more. We'l
 * RethinkDB:  as a mitigation, anyone can upload the binary release.
 * Scala Jupyter Kernel: we were not able to get it to run in the newer environment. If someone is able to help us or knows a viable solution, please drop us a note at `help@cocalc.com`.
 * Anaconda 3: we'll no longer offer updates and it will be removed
+* Giac
 
 ## Upcoming
 
