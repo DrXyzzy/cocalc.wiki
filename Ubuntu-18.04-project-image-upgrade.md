@@ -8,7 +8,7 @@ Overall, you can expect these updates of our more frequently used software packa
 * Sage: pushed to 8.3
 * R: 3.4.4 and we'll soon upgrade to 3.5
 * PostgresQL: version 10 is installed, and we'll switch to it being the default soon
-* Anaconda Python environment: `anaconda5` or the kernel with version 5.
+* Anaconda Python environment: start it via `anaconda5` or the kernel with version 5.
 
 ---
 
@@ -26,6 +26,6 @@ Most importantly, we do offer a way to dial back this upgrade via the project se
 
 There are some software packages which we're no longer supporting any more. We'll try to include them again if there is significant demand or technical hurdles preventing us from offering them are resolved.
 
-* RethinkDB:  As a mitigation, anyone can upload the binary release.
-* Scala Jupyter Kernel: We were not able to get it to run in the newer environment. If someone is able to help us or knows a viable solution, please drop us a note at `help@cocalc.com`.
+* RethinkDB:  as a mitigation, anyone can upload the binary release.
+* Scala Jupyter Kernel: we were not able to get it to run in the newer environment. If someone is able to help us or knows a viable solution, please drop us a note at `help@cocalc.com`.
 * Anaconda 3: we'll no longer offer updates and it will be removed
