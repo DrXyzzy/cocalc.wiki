@@ -98,6 +98,8 @@ This page contains videos and talks organized into the following categories:
 
 ## <a name="talks"/> Talks about CoCalc:
 
+* ["CoCalc: making open source mathematical software easily available on the web"](https://share.cocalc.com/share/6cd832d3-c523-41e3-9e54-c8f2d2e8fa2a/travel/2018/2018-07-icms/talks/cocalc/slides/slides.html) by William Stein at ICMS 2018, U Notre Dame, 2018-07-25 (slides and audio)
+
 * ["The Origins of SageMath: I am leaving academia to build a company"](https://www.youtube.com/watch?v=6eIoYMB_0Xc) by William Stein at Harvard, June of 2016 (53:37)
 
 * ["Matplotlib vs Pyplot vs Sage vs MATLAB vs Mathematica"](https://www.youtube.com/watch?v=eqPaNLoPk30) by William Stein, May of 2016 (30:26)
