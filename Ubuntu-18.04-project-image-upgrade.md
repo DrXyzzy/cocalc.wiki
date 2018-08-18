@@ -25,7 +25,5 @@ Most importantly, we do offer a way to dial back this upgrade via the project se
 
 There are some software packages which we're no longer supporting any more. We'll try to include them again if there is significant demand or technical hurdles preventing us from offering them are resolved.
 
-## Discontinued Support
-
 * RethinkDB:  As a mitigation, anyone can upload the binary release.
 * Scala Jupyter Kernel: We were not able to get it to run in the newer environment. If someone is able to help us or knows a viable solution, please drop us a note at `help@cocalc.com`.
