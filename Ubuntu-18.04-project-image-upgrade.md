@@ -22,6 +22,7 @@ Most importantly, we now offer a way for you to dial back this upgrade via the p
 
 * The GAP Jupyter Kernel. There are robustness issues with the newer version of GAP and its native kernel. As an alternative, you can use it in the Terminal via `jupyter console --kernel=gap`, by using the classical jupyter notebook (in project settings), or just use it directly on the command line. There is also a "GAP mode" in Sage Worksheets via `%gap`.
 * Axiom: there seems to be an overall packaging issue in Ubuntu/Debian
+* `pandas_datareader` in Python 3: that's an upstream issue, where it's broken with a newer version of pandas
 
 ## Discontinued
 
