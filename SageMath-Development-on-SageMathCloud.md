@@ -17,7 +17,9 @@ These are instructions on how to quickly (ie., in a few minutes) get started wit
         - [Generating and uploading your ssh keys](http://doc.sagemath.org/html/en/developer/trac.html#generating-and-uploading-your-ssh-keys)
         - [Manually linking your public key to your trac account](http://doc.sagemath.org/html/en/developer/trac.html#manually-linking-your-public-key-to-your-trac-account)
 
-5. Obtain the Sage source code and build Sage in the standard way from scratch; for more details, see  [[this|http://doc.sagemath.org/html/en/developer/walk_through.html#obtaining-the-sage-source-code]].
+5. Obtain the Sage source code and build Sage in the standard way from scratch. For more details, see  [[this|http://doc.sagemath.org/html/en/developer/walk_through.html#obtaining-the-sage-source-code]].
+
+    Note: the first build after checking out Sage source can take several hours. Because of the large amount of output generated, you probably will not want to leave the build running in the foreground. To background the build, you can close the term, or use tmux and put it in the background (for example by detaching the session), or redirect output to a file.
 
 6. Add your trac account username and password:
 
