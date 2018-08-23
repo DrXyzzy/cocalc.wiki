@@ -41,3 +41,19 @@ If pip requires that any external dependencies be downloaded, then your project 
 
 You can avoid the need for `--user` flags if you work inside a Python virtual environment. See [Virtualenv](https://virtualenv.pypa.io/en/stable/) for more information.
 
+## Sage
+
+A special case is SageMath, which is a fully integrated environment built on top of Python.
+To install a Python package in Sage, it needs to also install into your local home directory.
+To accomplish that, first start the Sage-environment in a Terminal, and then issue the pip-install command with `--user`. For example:
+
+1. `sage -sh` for the sage environemnt
+2. `pip install --user git+https://github.com/videlec/sage-flatsurf`
+
+If it happens that Sage doesn't recognize packages in your local path, prepend them to your path via running
+
+```
+import site, sys
+sys.path.insert(0, site.USER_SITE)
+```
+
