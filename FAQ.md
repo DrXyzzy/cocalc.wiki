@@ -13,6 +13,7 @@ This is a place for questions that do not fit on any of our topical FAQ/Help pag
 * [Can I pay with Paypal?](#paypal)
 * [If I have a license for proprietary software, can I run it in a CoCalc project?](#proprietary)
 * [How can I clear the scrollback buffer in a terminal without deleting the terminal?](#clearterminal)
+* [CoCalc keeps saying that my clock is off. What should I do?](*clock-is-off)
 * [What if my question isn't answered above?](#no-answer)
 
 ### <a name="course-manage"/>Question: What tools are available for course management?
@@ -84,6 +85,19 @@ In a "plain" terminal, type in "reset". That's command tells the terminal to rei
 If you use tmux or another multiplexer, it sits on top of that terminal interface. There, you run "reset" and then close and reopen the terminal tab.
 
 In both cases, the terminal file, the session and chat is still there and you didn't lose any history.
+
+### <a name="clock-is-off"/> CoCalc keeps saying that my clock is off. What should I do?
+
+Here are some things to try:
+* Check system time on your computer and make sure it matches correct time for your timezone.
+* Restart your web browser.
+* Try a different web browser.
+* Reboot your computer.
+
+If none of the above helps, visit this link: http://browserspy.dk/date.php and take a screenshot of all the "Date and Time Information" output. Then email the screenshot to [help@sagemath.com](mailto://help@sagemath.com) along with the following information:
+* your computer's operating system name and version
+* browser name and version
+* city where you are connecting from.
 
 ### <a name="no-answer"/> What if my question isn't answered above?
 
