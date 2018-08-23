@@ -13,7 +13,7 @@ This is a place for questions that do not fit on any of our topical FAQ/Help pag
 * [Can I pay with Paypal?](#paypal)
 * [If I have a license for proprietary software, can I run it in a CoCalc project?](#proprietary)
 * [How can I clear the scrollback buffer in a terminal without deleting the terminal?](#clearterminal)
-* [CoCalc keeps saying that my clock is off. What should I do?](*clock-is-off)
+* [CoCalc keeps saying that my clock is off. What should I do?](#clock-is-off)
 * [What if my question isn't answered above?](#no-answer)
 
 ### <a name="course-manage"/>Question: What tools are available for course management?
