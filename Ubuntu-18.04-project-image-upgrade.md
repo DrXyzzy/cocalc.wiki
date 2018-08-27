@@ -32,6 +32,7 @@ There are some software packages which we're no longer supporting any more. We'l
 * Anaconda 3: we'll no longer offer updates and it will be removed
 * Giac
 * RethinkDB:  as a mitigation, anyone can upload the binary release.
+* PdfTK: it is no longer maintained and relies on a deprecated runtime which got removed from Ubuntu 18.04. Tickets: [#1757314](https://bugs.launchpad.net/ubuntu/+source/pdftk/+bug/1757314) and [#1764450](https://bugs.launchpad.net/ubuntu/+source/pdftk/+bug/1764450)
 
 ## Upcoming
 
