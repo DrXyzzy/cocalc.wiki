@@ -14,6 +14,7 @@ This is a place for questions that do not fit on any of our topical FAQ/Help pag
 * [If I have a license for proprietary software, can I run it in a CoCalc project?](#proprietary)
 * [How can I clear the scrollback buffer in a terminal without deleting the terminal?](#clearterminal)
 * [CoCalc keeps saying that my clock is off. What should I do?](#clock-is-off)
+* [Is it possible to nest cells in a CoCalc document (e.g., a sagews)?](#nestcells)
 * [What if my question isn't answered above?](#no-answer)
 
 ### <a name="course-manage"/>Question: What tools are available for course management?
@@ -90,6 +91,7 @@ In both cases, the terminal file, the session and chat is still there and you di
 
 Here are some things to try:
 * Check system time on your computer and make sure it matches correct time for your timezone.
+* If you recently moved to a different timezone, check whether you have set your computer's clock manually rather than automatically detecting your current timezone. Try setting your computer to automatically connect to a time server.
 * Restart your web browser.
 * Try a different web browser.
 * Reboot your computer.
@@ -98,6 +100,15 @@ If none of the above helps, visit this link: http://browserspy.dk/date.php and t
 * your computer's operating system name and version
 * browser name and version
 * city where you are connecting from.
+
+### <a name="nestcells"/> Is it possible to nest cells in a CoCalc document (e.g., a sagews)?
+
+It's not. HOWEVER, it is at least possible to have several different sagews files and easily link between them using markdown links. E.g., to link to `a.sagews`, do this:
+```
+%md
+
+[a](a.sagews)
+```
 
 ### <a name="no-answer"/> What if my question isn't answered above?
 
