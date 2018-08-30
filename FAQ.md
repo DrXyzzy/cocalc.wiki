@@ -15,6 +15,7 @@ This is a place for questions that do not fit on any of our topical FAQ/Help pag
 * [How can I clear the scrollback buffer in a terminal without deleting the terminal?](#clearterminal)
 * [CoCalc keeps saying that my clock is off. What should I do?](#clock-is-off)
 * [Is it possible to nest cells in a CoCalc document (e.g., a sagews)?](#nestcells)
+* [Can I split the CoCalc browser tab to view two files, and not just two views of the same file?](#split-screen)
 * [What if my question isn't answered above?](#no-answer)
 
 ### <a name="course-manage"/>Question: What tools are available for course management?
@@ -109,6 +110,10 @@ It's not. HOWEVER, it is at least possible to have several different sagews file
 
 [a](a.sagews)
 ```
+
+### <a name="split-screen"/> Can I split the CoCalc browser tab to view two files, and not just two views of the same file?
+
+This is not currently possible, except by opening two browser tabs. That said, we are working on adding this functionality, and it will be coming soon.
 
 ### <a name="no-answer"/> What if my question isn't answered above?
 
