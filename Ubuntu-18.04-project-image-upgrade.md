@@ -33,6 +33,7 @@ There are some software packages which we're no longer supporting any more. We'l
 * Giac: **UPDATE 2018-09-01**: available again via a wrapper script for the one shipped inside of sage
 * RethinkDB:  as a mitigation, anyone can upload the binary release.
 * PdfTK: it is no longer maintained and relies on a deprecated runtime which got removed from Ubuntu 18.04. Tickets: [#1757314](https://bugs.launchpad.net/ubuntu/+source/pdftk/+bug/1757314) and [#1764450](https://bugs.launchpad.net/ubuntu/+source/pdftk/+bug/1764450)
+  * **Update 2018-09-01** installed [Stapler](https://github.com/hellerbarde/stapler) as a more modern approach for the same task
 
 ## Upcoming
 
