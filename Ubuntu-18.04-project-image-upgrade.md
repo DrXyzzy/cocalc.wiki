@@ -30,7 +30,7 @@ There are some software packages which we're no longer supporting any more. We'l
 
 * Scala Jupyter Kernel: we were not able to get it to run in the newer environment. If someone is able to help us or knows a viable solution, please drop us a note at `help@cocalc.com`.
 * Anaconda 3: we'll no longer offer updates and it will be removed
-* Giac
+* Giac: **UPDATE 2018-09-01**: available again via a wrapper script for the one shipped inside of sage
 * RethinkDB:  as a mitigation, anyone can upload the binary release.
 * PdfTK: it is no longer maintained and relies on a deprecated runtime which got removed from Ubuntu 18.04. Tickets: [#1757314](https://bugs.launchpad.net/ubuntu/+source/pdftk/+bug/1757314) and [#1764450](https://bugs.launchpad.net/ubuntu/+source/pdftk/+bug/1764450)
 
