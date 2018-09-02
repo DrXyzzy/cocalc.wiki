@@ -6,8 +6,8 @@ This page contains notes about new software upgrades.
 
 * julia 0.7 upgrade: either keep the existing 0.6 line, or select 0.7
 
- * you can still explicitly select a 0.6 kernel or run julia-0.6
- * for 0.7, only a few global libraries installed, i.e. those where precompiling works without errors
+  * you can still explicitly select a 0.6 kernel or run julia-0.6
+  * for 0.7, only a few global libraries installed, i.e. those where precompiling works without errors
 
 *  isochrones library: upgraded, and primarily updated a lot of datasets into $ISOCHRONES for dartmouth, but also some for "mist" -- https://isochrones.readthedocs.io/en/latest/
 
