@@ -2,7 +2,7 @@
 
 - [ ] **does** include step-by-step test instructions.
 - [ ] **does** solve the problem it claims to
-- [ ] **does NOT** introduce new bugs (unless there is a mitigation plan)
+- [ ] **does NOT** knowingly introduce new bugs (unless there is a mitigation plan)
 - [ ] **does NOT** introduces a denial of service attack vector or security vulnerability
 - [ ] **does NOT** contains any suspicious TODO (unless there is a mitigation plan)
 - [ ] **does NOT** contains significant new code in CoffeeScript; just put that code in typescript in another file and require it.
