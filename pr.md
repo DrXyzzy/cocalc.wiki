@@ -13,7 +13,9 @@
 Other things to worry about (depending on the code):
 
 - [ ] **does** work on our supported browsers
+- [ ] **does** work in our ways of running CoCalc:  dev in a project, on Kubernetes, and in Docker.
 - [ ] **does NOT** confuse users too much (e.g., if you add a new option do NOT have it move another common option out of the way -- instead put your new option below; it's probably not that frequently used of an option if it hasn't been implemented until now).
+- [ ] **does NOT** introduce performance regressions (unless there is a good excuse for doing so, or mitigation plan).
 
 Definitions:
 
