@@ -14,3 +14,7 @@ Other things to worry about (depending on the code):
 
 - [ ] **does** work on our supported browsers
 - [ ] **does NOT** confuse users too much (e.g., if you add a new option do NOT have it move another common option out of the way -- instead put your new option below; it's probably not that frequently used of an option if it hasn't been implemented until now).
+
+Definitions:
+
+A *bug* is by definition something that is "unexpected behavior" for most users.
