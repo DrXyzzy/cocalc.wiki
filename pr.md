@@ -17,6 +17,12 @@ Other things to worry about (depending on the code):
 - [ ] **does NOT** confuse users too much (e.g., if you add a new option do NOT have it move another common option out of the way -- instead put your new option below; it's probably not that frequently used of an option if it hasn't been implemented until now).
 - [ ] **does NOT** introduce performance regressions (unless there is a good excuse for doing so, or mitigation plan).
 
+Guidelines:
+
+- **do NOT** leave code sitting open and not in needs-review for a long time. This is bad for development, since it discourages others from working on the same part of the code or addressing the important issue that you were supposed to be fixing.  
+- **do** many smaller PR's, instead of big ones.
+- **do** get your code in even before it is ready to be generally user facing, by putting it behind a feature gate.  All the caveats above about "unless there is a plan" make this easier.   Think of how Chrome or Kubernetes are developed with tons of alpha functionality shipped in production, but hidden behind feature flags.
+
 Definitions:
 
 A *bug* is by definition something that is "unexpected behavior" for most users.
