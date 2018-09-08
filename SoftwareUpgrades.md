@@ -1,5 +1,17 @@
 This page contains notes about new software upgrades.
 
+## 2018-09-08
+
+- (fix) irregularities with man-pages introduces in previous update
+- (compat) Firefox 62 was released, which works well again with CoCalc's websocket over Cloudflare
+- (upd/py3) tensorflow 1.10.1
+- (upd/node) npm 5.6.0 → 6.4.1, typescript 3.0.3, CoffeeScript 2.3.1 and a couple other global node packages
+- (upd/linux) headless chrome 69, and a couple of linux system libs
+- (upd/sage) SageMath development 8.4beta4 available
+- (upd/anaconda) broad package upgrade of Anaconda5 environment
+- (chg) Jupyter plots done via R in Sage output SVG by default
+
+
 ## 2018-09-01
 
 * (new) stapler python tool, a successor of pdftk (which is discontinued) -- https://github.com/hellerbarde/stapler
