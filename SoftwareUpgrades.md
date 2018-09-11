@@ -1,5 +1,10 @@
 This page contains notes about new software upgrades.
 
+## 2018-09-11
+
+- (upd) GAP 4.9.3
+- (new/py3) Python 3 [RTree Spatial indexing](http://toblerity.org/rtree/) used in [geopandas](http://geopandas.org/)
+
 ## 2018-09-08
 
 - (fix) irregularities with man-pages introduces in previous update
